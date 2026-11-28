@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.zzh.glasscalc,峥筝计算器,quick_app,Augus-robot,astrobox-resource-com-zzh-glasscalc,6afba75,media/icon.png,media/cover.png,工具;计算器;优化;系统;无源流沙;9;9pro;10;11;10pro,xiaomi,xmb10p;xmb9p;xmb11;xmb11nfc;xmb9;xmb10;xmb10nfc,
