@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+979847486651,Fitbit Edge Active,watchface,shinryuovo,fitbit_edge_active,486b3aa,media/icon.png,media/cover.png,谷歌;原生;Fitbit,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,paid
