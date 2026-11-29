@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.xiaochong.campus",
+  "base_entry_digest": "0c06ab79a02f50484b3ba3e35ae9559941a8170c36adb8a13cfe927ce42e3874",
+  "base_catalog_commit": "1a924186bd164c408e1f1e12599ba0ace4749689",
+  "client": {
+    "version": "0.5.1",
+    "git_commit_hash": "1edf221",
+    "build_time": "2026-11-12T23:11:02.415222700+08:00",
+    "build_user": "runneradmin"
+  }
+}
