@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "moe.mcns.Eclipse",
+  "base_entry_digest": "46b33fa6fac58bc7cfe817542157547b2bc09d78c309c75601dbb1b426e61261",
+  "base_catalog_commit": "774e95f395d5e7f079e2ba5c43f9f2382bc1097f",
+  "client": {
+    "version": "0.4.0",
+    "git_commit_hash": "14c1c8b",
+    "build_time": "2026-10-03T19:13:25.479631754+08:00",
+    "build_user": "runner"
+  }
+}
