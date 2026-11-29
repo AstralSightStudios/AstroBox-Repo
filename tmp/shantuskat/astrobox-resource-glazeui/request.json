@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "glazeui",
+  "base_entry_digest": "4cd8d7a9922f407a16ffc933d7b254819d92d525094a743a56b2209dc8fef180",
+  "base_catalog_commit": "8589f8764135f800d331b231b06b07d28c038757",
+  "client": {
+    "version": "0.5.1",
+    "git_commit_hash": "1edf221",
+    "build_time": "2026-11-12T23:11:02.415222700+08:00",
+    "build_user": "runneradmin"
+  }
+}
