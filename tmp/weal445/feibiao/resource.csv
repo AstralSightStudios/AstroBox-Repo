@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.keal.wanshangfeibiao,腕上飞镖,quick_app,Weal445,feibiao,f0cc885,media/14187.png,media/14180.png,飞镖;像素;休闲;小游戏,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
