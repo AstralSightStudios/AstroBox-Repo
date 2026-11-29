@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+979827681344,白昼梦相册表盘,watchface,Sakurakilove,astrobox-resource-979827681344,14f5543,media/29301.png,media/29289.jpg,相册表盘;相册;表盘;图片;玻璃;液态玻璃;白昼梦,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
