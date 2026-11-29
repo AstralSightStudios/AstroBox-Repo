@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.my.xiuxian.vela,修仙,quick_app,6600788,astrobox-resource-com-my-xiuxian-vela,3d05379,media/icon.png,media/cover.png,修仙;挂机;小游戏,xiaomi,xmb11;xmb11nfc,paid
