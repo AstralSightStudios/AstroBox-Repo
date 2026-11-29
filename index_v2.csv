@@ -368,7 +368,6 @@ bluetooth_audio,Canopus 蓝牙音频扩展模块,canopus,Searchstars,astrobox-re
 979856732641,迷失回廊,watchface,0233-wu,astrobox-resource-979856732641,5490ef8,media/icon_corridor.png,media/页面 1 (2).png,游戏;免费;解密,xiaomi,xmb9p;xmb10p,
 corona,Corona模块,canopus,leset0ng,Corona-Relese,c0bf9e0,media/logo.png,media/Frame 29.png,模块;canopus;资源包;图标;主题;字体,xiaomi,xmb10p;xmb11;xmb11nfc,
 com.hydro.link,HydroLink,quick_app,F7YM,astrobox-resource-com-hydro-link,f09d6ea,media/Group 3 (1).png,media/Group 9 (6).png,Windows;Linux;互联;HydroLink;远程终端;HydroKit,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws5;xmws541,
-com.huashu.heihade,嘿哈嘚,quick_app,MinimumBubble11,Heihade_ABD,44b5481,media/logo.png,media/heihade-poster-mini.png,音效盒;游戏;音效;幻响,xiaomi,xmrw5;xmrw5xring;xmrw6;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
 com.jpf.wrist.doodlejump,涂鸦跳跳,quick_app,jip79078-hash,doodle-jump-astrobox,e9422a0,media/icon.png,media/cover-review-v2-upload.png,游戏;休闲;重力感应;跳跃;离线,xiaomi,xmb9p;xmb10p;xmrw6;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,
 979835271640,我要大数字,watchface,imwjh,astrobox-resource-979835271640,317399b,media/总览_1x1_扑克_500px.jpg,media/头图_3x2_扑克.jpg,大数字;数字;seegood;简约;AOD;字体;多样式,xiaomi,xmrw6,force_paid
 979855892779,Miku · Plush Dream,watchface,YcFeller,astrobox-resource-979855892779,19d678a,media/11logo.png,media/宣发图 (1).png,初音未来;miku;排版表盘;免费;可爱风;萌系,xiaomi,xmb9p;xmb10p,
@@ -666,3 +665,4 @@ nespro,nespro,canopus,oraserz,astrobox-resource-nespro,295780e,media/icon-512.pn
 io.github.happylzy666.sundial,寻星,quick_app,happylzy666,astrobox-resource-com-dsh-sundial,2a596e8,media/1000066311.png,media/1000066483.png,太阳;寻找;罗盘;天文;指南针;日出日落;月相,xiaomi,xmrw6,
 com.taskschd.dfwatch,三角洲行动,quick_app,taskschd1145,astrobox-resource-com-taskschd-dfwatch,fe366f3,media/logo.png,media/IMG_259758_1200x800.jpg,搜打撤;战术设计;据点争夺;三角洲;枪战,xiaomi,xmrw5;xmrw6;xmrw5xring;xmb10p;xmb9p,force_paid
 979815141180,双列视图,watchface,yamu81663-dot,astrobox-resource-979815141180,6f7c3f3,media/13671.png,media/无标题62_20261116230743.png,原生应用;注入;表盘,xiaomi,xmb9;xmb10;xmb10nfc,force_paid
+com.huashu.heihade,嘿哈嘚,quick_app,MinimumBubble11,Heihade_ABD,dbbb21e,media/logo.png,media/heihade-poster-mini.png,音效盒;游戏;音效;幻响,xiaomi,xmrw5;xmrw5xring;xmrw6;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
