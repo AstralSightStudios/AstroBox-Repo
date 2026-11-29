@@ -507,7 +507,6 @@ com.skillman.jh,饥荒,quick_app,QiYongWu,astrobox-resource-com-skillman-jh,3491
 com.jpf.wrist.speedracer,极速飞车,quick_app,jip79078-hash,speed-racer-astrobox,ddd8a4c,media/icon.png,media/cover-cartoon-long.jpg,游戏;赛车;漂移;重力感应;离线,xiaomi,xmb9p;xmb10p;xmrw6;xmb10;xmb11;xmb9;xmrw5;xmb10nfc;xmb11nfc,
 com.hazenotea.cardbox.watch,天空牌盒,quick_app,HazeNoTea,HNT_CardBox_vela,2c58820,media/logo256.png,media/大图.png,卡牌;策略;对战;斗地主;蜘蛛纸牌;UNO;骗子酒馆;三国杀,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws4xring;xmws441;xmws4,
 com.jpf.wrist.cloudtower,云端筑梦,quick_app,jip79078-hash,cloud-tower,01ee46e,media/icon.png,media/cover.jpg,游戏;休闲;叠楼,xiaomi,xmrw5;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
-979866660001,神庙逃亡,watchface,jinmohan,TempleRun_AstroBox_release,6d1b928,media/templerunappicon.png,media/TemleRun_Preview.png,游戏;跑酷;神庙逃亡;体感游戏;原生应用;动作游戏;休闲娱乐;Temple Run;3D 游戏;经典游戏,xiaomi,xmb11;xmb11nfc;xmb10p,force_paid
 979818959791,镜音铃重力感应,watchface,jawnd,astrobox-resource-979818959791,15f2316,media/1ComfyUI_10841.png,media/cover.jpg,重量感应;镜音铃;表盘;二次元,xiaomi,xmb10p;xmb9p,
 com.xbmn.midnightwatch,熊出没午夜后宫,quick_app,xbtnb,astrobox-resource-com-xbmn-midnightwatch,bc6fe12,media/74697.png,media/74887.jpg,生存恐怖;守夜;监控;生存策略,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10p;xmb11;xmb10nfc;xmb11nfc;xmb9;xmb9p;xmws4;xmws5,force_paid
 979865858967,SnapUI-照片表盘-样式2,watchface,Hobjl-lian,astrobox-resource-979865858967,0da4cc2,media/icons.png,media/Ab头图1.jpg,Hobjl;表盘;照片表盘;相册表盘;多样式,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb9;xmb9p;xmb11;xmb11nfc,force_paid
@@ -667,3 +666,4 @@ com.wristnote.band,腕记,quick_app,Wildchiken,WristNote_AstroBox_Release,4a79eb
 pixelwatcha17,Pixel Watch A17 - 图标包,res_pack,auberdominique23-hash,pixelwatcha17,fd5a989,media/1000020456.png,media/1000020533.png,图标;资源包;光影;谷歌,xiaomi,xmb11,force_paid
 979847249824,3D后室,watchface,liuhua5201314,astrobox-resource-979847249824,db53c49,media/65250.png,media/65516.jpg,3D;后室;游戏,xiaomi,xmb9;xmb9p,
 xyz.bksystem.qjm,取件码Pro,quick_app,BKbkNB666,QUJIANMAPro,36d59b7,media/icon.png,media/640dff729c455e895357c2409a3a9509.png,快递;取件码;物流;取件,xiaomi,xmrw5xring;xmws3;xmws4,force_paid
+979866660001,神庙逃亡,watchface,jinmohan,TempleRun_AstroBox_release,bf8a8c8,media/templerunappicon.png,media/TemleRun_Preview.png,游戏;跑酷;神庙逃亡;体感游戏;原生应用;动作游戏;休闲娱乐;Temple Run;3D 游戏;经典游戏,xiaomi,xmb11;xmb11nfc;xmb10p,force_paid
