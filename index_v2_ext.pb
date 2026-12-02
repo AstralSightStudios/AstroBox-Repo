@@ -1,4 +1,5 @@
- ��`폂�%�̋<ԶkxFx;&/��Iw7��
+ ������C#ja�
+�Х�wD~�0{����z1��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1331,9 +1332,6 @@ force_paidp�
 979840904601我的世界	watchface"andros92*"astrobox-resource-minecraft-native2a3e866e:media/icon.pngBmedia/cover.pngJ游戏J3DJ我的世界RxiaomiZxmb10pZxmb9pZxmb9b
 force_paidp�
 979865051546手势剧场	watchface"mechanic42d-alt*astrobox-resource-979865051546292daacf:3media/手势剧场-红幕六手势-圆形图标.pngB,media/01-手势剧场-英文大标题-r2.jpgJ互动表盘J手势报时J换装J熄屏显示RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
-force_paidp�
-com.keal.wristfishing腕上钓鱼	quick_app"Weal445*'astrobox-resource-com-keal-wristfishing2ad20e25:media/14018.pngBmedia/14027.pngJ钓鱼J像素游戏J	钓鱼佬J娱乐休闲RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
 force_paidp�
 979862405846"RasterDial佩洛伊斯光栅表盘	watchface"litangking114*astrobox-resource-979862405846233ba895:media/icon_300_pal160.pngB)media/RasterDial_1536x1024_300PPI_Q95.jpgJ光栅J动态J	绝区零J佩洛伊斯RxiaomiZxmb10pZxmb9pZxmb11p�
 com.ncb.sevendungeon七格地牢	quick_app"
@@ -1589,4 +1587,7 @@ xmrw5xringZxmrw6Zxmb10pp�
 com.hazenotea.bandlink.watch环讯	quick_app"	HazeNoTea*HNT_BandLink_vela29ca8e87:media/方logo.pngBmedia/宣传图.pngJ通信J工具J蓝牙通信J文字通信RxiaomiZxmb11Zxmb11nfcZxmb10pp�
 com.keal.wristpingpong腕上乒乓球	quick_app"Weal445*pingpong206019fb:media/13923.jpgBmedia/13953.jpgJ	乒乓球J腕上小游戏J运动J球类RxiaomiZ
 xmrw5xringZxmrw6Zxmb10pZxmb9pZxmrw5Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
+force_paidp�
+com.keal.wristfishing腕上钓鱼	quick_app"Weal445*'astrobox-resource-com-keal-wristfishing27243cd2:media/14018.pngBmedia/14027.pngJ钓鱼J像素游戏J	钓鱼佬J娱乐休闲RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
 force_paidp
