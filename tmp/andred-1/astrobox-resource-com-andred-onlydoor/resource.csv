@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-com.andred.onlydoor,只有一道门,quick_app,andred-1,astrobox-resource-com-andred-onlydoor,91f49ea,media/1000041422.png,media/1000041417.webp,只有一道门;一道门;只有,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
+com.andred.onlydoor,只有一道门,quick_app,andred-1,astrobox-resource-com-andred-onlydoor,7310a72,media/1000041422.png,media/1000041417.webp,只有一道门;一道门;只有,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
