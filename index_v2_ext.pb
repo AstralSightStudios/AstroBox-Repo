@@ -1,4 +1,4 @@
- ��5���@�xKjܙ*;�藾�ϓ�X���
+ oQ�KHJ�[����y|1d��ڔ+M������
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -890,10 +890,7 @@ force_paidp�
 com.xunripic.watchXr图库	quick_app"YcFeller*
 XunriPhoto21a9aeb4:icon.pngB	cover.pngJ实用工具J图库J	快应用RxiaomiZxmb9pZxmb10Zxmb10nfcZxmrw5Z
 xmrw5xringZxmrw6Zxmws4Zxmb10pZxmws5Zxmb11Zxmb11nfcb
-force_paidp�
-com.lightland.velaaiVelaAI	quick_app"
-light-land*velaai230b196c:media/139116.pngBmedia/139357.pngJaiJ工具J聊天JdeepseekRxiaomiZxmb9pZxmrw5Z
-xmrw5xringZxmrw6Zxmb10pp�
+force_paidp�
 979872913021小米手环字体包库	watchface"
 shantuskat*astrobox-resource-9798729130212bb4c7ca:media/画板 3.pngBmedia/画板 1.pngJ字库J字体J	个性化J主题RxiaomiZxmb10pp�
 979895704089ZOOM DIAL MIRROR	watchface"	DevonStee*astrobox-resource-979895704089208e344b:media/01-icon.pngBmedia/02-cover.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J放大刻度J指针J橙色J黑色J简约设计J镜像JAODJ小米手环表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pp�
@@ -1589,4 +1586,7 @@ Wildchiken*WristFeed_AstroBox_Release24489335:media/icon.pngBmedia/cover.png
 com.hazenotea.cardbox.watch天空牌盒	quick_app"	HazeNoTea*HNT_CardBox_vela22eb414f:media/logo256.pngBmedia/大图.pngJ卡牌J策略J对战J	斗地主J蜘蛛纸牌JUNOJ骗子酒馆J	三国杀J联机RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZ
 xmws4xringZxmws441Zxmws4p�
-com.hazenotea.bandlink.watch环讯	quick_app"	HazeNoTea*HNT_BandLink_vela2e5f5077:media/方logo.pngBmedia/宣传图.pngJ通信J工具J蓝牙通信J文字通信RxiaomiZxmb11Zxmb11nfcZxmb10pp
+com.hazenotea.bandlink.watch环讯	quick_app"	HazeNoTea*HNT_BandLink_vela2e5f5077:media/方logo.pngBmedia/宣传图.pngJ通信J工具J蓝牙通信J文字通信RxiaomiZxmb11Zxmb11nfcZxmb10pp�
+com.lightland.velaaiVelaAI	quick_app"
+light-land*velaai28f8dcf6:media/139116.pngBmedia/139357.pngJaiJ工具J聊天JdeepseekRxiaomiZxmb9pZxmrw5Z
+xmrw5xringZxmrw6Zxmb10pp
