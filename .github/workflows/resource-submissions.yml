@@ -74,17 +74,33 @@ jobs:
     permissions:
       contents: write
       pull-requests: read
+      actions: write
     steps:
       - uses: actions/checkout@v5
         with:
           ref: main
           fetch-depth: 1
       - name: Apply pending resource submissions
+        id: apply
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_ACTOR: ${{ github.actor }}
           GITHUB_REPOSITORY: ${{ github.repository }}
-        run: python3 .github/scripts/resource_submissions.py apply-pending
+        run: |
+          printf 'before=%s\n' "$(git rev-parse HEAD:index_v2.csv)" >> "$GITHUB_OUTPUT"
+          python3 .github/scripts/resource_submissions.py apply-pending
+      - name: Dispatch optional extension build if the CSV changed
+        if: ${{ !cancelled() && steps.apply.outputs.before != '' }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PREVIOUS_CSV: ${{ steps.apply.outputs.before }}
+        run: |
+          if [ "$PREVIOUS_CSV" != "$(git rev-parse HEAD:index_v2.csv)" ]; then
+            # GITHUB_TOKEN pushes do not trigger downstream push workflows.
+            # Do not wait on the build here; the scheduled job covers dispatch failures.
+            gh workflow run resource-index-extension.yml --ref main
+          fi
 
   reopen-on-request:
     # 创作者（对组织仓库没有写权限）无法自己重开 PR，只能发评论请求；
