@@ -1,4 +1,4 @@
- �J-��G�`q�+^6=�l+�� 0�J�y�W�w�S�
+ ��5���@�xKjܙ*;�藾�ϓ�X���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1575,8 +1575,7 @@ force_paidp�
 979815141180双列视图	watchface"yamu81663-dot*astrobox-resource-9798151411802eb14616:media/13671.pngB$media/无标题62_20261116230743.pngJ原生应用J注入J表盘RxiaomiZxmb9Zxmb10Zxmb10nfcb
 force_paidp�
 979813953207小羊报时	watchface"mechanic42d-alt*astrobox-resource-979813953207270d71ec:(media/小羊报时-圆形图标-512.webpB+media/小羊报时-3比2横版海报-r1.jpgJ互动表盘J小羊报时J	治愈系RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
-force_paidp�
-com.hazenotea.bandlink.watch环讯	quick_app"	HazeNoTea*HNT_BandLink_vela2afe9a05:media/方logo.pngBmedia/宣传图.pngJ通信J工具J蓝牙通信J文字通信RxiaomiZxmb11Zxmb11nfcZxmb10pp�
+force_paidp�
 com.skillman.study方寸学堂	quick_app"QiYongWu*$astrobox-resource-com-skillman-study2795d16f:media/logo.pngBmedia/方寸学堂 (1).pngJ学习J主科J学科J复习J语文J英语J数学J生物J化学J地理J历史J政治J物理J小学J初中J高中J学生RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
@@ -1589,4 +1588,5 @@ force_paidp�
 Wildchiken*WristFeed_AstroBox_Release24489335:media/icon.pngBmedia/cover.pngJ阅读JRSSJ订阅J新闻J离线J免费RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmrw5Zxmrw6p�
 com.hazenotea.cardbox.watch天空牌盒	quick_app"	HazeNoTea*HNT_CardBox_vela22eb414f:media/logo256.pngBmedia/大图.pngJ卡牌J策略J对战J	斗地主J蜘蛛纸牌JUNOJ骗子酒馆J	三国杀J联机RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZ
-xmws4xringZxmws441Zxmws4p
+xmws4xringZxmws441Zxmws4p�
+com.hazenotea.bandlink.watch环讯	quick_app"	HazeNoTea*HNT_BandLink_vela2e5f5077:media/方logo.pngBmedia/宣传图.pngJ通信J工具J蓝牙通信J文字通信RxiaomiZxmb11Zxmb11nfcZxmb10pp
