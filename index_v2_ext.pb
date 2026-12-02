@@ -1,4 +1,4 @@
- ��/7��FȱC���ƙ	��Wv	]R�~;�<��
+ �J-��G�`q�+^6=�l+�� 0�J�y�W�w�S�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1128,10 +1128,7 @@ force_paidp�
 com.skillman.jh饥荒	quick_app"QiYongWu*!astrobox-resource-com-skillman-jh23491171:media/logo.pngBmedia/分组_6_(1).pngJ饥荒J生存J生存类游戏J经典游戏J	哥特风RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
-force_paidp�
-com.hazenotea.cardbox.watch天空牌盒	quick_app"	HazeNoTea*HNT_CardBox_vela22c58820:media/logo256.pngBmedia/大图.pngJ卡牌J策略J对战J	斗地主J蜘蛛纸牌JUNOJ骗子酒馆J	三国杀RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZ
-xmws4xringZxmws441Zxmws4p�
+force_paidp�
 com.jpf.wrist.cloudtower云端筑梦	quick_app"jip79078-hash*cloud-tower201ee46e:media/icon.pngBmedia/cover.jpgJ游戏J休闲J叠楼RxiaomiZxmrw5Zxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 979818959791镜音铃重力感应	watchface"jawnd*astrobox-resource-979818959791215f2316:media/1ComfyUI_10841.pngBmedia/cover.jpgJ重量感应J	镜音铃J表盘J	二次元RxiaomiZxmb10pZxmb9pp�
 com.xbmn.midnightwatch熊出没午夜后宫	quick_app"xbtnb*(astrobox-resource-com-xbmn-midnightwatch2bc6fe12:media/74697.pngBmedia/74887.jpgJ生存恐怖J守夜J监控J生存策略RxiaomiZxmrw5Z
@@ -1589,4 +1586,7 @@ force_paidp�
 979824987032马克85	watchface"mechanic42d-alt*astrobox-resource-97982498703229988d64:#media/马克85-圆形反应堆.webpB?media/codex-clipboard-39a3643a-661c-4763-8c74-4400256a44ad.webpJ互动表盘J全息读时J360°旋转RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
 com.wristfeed.band腕读	quick_app"
-Wildchiken*WristFeed_AstroBox_Release24489335:media/icon.pngBmedia/cover.pngJ阅读JRSSJ订阅J新闻J离线J免费RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmrw5Zxmrw6p
+Wildchiken*WristFeed_AstroBox_Release24489335:media/icon.pngBmedia/cover.pngJ阅读JRSSJ订阅J新闻J离线J免费RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmrw5Zxmrw6p�
+com.hazenotea.cardbox.watch天空牌盒	quick_app"	HazeNoTea*HNT_CardBox_vela22eb414f:media/logo256.pngBmedia/大图.pngJ卡牌J策略J对战J	斗地主J蜘蛛纸牌JUNOJ骗子酒馆J	三国杀J联机RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZ
+xmws4xringZxmws441Zxmws4p
