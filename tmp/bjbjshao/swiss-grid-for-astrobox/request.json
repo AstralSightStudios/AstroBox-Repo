@@ -1,0 +1,13 @@
+{
+  "base_catalog_commit": "c3c9f13379b15a56b3f94799c9a132270fcc2478",
+  "mode": "create",
+  "client": {
+    "build_user": "dsh",
+    "git_commit_hash": "dsh",
+    "build_time": "2026-12-02T11:25:42.5053767+08:00",
+    "version": "0.5.4"
+  },
+  "base_entry_digest": null,
+  "schema_version": 1,
+  "original_id": null
+}
