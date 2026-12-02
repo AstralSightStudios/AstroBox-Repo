@@ -1,4 +1,4 @@
- 6�Zk�-��~����!/w�)��W,��gDᓵ�
+ ��/7��FȱC���ƙ	��Wv	]R�~;�<��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1243,9 +1243,7 @@ force_paidp�
 force_paidp�
 979808741600endID	watchface"	hrsthrt74*endID-for-astrobox2c4616da:media/icon.pngBmedia/cover.pngJ表盘J明日方舟J	终末地J明日方舟终末地J	二次元RxiaomiZxmrw6Z
 xmrw5xringZxmrw5Zxmws4Zxmb9pZxmb10Zxmb10nfcZxmws5Zxmb10pZxmb11Zxmb11nfcZ
-xmws4xringZxmws541p�
-com.wristfeed.band腕读	quick_app"
-Wildchiken*WristFeed_AstroBox_Release2625b7c8:media/icon.pngBmedia/cover.pngJ阅读JRSSJ订阅J新闻J离线J免费RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
+xmws4xringZxmws541p�
 979811140101地貌手册	watchface"
 jianding24*astrobox-resource-97981114010125503a80:media/icon.pngBmedia/astrobox-cover.jpgJ表盘J地貌J自然J	多主题J	可编辑RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmb9pZxmb10pZxmws3Zxmws4Z
 xmws4xringZxmws441Zxmws541Zxmws5Zxmrw5Z
@@ -1589,4 +1587,6 @@ force_paidp�
 979817375374	应用锁	watchface"zuanyingabc*astrobox-resource-97981737537427bcf93d:media/1.pngBmedia/头图.pngJ原生应用J	应用锁J安全J保护RxiaomiZxmb10pp�
 979821740601流光 · FLUX	watchface"infatuation326*astrobox-resource-97982174060124ffcdf1:media/logo_flux_512.pngB media/cover_flux_3d_1200x800.pngJ极简J动态表盘J流光J	多配色J液态渐变J	大数字RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 979824987032马克85	watchface"mechanic42d-alt*astrobox-resource-97982498703229988d64:#media/马克85-圆形反应堆.webpB?media/codex-clipboard-39a3643a-661c-4763-8c74-4400256a44ad.webpJ互动表盘J全息读时J360°旋转RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
-force_paidp
+force_paidp�
+com.wristfeed.band腕读	quick_app"
+Wildchiken*WristFeed_AstroBox_Release24489335:media/icon.pngBmedia/cover.pngJ阅读JRSSJ订阅J新闻J离线J免费RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmrw5Zxmrw6p
