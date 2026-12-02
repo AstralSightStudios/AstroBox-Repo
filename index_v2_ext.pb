@@ -1,4 +1,5 @@
- oQ�KHJ�[����y|1d��ڔ+M������
+ �<�A_��%��=
+��vN��wOk�6�K��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1585,8 +1586,8 @@ force_paidp�
 Wildchiken*WristFeed_AstroBox_Release24489335:media/icon.pngBmedia/cover.pngJ阅读JRSSJ订阅J新闻J离线J免费RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmrw5Zxmrw6p�
 com.hazenotea.cardbox.watch天空牌盒	quick_app"	HazeNoTea*HNT_CardBox_vela22eb414f:media/logo256.pngBmedia/大图.pngJ卡牌J策略J对战J	斗地主J蜘蛛纸牌JUNOJ骗子酒馆J	三国杀J联机RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZ
-xmws4xringZxmws441Zxmws4p�
-com.hazenotea.bandlink.watch环讯	quick_app"	HazeNoTea*HNT_BandLink_vela2e5f5077:media/方logo.pngBmedia/宣传图.pngJ通信J工具J蓝牙通信J文字通信RxiaomiZxmb11Zxmb11nfcZxmb10pp�
+xmws4xringZxmws441Zxmws4p�
 com.lightland.velaaiVelaAI	quick_app"
 light-land*velaai28f8dcf6:media/139116.pngBmedia/139357.pngJaiJ工具J聊天JdeepseekRxiaomiZxmb9pZxmrw5Z
-xmrw5xringZxmrw6Zxmb10pp
+xmrw5xringZxmrw6Zxmb10pp�
+com.hazenotea.bandlink.watch环讯	quick_app"	HazeNoTea*HNT_BandLink_vela29ca8e87:media/方logo.pngBmedia/宣传图.pngJ通信J工具J蓝牙通信J文字通信RxiaomiZxmb11Zxmb11nfcZxmb10pp
