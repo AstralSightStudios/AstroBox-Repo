@@ -543,7 +543,6 @@ com.Furina.Dreamqiu.cn,腕上芙宁娜Pro,quick_app,Dreamqiucn,Furina_of_band_PR
 top.jursin.hyperschedule,HyperSchedule,quick_app,Jursin,astrobox-resource-top-jursin-hyperschedule,1fbeee9,media/logo.png,media/cover.png,课程表;课表;大学,xiaomi,xmb9;xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmrw6,
 com.ncb.memorysequence,记忆序列,quick_app,2167351437,astrobox-resource-com-ncb-memorysequence,83a14eb,media/1000183123.png,media/1000183638.jpg,记忆序列;小游戏;XiaoBin;记忆训练;益智;休闲,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,force_paid
 979808741600,endID,watchface,hrsthrt74,endID-for-astrobox,c4616da,media/icon.png,media/cover.png,表盘;明日方舟;终末地;明日方舟终末地;二次元,xiaomi,xmrw6;xmrw5xring;xmrw5;xmws4;xmb9p;xmb10;xmb10nfc;xmws5;xmb10p;xmb11;xmb11nfc;xmws4xring;xmws541,
-com.wristfeed.band,腕读,quick_app,Wildchiken,WristFeed_AstroBox_Release,625b7c8,media/icon.png,media/cover.png,阅读;RSS;订阅;新闻;离线;免费,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
 979811140101,地貌手册,watchface,jianding24,astrobox-resource-979811140101,5503a80,media/icon.png,media/astrobox-cover.jpg,表盘;地貌;自然;多主题;可编辑,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmb9p;xmb10p;xmws3;xmws4;xmws4xring;xmws441;xmws541;xmws5;xmrw5;xmrw5xring;xmrw6,force_paid
 979826102881,拴住今天,watchface,jianding24,astrobox-resource-979826102881,2edd7f9,media/icon.png,media/cover.jpg,表盘;互动;气球;可爱,xiaomi,xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p;xmb10p;xmrw6,force_paid
 com.kjsjksjsjaiwjjw.video,米环相册,quick_app,33520276q-dotcom,astrobox-resource-com-kjsjksjsjaiwjjw-video,5d8a14c,media/icon_1794060854995.png,media/mi_album_cover_v14_1200x800.png,视频;相册;手表;手环;图片,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb9p;xmb10p;xmws3;xmws441;xmws4xring;xmws4;xmws541;xmws5,force_paid
@@ -687,3 +686,4 @@ com.skillman.study,方寸学堂,quick_app,QiYongWu,astrobox-resource-com-skillma
 979817375374,应用锁,watchface,zuanyingabc,astrobox-resource-979817375374,7bcf93d,media/1.png,media/头图.png,原生应用;应用锁;安全;保护,xiaomi,xmb10p,
 979821740601,流光 · FLUX,watchface,infatuation326,astrobox-resource-979821740601,4ffcdf1,media/logo_flux_512.png,media/cover_flux_3d_1200x800.png,极简;动态表盘;流光;多配色;液态渐变;大数字,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
 979824987032,马克85,watchface,mechanic42d-alt,astrobox-resource-979824987032,9988d64,media/马克85-圆形反应堆.webp,media/codex-clipboard-39a3643a-661c-4763-8c74-4400256a44ad.webp,互动表盘;全息读时;360°旋转,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
+com.wristfeed.band,腕读,quick_app,Wildchiken,WristFeed_AstroBox_Release,4489335,media/icon.png,media/cover.png,阅读;RSS;订阅;新闻;离线;免费,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmrw5;xmrw6,
