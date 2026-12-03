@@ -1,4 +1,4 @@
- �x?���a��a]	C����Q��l�B]mPn�n�
+ �͞�v�C�g���cd����Yz%SUr4��+�U"�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -159,10 +159,7 @@ xmrw5xringp�
 "Com.MatrixFive.NumberSlidingPuzzle数字华容道	quick_app"jinmohan*Number-Sliding-Puzzle-AstroBox29ca4e89:icon.pngBpreview.pngJ游戏J开源J	华容道RxiaomiZxmrw5Zxmws4Zxmrw6Z
 xmrw5xringZxmb9pZxmb10Zxmb10nfcZxmws3Zxmb9p�
 com.nvyou.fatex女友模拟器	quick_app"
-Rubbishzzz* my_app-astrobox_AstroBox_Release2af51c3f:logg.pngBxct.pngJ	养成类J免费JFATE XJ极品UIJUI美观J好玩RxiaomiZxmb9Zxmb10Zxmb10nfcp�
-
-9798848801
-TXCN FRAME	watchface"txcn727-coder*TXCN_Frame_AstroBox_Release2811c4f4:3.pngB	FRAME.pngJ表盘RxiaomiZxmb9pp�
+Rubbishzzz* my_app-astrobox_AstroBox_Release2af51c3f:logg.pngBxct.pngJ	养成类J免费JFATE XJ极品UIJUI美观J好玩RxiaomiZxmb9Zxmb10Zxmb10nfcp�
 fatex.gangqinkuai.zzx	钢琴块	quick_app"skdkzzx*Piano-Tiles21f7dae7:logo.pngBQQ20260321-162322.pngJ	钢琴块RxiaomiZxmb9Zxmb9pZxmb10nfcZxmb10p�
 979815236985 Q版初音未来表盘 第二弹	watchface"	Orange0w0*GChibi-style-Miku-Watchface-for-Xiaomi-Smart-Band-9-Pro_AstroBox_Release285dc12f:icon.pngB	cover.pngJ初音未来JHatsune MikuJMikuJ39J小米手环9 ProJ表盘JQ版RxiaomiZxmb9pp�
 979885362176 Q版初音未来表盘 第三弹	watchface"	Orange0w0*MikuWatchface_AstroBox_Release2cbb199b:Icon.pngB%E5%B0%81%E9%9D%A2.pngJ初音未来JMikuJ小米手环9 ProJQ版J橘子RxiaomiZxmb9pp�
