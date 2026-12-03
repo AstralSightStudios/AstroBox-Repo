@@ -1,4 +1,4 @@
- +ڃ�~CΓ�Wm��&<��ӥ^O���1��r���
+ ��)�c�Wv���B����0����Iu$ɼ�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1561,8 +1561,7 @@ force_paidp�
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
 force_paidp�
-979817375374	应用锁	watchface"zuanyingabc*astrobox-resource-97981737537427bcf93d:media/1.pngBmedia/头图.pngJ原生应用J	应用锁J安全J保护RxiaomiZxmb10pp�
-979821740601流光 · FLUX	watchface"infatuation326*astrobox-resource-97982174060124ffcdf1:media/logo_flux_512.pngB media/cover_flux_3d_1200x800.pngJ极简J动态表盘J流光J	多配色J液态渐变J	大数字RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
+979817375374	应用锁	watchface"zuanyingabc*astrobox-resource-97981737537427bcf93d:media/1.pngBmedia/头图.pngJ原生应用J	应用锁J安全J保护RxiaomiZxmb10pp�
 979824987032马克85	watchface"mechanic42d-alt*astrobox-resource-97982498703229988d64:#media/马克85-圆形反应堆.webpB?media/codex-clipboard-39a3643a-661c-4763-8c74-4400256a44ad.webpJ互动表盘J全息读时J360°旋转RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
 com.wristfeed.band腕读	quick_app"
@@ -1606,4 +1605,5 @@ xmws4xringZxmws441Zxmws4Zxmrw6p�
 979892863932『暗』系列表盘	watchface"	Hanane571*astrobox-resource-9798928639322850ccea:media/1000136887.webpBmedia/1000136886.webpJ	二次元J潮流J创新J	多样式RxiaomiZxmb9pZxmb10pb
 force_paidp�
 979898148896『繁』 系列表盘	watchface"	Hanane571*astrobox-resource-979898148896225063af:media/1000136873.webpBmedia/1000136874.webpJ	二次元J潮流J	多样式J创新RxiaomiZxmb10pZxmb9pb
-force_paidp
+force_paidp�
+979821740601流光 · FLUX	watchface"infatuation326*astrobox-resource-97982174060129d45436:media/logo_flux_512.pngB media/cover_flux_3d_1200x800.pngJ极简J动态表盘J流光J	多配色J液态渐变J	大数字RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp
