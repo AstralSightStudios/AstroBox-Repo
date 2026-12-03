@@ -1,4 +1,4 @@
- �7�I�Ǭ���3�0���g�:P.*u'���
+ �4�R3hnY�>���`a>�ͺ3���5om��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1618,4 +1618,7 @@ force_paidp�
 top.jursin.hyperscheduleHyperSchedule	quick_app"Jursin**astrobox-resource-top-jursin-hyperschedule2b71d711:media/logo.pngBmedia/cover.pngJ	课程表J课表J大学RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmrw6p�
 979860408480小宠樱桃	watchface"myyouhh*astrobox-resource-97986040848024dabafa:media/1.pngBmedia/download.pngJ小宠校园J小宠J宠物J可爱J萌宠J樱桃J	史莱姆J蓝色RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb9pZxmb9Zxmrw5Z
 xmrw5xringZxmws441Z
-xmws4xringZxmws4Zxmws3Zxmws541Zxmws5Zxmrw6Zxmb11nfcZxmb11p
+xmws4xringZxmws4Zxmws3Zxmws541Zxmws5Zxmrw6Zxmb11nfcZxmb11p�
+979844758970腕上棋牌	watchface"
+Luoyuze111*astrobox-resource-9798447589702ca777b4:"media/腕上棋牌-方版1比1.pngBmedia/豆包 (10)_副本.pngJ联机J宁升J棋牌J	斗地主J	五子棋J	跑得快J象棋J围棋J原生JAIRxiaomiZxmb9pZxmb10pb
+force_paidp
