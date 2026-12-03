@@ -1,4 +1,4 @@
- �Ҏ̢��ı"mb�������4�.	8��K��
+ g9����J�N�D�1n,T\���t٣k��R@��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1605,4 +1605,9 @@ force_paidp�
 com.nailong.wallet	票灵阁	quick_app"Alittlejelly*
 piaolingge2b88d801:media/画板 6.pngBmedia/画板 1.pngJ票券J收据J票务J卡包J卡券RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
+force_paidp�
+979812020301风的地形	watchface"
+jianding24*astrobox-resource-9798120203012182015d:media/icon.pngBmedia/astrobox-cover.jpgJ表盘J自然J插画J	多主题J息屏RxiaomiZxmb9pZxmb10pZxmb9Zxmrw5Z
+xmrw5xringZxmrw6Zxmws3Zxmws4Z
+xmws4xringZxmws441Zxmws541Zxmws5Zxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp
