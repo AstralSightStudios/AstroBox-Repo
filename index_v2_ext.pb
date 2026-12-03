@@ -1,4 +1,4 @@
- ¶RiK8Œñm0Dg¶öÆóÚ8"ÄÅN¥äåÃ
+ ï5ÕW$‰ÖBªEÌùZëÅŸL>`¨y?ë´µ@j"Ã
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJå¤åˆ»J	StarfieldJæ˜Ÿç©ºJè¡¨ç›˜Jç®€çº¦RxiaomiZxmws3Zxmws4p¸
 LegacyItem8å–µå–µç”µå­ä¹¦	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJå®ç”¨å·¥å…·J	ç”µå­ä¹¦Jé˜…è¯»Jå°è¯´RxiaomiZxmb10Zxmb10nfcZxmb9pp–
 LegacyItem9è·ƒç•Œ	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJæ™¯æ·±Jå£çº¸Jè¡¨ç›˜Jæ•°æ®å±•ç¤ºRxiaomiZxmb9ppÄ
@@ -1603,4 +1603,6 @@ xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p²
 xmrw5xringZxmrw6Zxmb9pZxmb10pp½
 979844959152æ£±å…‰	watchface"
 Funydesign*prism-band11-watchface2adb3f5c:media/icon-192x192.pngBmedia/cover-1200x800.pngJæ•°å­—Jç®€çº¦J	å¤šé…è‰²JAODRxiaomiZxmb11b
-force_paidp
+force_paidp»
+979851862141
+TXCN FRAME	watchface"txcn727-coder*astrobox-resource-97985186214122c51309:media/1000007662.pngBmedia/1000007667.pngJ	é»‘ç°é£Jè¡¨ç›˜Jå·¥ä¸šè®¾è®¡RxiaomiZxmb9pp
