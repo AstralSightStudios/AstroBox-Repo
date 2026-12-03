@@ -1,4 +1,4 @@
- �Ϸ�l[^'m��9�p`(�&���w��� ���
+ � �	���2�9�#�eIZ���$s����\S%(w�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1247,10 +1247,7 @@ force_paidp�
 Dreamqiucn*&astrobox-resource-com-dreamqiu-seconds2de5b148:media/logo.pngBmedia/60秒避难所.pngJ游戏J	避难所J60秒避难所RxiaomiRvivoZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb9pZxmb9Zxmb11Zxmb11nfcZvivowgt2b
 force_paidp�
-com.jpf.wrist.descend100	下100层	quick_app"jip79078-hash*descend100-astrobox22cf10e7:media/icon.pngBmedia/cover-illustrated-v1.jpgJ游戏J休闲J躲避J重力感应J离线RxiaomiZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb10pZxmb9Zxmrw5Zxmrw6Zxmws5p�
-com.hazenotea.chessbox.watch天空棋盒	quick_app"	HazeNoTea*HNT_ChessBox_vela29378c6f:media/天空棋盒logo.pngBmedia/大图.pngJ策略J棋盘J对战J	五子棋J象棋J围棋J国际象棋J	飞行棋J扫雷J	斗兽棋J2048J	华容道J数字华容道J数独J跳棋J国际跳棋RxiaomiZxmrw5Z
-xmrw5xringZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZ
-xmws4xringZxmws441Zxmws4Zxmrw6p�
+com.jpf.wrist.descend100	下100层	quick_app"jip79078-hash*descend100-astrobox22cf10e7:media/icon.pngBmedia/cover-illustrated-v1.jpgJ游戏J休闲J躲避J重力感应J离线RxiaomiZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb10pZxmb9Zxmrw5Zxmrw6Zxmws5p�
 com.hazenotea.richman.watch环球大富翁	quick_app"	HazeNoTea*HNT_RichMan_vela2ef7bf97:media/方logo.pngBmedia/封面.pngJ	大富翁J益智J策略J桌游RxiaomiZxmrw5Zxmrw6Z
 xmrw5xringZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZ
 xmws4xringZxmws441Zxmws4p�
@@ -1602,4 +1599,7 @@ xmrw5xringb
 force_paidp�
 com.kjsjksjsjaiwjjw.chess国际象棋	quick_app"33520276q-dotcom*vale22d9b5687:media/icon.pngB"media/chess_poster_v2_1200x800.pngJ游戏J	快应用J免费RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmws4Zxmws441Z
-xmws4xringZxmws3Zxmb9pZxmws5Zxmws541p
+xmws4xringZxmws3Zxmb9pZxmws5Zxmws541p�
+com.hazenotea.chessbox.watch天空棋盒	quick_app"	HazeNoTea*HNT_ChessBox_vela28c46cb7:media/天空棋盒logo.pngBmedia/大图.pngJ策略J棋盘J对战J	五子棋J象棋J围棋J国际象棋J	飞行棋J扫雷J	斗兽棋J2048J	华容道J数字华容道J数独J跳棋J国际跳棋J联机RxiaomiZxmrw5Z
+xmrw5xringZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZ
+xmws4xringZxmws441Zxmws4Zxmrw6p
