@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.application.watch.offlinegames,离线小游戏,quick_app,txcn727-coder,astrobox-resource-com-application-watch-offlinegames,f83275a,media/1000005930.png,media/1000007654.png,游戏;快应用;离线,xiaomi,xmb9p;xmb10p,force_paid
