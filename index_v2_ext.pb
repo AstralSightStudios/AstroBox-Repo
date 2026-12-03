@@ -1,5 +1,4 @@
- 
-}�	�(����0�F�}����K%�)��v}3ˬ�
+ �Ҏ̢��ı"mb�������4�.	8��K��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1497,10 +1496,6 @@ force_paidp�
 979851832216	洛天依	watchface"
 Hobjl-lian*astrobox-resource-9798518322162971d8c7:media/容器 613@1x.pngBmedia/洛天依宣传图.pngJHobjlJ表盘J	多样式RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
-force_paidp�
-com.nailong.wallet	票灵阁	quick_app"Alittlejelly*
-piaolingge21599127:media/画板 6.pngBmedia/画板 1.pngJ票券J收据J票务J卡包J卡券RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
 force_paidp�
 com.jelly.AirplaneBattle飞机大战	quick_app"Alittlejelly*AirplaneBattle2a00cf60:media/画板 8.pngBmedia/画板 1.pngJ飞机J	打飞机J战斗J游戏RxiaomiZxmb10pZxmb10nfcZxmb10Zxmb11nfcZxmb11Zxmb9Zxmb9pb
 force_paidp�
@@ -1606,4 +1601,8 @@ TXCN FRAME	watchface"txcn727-coder*astrobox-resource-97985186214122c51309:m
 com.xunripic.watchXr图库	quick_app"YcFeller*
 XunriPhoto2352afc3:icon.pngB	cover.pngJ实用工具J图库J	快应用J漫画RxiaomiZxmb9pZxmb10Zxmb10nfcZxmrw5Z
 xmrw5xringZxmrw6Zxmws4Zxmb10pZxmws5Zxmb11Zxmb11nfcb
+force_paidp�
+com.nailong.wallet	票灵阁	quick_app"Alittlejelly*
+piaolingge2b88d801:media/画板 6.pngBmedia/画板 1.pngJ票券J收据J票务J卡包J卡券RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
 force_paidp
