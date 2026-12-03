@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+979826932167,Deck 01,watchface,yepan2695-web,deck-01-watchface,dcfe080,media/deck-icon.webp,media/deck-cover.png,复古;滑板;机械,xiaomi,xmb11nfc,force_paid
