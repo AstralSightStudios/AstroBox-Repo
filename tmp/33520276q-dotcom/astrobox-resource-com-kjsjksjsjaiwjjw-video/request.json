@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.kjsjksjsjaiwjjw.video",
+  "base_entry_digest": "0071c5684e61d796ad33a73480a82b38b85bf59f43cb4ef6f91e3784615bed27",
+  "base_catalog_commit": "3963603f97f59c4a19300b71b33b25fd8ad524b0",
+  "client": {
+    "version": "0.5.4",
+    "git_commit_hash": "5375c3e",
+    "build_time": "2026-12-02T00:24:21.781030167+08:00",
+    "build_user": "runner"
+  }
+}
