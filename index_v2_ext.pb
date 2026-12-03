@@ -1,4 +1,5 @@
- 8.��Y��afs��яF�F��'��1��>�ݍx�
+ :C�Axjk��
+K���d�DK�]��`���Q�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1284,7 +1285,7 @@ force_paidp�
 force_paidp�
 com.kidming.minihandheld迷你掌机	quick_app"mechanic42d-alt*kidming-mini-games29b2d4fd:media/icon.pngBmedia/cover.jpgJedcJ迷你掌机J腕上游戏RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
-979890775248金鱼百叶	watchface"mechanic42d-alt*watchface-goldfish-blinds2c8ad69a:media/icon.pngBmedia/cover.jpgJedcJ金鱼百叶J	百叶窗RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
+979890775248金鱼百叶	watchface"mechanic42d-alt*watchface-goldfish-blinds219a0728:media/icon.pngBmedia/cover.jpgJedcJ金鱼百叶J	百叶窗RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
 979826192932纸篮时钟	watchface"mechanic42d-alt*watchface-paper-basket-clock2c6981c3:media/icon.pngBmedia/cover.jpgJedcJ纸篮时钟J纸片时钟RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
 979867742651音乐小球	watchface"mechanic42d-alt*watchface-music-balls24725258:media/icon.pngBmedia/cover.jpgJedcJ音乐小球J重力感应RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
