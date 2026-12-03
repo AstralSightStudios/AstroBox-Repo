@@ -1,5 +1,4 @@
- j隇\`�⌒Jm������s.:�(��
-l&e��
+ ���~雏c��&4��$Y-��� � �{��Pa�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1560,7 +1559,7 @@ force_paidp�
 com.xbstudio.arespreview阿瑞斯病毒	quick_app"xbtnb**astrobox-resource-com-xbstudio-arespreview26dc3441:media/75055.pngBmedia/75213.jpgJ生存J剧情J解谜RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws4Zxmws5b
 force_paidp�
-979815141180双列视图	watchface"yamu81663-dot*astrobox-resource-9798151411802eb14616:media/13671.pngB$media/无标题62_20261116230743.pngJ原生应用J注入J表盘RxiaomiZxmb9Zxmb10Zxmb10nfcb
+979815141180双列视图	watchface"yamu81663-dot*astrobox-resource-9798151411802c7c2f82:media/13671.pngB$media/无标题62_20261116230743.pngJ原生应用J注入J表盘RxiaomiZxmb9Zxmb10Zxmb10nfcb
 force_paidp�
 979813953207小羊报时	watchface"mechanic42d-alt*astrobox-resource-979813953207270d71ec:(media/小羊报时-圆形图标-512.webpB+media/小羊报时-3比2横版海报-r1.jpgJ互动表盘J小羊报时J	治愈系RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
