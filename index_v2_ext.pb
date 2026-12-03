@@ -1,5 +1,4 @@
- :C�Axjk��
-K���d�DK�]��`���Q�
+ s�����'��]Ǥ�8���H��ݛ����
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1239,10 +1238,6 @@ xmrw5xringZxmrw6b
 force_paidp�
 979826102881拴住今天	watchface"
 jianding24*astrobox-resource-97982610288122edd7f9:media/icon.pngBmedia/cover.jpgJ表盘J互动J气球J可爱RxiaomiZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pZxmrw6b
-force_paidp�
-com.kjsjksjsjaiwjjw.video米环相册	quick_app"33520276q-dotcom*+astrobox-resource-com-kjsjksjsjaiwjjw-video25d8a14c:media/icon_1794060854995.pngB%media/mi_album_cover_v14_1200x800.pngJ视频J相册J手表J手环J图片RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb9pZxmb10pZxmws3Zxmws441Z
-xmws4xringZxmws4Zxmws541Zxmws5b
 force_paidp�
 com.Dreamqiu.seconds60秒避难所	quick_app"
 Dreamqiucn*&astrobox-resource-com-dreamqiu-seconds2de5b148:media/logo.pngBmedia/60秒避难所.pngJ游戏J	避难所J60秒避难所RxiaomiRvivoZxmrw5Z
@@ -1606,4 +1601,8 @@ xmws4xringZxmws441Zxmws4Zxmrw6p�
 force_paidp�
 979898148896『繁』 系列表盘	watchface"	Hanane571*astrobox-resource-979898148896225063af:media/1000136873.webpBmedia/1000136874.webpJ	二次元J潮流J	多样式J创新RxiaomiZxmb10pZxmb9pb
 force_paidp�
-979821740601流光 · FLUX	watchface"infatuation326*astrobox-resource-97982174060129d45436:media/logo_flux_512.pngB media/cover_flux_3d_1200x800.pngJ极简J动态表盘J流光J	多配色J液态渐变J	大数字RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp
+979821740601流光 · FLUX	watchface"infatuation326*astrobox-resource-97982174060129d45436:media/logo_flux_512.pngB media/cover_flux_3d_1200x800.pngJ极简J动态表盘J流光J	多配色J液态渐变J	大数字RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
+com.kjsjksjsjaiwjjw.video米环相册	quick_app"33520276q-dotcom*+astrobox-resource-com-kjsjksjsjaiwjjw-video23178696:media/icon_1794060854995.pngB%media/mi_album_cover_v14_1200x800.pngJ视频J相册J手表J手环J图片RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb9pZxmb10pZxmws3Zxmws441Z
+xmws4xringZxmws4Zxmws541Zxmws5b
+force_paidp
