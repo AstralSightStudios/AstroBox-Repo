@@ -608,7 +608,6 @@ app.kageoto.watch,影律播放器,quick_app,Sakurakilove,astrobox-resource-app-k
 com.xiaozhukeqi.xiuxianyuqiu,休闲羽球,quick_app,huangchengkeqi-spec,astrobox-resource-com-xiaozhukeqi-xiuxianyuqiu,9c19ede,media/33e9b188-887a-4400-8a1c-9d2c43439986.png,media/BCE9B2BEE783AEE4A0A8E585_300KB.jpg,羽毛球;运动;竞技;休闲;羽球人;流畅,xiaomi,xmb10p,
 979816956515,隐藏应用列表,watchface,Sakurakilove,astrobox-resource-979816956515,3f29b17,media/28691.png,media/28717.jpg,快应用;隐藏;管理;应用;列表;米环;米表,xiaomi,xmrw6,paid
 com.h.rsck,人生重开模拟器,quick_app,henrrybyhao,astrobox-resource-com-h-rsck,41f53ee,media/about_icon.png,media/人生重开模拟器头图.png,人生;人生重开;重开;人生重开模拟器;游戏;模拟器,xiaomi,xmrw5;xmrw6;xmrw5xring;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
-astrolink,AstroLink,canopus,leset0ng,astrolink-release,a3eaf87,media/0A02A05BCA1B8199E5629149A50F2CAF.png,media/4D26F567DBBD924655171AC974607B0F.png,canopus;联机;模块;连接,xiaomi,xmb11;xmb11nfc;xmb10p,
 com.smalljelly.news,随身新闻,quick_app,Nyx-233,astrobox-resource-pocketnews,673ad3f,media/95004.png,media/95016.png,新闻;热点;头条;报纸,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,force_paid
 io.github.o_o1112.bandlevel,腕上水平仪,quick_app,O-O1112,astrobox-resource-io-github-o_o1112-bandlevel,c49c838,media/logo_192x192_circle.png,media/astrobox_cover.jpg,实用工具;水平仪;测量工具;小米手环9Pro;极简,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
 979808744800,相册表盘 Cupertino,watchface,hrsthrt74,cupertino-wf-for-astrobox,cb9a54b,media/icon.png,media/cover.png,相册表盘;自定义;跳转;表盘;苹果;iOS;拟物;复刻;还原;蓝牙;经典,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb10p;xmb9p;xmrw5;xmrw5xring;xmrw6,force_paid
@@ -701,3 +700,4 @@ com.zb26.cc.mfstd.jiahaokuaipao,嘉豪快跑,quick_app,jinmohan,astrobox-resourc
 979820261301,赤狐冒险,watchface,cahkcs,FoxLeap,724fd71,media/icon.png,media/3-2.png,横版跳跃;动作冒险;跑酷;闯关;像素;平台跳跃;休闲;收集;皮肤,xiaomi,xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
 979802608530,『笺』系列表盘,watchface,Hanane571,astrobox-resource-979802608530,4918088,media/1000137199.webp,media/1000137200.webp,二次元;多样式;潮流;创新,xiaomi,xmrw5;xmrw6,force_paid
 979868498959,寻路者,watchface,t1t218,xunluzhe,e264708,media/分组 40.png,media/容器 117.png,数据多功能;多样式;多配色,xiaomi,xmb10p,force_paid
+astrolink,AstroLink,canopus,leset0ng,astrolink-release,f89943a,media/0A02A05BCA1B8199E5629149A50F2CAF.png,media/4D26F567DBBD924655171AC974607B0F.png,canopus;联机;模块;连接,xiaomi,xmb11;xmb11nfc;xmb10p,
