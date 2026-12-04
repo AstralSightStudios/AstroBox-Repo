@@ -567,7 +567,6 @@ com.hazenotea.skymatch.watch,天空消消乐,quick_app,HazeNoTea,HNT_SkyMatch_ve
 979883638886,SEGMENT34,watchface,DevonStee,astrobox-resource-979883638886,db13b94,media/01-icon.png,media/02-cover.png,brin;Brin;BRIN;叫我brin就好;叫我Brin就好;Segment34;34段码;段码;复古;琥珀色;月相;天气;大数字;AOD;小米手环10;小米手环11;小米手环10Pro,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p;xmb10p,force_paid
 979872911720,BATTERY DRIVE,watchface,DevonStee,astrobox-resource-979872911720,69b009d,media/01-图标-1比1.png,media/02-封面-Pro-3比2.png,brin;Brin;BRIN;叫我brin就好;叫我Brin就好;橙色;黑色;蓝色;数码管;大数字;控制台;警示斜纹;电量;心率;AOD,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p;xmb10p,
 com.kidming.roadflow,无限公路,quick_app,mechanic42d-alt,astrobox-resource-com-kidming-roadflow,4201871,media/02-圆形图标-480x480.png,media/无限公路-贯穿公路头图-暖黄对齐版.jpg,交通模拟;像素风;模拟驾驶;红绿灯,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
-979820261301,赤狐冒险,watchface,cahkcs,FoxLeap,df52207,media/icon.png,media/3-2.png,横版跳跃;动作冒险;跑酷;闯关;像素;平台跳跃;休闲;收集;皮肤,xiaomi,xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
 com.migulu.cafestella,星光咖啡馆和死神之蝶,quick_app,hdhdhdhdh1551,astrobox-resource-com-migulu-cafestella,7445f4b,media/24621.png,media/24697.jpg,galgame;游戏;快应用,xiaomi,xmb9p;xmb10p;xmws5;xmws3;xmb10;xmb9;xmb10nfc;xmb11;xmb11nfc;xmws4,
 979840904601,我的世界,watchface,andros92,astrobox-resource-minecraft-native,a3e866e,media/icon.png,media/cover.png,游戏;3D;我的世界,xiaomi,xmb10p;xmb9p;xmb9,force_paid
 979865051546,手势剧场,watchface,mechanic42d-alt,astrobox-resource-979865051546,92daacf,media/手势剧场-红幕六手势-圆形图标.png,media/01-手势剧场-英文大标题-r2.jpg,互动表盘;手势报时;换装;熄屏显示,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
@@ -700,3 +699,4 @@ com.jpf.wrist.sunnyclimb,越岭飞车,quick_app,jip79078-hash,yueling-racer-astr
 com.application.watch.offlinegames,离线小游戏,quick_app,txcn727-coder,astrobox-resource-com-application-watch-offlinegames,f83275a,media/1000005930.png,media/1000007654.png,游戏;快应用;离线,xiaomi,xmb9p;xmb10p,force_paid
 canopus_manager,Canopus 模块管理器,watchface,Searchstars,Canopus-Manager-AstroBox-Release,eeee388,icon.png,cover.png,Canopus;管理器;Manager,xiaomi,xmb10p;xmb11;xmb11nfc,
 com.zb26.cc.mfstd.jiahaokuaipao,嘉豪快跑,quick_app,jinmohan,astrobox-resource-com-zb26-mfstd-jiahaokuaipao,cfa9421,media/logo.png,media/haibao.png,跑酷;地铁跑酷;休闲;摸鱼;养成;酷跑;抽卡;收集;动作;解压;游戏;奶龙;嘉豪;嘉豪快跑,xiaomi,xmrw5;xmrw6;xmb10;xmb10p;xmb11;xmb9;xmb9p,force_paid
+979820261301,赤狐冒险,watchface,cahkcs,FoxLeap,724fd71,media/icon.png,media/3-2.png,横版跳跃;动作冒险;跑酷;闯关;像素;平台跳跃;休闲;收集;皮肤,xiaomi,xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
