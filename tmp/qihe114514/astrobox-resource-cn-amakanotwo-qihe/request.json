@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "cn.amakanotwo.qihe",
+  "base_entry_digest": "8c40507f955e68dd9fb3d23a002e65664508e2bb145e196f4de070beb7c1eda5",
+  "base_catalog_commit": "b4ead768b244c3ee66e1469f0477afe1d5ca6f59",
+  "client": {
+    "version": "0.5.1",
+    "git_commit_hash": "172e8a1",
+    "build_time": "2026-11-28T00:21:42.058709+08:00",
+    "build_user": "aemeath"
+  }
+}
