@@ -1,4 +1,6 @@
- r�:$�_��g������'#IǍ�.ʼT���
+ �}F��#�򠪭� =��
+��G�b@�򟊇8K
+�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1526,9 +1528,7 @@ xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
 force_paidp�
 979817375374	应用锁	watchface"zuanyingabc*astrobox-resource-97981737537427bcf93d:media/1.pngBmedia/头图.pngJ原生应用J	应用锁J安全J保护RxiaomiZxmb10pp�
 979824987032马克85	watchface"mechanic42d-alt*astrobox-resource-97982498703229988d64:#media/马克85-圆形反应堆.webpB?media/codex-clipboard-39a3643a-661c-4763-8c74-4400256a44ad.webpJ互动表盘J全息读时J360°旋转RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
-force_paidp�
-com.wristfeed.band腕读	quick_app"
-Wildchiken*WristFeed_AstroBox_Release24489335:media/icon.pngBmedia/cover.pngJ阅读JRSSJ订阅J新闻J离线J免费RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmrw5Zxmrw6p�
+force_paidp�
 com.hazenotea.cardbox.watch天空牌盒	quick_app"	HazeNoTea*HNT_CardBox_vela22eb414f:media/logo256.pngBmedia/大图.pngJ卡牌J策略J对战J	斗地主J蜘蛛纸牌JUNOJ骗子酒馆J	三国杀J联机RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZ
 xmws4xringZxmws441Zxmws4p�
@@ -1640,4 +1640,6 @@ force_paidp�
 Ангар	quick_app"Alex-De-Vep*&astrobox-resource-game.alex.doomhangar2e852bac:icon.pngB	cover.pngJигрыJ
 шутерJаркадаRxiaomiZxmb10p�
 979842547891	那面墙	watchface"yepan2695-web*that-wall-watchface251dfdc4:media/That-Wall-Icon.webpB$media/That-Wall-AOD-Smooth-Edge.webpJ瓷砖J手写便签J撞色RxiaomiZxmb11nfcZxmb11Zxmb10nfcZxmb10p�
-979815654766	字长了	watchface"yepan2695-web*allo-bauhaus-watchface211ad72c:media/Hourform-Smooth-Icon.webpB-media/Hourform-AstroBox-Three-Colours-AOD.pngJ字体设计J极简J	多配色RxiaomiZxmb11nfcp
+979815654766	字长了	watchface"yepan2695-web*allo-bauhaus-watchface211ad72c:media/Hourform-Smooth-Icon.webpB-media/Hourform-AstroBox-Three-Colours-AOD.pngJ字体设计J极简J	多配色RxiaomiZxmb11nfcp�
+com.wristfeed.band腕读	quick_app"
+Wildchiken*WristFeed_AstroBox_Release2c0a6420:media/icon.pngBmedia/cover.pngJ阅读JRSSJ订阅J新闻J离线J免费RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmrw5Zxmrw6p
