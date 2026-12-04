@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.hazenotea.ashenoath.watch",
+  "base_entry_digest": "a8f17f285efcb52220d851bf9e15437539c9dc8ccb1cfba76fa1558f72b94ac0",
+  "base_catalog_commit": "b4ead768b244c3ee66e1469f0477afe1d5ca6f59",
+  "client": {
+    "version": "0.5.4",
+    "git_commit_hash": "5375c3e",
+    "build_time": "2026-12-02T00:22:17.830407900+08:00",
+    "build_user": "runneradmin"
+  }
+}
