@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "astrolink",
+  "base_entry_digest": "b522ee9512ad27889cb5c2a53697f99dd17d8e43781b3e3a0fa6d6e4a49fd6f8",
+  "base_catalog_commit": "d87614cd193a1fd5f300a5cf77649bca7090a175",
+  "client": {
+    "version": "0.5.1",
+    "git_commit_hash": "da9e756",
+    "build_time": "2026-11-29T01:15:06.397922+08:00",
+    "build_user": "runner"
+  }
+}
