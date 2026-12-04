@@ -1,6 +1,4 @@
- �}F��#�򠪭� =��
-��G�b@�򟊇8K
-�
+ S��ê�~WDf�F}����q��˓N���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1642,4 +1640,6 @@ force_paidp�
 979842547891	那面墙	watchface"yepan2695-web*that-wall-watchface251dfdc4:media/That-Wall-Icon.webpB$media/That-Wall-AOD-Smooth-Edge.webpJ瓷砖J手写便签J撞色RxiaomiZxmb11nfcZxmb11Zxmb10nfcZxmb10p�
 979815654766	字长了	watchface"yepan2695-web*allo-bauhaus-watchface211ad72c:media/Hourform-Smooth-Icon.webpB-media/Hourform-AstroBox-Three-Colours-AOD.pngJ字体设计J极简J	多配色RxiaomiZxmb11nfcp�
 com.wristfeed.band腕读	quick_app"
-Wildchiken*WristFeed_AstroBox_Release2c0a6420:media/icon.pngBmedia/cover.pngJ阅读JRSSJ订阅J新闻J离线J免费RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmrw5Zxmrw6p
+Wildchiken*WristFeed_AstroBox_Release2c0a6420:media/icon.pngBmedia/cover.pngJ阅读JRSSJ订阅J新闻J离线J免费RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmrw5Zxmrw6p�
+979813281219Deck 01	watchface"yepan2695-web*deck-01-watchface2f95ccd2:media/Deck-01-Skate-Icon.webpBmedia/Deck-01-Skate-Cover.webpJ复古J滑板J机械RxiaomiZxmb11nfcZxmb11Zxmb10Zxmb10nfcb
+force_paidp
