@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.jpf.wrist.descend100",
+  "base_entry_digest": "090850c606142adfdc23d337eb4113dfb345c9e1c9b7e4d2a389c1a9c4b3d472",
+  "base_catalog_commit": "99e5436d7e1bbf862b7cc9ffcf9655fb908113cd",
+  "client": {
+    "version": "0.5.3",
+    "git_commit_hash": "8f7e70d",
+    "build_time": "2026-11-30T00:53:51.687559+08:00",
+    "build_user": "runner"
+  }
+}
