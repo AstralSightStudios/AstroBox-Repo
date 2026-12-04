@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.baka.megaslap,扇巴掌大赛,quick_app,Nyx-233,astrobox-resource-megaslap,44c4ce3,media/app-logo.png,media/download.jpg,游戏;加速度;扇巴掌大赛,xiaomi,xmb10p;xmb9p,force_paid
