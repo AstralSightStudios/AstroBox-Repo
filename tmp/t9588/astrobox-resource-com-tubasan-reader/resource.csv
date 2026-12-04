@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.tubasan.reader,腕上电子书,quick_app,t9588,astrobox-resource-com-tubasan-reader,e8a93aa,media/图标-192x192.png,media/封面-1200x800-图标深底定稿.jpg,电子书;小说;txt,xiaomi,xmb11;xmb11nfc;xmb10;xmb9;xmb9p;xmb10p,
