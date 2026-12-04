@@ -1,4 +1,4 @@
- S��ê�~WDf�F}����q��˓N���
+ xD#��(Ԭ�GM����14v�lI6�PfJ����
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1009,8 +1009,6 @@ force_paidp�
 jianding24*"miaoban-watchface-astrobox-release2a6ba312:media/icon.pngBmedia/cover.jpgJ喵伴J免费J小猫J互动J天气J压力J专注J任务J应用联动RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmb10pZxmrw5Z
 xmrw5xringZxmrw6Zxmb11Zxmb11nfcp�
 com.ydnac.watch.fish腕谷物语	quick_app"	sharpice6*&astrobox-resource-com-ydnac-watch-fish260fd0e3:media/farmlogo.pngBmedia/wg.pngJ腕谷物语J星露谷物语J模拟经营J挖矿RxiaomiZxmrw5Zxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Zxmws4b
-force_paidp�
-com.ydnac.watch.run熊大快跑	quick_app"	sharpice6*%astrobox-resource-com-ydnac-watch-run2f560c0e:media/logo.pngBmedia/xd.pngJ熊大快跑J	熊出没J跑酷RxiaomiZxmrw5Zxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
 force_paidp�
 com.ygame.dwct动物餐馆	quick_app"	sharpice6* astrobox-resource-com-ygame-dwct26536aec:media/logo.pngBmedia/dw.pngJ动物餐厅J动物餐馆J模拟经营J餐厅RxiaomiZxmrw5Zxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
 force_paidp�
@@ -1642,4 +1640,6 @@ force_paidp�
 com.wristfeed.band腕读	quick_app"
 Wildchiken*WristFeed_AstroBox_Release2c0a6420:media/icon.pngBmedia/cover.pngJ阅读JRSSJ订阅J新闻J离线J免费RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmrw5Zxmrw6p�
 979813281219Deck 01	watchface"yepan2695-web*deck-01-watchface2f95ccd2:media/Deck-01-Skate-Icon.webpBmedia/Deck-01-Skate-Cover.webpJ复古J滑板J机械RxiaomiZxmb11nfcZxmb11Zxmb10Zxmb10nfcb
+force_paidp�
+com.ydnac.watch.run熊大快跑	quick_app"	sharpice6*%astrobox-resource-com-ydnac-watch-run2452f0c5:media/logo.pngBmedia/xd.pngJ熊大快跑J	熊出没J跑酷RxiaomiZxmrw5Zxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
 force_paidp
