@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+979866911777,性能浮窗,watchface,HazeNoTea,HNT_PerformanceFloatingWindow_vela,60df417,media/logo.png,media/封面.png,工具;lua表盘;性能监控,xiaomi,xmb10;xmb10nfc;xmb9p,
