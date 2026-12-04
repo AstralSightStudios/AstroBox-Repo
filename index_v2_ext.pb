@@ -1,4 +1,4 @@
- 1�\:��W�	x�^���QD��I��vo�s���~��
+ ��~o=��k��\���s��J�/���yb�{�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1387,8 +1387,7 @@ force_paidp�
 com.h.rsck人生重开模拟器	quick_app"henrrybyhao*astrobox-resource-com-h-rsck241f53ee:media/about_icon.pngB%media/人生重开模拟器头图.pngJ人生J人生重开J重开J人生重开模拟器J游戏J	模拟器RxiaomiZxmrw5Zxmrw6Z
 xmrw5xringZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
-force_paidp�
-	astrolink	AstroLinkcanopus"leset0ng*astrolink-release2a3eaf87:*media/0A02A05BCA1B8199E5629149A50F2CAF.pngB*media/4D26F567DBBD924655171AC974607B0F.pngJcanopusJ联机J模块J连接RxiaomiZxmb11Zxmb11nfcZxmb10pp�
+force_paidp�
 com.smalljelly.news随身新闻	quick_app"Nyx-233*astrobox-resource-pocketnews2673ad3f:media/95004.pngBmedia/95016.pngJ新闻J热点J头条J报纸RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pb
 force_paidp�
 io.github.o_o1112.bandlevel腕上水平仪	quick_app"O-O1112*-astrobox-resource-io-github-o_o1112-bandlevel2c49c838:media/logo_192x192_circle.pngBmedia/astrobox_cover.jpgJ实用工具J	水平仪J测量工具J小米手环9ProJ极简RxiaomiZxmrw5Z
@@ -1625,4 +1624,5 @@ force_paidp�
 979802608530『笺』系列表盘	watchface"	Hanane571*astrobox-resource-97980260853024918088:media/1000137199.webpBmedia/1000137200.webpJ	二次元J	多样式J潮流J创新RxiaomiZxmrw5Zxmrw6b
 force_paidp�
 979868498959	寻路者	watchface"t1t218*xunluzhe2e264708:media/分组 40.pngBmedia/容器 117.pngJ数据多功能J	多样式J	多配色RxiaomiZxmb10pb
-force_paidp
+force_paidp�
+	astrolink	AstroLinkcanopus"leset0ng*astrolink-release2f89943a:*media/0A02A05BCA1B8199E5629149A50F2CAF.pngB*media/4D26F567DBBD924655171AC974607B0F.pngJcanopusJ联机J模块J连接RxiaomiZxmb11Zxmb11nfcZxmb10pp
