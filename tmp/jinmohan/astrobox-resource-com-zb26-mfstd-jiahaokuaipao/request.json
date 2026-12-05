@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.zb26.cc.mfstd.jiahaokuaipao",
+  "base_entry_digest": "5bf571dec804f8927f918fc1b2bf01bb7eb050e7223f65e356be70be1b8d7d61",
+  "base_catalog_commit": "2873db14f46dcebdee27e1fb792bf4e58dc18da5",
+  "client": {
+    "version": "0.5.4",
+    "git_commit_hash": "5375c3e",
+    "build_time": "2026-12-02T00:22:17.830407900+08:00",
+    "build_user": "runneradmin"
+  }
+}
