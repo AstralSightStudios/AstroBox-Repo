@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.fboy.bvn.wearables,死神VS火影,quick_app,huixiangechogongzuoshi,astrobox-resource-com-fboy-bvn-wearables,99d65d7,media/584015eb48d0e3363e3997baa2820f31.png,media/fbf1eaac062b4a12565512089dff89de.webp,游戏;火影;格斗,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p;xmb10p,force_paid
