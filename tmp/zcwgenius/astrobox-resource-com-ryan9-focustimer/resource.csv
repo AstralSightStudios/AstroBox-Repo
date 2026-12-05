@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.ryan9.focustimer,高级番茄钟,quick_app,zcwGenius,astrobox-resource-com-ryan9-focustimer,d13e1af,media/icon-480.png,media/cover-1200x800.png,番茄钟;专注;计时;学习;效率,xiaomi,xmb10p;xmb9p,
