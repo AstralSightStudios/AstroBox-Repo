@@ -1,4 +1,4 @@
- �y�����S�t��s�tny<�vp�ۖC�m���
+ ���g�����3 ��'o ���V�)Al���	V��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -829,9 +829,7 @@ force_paidp�
 979841451574
 香incense	watchface"
 Hobjl-lian*astrobox-resource-9798414515742774fd9d:media/icon-256.pngBmedia/cover-1200x800.pngJ表盘JHobjlJ免费RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcp�
-979837752457橙卡 COLOR CARDS	watchface"	DevonStee*astrobox-resource-9798377524572fc9e238:media/01-icon.pngBmedia/02-cover.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J彩色卡片J四色切换J	大数字J圆润JAODJ小米手环表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
-force_paidp�
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcp�
 979842683750辉光管NIXIE TUBE	watchface"	DevonStee*astrobox-resource-97984268375024e80485:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJ	辉光管J小米手环10J
 NIXIE TUBEJ辉光管表盘J闪烁的辉光管JbrinRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
@@ -1646,4 +1644,6 @@ force_paidp�
 force_paidp�
 com.taskschd.dfwatch三角洲行动	quick_app"taskschd1145*&astrobox-resource-com-taskschd-dfwatch2e3f62c2:media/logo.pngBmedia/IMG_259758_1200x800.jpgJ	搜打撤J战术设计J据点争夺J	三角洲J枪战RxiaomiZxmrw5Zxmrw6Z
 xmrw5xringZxmb10pZxmb9pb
+force_paidp�
+979837752457橙卡 COLOR CARDS	watchface"	DevonStee*astrobox-resource-97983775245727b92c42:media/01-icon.pngBmedia/02-cover-v2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J彩色卡片J五色切换J	大数字J圆润JAODJProJ小米手环表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmb9pZxmb10pb
 force_paidp
