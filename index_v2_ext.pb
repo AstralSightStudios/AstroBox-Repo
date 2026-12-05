@@ -1,4 +1,4 @@
- Gk ��w� }�-o^?l�Ӕ{���X,C��*�
+ F#�;"|f�v�y�S2M��W���#6�j�vO�M��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1357,8 +1357,6 @@ force_paidp�
 979832587903登山赛车	watchface"	sharpice6*astrobox-resource-9798325879032bf36f2c:media/logo.pngBmedia/dssc.pngJ登山赛车J越野J闯关J原生J横屏RxiaomiZxmb9Zxmb10Zxmb10pZxmb11Zxmb9pZxmrw6b
 force_paidp�
 979809174298球球大作战	watchface"	sharpice6*astrobox-resource-97980917429829177bfd:media/logo.pngBmedia/qq.pngJ球球大作战J原生J竞技RxiaomiZxmrw6Zxmb10Zxmb11Zxmb10pZxmb9Zxmb9pb
-force_paidp�
-979807531249航行窗边 WINDOW SEAT	watchface"	DevonStee*astrobox-resource-9798075312492005414a:media/01-图标-1比1.pngBmedia/02-封面-3比2-v3.pngJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J飞机J舷窗J云海J黄昏J夜景J极光J实拍夜景J点阵数字J遮阳板动画J点窗换景JAODRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pZxmrw6b
 force_paidp�
 com.Dreamqiu.zombie僵尸狂叫	quick_app"
 Dreamqiucn*%astrobox-resource-com-dreamqiu-zombie2259c8e4:media/logo.pngBmedia/僵尸狂叫 (2).pngJ游戏J跑酷J僵尸狂叫J僵尸RxiaomiZxmrw5Z
@@ -1644,4 +1642,6 @@ force_paidp�
 com.pkr.handheld宝可梦肉鸽	quick_app"play3yy*	bkmygv1.2262bea5e:media/61319.pngBmedia/61292.jpgJ	快应用J	宝可梦J宝可梦肉鸽J小米手环9ProJ离线J像素JfixedJ小米手环10proRxiaomiZxmb9pZxmb10pp�
 979841690130掘地求生	watchface"liuhua5201314*astrobox-resource-97984169013021cd1fe6:media/65856.pngBmedia/65865.pngJ原生应用J原生J掘地求生J游戏J困难J容易心态崩RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 com.jelly.AirplaneBattle飞机大战	quick_app"Alittlejelly*AirplaneBattle25e263c7:media/画板 8.pngBmedia/画板 1.pngJ飞机J	打飞机J战斗J游戏RxiaomiZxmb10pZxmb10nfcZxmb10Zxmb11nfcZxmb11Zxmb9Zxmb9pb
+force_paidp�
+979807531249航行窗边 WINDOW SEAT	watchface"	DevonStee*astrobox-resource-9798075312492527164a:media/01-图标-1比1.pngBmedia/02-封面-3比2-v3.pngJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J飞机J舷窗J云海J黄昏J夜景J极光J实拍夜景J点阵数字J遮阳板动画J点窗换景JAODRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pZxmrw6b
 force_paidp
