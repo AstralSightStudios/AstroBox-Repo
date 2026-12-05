@@ -1,4 +1,4 @@
- �x��ʦ�m\�?g�t����:�s�5��`��
+ �e� ĝʬ�Bb0+1�Ks%a���(�a��O��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1272,9 +1272,7 @@ xmws4xringZxmws441Zxmws541Zxmws4Zxmws5b
 force_paidp�
 com.hazenotea.skymatch.watch天空消消乐	quick_app"	HazeNoTea*HNT_SkyMatch_vela2ce1808a:media/AI修复.pngBmedia/大图.pngJ	消消乐J益智J解谜J消除J闯关RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws4Zxmws441Z
-xmws4xringp�
-979883638886	SEGMENT34	watchface"	DevonStee*astrobox-resource-9798836388862db13b94:media/01-icon.pngBmedia/02-cover.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J	Segment34J34段码J段码J复古J	琥珀色J月相J天气J	大数字JAODJ小米手环10J小米手环11J小米手环10ProRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pb
-force_paidp�
+xmws4xringp�
 979872911720BATTERY DRIVE	watchface"	DevonStee*astrobox-resource-979872911720269b009d:media/01-图标-1比1.pngBmedia/02-封面-Pro-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J橙色J黑色J蓝色J	数码管J	大数字J	控制台J警示斜纹J电量J心率JAODRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pp�
 com.kidming.roadflow无限公路	quick_app"mechanic42d-alt*&astrobox-resource-com-kidming-roadflow24201871:!media/02-圆形图标-480x480.pngB9media/无限公路-贯穿公路头图-暖黄对齐版.jpgJ交通模拟J	像素风J模拟驾驶J	红绿灯RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
@@ -1650,4 +1648,6 @@ force_paidp�
 com.tmcat.timerTtimer	quick_app"TMcatt*Ttimer2267977b:media/icon.pngBmedia/Ttimer封面new3.pngJ魔方J工具J	计时器RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10pp�
 com.tmcat.formulalib魔方公式库	quick_app"TMcatt*formalaT20e590a9:media/icon.pngBmedia/公式库封面4.pngJ魔方J公式J辅助J工具RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb9pZxmb10pp
+xmrw5xringZxmrw6Zxmb9pZxmb10pp�
+979883638886	SEGMENT34	watchface"	DevonStee*astrobox-resource-97988363888620feccf9:media/01-icon.pngBmedia/02-cover-styles.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J	Segment34J34段码J段码J复古J	琥珀色J月相J天气J	大数字JAODJ小米手环10J小米手环11J小米手环10ProJ	战术红J红色J	多样式J中文天气JREDMI Watch 6J红米手表6RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pZxmrw6b
+force_paidp
