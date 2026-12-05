@@ -1,4 +1,4 @@
- ��h}03��8��v4��0�bbk���I>��
+ �i\՛�]I^�j��*^cS¡�jnNs����
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1649,4 +1649,6 @@ XunriPhoto2c3fbbb2:icon.pngB	cover.pngJ实用工具J图库J	快应用J漫�
 xmrw5xringZxmrw6Zxmws4Zxmb10pZxmws5Zxmb11Zxmb11nfcb
 force_paidp�
 979832587903登山赛车	watchface"	sharpice6*astrobox-resource-9798325879032753bde1:media/logo.pngBmedia/dssc.pngJ登山赛车J越野J闯关J原生J横屏RxiaomiZxmb9Zxmb10Zxmb10pZxmb11Zxmb9pZxmrw6b
+force_paidp�
+979865726308地铁跑酷	watchface"	sharpice6*astrobox-resource-979865726308288b0dde:media/logo.pngBmedia/dt.pngJ地铁跑酷J跑酷J刺激RxiaomiZxmb10Zxmb11Zxmb9pZxmb9Zxmb10pb
 force_paidp
