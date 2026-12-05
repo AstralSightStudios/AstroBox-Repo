@@ -1,4 +1,4 @@
- }����ӑ���c~&�	�O����FgU]���
+ /���V��]�8��/McPʗb_2��˞B��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -890,8 +890,6 @@ force_paidp�
 979869522151红色行星 RED PLANET	watchface"	DevonStee*astrobox-resource-9798695221512cff8ce0:media/01-图标-1比1.pngB media/02-封面-3比2-概念.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J行星J太空J宇宙J红色J卫星J步数J心率J电量J亮屏动画JAODRxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pp�
 979857819130	MD LIQUID	watchface"	DevonStee*astrobox-resource-97985781913027942b92:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JMaterial DesignJ蓝色J粉色J黄色J水位J电量J转腕JAODRxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pb
 force_paidp�
-979843871852	MD RIPPLE	watchface"	DevonStee*astrobox-resource-97984387185226b7e0e0:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JMaterial DesignJ青色J紫色J花瓣J旋转J	大数字JAODRxiaomiZxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
-force_paidp�
 979870440702	MD VOLUME	watchface"	DevonStee*astrobox-resource-9798704407022d538db7:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JMaterial DesignJ	音量条J滑杆J粉色J蓝色J可编辑快捷键JAODRxiaomiZxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
 979896110313MATERIAL SHAPES	watchface"	DevonStee*astrobox-resource-97989611031322178352:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JMaterial DesignJ贴纸J蓝色J粉色J	大数字J步数J可编辑快捷键JAODRxiaomiZxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
 979842166669MD EDGE ROLL	watchface"	DevonStee*astrobox-resource-9798421666692aaecbb9:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JMaterial DesignJ滚动J边框J粉色J紫色J青色J	大数字JAODRxiaomiZxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
@@ -1649,4 +1647,6 @@ force_paidp�
 979840213697夜光雷达 LUME RADAR	watchface"	DevonStee*astrobox-resource-9798402136972a988354:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J绿色J雷达JCRTJ	扫描线J横条数字J磷光JAODJ小米手环9J米环9JXiaomi Smart Band 9JREDMI Watch 5J红米手表5J红米Watch5RxiaomiZxmb9Zxmrw5Zxmrw6Zxmb9pZxmb10pZxmb11Zxmb10Zxmb11nfcZxmb10nfcb
 force_paidp�
 979890935902加加林舷窗 VZOR	watchface"	DevonStee*astrobox-resource-979890935902253c2e27:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J地球J航天J舷窗J蓝色J复古地图J姿态响应JAODJ小米手环9J米环9JXiaomi Smart Band 9RxiaomiZxmb9Zxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
+force_paidp�
+979843871852	MD RIPPLE	watchface"	DevonStee*astrobox-resource-979843871852266a4702:media/01-图标-1比1.pngB$media/02-封面-3比2-三机-v3.webpJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JMaterial DesignJ青色J紫色J花瓣J旋转J	大数字JAODJ小米手环9J米环9JXiaomi Smart Band 9RxiaomiZxmb9Zxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp
