@@ -1,4 +1,4 @@
- �e� ĝʬ�Bb0+1�Ks%a���(�a��O��
+ l�G\q/7Y�u��������O�h�M��zD��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -924,9 +924,7 @@ ppyycc-ppc*!vela_astrobox_DICT_bandpro_branch2cf594c3:media/icon.pngBmedia/co
 com.jump.tfdc	跳一跳	quick_app"0233-wu*astrobox-resource-com-jump-tfdc23c3d828:media/logo.pngBmedia/页面 1.pngJ游戏J	跳一跳J免费RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10nfcZxmb10Zxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 com.goldminer.tfdc黄金矿工	quick_app"0233-wu*$astrobox-resource-com-goldminer-tfdc2c0af2e3:media/logo.pngBmedia/页面 1 (1).pngJ游戏J免费J黄金矿工J益智RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10pZxmb9pp�
-com.fishworld.match3.tfdc开心消除	quick_app"0233-wu*xc121b1991f:media/logo.pngBmedia/画板 1.pngJ游戏J消除J益智RxiaomiZxmb10pZxmb9pb
-force_paidp�
+xmrw5xringZxmrw6Zxmb10pZxmb9pp�
 com.skillman.zya赵云与阿斗	quick_app"QiYongWu*"astrobox-resource-com-skillman-zya201868ec:media/logo.pngBmedia/分组_10.pngJ赵云与阿斗J塔防J三国演义RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
