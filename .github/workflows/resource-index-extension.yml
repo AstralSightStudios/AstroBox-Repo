@@ -1,0 +1,99 @@
+name: Resource catalog extension
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - index_v2.csv
+      - .github/scripts/index_v2_ext.proto
+      - .github/scripts/build_index_v2_ext.py
+      - .github/workflows/resource-index-extension.yml
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+    inputs:
+      rebuild:
+        description: Re-read all pinned manifests instead of using the published snapshot
+        required: false
+        type: boolean
+        default: false
+
+concurrency:
+  group: resource-catalog-extension
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      EXT_REF: refs/heads/index-v2-ext
+      EXT_FILE: index_v2_ext.pb
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          sparse-checkout: .github/scripts
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Compile the catalog schema
+        run: |
+          python -m pip install 'grpcio-tools==1.76.0' 'protobuf==6.33.2'
+          python -m grpc_tools.protoc -I .github/scripts --python_out="$RUNNER_TEMP" .github/scripts/index_v2_ext.proto
+      - name: Test the generator
+        env:
+          PYTHONPATH: ${{ runner.temp }}
+        run: python -m unittest discover -s .github/scripts -p test_index_v2_ext.py
+      - name: Read the currently published index
+        id: previous
+        run: |
+          remote="$(git ls-remote --refs origin "$EXT_REF")"
+          if [ -n "$remote" ]; then
+            git fetch --no-tags --depth=1 origin "+$EXT_REF:refs/remotes/origin/index-v2-ext"
+            parent="$(git rev-parse refs/remotes/origin/index-v2-ext)"
+            if git cat-file -e "$parent:$EXT_FILE"; then
+              git show "$parent:$EXT_FILE" > "$RUNNER_TEMP/previous.pb"
+            fi
+            printf 'commit=%s\n' "$parent" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Generate catalog extension
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PYTHONPATH: ${{ runner.temp }}
+          REBUILD_ALL: ${{ inputs.rebuild || false }}
+        run: |
+          args=()
+          if [ "$REBUILD_ALL" != 'true' ]; then
+            args+=(--previous "$RUNNER_TEMP/previous.pb")
+          fi
+          python .github/scripts/build_index_v2_ext.py --csv index_v2.csv \
+            --output "$RUNNER_TEMP/$EXT_FILE" "${args[@]}"
+      - name: Publish updated index on its own branch
+        env:
+          PARENT: ${{ steps.previous.outputs.commit }}
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+        run: |
+          if [ -n "$PARENT" ] && cmp -s "$RUNNER_TEMP/previous.pb" "$RUNNER_TEMP/$EXT_FILE"; then
+            printf '%s\n' 'Catalog extension is unchanged.'
+            exit 0
+          fi
+          git fetch --no-tags --depth=1 origin '+refs/heads/main:refs/remotes/origin/main'
+          if [ "$(git rev-parse HEAD:index_v2.csv)" != "$(git rev-parse refs/remotes/origin/main:index_v2.csv)" ]; then
+            printf '%s\n' 'CSV changed during generation; a later run will publish the new snapshot.'
+            exit 0
+          fi
+          blob="$(git hash-object -w "$RUNNER_TEMP/$EXT_FILE")"
+          tree="$(printf '100644 blob %s\t%s\n' "$blob" "$EXT_FILE" | git mktree)"
+          parent_args=()
+          if [ -n "$PARENT" ]; then parent_args=(-p "$PARENT"); fi
+          commit="$(git commit-tree "$tree" "${parent_args[@]}" -m 'Update index_v2_ext.pb')"
+          git push origin "$commit:$EXT_REF"
