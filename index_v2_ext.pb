@@ -1,4 +1,4 @@
- �:�H��i�:qrC��Xo`Ä.�7"�̯�?���
+ �$/�� 7�WA=����AL�$��S��C[�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -990,9 +990,7 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
 force_paidp�
 com.hazenotea.pvz.watch植物大战僵尸	quick_app"	HazeNoTea*Plants_VS_Zombie_Vela_Chv2bd5be18:media/logo-256.pngB$media/全新雷霆大图1200x800.pngJ游戏J塔防J策略RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZ
-xmws4xringZxmws4Zxmws441Zxmb10pZxmb11nfcZxmb11Zxmb9Zxmb9pbpaidp�
-979896836797BOARDING PASS	watchface"	DevonStee*astrobox-resource-97989683679728a649da:media/01-图标-1比1.pngBmedia/02-封面-3比2-pro.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J	五合一J合集J	多款式J航空J机场J雷达J	地平仪J舷窗J地球JAODJ小米手环9ProJ小米手环10ProRxiaomiZxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
-force_paidp�
+xmws4xringZxmws4Zxmws441Zxmb10pZxmb11nfcZxmb11Zxmb9Zxmb9pbpaidp�
 979883971744零UI-照片表盘	watchface"
 Hobjl-lian*astrobox-resource-9798839717442ae18a63:media/icon.pngBmedia/cover.pngJHobjlJ表盘J小米手环J照片表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pZxmrw5Z
 xmrw5xringZxmrw6b
@@ -1646,4 +1644,6 @@ force_paidp�
 force_paidp�
 com.baka.megaslap扇耳光大赛	quick_app"Nyx-233*astrobox-resource-megaslap296781b1:media/app-logo.pngBmedia/download.jpgJ游戏J	加速度J扇巴掌大赛RxiaomiZxmb10pZxmb9pb
 force_paidp�
-979821740601流光 · FLUX	watchface"infatuation326*astrobox-resource-979821740601248c6060:media/logo_flux_512.pngB media/cover_flux_3d_1200x800.pngJ极简J动态表盘J流光J	多配色J液态渐变J	大数字RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp
+979821740601流光 · FLUX	watchface"infatuation326*astrobox-resource-979821740601248c6060:media/logo_flux_512.pngB media/cover_flux_3d_1200x800.pngJ极简J动态表盘J流光J	多配色J液态渐变J	大数字RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
+979896836797拿好登机牌 BOARDING PASS	watchface"	DevonStee*astrobox-resource-9798968367972d92ecc7:media/01-图标-1比1.pngBmedia/02-封面-3比2-pro.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J	五合一J合集J	多款式J航空J机场J雷达J	地平仪J舷窗J地球JAODJ小米手环9ProJ小米手环10ProRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pb
+force_paidp
