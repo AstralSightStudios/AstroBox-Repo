@@ -1,4 +1,4 @@
- [0Zì“Û³‹´¿c™ÒíZÉv>zlæh¹ô<Ú6»¦Ã
+ ÜxñÙÊ¦™m\Ò?gtÏÒ:às†5ãå`±Ã
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJå¤åˆ»J	StarfieldJæ˜Ÿç©ºJè¡¨ç›˜Jç®€çº¦RxiaomiZxmws3Zxmws4p¸
 LegacyItem8å–µå–µç”µå­ä¹¦	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJå®žç”¨å·¥å…·J	ç”µå­ä¹¦Jé˜…è¯»Jå°è¯´RxiaomiZxmb10Zxmb10nfcZxmb9pp–
 LegacyItem9è·ƒç•Œ	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJæ™¯æ·±Jå£çº¸Jè¡¨ç›˜Jæ•°æ®å±•ç¤ºRxiaomiZxmb9ppÄ
@@ -1648,4 +1648,6 @@ force_paidpñ
 xmrw5xringZxmws3Zxmws4Zxmb9pZxmb10pZxmb10b
 force_paidp°
 com.tmcat.timerTtimer	quick_app"TMcatt*Ttimer2267977b:media/icon.pngBmedia/Ttimerå°é¢new3.pngJé­”æ–¹Jå·¥å…·J	è®¡æ—¶å™¨RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10pp
+xmrw5xringZxmrw6Zxmb10ppÌ
+com.tmcat.formulalibé­”æ–¹å…¬å¼åº“	quick_app"TMcatt*formalaT20e590a9:media/icon.pngBmedia/å…¬å¼åº“å°é¢4.pngJé­”æ–¹Jå…¬å¼Jè¾…åŠ©Jå·¥å…·RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb9pZxmb10pp
