@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "979848662443",
+  "base_entry_digest": "555299758f9617a9ac4c13215baea86bb11cda4134ef7229768a212b2bb912de",
+  "base_catalog_commit": "a8a6ef21e099feb7a9a781ffdda81c0f8c8dd1b2",
+  "client": {
+    "version": "0.5.4",
+    "git_commit_hash": "cd981ea",
+    "build_time": "2026-12-02T16:57:33.643632+08:00",
+    "build_user": "black_knife_air"
+  }
+}
