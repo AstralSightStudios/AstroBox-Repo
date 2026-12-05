@@ -1,4 +1,4 @@
- 5%���^��G$d�W:��:e�����Wʦ��,�
+ ��	����m �q�8|������em���4		��r�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1297,8 +1297,7 @@ xmrw5xringp�
 com.awu.watch.petpal喵伴	quick_app"
 jianding24*miaoban-astrobox-release283a6780:media/icon.pngBmedia/cover.jpgJ喵伴J小猫J宠物J养成J治愈J装饰J	小游戏J表盘联动J付费RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmb10pZxmrw5Z
 xmrw5xringZxmrw6Zxmb11Zxmb11nfcb
-force_paidp�
-com.pkr.handheld宝可梦肉鸽	quick_app"play3yy*	bkmygv1.22b6fdbf8:media/61319.pngBmedia/61292.jpgJ	快应用J	宝可梦J宝可梦肉鸽J小米手环9ProJ离线J像素JfixedJ小米手环10proRxiaomiZxmb9pZxmb10pp�
+force_paidp�
 !com.pengminglang.bodypoetrycanvas腕上生花	quick_app"mechanic42d-alt*3astrobox-resource-com-pengminglang-bodypoetrycanvas293aa925:#media/腕上生花-内置图标.pngB&media/腕上生花-快应用头图.jpgJ腕上生花J绘画J重力互动RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
 com.liang.xicalc曦计算器	quick_app"LiangMengxi*Xian-Caculator24f2fac0:media/icon.pngBmedia/cover.pngJ	计算器J小米Watch S5J多功能计算器RxiaomiZxmws5Zxmws441Zxmws4Zxmws541p�
@@ -1643,4 +1642,5 @@ force_paidp�
 com.hazenotea.ashenoath.watch灰烬誓约	quick_app"	HazeNoTea*HNT_AshenOath_vela22c7e48f:media/高清LOGO.pngBmedia/封面.pngJ世界J探索JRPGJ战斗J收集J锻造RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb9pZ
 xmws4xringZxmws4Zxmws441b
-force_paidp
+force_paidp�
+com.pkr.handheld宝可梦肉鸽	quick_app"play3yy*	bkmygv1.2262bea5e:media/61319.pngBmedia/61292.jpgJ	快应用J	宝可梦J宝可梦肉鸽J小米手环9ProJ离线J像素JfixedJ小米手环10proRxiaomiZxmb9pZxmb10pp
