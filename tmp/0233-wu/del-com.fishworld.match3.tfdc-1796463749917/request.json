@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "delete",
+  "original_id": "com.fishworld.match3.tfdc",
+  "base_entry_digest": "0733a2674531e9d2b58b67bbe3f35079ae05a9532d0e4471734a854b8b0838d6",
+  "base_catalog_commit": "2873db14f46dcebdee27e1fb792bf4e58dc18da5",
+  "client": {
+    "version": "0.5.3",
+    "git_commit_hash": "8f7e70d",
+    "build_time": "2026-11-30T00:52:16.560694100+08:00",
+    "build_user": "runneradmin"
+  }
+}
