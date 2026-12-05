@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+cn.ringkit.pomodoro,番茄专注,quick_app,kuioChaik,astrobox-resource-cn-ringkit-pomodoro,6a2a5a5,media/图标-512.png,media/封面图-1500x1000.jpg,番茄;专注;计时,xiaomi,xmb10;xmb9;xmb10nfc,
