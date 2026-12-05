@@ -1,4 +1,4 @@
- �Wq�K.��k�ʪ��כ�er`-?����	��
+ %�S���OD�F�7�ĹT��~{B"�w���$�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1385,9 +1385,7 @@ force_paidp�
 shantuskat*astrobox-resource-candyui2d18d7c2:media/画板 3(2).pngBmedia/介个.pngJ风格J	图标包JcandyJ糖果J山荼JuiJ个性J主题J	喵喵喵RxiaomiZxmb10pZxmb11Zxmb11nfcb
 force_paidp�
 nespronesprocanopus"oraserz*astrobox-resource-nespro2295780e:media/icon-512.pngBmedia/Page 1 (1).jpgJnesJ	模拟器J模块J游戏RxiaomiZxmb10pp�
-io.github.happylzy666.sundial寻星	quick_app"happylzy666*!astrobox-resource-com-dsh-sundial22a596e8:media/1000066311.pngBmedia/1000066483.pngJ太阳J寻找J罗盘J天文J	指南针J日出日落J月相RxiaomiZxmrw6p�
-pixelwatcha17Pixel Watch A17 - 图标包res_pack"auberdominique23-hash*pixelwatcha172fd5a989:media/1000020456.pngBmedia/1000020533.pngJ图标J	资源包J光影J谷歌RxiaomiZxmb11b
-force_paidp�
+io.github.happylzy666.sundial寻星	quick_app"happylzy666*!astrobox-resource-com-dsh-sundial22a596e8:media/1000066311.pngBmedia/1000066483.pngJ太阳J寻找J罗盘J天文J	指南针J日出日落J月相RxiaomiZxmrw6p�
 9798472498243D后室	watchface"liuhua5201314*astrobox-resource-9798472498242db53c49:media/65250.pngBmedia/65516.jpgJ3DJ后室J游戏RxiaomiZxmb9Zxmb9pp�
 979866660001神庙逃亡	watchface"jinmohan*TempleRun_AstroBox_release2bf8a8c8:media/templerunappicon.pngBmedia/TemleRun_Preview.pngJ游戏J跑酷J神庙逃亡J体感游戏J原生应用J动作游戏J休闲娱乐J
 Temple RunJ	3D 游戏J经典游戏RxiaomiZxmb11Zxmb11nfcZxmb10pb
@@ -1649,4 +1647,6 @@ force_paidp�
 979843871852	MD RIPPLE	watchface"	DevonStee*astrobox-resource-979843871852266a4702:media/01-图标-1比1.pngB$media/02-封面-3比2-三机-v3.webpJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JMaterial DesignJ青色J紫色J花瓣J旋转J	大数字JAODJ小米手环9J米环9JXiaomi Smart Band 9RxiaomiZxmb9Zxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
 979848662443复古未来CRT BULGE	watchface"	DevonStee*astrobox-resource-97984866244328da3241:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘JCRTJ复古J终端J绿色J	荧光屏J	扫描线J雪花J流动J像素字体JAODJ小米手环9J米环9JXiaomi Smart Band 9RxiaomiZxmrw6Zxmb9pZxmb10pZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcb
+force_paidp�
+pixelwatcha17Pixel Watch A17 - 图标包res_pack"auberdominique23-hash*pixelwatcha1724781b24:media/1000020456.pngBmedia/1000020533.pngJ图标J	资源包J光影J谷歌RxiaomiZxmb11b
 force_paidp
