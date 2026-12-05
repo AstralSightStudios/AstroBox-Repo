@@ -1,4 +1,5 @@
- �$/�� 7�WA=����AL�$��S��C[�
+ icu[i���;��S���j�U�`�G�
+�xؔ|=�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -802,7 +803,7 @@ force_paidp�
 bluetooth_audio Canopus 蓝牙音频扩展模块canopus"Searchstars*(astrobox-resource-canopus_bluetoothaudio2cb10cb6:media/Frame 6-2 1.pngBmedia/Frame 11.pngJCanopusJ蓝牙J蓝牙耳机J耳机J音乐J	播放器J模块J扩展J内核扩展RxiaomiZxmb10pZxmb11Zxmb11nfcb
 force_paidp�
 979856732641迷失回廊	watchface"0233-wu*astrobox-resource-97985673264125490ef8:media/icon_corridor.pngBmedia/页面 1 (2).pngJ游戏J免费J解密RxiaomiZxmb9pZxmb10pp�
-coronaCorona模块canopus"leset0ng*Corona-Relese2c0bf9e0:media/logo.pngBmedia/Frame 29.pngJ模块JcanopusJ	资源包J图标J主题J字体RxiaomiZxmb10pZxmb11Zxmb11nfcp�
+coronaCorona模块canopus"leset0ng*Corona-Relese257b2af5:media/logo.pngBmedia/Frame 29.pngJ模块JcanopusJ	资源包J图标J主题J字体RxiaomiZxmb10pZxmb11Zxmb11nfcp�
 com.hydro.link	HydroLink	quick_app"F7YM* astrobox-resource-com-hydro-link2f09d6ea:media/Group 3 (1).pngBmedia/Group 9 (6).pngJWindowsJLinuxJ互联J	HydroLinkJ远程终端JHydroKitRxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10pZxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws5Zxmws541p�
