@@ -1,4 +1,4 @@
- ��	����m �q�8|������em���4		��r�
+ ��|_P���q���$e#[j�4�r��6���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1643,4 +1643,5 @@ force_paidp�
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb9pZ
 xmws4xringZxmws4Zxmws441b
 force_paidp�
-com.pkr.handheld宝可梦肉鸽	quick_app"play3yy*	bkmygv1.2262bea5e:media/61319.pngBmedia/61292.jpgJ	快应用J	宝可梦J宝可梦肉鸽J小米手环9ProJ离线J像素JfixedJ小米手环10proRxiaomiZxmb9pZxmb10pp
+com.pkr.handheld宝可梦肉鸽	quick_app"play3yy*	bkmygv1.2262bea5e:media/61319.pngBmedia/61292.jpgJ	快应用J	宝可梦J宝可梦肉鸽J小米手环9ProJ离线J像素JfixedJ小米手环10proRxiaomiZxmb9pZxmb10pp�
+979841690130掘地求生	watchface"liuhua5201314*astrobox-resource-97984169013021cd1fe6:media/65856.pngBmedia/65865.pngJ原生应用J原生J掘地求生J游戏J困难J容易心态崩RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp
