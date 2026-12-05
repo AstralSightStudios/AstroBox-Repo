@@ -1,4 +1,4 @@
- �}%���%K���d��7X+�%AT��r{�~�
+ 5%���^��G$d�W:��:e�����Wʦ��,�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1223,11 +1223,7 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb9pZxmb9Zxmb11Zxmb11nfcZvivowg
 force_paidp�
 com.hazenotea.richman.watch环球大富翁	quick_app"	HazeNoTea*HNT_RichMan_vela2ef7bf97:media/方logo.pngBmedia/封面.pngJ	大富翁J益智J策略J桌游RxiaomiZxmrw5Zxmrw6Z
 xmrw5xringZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZ
-xmws4xringZxmws441Zxmws4p�
-com.hazenotea.ashenoath.watch灰烬誓约	quick_app"	HazeNoTea*HNT_AshenOath_vela2cf3da6c:media/高清LOGO.pngBmedia/封面.pngJ世界J探索JRPGJ战斗J收集J锻造RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb9pZ
-xmws4xringZxmws4Zxmws441b
-force_paidp�
+xmws4xringZxmws441Zxmws4p�
 979834324999时间账单	watchface"mechanic42d-alt*astrobox-resource-9798343249992f99adc3:media/download-1.pngBmedia/download-3.jpgJ时间账单JedcJ昼夜切换RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
 979839808745	edc光轨	watchface"mechanic42d-alt*astrobox-resource-9798398087452a67f243:media/光轨.pngB3media/exec-d3261b26-d523-44a6-95d2-dbfd326b9948.pngJedcJ简约J质感RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
@@ -1643,4 +1639,8 @@ qihe114514*$astrobox-resource-cn-amakanotwo-qihe2068e7c7:media/icon.pngBmedia
 <__NSFW__>RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmws5Zxmws4Z
 xmws4xringZxmws441Zxmws3Zxmb9Zxmb9pZxmb10pZxmb10nfcZxmb10Zxmb11nfcZxmb11Zxmws541b
+force_paidp�
+com.hazenotea.ashenoath.watch灰烬誓约	quick_app"	HazeNoTea*HNT_AshenOath_vela22c7e48f:media/高清LOGO.pngBmedia/封面.pngJ世界J探索JRPGJ战斗J收集J锻造RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb9pZ
+xmws4xringZxmws4Zxmws441b
 force_paidp
