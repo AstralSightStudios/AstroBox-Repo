@@ -1,4 +1,4 @@
- ��gޟG�\�,����!�}��g��#B�DI��
+ zi�V˟�M�[�5�ӏ�y�P?@χ���(ꃟ�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1651,4 +1651,7 @@ force_paidp�
 force_paidp�
 979895704089ZOOM DIAL MIRROR	watchface"	DevonStee*astrobox-resource-9798957040892fb3c5cf:media/01-icon.pngBmedia/02-cover.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J放大刻度J指针J橙色J黑色J简约设计J镜像JAODJ小米手环表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pZxmrw6Zxmrw5Zxmb9p�
 979848662443复古未来CRT BULGE	watchface"	DevonStee*astrobox-resource-97984866244325fdb079:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘JCRTJ复古J终端J绿色J	荧光屏J	扫描线J雪花J流动J像素字体JAODJ小米手环9J米环9JXiaomi Smart Band 9J小米J红米手表5J红米手表6RxiaomiZxmb9pZxmb10pZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
+force_paidp�
+979874411702NIXIE TUBE PRO	watchface"	DevonStee*astrobox-resource-97987441170225281009:media/01-图标.pngBmedia/02-封面.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J	辉光管JNIXIEJ
+NIXIE TUBEJ复古J橙色J	大数字JAODJ小米手环10ProJ小米手环9ProJREDMI Watch 6J红米手表6JREDMI Watch 5J红米手表5RxiaomiZxmb9pZxmb10pZxmrw6Zxmrw5b
 force_paidp
