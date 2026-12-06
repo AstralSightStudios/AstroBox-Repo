@@ -1,4 +1,4 @@
- ���.�F��G��k�uf\�X���Bc�S���
+ /x���M�h��ϟs*d��a^�T�I�.r�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -921,8 +921,7 @@ force_paidp�
 com.skillman.angrybird愤怒的小鸟	quick_app"QiYongWu*(astrobox-resource-com-skillman-angrybird299c2795:media/icon.pngBmedia/分组_5.pngJ愤怒的小鸟J物理引擎游戏J游戏J经典游戏RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
-force_paidp�
-979883425857双行数字Pro	watchface"yamu81663-dot*Numeral_Duo_Pro2f18b5da:$media/无标题26_20261025155059.pngB$media/无标题18_20261025183135.pngJ简约J	大数字J多色RxiaomiZxmb9pZxmb10pp�
+force_paidp�
 com.xbstudio.dontstarve饥荒·巨人国	quick_app"xbtnb*)astrobox-resource-com-xbstudio-dontstarve2325919c:media/73868.pngBmedia/73864.jpgJ生存J探索J采集J制作RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb11nfcZxmb11Zxmb10pZxmb9Zxmb9pZxmws4Zxmws5b
 force_paidp�
@@ -1684,4 +1683,5 @@ force_paidp�
 vib_player震动播放器canopus"	xie100056*
 vib_player2783ea6f: media/appicon-final-preview.webpB media/vib_player-promo-icon.webpJvibJplayerJ
 haptic_rtpJ震动J音乐RxiaomiZxmb10pp�
-com.yg.huarong	华容道	quick_app"sinmyz* astrobox-resource-com-yg-huarong2ed220d9:media/4747.pngBmedia/5059.jpgJ	快应用J游戏J幼儿益智RxiaomiZxmws3Zxmrw6p
+com.yg.huarong	华容道	quick_app"sinmyz* astrobox-resource-com-yg-huarong2ed220d9:media/4747.pngBmedia/5059.jpgJ	快应用J游戏J幼儿益智RxiaomiZxmws3Zxmrw6p�
+979883425857双行数字Pro	watchface"yamu81663-dot*Numeral_Duo_Pro2e54147a:$media/无标题26_20261025155059.pngB$media/无标题18_20261025183135.pngJ简约J	大数字J多色RxiaomiZxmb9pZxmb10pp
