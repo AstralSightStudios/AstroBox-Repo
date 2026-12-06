@@ -627,6 +627,42 @@ def pull_info(pr_number: int) -> dict[str, Any]:
     return api_request("GET", f"/repos/{github_repo()}/pulls/{pr_number}")
 
 
+def pull_from_apply_event(event: dict[str, Any]) -> dict[str, Any]:
+    """Return PR metadata for auto-apply-delete from the triggering event.
+
+    pull_request events carry the full PR payload. workflow_run only carries a
+    PR number, so fetch the same metadata via the API; the rest of the delete
+    validation then works identically.
+    """
+    pull = event.get("pull_request") or {}
+    if pull.get("number"):
+        return pull
+    run = event.get("workflow_run") or {}
+    numbers = [
+        item.get("number")
+        for item in (run.get("pull_requests") or [])
+        if isinstance(item, dict) and item.get("number")
+    ]
+    if not numbers:
+        head_branch = run.get("head_branch") or ""
+        if head_branch:
+            head_repo = ((run.get("head_repository") or {}).get("full_name") or "")
+            owner = head_repo.split("/", 1)[0] or github_repo().split("/", 1)[0]
+            matches = api_request(
+                "GET",
+                f"/repos/{github_repo()}/pulls?state=open"
+                f"&head={owner}:{head_branch}&per_page=100",
+            )
+            numbers = [
+                item.get("number")
+                for item in (matches or [])
+                if isinstance(item, dict) and item.get("number")
+            ]
+    if not numbers:
+        raise SubmissionError("无法从 workflow_run 事件中定位 PR 编号。")
+    return pull_info(int(numbers[0]))
+
+
 def _submission_dirs_from_files(files: list[dict[str, Any]], key: str) -> list[str]:
     directories = []
     for file in files:
@@ -814,7 +850,7 @@ def command_auto_apply_delete() -> int:
     pr_number: int | None = None
     try:
         event = json.loads(Path(event_path).read_text(encoding="utf-8"))
-        pull = event.get("pull_request") or {}
+        pull = pull_from_apply_event(event)
         number = pull.get("number") or event.get("number")
         if not number:
             raise SubmissionError("无法从 GitHub event 中读取 PR 编号。")

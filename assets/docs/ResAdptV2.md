@@ -93,6 +93,30 @@ com.searchstars.hyperbilibili,澎湃哔哩,quick_app,searchstars,Hyperbilibili_A
   - **file_name**：资源文件名路径。
 - **ext**：扩展字段，用于未来的拓展。目前已有加密后的资源的链接，需要用到Creator Console。
 
+### 2.3 可选：本地化资源展示
+
+在 `manifest_v2.json` 的 `ext.i18n` 按语言声明需要覆盖的字段。语言标签使用 BCP 47，例如 `en`、`ja`、`zh-Hant`：
+
+```json
+{
+  "ext": {
+    "i18n": {
+      "en": {
+        "name": "Simple Weather",
+        "description": "Weather forecasts for your watch.",
+        "icon": "assets/en/icon.webp",
+        "cover": "assets/en/cover.webp",
+        "preview": ["assets/en/forecast.webp", "assets/en/settings.webp"]
+      }
+    }
+  }
+}
+```
+
+- 所有展示字段都可省略。客户端逐字段查找精确语言、上一级语言、默认值；例如 `zh-HK → zh-Hant → zh → 默认`。`preview` 按整组覆盖，显式空数组表示这个语言没有预览图。
+- 图片必须是同一提交中相对于仓库根目录的文件，不能使用外链、转义路径和 `..`。最多 32 个语言、每种语言最多 16 张预览图，名称不超过 512 字节，描述不超过 16 KiB。各语言的内容和素材遵循同一套审核要求。
+- 默认索引和提交格式仍是 `index_v2.csv`。只改本地化内容时，可保留下载包和版本号，再按普通资源更新申请提交新的仓库 commit。审核合入后，独立工作流生成 `index_v2_ext.pb`；索引更新前展示默认内容。
+
 ### 设备对照列表
 
 | name                          | id           |
