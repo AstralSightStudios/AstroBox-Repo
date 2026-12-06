@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.arknights.spoor.gacha",
+  "base_entry_digest": "f03e26bfa6bcdbf3d0387fc84d2b97c56120e8d1b4ae38b00aef529498d16f55",
+  "base_catalog_commit": "937890ec0cfc0231b5296209db5d533f1402fb94",
+  "client": {
+    "version": "0.5.4",
+    "git_commit_hash": "5375c3e",
+    "build_time": "2026-12-02T00:22:17.830407900+08:00",
+    "build_user": "runneradmin"
+  }
+}
