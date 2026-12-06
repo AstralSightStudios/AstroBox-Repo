@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.weather.band,微风天气,quick_app,Solan-486,astrobox-resource-com-weather-band,a84d9fe,media/Group 1 (7).png,media/Frame 311 (1).jpg,天气;微风天气;离线天气;实用工具,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
