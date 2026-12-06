@@ -1,4 +1,5 @@
- ��hr�8x:�?b9;�&�����8P*o+f��
+ iD��ex��#�?�?���ߧ�s�O'5Uc�u
+��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1656,4 +1657,6 @@ force_paidp�
 com.wristnote.band腕记	quick_app"
 Wildchiken*WristNote_AstroBox_Release2c2eb165:media/icon.pngBmedia/cover.pngJ实用工具J	记事本J	备忘录J笔记J	输入法RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmrw5Zxmrw6Zxmws5p�
 979865726308地铁跑酷	watchface"	sharpice6*astrobox-resource-97986572630823995ec8:media/logo.pngBmedia/dt.pngJ地铁跑酷J跑酷J刺激RxiaomiZxmb10Zxmb11Zxmb9pZxmb9Zxmb10pZxmrw6b
+force_paidp�
+com.pengminglang.ovalracing像素环线	quick_app"mechanic42d-alt*-astrobox-resource-com-pengminglang-ovalracing2f68fbaa:!media/像素环线-Box图标.webpB"media/像素环线-3比2头图.jpgJ像素环线J赛车游戏J像素街机RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp
