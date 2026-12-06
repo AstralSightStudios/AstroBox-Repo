@@ -705,7 +705,6 @@ com.pengminglang.ovalracing,像素环线,quick_app,mechanic42d-alt,astrobox-reso
 979897919268,腕上 SU7,watchface,mechanic42d-alt,astrobox-resource-979897919268,9583fdc,media/腕上SU7-Box图标.webp,media/腕上SU7-三屏等大-3比2头图.jpg,腕上SU7;互动表盘;汽车模型,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 icu.ccicc.jslab,JSLab社区版,quick_app,cciccicu,JSLab_AstroBox_Release,dc1efd8,logo.png,media/jslab-cover.jpg,JS;工具;游戏;脚本;引擎,xiaomi,xmb9p;xmb10p;xmrw5;xmrw5xring;xmrw6,
 979894777520,X 光手腕 WRIST ANATOMY,watchface,DevonStee,astrobox-resource-979894777520,6c57794,media/01-icon.png,media/02-cover.png,brin;Brin;BRIN;叫我brin就好;叫我Brin就好;X光;解剖;骨骼;血管;心率;动画;AOD;小米手环表盘;小米手环9Pro;小米手环10Pro;REDMI Watch 6;红米手表6;REDMI Watch 5;红米手表5,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p;xmb10p;xmrw6;xmrw5,
-979837752457,橙卡 COLOR CARDS,watchface,DevonStee,astrobox-resource-979837752457,78316e4,media/01-icon.png,media/02-cover-v2.png,brin;Brin;BRIN;叫我brin就好;叫我Brin就好;彩色卡片;五色切换;大数字;圆润;AOD;Pro;小米手环表盘;红米手表6;REDMI Watch 6;红米手表5;REDMI Watch 5,xiaomi,xmrw6;xmrw5;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmb9p;xmb10p,force_paid
 979870273367,腕上生花,watchface,mechanic42d-alt,astrobox-resource-979870273367,dbc2e5c,media/腕上生花-Box图标.webp,media/腕上生花-双主屏与数字小窗-3比2头图.jpg,腕上生花;手写数字;互动表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 com.xiaochong.campus,小宠校园,quick_app,myyouhh,astrobox-resource-com-xiaochong-campus,481d604,media/logo.png,media/bu.png,养成;宠物;小游戏;史莱姆;动画;像素;Q版;萌宠;萌;可爱;街机;抽卡;回合制;战斗;种田;种植;农场;模拟经营;单机;休闲;治愈;互动;装备;装扮;养殖;小鸡;饲养;家禽,xiaomi,xmb9p;xmb10p,force_paid
 com.taskschd.dfwatch,三角洲行动,quick_app,taskschd1145,astrobox-resource-com-taskschd-dfwatch,d67dae9,media/logo.png,media/IMG_259758_1200x800.jpg,搜打撤;战术设计;据点争夺;三角洲;枪战,xiaomi,xmrw5;xmrw6;xmrw5xring;xmb10p;xmb9p,force_paid
@@ -726,3 +725,7 @@ vib_player,震动播放器,canopus,xie100056,vib_player,783ea6f,media/appicon-fi
 com.yg.huarong,华容道,quick_app,sinmyz,astrobox-resource-com-yg-huarong,ed220d9,media/4747.png,media/5059.jpg,快应用;游戏;幼儿益智,xiaomi,xmws3;xmrw6,
 979883425857,双行数字Pro,watchface,yamu81663-dot,Numeral_Duo_Pro,e54147a,media/无标题26_20261025155059.png,media/无标题18_20261025183135.png,简约;大数字;多色,xiaomi,xmb9p;xmb10p,
 xyz.bksystem.qjm,取件码Pro,quick_app,BKbkNB666,QUJIANMAPro,a01a478,media/icon.png,media/640dff729c455e895357c2409a3a9509.png,快递;取件码;物流;取件;取件码Pro,xiaomi,xmrw5xring;xmws3;xmws4;xmb9p;xmb10p;xmb10;xmb9,force_paid
+979837752457,橙卡 COLOR CARDS,watchface,DevonStee,astrobox-resource-979837752457,5c46ad1,media/01-icon.png,media/02-cover-v2.png,brin;Brin;BRIN;叫我brin就好;叫我Brin就好;彩色卡片;五色切换;大数字;圆润;AOD;Pro;小米手环表盘;红米手表6;REDMI Watch 6;红米手表5;REDMI Watch 5,xiaomi,xmrw6;xmrw5;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmb9p;xmb10p,force_paid
+com.keal.countdowndays,腕上倒数日,quick_app,Weal445,daoshu,ae6e503,media/14578.png,media/14608.png,倒数日;时间;小工具,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb9p;xmb10p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
+979836271621,3D台球,watchface,sharpice6,astrobox-resource-979836271621,a6d53c1,media/tq.png,media/tq.webp,台球;3D;联机,xiaomi,xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
+979820261177,soahc应用锁,watchface,SYMX514,astrobox-resource-979820261177,e2718a7,media/1000033482.webp,media/1000033586.webp,应用锁;soahc;soahc应用锁;锁;应用,xiaomi,xmb10p,
