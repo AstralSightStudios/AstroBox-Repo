@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.akirin.dfsearch,三角洲容器搜索模拟器,quick_app,kuioChaik,astrobox-resource-com-akirin-dfsearch,bd5da03,media/修改内容 (1).png,media/按图修改.png,三角洲行动;三角洲;小米手环;快应用;游戏工具,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
