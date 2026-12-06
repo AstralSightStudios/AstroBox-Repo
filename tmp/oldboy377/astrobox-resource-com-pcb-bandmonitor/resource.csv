@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.pcb.bandmonitor,PC副屏监控,quick_app,oldboy377,astrobox-resource-com-pcb-bandmonitor,a9cad17,media/icon_512.png,media/cover_3x2.png,工具;电脑;监控;开源,xiaomi,xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc,
