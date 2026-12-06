@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-vib_player,Vib_player,canopus,xie100056,vib_player,bc736fd,media/appicon-final-preview.webp,media/vib_player-promo-icon.webp,vib;player;haptic_rtp;震动;音乐,xiaomi,xmb10p,
+vib_player,Vib_player,canopus,xie100056,vib_player,370fc31,media/appicon-final-preview.webp,media/vib_player-promo-icon.webp,vib;player;haptic_rtp;震动;音乐,xiaomi,xmb10p,
