@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+app.kageoto.watch.mi,影律播放器模块版,quick_app,Sakurakilove,astrobox-resource-app-kageoto-watch-mi,ea0a048,media/24341.png,media/29568.webp,播放器;音乐;模块;歌曲;canopous;蓝牙;音频;拓展,xiaomi,xmb11,force_paid
