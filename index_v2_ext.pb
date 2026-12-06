@@ -1,4 +1,4 @@
- �qQq�XC����E�0�x�ţ) �����#��
+ �f��"�0��d�o�m]���T�S�7��#�$~�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1684,4 +1684,7 @@ haptic_rtpJ震动J音乐RxiaomiZxmb10pp�
 xmrw5xringZxmws3Zxmws4Zxmb9pZxmb10pZxmb10Zxmb9b
 force_paidp�
 979837752457橙卡 COLOR CARDS	watchface"	DevonStee*astrobox-resource-97983775245725c46ad1:media/01-icon.pngBmedia/02-cover-v2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J彩色卡片J五色切换J	大数字J圆润JAODJProJ小米手环表盘J红米手表6JREDMI Watch 6J红米手表5JREDMI Watch 5RxiaomiZxmrw6Zxmrw5Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmb9pZxmb10pb
+force_paidp�
+com.keal.countdowndays腕上倒数日	quick_app"Weal445*daoshu2ae6e503:media/14578.pngBmedia/14608.pngJ	倒数日J时间J	小工具RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
 force_paidp
