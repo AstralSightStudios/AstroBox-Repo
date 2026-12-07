@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.migulu.hamidashi",
+  "base_entry_digest": "087328c4c8fb8b31d668918866626e56683fc1b450e997b1e01f31649381be8f",
+  "base_catalog_commit": "bfa12cd1abdc84b44168e41e1a7d3803ee070a41",
+  "client": {
+    "version": "0.5.5",
+    "git_commit_hash": "1f529e5",
+    "build_time": "2026-12-06T12:05:31.963105961+08:00",
+    "build_user": "runner"
+  }
+}
