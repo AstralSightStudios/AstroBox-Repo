@@ -1,4 +1,5 @@
- 7ȺK�wRC?���d�Q|�}dwٽK��۾c��
+ �.
+�&t�b��+�r���:�������̋p�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -876,9 +877,6 @@ xmrw5xringb
 force_paidp�
 979809640178「时语」-相册表盘	watchface"
 shantuskat*astrobox-resource-9798096401782dede01d:8media/f5ce948e5955bfeba41c6bdec9609b12_w500_h500_s93.jpgBmedia/画板 18.pngJ相册J	二次元J	可编辑J表盘J明日方舟J	绝区零J崩坏星穹铁道J原神J照片RxiaomiZxmb10pZxmb9pZxmb10Zxmrw6Zxmb10nfcZxmb11Zxmb11nfcb
-force_paidp�
-979808744900原创表盘 眩晕	watchface"	hrsthrt74*dz-wf-for-astrobox2e656c62:media/icon.pngBmedia/cover (1).pngJ原创J创意J简约J	进度条J多彩J74J睡眠JAODJ息屏J熄屏J息屏显示J熄屏显示J相册J相册表盘J壁纸RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmws5b
 force_paidp�
 979880470803「时影」- 相册表盘	watchface"
 shantuskat*astrobox-resource-9798804708032d4b1a6d:media/画板 81.pngBmedia/画板 77.pngJ相册J	二次元J照片J原神J明日方舟J蔚蓝档案J崩坏星穹铁道RxiaomiZxmb10nfcZxmb10Zxmb9pZxmb10pZxmrw6Z
@@ -1954,4 +1952,8 @@ xmrw5xringZxmrw6Zxmb10nfcZxmb10Zxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 com.18sxb.donareDONARE	quick_app"18shixianbei* astrobox-resource-com-dsh-donare23f19c30:media/1796551234118.pngBmedia/1796572750643.webpJgalgameJ游戏J移植RxiaomiZxmb10pZxmb9pp�
 979821740701日蚀 · ECLIPSE	watchface"infatuation326*astrobox-resource-979821740701219c2d10:media/icon_eclipse_512.webpB"media/cover_eclipse_2400x1600.webpJ日蚀J极简J动态RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 io.github.luckywszl.ysyyard犹格索托斯的庭院	quick_app"luckymolong*-astrobox-resource-io-github-luckywszl-ysyyard2046aa71:media/icon.pngB>media/GPTImage_2026-12-06_171637_gpt-image-2.5-sunburst_1.webpJ游戏J模拟经营J剧情J	克苏鲁J炼金RxiaomiZxmb10pZxmb9pb
+force_paidp�
+979808744900原创表盘 眩晕	watchface"	hrsthrt74*dz-wf-for-astrobox2040bfb6:media/icon.pngBmedia/cover (1).pngJ原创J创意J简约J	进度条J多彩J74J睡眠JAODJ息屏J熄屏J息屏显示J熄屏显示J相册J相册表盘J壁纸RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmws5Z
+xmws4xringZxmws441Zxmws4Zxmws541b
 force_paidp
