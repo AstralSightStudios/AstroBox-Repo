@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.jump.tfdc",
+  "base_entry_digest": "4c3faad4f25e4b761b0a453a5ab09b726e98aa0233d1c218cc58c97a4725e0f7",
+  "base_catalog_commit": "08c1787530f0a55ef7d9be792af2028198ca84cb",
+  "client": {
+    "version": "0.5.3",
+    "git_commit_hash": "8f7e70d",
+    "build_time": "2026-11-30T00:52:16.560694100+08:00",
+    "build_user": "runneradmin"
+  }
+}
