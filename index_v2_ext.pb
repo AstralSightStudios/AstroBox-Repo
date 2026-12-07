@@ -1,4 +1,4 @@
- Z��#S��p{鞒������Q�#x?���q�;�
+ ��Do�+f�N�����*)e�jZxi�9��z��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -873,8 +873,18 @@ Ant DesignJ栅格J	大数字JAODRxiaomiZxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nf
 979848633475点阵光环 Dot Ring	watchface"	DevonStee*astrobox-resource-9798486334752eacb9b8:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJBRINJbrinJBrinJ叫我Brin就好J小米手环J小米手环10J小米手环11J小米手环9ProJ小米手环10ProJ表盘J小米表盘J免费JCMFJDOTRxiaomiZxmrw6Zxmb9pZxmb10pZxmb11Zxmb11nfcZxmb10nfcZxmb10p�
 979811125959回声 Echo	watchface"	DevonStee*astrobox-resource-979811125959221bf2de:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJBRINJbrinJBrinJ叫我Brin就好J小米手环J小米手环9J小米手环10J小米手环11J表盘J小米表盘J免费JCMFJ红色J点阵J心跳RxiaomiZxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9p�
 979804188945维度 Globe of Time	watchface"	DevonStee*astrobox-resource-9798041889452f87860f:media/01-图标-1比1.pngB media/02-封面-3比2-概念.pngJBRINJbrinJBrinJ叫我Brin就好J小米手环J小米手环10J小米手环11J小米手环9ProJ小米手环10ProJ表盘J小米表盘J免费JCMFJ地球RxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pp�
-979888789385LED 墙 LED Wall	watchface"	DevonStee*astrobox-resource-9798887893852b07b0d5:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJBRINJbrinJBrinJ叫我Brin就好J小米手环J小米手环10J小米手环11J小米手环9ProJ小米手环10ProJ表盘J小米表盘J免费JLEDRxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pp�
-979896386193渐变台阶 LADDER	watchface"	DevonStee*astrobox-resource-9798963861932f225655:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJBRINJbrinJBrinJ叫我Brin就好J小米手环J小米手环9J小米手环10J小米手环11J表盘J小米表盘J免费JCMFJ橙色J渐变RxiaomiZxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9p�
+979888789385LED 墙 LED Wall	watchface"	DevonStee*astrobox-resource-9798887893852b07b0d5:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJBRINJbrinJBrinJ叫我Brin就好J小米手环J小米手环10J小米手环11J小米手环9ProJ小米手环10ProJ表盘J小米表盘J免费JLEDRxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pp�
+979896386193渐变台阶 LADDER	watchface"	DevonStee*astrobox-resource-9798963861932429a291:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJBRINJbrinJBrinJ叫我Brin就好J小米手环J小米手环9J小米手环10J小米手环11J表盘J小米表盘J免费JCMFJ橙色J渐变RxiaomiZxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9j�
+enLADDER�LADDER — orange-red gradient step face, CMF remake
+Going down from the orange-red at the top, each layer is deeper than the one above, all the way down to dark brown at the bottom — eight layers in all, with white hours and orange minutes set inside. On screen-on, the color lights up layer by layer from top to bottom, then slowly fades back to how it was. A remake of CMF Ladder.
+Currently supports Xiaomi Smart Band 9 / 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6
+Update: added a REDMI Watch 6 version
+Due to AstroBox platform limits, Live Photos can't be uploaded. To see the screen-on and AOD animations, plus detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好j�
+ja%グラデーションの階段 LADDER�LADDER — オレンジレッドのグラデーション階段文字盤、CMF リメイク
+一番上のオレンジレッドから下へ、一段ごとに色が深くなり、一番下の濃い茶色まで沈んでいきます。全部で八段、その中に白い時と、オレンジの分が置かれています。画面点灯時は色が上から下へ一段ずつ明るくなり、ゆっくりと元の姿に戻ります。CMF Ladder のリメイクです。
+現在 Xiaomi Smart Band 9 / 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6 に対応しています
+更新：REDMI Watch 6 版を追加しました
+AstroBox の仕様上、ライブフォトをアップロードできません。画面点灯時と AOD のアニメーションや、詳しい使い方の説明は、小紅書（RedNote）の @叫我Brin就好 をご覧ください。p�
 979845526110动效灯 LIGHT SIGNATURE	watchface"	DevonStee*astrobox-resource-9798455261102e37df4e:media/01-图标-1比1.pngB media/02-封面-3比2-概念.pngJBRINJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J车灯J尾灯J红色J黑色J亮屏动画JAODRxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pp�
 979813957261模块 Modular	watchface"	DevonStee*astrobox-resource-9798139572612d8f932f:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJBRINJbrinJBrinJ叫我Brin就好J小米手环J小米手环9J小米手环10J小米手环11J表盘J小米表盘J免费JCMFJ橘色J点阵J栅格RxiaomiZxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9p�
 979886788161PASTEL BOLD	watchface"	DevonStee*astrobox-resource-9798867881612dc2c863:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J叠字J粉彩J	大数字J圆润字体J多色J长屏J简约设计JPixelRxiaomiZxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
