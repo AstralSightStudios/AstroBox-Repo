@@ -648,7 +648,6 @@ astrolink,AstroLink,canopus,leset0ng,astrolink-release,8720438,media/0A02A05BCA1
 979862787280,小黑醒醒,watchface,mechanic42d-alt,astrobox-resource-979862787280,9881405,media/penguin-icon-final.webp,media/penguin-cover-final.jpg,小黑醒醒;互动表盘;宠物,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979880647998,数字跑步机,watchface,mechanic42d-alt,astrobox-resource-979880647998,e7d891c,media/treadmill-icon.webp,media/treadmill-cover.jpg,数字跑步机;互动表盘;跑步机,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979857714113,米拉奇战记,watchface,liuhua5201314,astrobox-resource-979857714113,f4aa9f0,media/65686.jpg,media/65847.png,游戏;原生应用;对抗;百人大战;流畅运行;米拉奇战记;超级米拉奇战记;好玩;性价比,xiaomi,xmb9;xmb11;xmb11nfc;xmb10p;xmb10nfc;xmb10;xmb9p,force_paid
-com.migulu.riddlejoker,谜语小丑,quick_app,hdhdhdhdh1551,astrobox-resource-com-migulu-riddlejoker,410c922,media/29945.png,media/cover-v4.jpg,galgame;快应用;恋爱;nsfw,xiaomi,xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5;xmrw5,force_paid
 game.alex.doomhangar,Ангар,quick_app,Alex-De-Vep,astrobox-resource-game.alex.doomhangar,e852bac,icon.png,cover.png,игры;шутер;аркада,xiaomi,xmb10,
 979842547891,那面墙,watchface,yepan2695-web,that-wall-watchface,51dfdc4,media/That-Wall-Icon.webp,media/That-Wall-AOD-Smooth-Edge.webp,瓷砖;手写便签;撞色,xiaomi,xmb11nfc;xmb11;xmb10nfc;xmb10,
 979815654766,字长了,watchface,yepan2695-web,allo-bauhaus-watchface,27f8e55,media/Hourform-Smooth-Icon.webp,media/Hourform-AstroBox-Three-Colours-AOD.png,字体设计;极简;多配色,xiaomi,xmb11nfc;xmb11;xmb10;xmb10nfc,
@@ -736,3 +735,4 @@ com.akirin.dfsearch,三角洲容器搜索模拟器,quick_app,kuioChaik,astrobox-
 979874172183,原生MC,watchface,cahkcs,yuashengmc,eb43713,media/mc_icon_circle_128.png,media/promo_3x2_pixel_v203.png,沙盒;像素;联机;创造;生存;开放世界,xiaomi,xmrw6;xmb10;xmb11;xmb10nfc;xmb10p;xmb11nfc;xmb9;xmb9p,force_paid
 com.jpf.wrist.schoolcrossing,放学过街,quick_app,jip79078-hash,school-crossing-astrobox,8b58cca,media/icon.png,media/cover.jpg,游戏;休闲;街机;无尽,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
 979837889892,小恶魔压力表盘,watchface,HavenMark,astrobox-resource-979837889892,c6c2dc9,media/devil-icon.webp,media/1.jpg,压力检测;GTA6;数字时钟,xiaomi,xmrw6,
+com.migulu.riddlejoker,谜语小丑,quick_app,hdhdhdhdh1551,astrobox-resource-com-migulu-riddlejoker,45b0ea3,media/29945.png,media/cover-v4.jpg,galgame;快应用;恋爱;nsfw,xiaomi,xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5;xmrw5,force_paid
