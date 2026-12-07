@@ -1,4 +1,4 @@
- R��E&_zO�:{��u�����m�CICV���
+ �y���[�fbLZ�dC��D�G[�>!n�v\�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1521,10 +1521,7 @@ xmws4xringZxmws3bpaidp�
 979861473033拳分夺秒	watchface"mechanic42d-alt*astrobox-resource-97986147303327019b7e:&media/拳分夺秒-正方形图标.pngB media/01-拳分夺秒-头图.jpgJ互动表盘J数字拳击J卡通动画J熄屏显示RxiaomiZxmb11Zxmb11nfcZxmb10Zxmb10nfcb
 force_paidp�
 com.pengminglang.edcleveledc水平仪	quick_app"mechanic42d-alt*+astrobox-resource-com-pengminglang-edclevel2e2100c4:&media/edc水平仪-正方形图标.pngB#media/edc水平仪-横版头图.jpgJedcJedc水平仪J重力互动RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
-force_paidp�
-com.jpf.wrist.schoolcrossing放学过街	quick_app"jip79078-hash*school-crossing-astrobox2736a9d5:media/icon.pngBmedia/cover.jpgJ游戏J休闲J街机J无尽RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
+force_paidp�
 com.skillman.sgs	三国杀	quick_app"QiYongWu*"astrobox-resource-com-skillman-sgs28901112:media/logo.pngBmedia/分组_2 (1).pngJ	三国杀J桌游J三国演义J经典桌游J多人桌游RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
@@ -1959,4 +1956,7 @@ force_paidp�
 force_paidp�
 979874172183原生MC	watchface"cahkcs*
 yuashengmc2eb43713:media/mc_icon_circle_128.pngBmedia/promo_3x2_pixel_v203.pngJ沙盒J像素J联机J创造J生存J开放世界RxiaomiZxmrw6Zxmb10Zxmb11Zxmb10nfcZxmb10pZxmb11nfcZxmb9Zxmb9pb
-force_paidp
+force_paidp�
+com.jpf.wrist.schoolcrossing放学过街	quick_app"jip79078-hash*school-crossing-astrobox28b58cca:media/icon.pngBmedia/cover.jpgJ游戏J休闲J街机J无尽RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p
