@@ -602,7 +602,6 @@ game.alex.horizonrace037,Горизонт,quick_app,Alex-De-Vep,astrobox-resourc
 game.alex.poultryraid,Poultry Raid,quick_app,Alex-De-Vep,astrobox-resource-game.alex.poultryraid,a3767fc,icon.png,cover.png,игры;аркада;шутер,xiaomi,xmb10,
 moe.mcns.Eclipse,Eclipse星语,quick_app,FelixFan-CN,astrobox-resource-moe-mcns-eclipse,b33d9f8,media/icon_round.png,media/504068dfb1bd9227b930db5bda5cb60f_720.png,AI;聊天;独立;助手;工具;JS;脚本,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmws3;xmws4xring;xmws4;xmws441;xmws541;xmws5,force_paid
 979821471859,超级橘喵播放器,watchface,wyq94nb-code,super-orange-cat-player-release,9af8cb0,media/nikugirl_mint_player_icon_100.png,media/切图 3 (3).png,音乐;视频;播放器;播放;短剧;休闲;MP4;MP3;橘喵;超级橘喵播放器;喵喵,xiaomi,xmb10p;xmb11;xmb11nfc,force_paid
-com.aerostudio.exit8,8号出口,quick_app,infatuation326,astrobox-resource-com-application-watch-exit8,daf27fc,media/icon_1x1 (1).webp,media/cover_3x2_compressed.webp,8号出口;伪3D;心理悬疑;探索解谜,xiaomi,xmb10p;xmb9p;xmrw5;xmrw5xring;xmrw6,force_paid
 979873086943,翻点 fandian,watchface,Hobjl-lian,astrobox-resource-979873086943,2d810ab,media/icon-256.png,media/cover-1200x800.png,Hobjl;表盘;免费,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,
 979859386844,玻璃时间,watchface,mechanic42d-alt,kidming-glass-time,dc90685,media/icon.webp,media/cover.jpg,玻璃时间;重力感应;互动表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979831798173,赤刻,watchface,mechanic42d-alt,kidming-crimson-hour,5a92045,media/icon.webp,media/cover.jpg,赤刻;骨架;互动表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
@@ -738,3 +737,4 @@ com.migulu.riddlejoker,谜语小丑,quick_app,hdhdhdhdh1551,astrobox-resource-co
 com.xiaozhukeqi.basketballmaster,篮球高手,quick_app,huangchengkeqi-spec,astrobox-resource-com-vela-basketballmaster,9493845,media/logo_icon_round_192.png,media/9881.webp,游戏;竞技;热血;即时;篮球;运动,xiaomi,xmb10p,
 com.jump.tfdc,跳一跳,quick_app,0233-wu,astrobox-resource-com-jump-tfdc,11bb156,media/logo.png,media/页面 1.png,游戏;跳一跳;免费,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10nfc;xmb10;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
 com.tfdc.aircraft,飞机大战,quick_app,0233-wu,astrobox-resource-com-aircraft-tfdc,9ad9b6e,media/hero_WH_100x100px.jpg,media/页面 1 (1).png,游戏;操作;休闲,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
+com.aerostudio.exit8,8号出口,quick_app,infatuation326,astrobox-resource-com-application-watch-exit8,f7c09b2,media/icon_1x1 (1).webp,media/cover_3x2_compressed.webp,8号出口;伪3D;心理悬疑;探索解谜,xiaomi,xmb10p;xmb9p;xmrw5;xmrw5xring;xmrw6,force_paid
