@@ -1,4 +1,4 @@
- &��ڀ�����s���_)F�E2	N��a���
+ ��vd��?�2JM�{%��	3:��	?���kOy�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -884,8 +884,19 @@ force_paidp�
 xmrw5xringZxmrw6Zxmb10pZxmb9pb
 force_paidp�
 979877290111图文模块Pro	watchface"Qiqi29*astrobox-resource-97987729011128a9ba8e:media/图标 300w.pngBmedia/封面图 900x600.pngJ简洁J	自定义JWatchJ模块J高级JAppleRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
-force_paidp�
-979849910571SPLIT SCRIPT	watchface"	DevonStee*astrobox-resource-97984991057122fb940e:media/01-icon.pngBmedia/02-cover-v2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J数字J中文数字J彩色J排版JAODJ小米手环表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
+force_paidp�
+979849910571SPLIT SCRIPT	watchface"	DevonStee*astrobox-resource-97984991057125967b72:media/01-icon.pngBmedia/02-cover-v2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J数字J中文数字J彩色J排版JAODJ小米手环表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcj�
+enSPLIT SCRIPT�SPLIT SCRIPT — split digits, two-color text
+
+Letting time get "cut open" hhh, a rather strange experiment
+
+Digits (half shown) and Chinese numerals read together in a staggered layout, with crisp color boundaries, a bit of a poster feel
+
+Reference: inspired by a bbb poster
+
+
+Currently supports Xiaomi Smart Band 10 / 11 (incl. NFC)
+Follow me on Xiaohongshu (RedNote) @叫我Brin就好.p�
 canopus_loopLoop课程表canopus"zaona*loop-astrobox-release25ad83ae:media/icon.pngBmedia/cover.pngJ	课程表JCanopusJ原生RxiaomiZxmb10pZxmb11Zxmb11nfcb
 force_paidp�
 979892451143时空锚点	watchface"Cannyworks29*
@@ -1942,8 +1953,27 @@ force_paidp�
 腕上 SU7	watchface"mechanic42d-alt*astrobox-resource-97989791926829583fdc:media/腕上SU7-Box图标.webpB,media/腕上SU7-三屏等大-3比2头图.jpgJ	腕上SU7J互动表盘J汽车模型RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
 icu.ccicc.jslabJSLab社区版	quick_app"cciccicu*JSLab_AstroBox_Release2dc1efd8:logo.pngBmedia/jslab-cover.jpgJJSJ工具J游戏J脚本J引擎RxiaomiZxmb9pZxmb10pZxmrw5Z
-xmrw5xringZxmrw6p�
-979894777520X 光手腕 WRIST ANATOMY	watchface"	DevonStee*astrobox-resource-97989477752026c57794:media/01-icon.pngBmedia/02-cover.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JX光J解剖J骨骼J血管J心率J动画JAODJ小米手环表盘J小米手环9ProJ小米手环10ProJREDMI Watch 6J红米手表6JREDMI Watch 5J红米手表5RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pZxmrw6Zxmrw5p�
+xmrw5xringZxmrw6p�	
+979894777520X 光手腕 WRIST ANATOMY	watchface"	DevonStee*astrobox-resource-97989477752025f66b6d:media/01-icon.pngBmedia/02-cover.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JX光J解剖J骨骼J血管J心率J动画JAODJ小米手环表盘J小米手环9ProJ小米手环10ProJREDMI Watch 6J红米手表6JREDMI Watch 5J红米手表5RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pZxmrw6Zxmrw5j�
+enX WRIST ANATOMY�## Notes
+
+An attempt to simulate the bones under the band area as if lit by an X-ray. The arteries are the hours and the veins are the minutes
+
+It's all a joke though; blood vessels aren't actually laid out like this
+
+You can watch the flow speed in the vessels; it follows the battery level. A face that's purely for fun
+
+## This update
+- Added Xiaomi Smart Band 9 Pro / 10 Pro, REDMI Watch 6
+- Added REDMI Watch 5: static version, without the screen-on perfusion, heartbeat pulse or flow
+
+## Supported devices
+- Xiaomi Smart Band 10 / 11 (incl. NFC)
+- Xiaomi Smart Band 9 Pro / 10 Pro
+- REDMI Watch 6
+- REDMI Watch 5 (static version)
+
+The animated effects are on Xiaohongshu (RedNote); follow me **@叫我Brin就好**p�
 com.xiaochong.campus小宠校园	quick_app"myyouhh*&astrobox-resource-com-xiaochong-campus2481d604:media/logo.pngBmedia/bu.pngJ养成J宠物J	小游戏J	史莱姆J动画J像素JQ版J萌宠J萌J可爱J街机J抽卡J	回合制J战斗J种田J种植J农场J模拟经营J单机J休闲J治愈J互动J装备J装扮J养殖J小鸡J饲养J家禽RxiaomiZxmb9pZxmb10pb
 force_paidp�
 com.taskschd.dfwatch三角洲行动	quick_app"taskschd1145*&astrobox-resource-com-taskschd-dfwatch2d67dae9:media/logo.pngBmedia/IMG_259758_1200x800.jpgJ	搜打撤J战术设计J据点争夺J	三角洲J枪战RxiaomiZxmrw5Zxmrw6Z
