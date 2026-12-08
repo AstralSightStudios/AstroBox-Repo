@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.watch.escape.demo,密室躲猫猫,quick_app,333Ww646,astrobox-resource-com-watch-escape-demo,236a4ab,media/1000013305.png,media/1000013306.png,恐怖;超好玩;密室;躲猫猫;密室躲猫猫,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmws3;xmws441;xmws4;xmws541;xmws5;xmb9p,force_paid
