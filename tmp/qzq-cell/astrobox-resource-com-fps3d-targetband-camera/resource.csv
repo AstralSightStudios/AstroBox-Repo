@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.fps3d.targetband.camera,腕上点球,quick_app,Qzq-cell,astrobox-resource-com-fps3d-targetband-camera,6c0d272,media/task-mxejrl0f2hh1r.webp,media/gameplay-landscape-3x2.png,游戏;像素;射击,xiaomi,xmb10p;xmb9p;xmb11;xmb9;xmb10,force_paid
