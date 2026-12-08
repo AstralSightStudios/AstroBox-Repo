@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.keal.wristfishing",
+  "base_entry_digest": "62644b3e9f510542c2e5d976a672e3245afd88e24e84a2b8633bc7c2240a1401",
+  "base_catalog_commit": "c887c3810e85c730230ef4b972b85414e45e2fbc",
+  "client": {
+    "version": "0.5.1",
+    "git_commit_hash": "1edf221",
+    "build_time": "2026-11-12T23:14:02.109788129+08:00",
+    "build_user": "runner"
+  }
+}
