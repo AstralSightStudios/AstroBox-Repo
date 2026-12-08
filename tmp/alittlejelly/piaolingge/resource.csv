@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.nailong.wallet,票灵阁,quick_app,Alittlejelly,piaolingge,74516a5,media/画板 6.png,media/画板 1.png,票券;收据;票务;卡包;卡券,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
