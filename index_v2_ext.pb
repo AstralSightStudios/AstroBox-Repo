@@ -1,4 +1,4 @@
- ���ڋ�Y�����};���&\K�No8��C2�
+ &��ڀ�����s���_)F�E2	N��a���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -689,11 +689,19 @@ force_paidp�
 enSIGNAL LAMPS�SIGNAL LAMPS — three-light signal head, LED dot matrix
 Red light is the hour, yellow light is the minute, green light is the second; on wake you first get a glance at the battery. Free to take.
 Currently supports Xiaomi Smart Band 10 / 11
-To see the animations and AOD, head over to Xiaohongshu (RedNote) @叫我Brin就好p�
-979871664646EVA UNIT-01	watchface"	DevonStee*astrobox-resource-979871664646262f7df3:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JEVAJ新世纪福音战士J	初号机J紫色J	荧光绿J	大数字J电量J心率J步数JAODRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
+To see the animations and AOD, head over to Xiaohongshu (RedNote) @叫我Brin就好p�
+979871664646EVA UNIT-01	watchface"	DevonStee*astrobox-resource-97987166464628ce4d8d:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JEVAJ新世纪福音战士J	初号机J紫色J	荧光绿J	大数字J电量J心率J步数JAODRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcj�
+enEVA UNIT-01�EVA UNIT-01 — Unit-01, purple and green colors
+Unit-01's purple and green colors; the sync-ratio cell is actually battery, with heart rate and steps along for the ride. Free to take.
+Currently supports Xiaomi Smart Band 10 / 11
+To see the animations, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好p�
 979804072876地平仪 ATTITUDE HORIZON	watchface"	DevonStee*astrobox-resource-97980407287622d2ee6e:media/01-图标-1比1.pngB!media/02-封面-3比2-双机.webpJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J航空J	地平仪J蓝色J棕色J液晶数字J姿态响应J重力感应JAODRxiaomiZxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
-force_paidp�
-979877160986MATERIAL YOU	watchface"	DevonStee*astrobox-resource-979877160986257b312b:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JMaterial DesignJ蓝色J	小组件J卡片J	大数字J步数J秒钟JAODRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
+force_paidp�
+979877160986MATERIAL YOU	watchface"	DevonStee*astrobox-resource-979877160986219a8981:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JMaterial DesignJ蓝色J	小组件J卡片J	大数字J步数J秒钟JAODRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcj�
+enMATERIAL YOU�MATERIAL YOU — blue widgets, rounded cards
+Blue widgets hold hours, minutes, seconds, steps and battery, with large type for the time. Free to take.
+Currently supports Xiaomi Smart Band 10 / 11; Pro support coming later
+To see the animations, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好p�
 979813760004MD GIANT HOUR	watchface"	DevonStee*astrobox-resource-979813760004259dbe92:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JMaterial DesignJ巨型数字J靛蓝J电量变色J步数J心率JAODRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
 979877970294行李转盘 BAGGAGE CAROUSEL	watchface"	DevonStee*astrobox-resource-97987797029428834c10:media/01-图标-1比1.pngB!media/02-封面-3比2-双机.webpJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J机场J行李转盘J蓝色J红色J	传送带J动态J数据JAODRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb10pZxmb9pb
 force_paidp�
