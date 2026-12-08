@@ -1,4 +1,4 @@
- ؕӗ�nn��������t���AK5�ө~�i��
+ _hUA�Eluu���w,�l�/}J�f���RI��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1818,11 +1818,7 @@ xmrw5xringZxmrw6Zxmb10pZxmb9pZxmws3Zxmws4Z
 xmws4xringZxmws441Zxmws5Zxmws541Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
 force_paidp�
 "com.application.watch.offlinegames离线小游戏	quick_app"txcn727-coder*4astrobox-resource-com-application-watch-offlinegames2f83275a:media/1000005930.pngBmedia/1000007654.pngJ游戏J	快应用J离线RxiaomiZxmb9pZxmb10pb
-force_paidp�
-canopus_managerCanopus 模块管理器	watchface"Searchstars* Canopus-Manager-AstroBox-Release2e3099ff:icon.pngB	cover.pngJCanopusJ	管理器JManagerRxiaomiZxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcj�
-enCanopus Module Manager�The on-device module manager and injector for Canopus.<br/><span style="color: #ff6b6b; font-size: 26px; font-weight: 700">Read the [installation guide](https://abox.run/docs/usage/canopus/install) before installing to check whether your device and firmware version are supported. Updating your firmware can make all Canopus features unavailable until the manager is updated. After each device restart, switch to this watch face and tap Run to activate Canopus again.</span><br/><span style="color: #ff6b6b; font-size: 20px; font-weight: 700">For device safety, the manager installed through AstroBox only loads modules from the official AstroBox Community source.</span>j�
-zh-HantCanopus 模組管理器�為 Canopus 模組打造的手環端管理器與注入器。<br/><span style="color: #ff6b6b; font-size: 26px; font-weight: 700">安裝前請先閱讀[安裝指南](https://abox.run/docs/usage/canopus/install)，確認支援的裝置及韌體版本。更新韌體後，在管理器推出相容版本之前，所有 Canopus 功能都可能無法使用。每次裝置重新啟動後，請切換到這個錶面，點選 Run 重新啟用 Canopus。</span><br/><span style="color: #ff6b6b; font-size: 20px; font-weight: 700">為維護裝置安全，從 AstroBox 安裝的 Canopus 管理器只能載入 AstroBox 官方社群來源的模組。</span>*media/zh-Hant/cover.png2
-media/zh-Hant/cover.pngp�
+force_paidp�
 979820261301赤狐冒险	watchface"cahkcs*FoxLeap2724fd71:media/icon.pngBmedia/3-2.pngJ横版跳跃J动作冒险J跑酷J闯关J像素J平台跳跃J休闲J收集J皮肤RxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
 force_paidp�
 979802608530『笺』系列表盘	watchface"	Hanane571*astrobox-resource-97980260853024918088:media/1000137199.webpBmedia/1000137200.webpJ	二次元J	多样式J潮流J创新RxiaomiZxmrw5Zxmrw6b
@@ -2039,4 +2035,8 @@ xmrw5xringZxmrw6b
 force_paidp�
 com.keal.fruitmatch水果消消乐	quick_app"Weal445*shuiguo2f73f660:media/14668.pngBmedia/14614.jpgJ	消消乐J休闲小游戏J闯关RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
-force_paidp
+force_paidp�
+canopus_managerCanopus 模块管理器	watchface"Searchstars* Canopus-Manager-AstroBox-Release2c2274e3:icon.pngB	cover.pngJCanopusJ	管理器JManagerRxiaomiZxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcj�
+enCanopus Module Manager�The on-device module manager and injector for Canopus.<br/><span style="color: #ff6b6b; font-size: 26px; font-weight: 700">Read the [installation guide](https://abox.run/docs/usage/canopus/install) before installing to check whether your device and firmware version are supported. Updating your firmware can make all Canopus features unavailable until the manager is updated. After each device restart, switch to this watch face and tap Run to activate Canopus again.</span><br/><span style="color: #ff6b6b; font-size: 20px; font-weight: 700">For device safety, the manager installed through AstroBox only loads modules from the official AstroBox Community source.</span>j�
+zh-HantCanopus 模組管理器�為 Canopus 模組打造的手環端管理器與注入器。<br/><span style="color: #ff6b6b; font-size: 26px; font-weight: 700">安裝前請先閱讀[安裝指南](https://abox.run/docs/usage/canopus/install)，確認支援的裝置及韌體版本。更新韌體後，在管理器推出相容版本之前，所有 Canopus 功能都可能無法使用。每次裝置重新啟動後，請切換到這個錶面，點選 Run 重新啟用 Canopus。</span><br/><span style="color: #ff6b6b; font-size: 20px; font-weight: 700">為維護裝置安全，從 AstroBox 安裝的 Canopus 管理器只能載入 AstroBox 官方社群來源的模組。</span>*media/zh-Hant/cover.png2
+media/zh-Hant/cover.pngp
