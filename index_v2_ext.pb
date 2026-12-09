@@ -1,4 +1,4 @@
- �>Mg��.:'	��N��C����mH��|���*���
+ w���V�}f�Q��?�S4ri8�;5�ڸG[ �
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1282,8 +1282,13 @@ force_paidp�
 CJackHwang*2048N_AstroBox_Release20743455:media/1000133642.jpgBmedia/1000133648.pngJ免费J开源J2048J游戏J	快应用J小米手环9J小米手环10J小米手环11J小米手环9ProJ小米手环10ProJ红米手表6J红米手表5J红米手表5 eSIMRxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmrw5Z
 xmrw5xringZxmrw6p�
 979849880415"黑洞刻度 ZOOM DIAL SINGULARITY	watchface"	DevonStee*astrobox-resource-97984988041526b54420:media/01-icon.pngBmedia/02-cover.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J黑洞J激光J放大刻度J	机械臂J点云J绿色J重力感应JAODJ小米手环表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pb
-force_paidp�
-979896150168ANIME BIG NAME	watchface"	DevonStee*astrobox-resource-9798961501682e4df19e:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J动漫J	二次元J动画J	标题卡J黑白J	明朝体J	大数字J日文J星期JAODRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pp�
+force_paidp�
+979896150168ANIME BIG NAME	watchface"	DevonStee*astrobox-resource-9798961501682b4dddac:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J动漫J	二次元J动画J	标题卡J黑白J	明朝体J	大数字J日文J星期JAODRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pj�
+enANIME BIG NAME�ANIME BIG NAME — anime title card, big black-and-white type
+No detailed description, sorry~
+Changed the screen-on animation (removed it, so there's no animation now) and added the Pro version
+Currently supports Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro
+To see the animated effects, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好p�
 com.skillman.bwlb保卫萝卜	quick_app"QiYongWu*#astrobox-resource-com-skillman-bwlb2e648990:media/logo.pngBmedia/分组_2 (1).pngJ保卫萝卜J塔防J游戏J经典J经典塔防游戏RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
