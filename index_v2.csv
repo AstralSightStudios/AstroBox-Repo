@@ -437,7 +437,6 @@ com.ydnac.watch.xcp,小丑牌,quick_app,sharpice6,astrobox-resource-com-ydnac-wa
 979845406698,光感液态,watchface,Hobjl-lian,astrobox-resource-979845406698,554f9f8,media/icon.png,media/cover.jpg,Hobjl;表盘;小米手环;液态玻璃;多样式,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p;xmb10p;xmrw5;xmrw5xring;xmrw6,force_paid
 979842034288,光感液态（样式2）,watchface,Hobjl-lian,astrobox-resource-979842034288,11764be,media/icon.png,media/cover.jpg,Hobjl;表盘;小米手环;液态玻璃;多样式,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p;xmb10p;xmrw5;xmrw5xring;xmrw6,force_paid
 979843059080,OS27模块表盘,watchface,Hobjl-lian,astrobox-resource-979843059080,d9d993a,media/Frame 16.png,media/Ab头图1.png,Hobjl;表盘;照片表盘;相册表盘,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,force_paid
-org.bandmetronome.app,手环节拍器,quick_app,kyn0v,astrobox-xiaomi-band-metronome,0587d3b,media/icon.png,media/cover.png,音乐;节拍器;实用工具;免费,xiaomi,xmb9p;xmb10p;xmrw6,
 com.hachimi.watch.thatsnotmyneighbor,那不是我的邻居,quick_app,XuebaoHachimi,astrobox-resource-com-hachimi-watch-thatsnotmyneighbor,d37eb90,media/icon-round.png,media/tnmn-cover-3x2-v2.jpg,游戏;悬疑;推理;伪人;娱乐,xiaomi,xmrw5;xmrw6;xmb10;xmb10p;xmb11;xmb9p;xmb9;xmrw5xring,paid
 com.h.mrck,名人重开,quick_app,henrrybyhao,astrobox-resource-com-h-mrck,90f7c8f,media/名人重开_应用图标_100x100.png,media/名人重开_头图_1200x800.jpg,人生;重开;人生重开;名人重开;人生重开模拟器;模拟器,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
 io.github.cookiezalea.velasearch,可搜网易云,quick_app,Cookie-Zalea,NetEase-Cloud-Music-Search,743cc43,media/网易云音乐-应用图标.png,media/ae2b496c-dd39-4440-b835-8502c06769c2.png,音乐;搜索;娱乐,xiaomi,xmrw5xring;xmrw5;xmrw6;xmws5;xmws4,
@@ -741,3 +740,4 @@ com.kjsjksjsjaiwjjw.video,米环相册,quick_app,33520276q-dotcom,astrobox-resou
 com.ncb.memorysequence,记忆序列,quick_app,2167351437,astrobox-resource-com-ncb-memorysequence,3c69758,media/1000184392.webp,media/1000184385.webp,记忆序列;小游戏;XiaoBin;记忆训练;益智;休闲;蓝牙联机,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
 com.yg.gecko,Gecko,quick_app,sinmyz,astrobox-resource-com-yg-gecko,a456104,media/4486.png,media/5391.webp,游戏;快应用;益智,xiaomi,xmrw6;xmws3,force_paid
 979821471859,超级橘喵播放器,watchface,wyq94nb-code,super-orange-cat-player-release,b821054,media/nikugirl_mint_player_icon_100.png,media/切图 3 (3).png,音乐;视频;播放器;播放;短剧;休闲;MP4;MP3;橘喵;超级橘喵播放器;喵喵,xiaomi,xmb10p;xmb11;xmb11nfc;xmb10;xmb10nfc,force_paid
+org.bandmetronome.app,手环节拍器,quick_app,kyn0v,astrobox-xiaomi-band-metronome,dc40caa,media/icon.png,media/cover.png,音乐;节拍器;实用工具;免费,xiaomi,xmb9p;xmb10p;xmrw6;xmrw5;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmws3;xmws441;xmws4;xmws541;xmws5,
