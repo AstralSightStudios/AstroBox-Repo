@@ -612,7 +612,6 @@ com.xbstudio.arespreview,阿瑞斯病毒,quick_app,xbtnb,astrobox-resource-com-x
 com.skillman.study,方寸学堂,quick_app,QiYongWu,astrobox-resource-com-skillman-study,795d16f,media/logo.png,media/方寸学堂 (1).png,学习;主科;学科;复习;语文;英语;数学;生物;化学;地理;历史;政治;物理;小学;初中;高中;学生,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
 979817375374,应用锁,watchface,zuanyingabc,astrobox-resource-979817375374,7bcf93d,media/1.png,media/头图.png,原生应用;应用锁;安全;保护,xiaomi,xmb10p,
 979824987032,马克85,watchface,mechanic42d-alt,astrobox-resource-979824987032,9988d64,media/马克85-圆形反应堆.webp,media/codex-clipboard-39a3643a-661c-4763-8c74-4400256a44ad.webp,互动表盘;全息读时;360°旋转,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
-com.hazenotea.cardbox.watch,天空牌盒,quick_app,HazeNoTea,HNT_CardBox_vela,2eb414f,media/logo256.png,media/大图.png,卡牌;策略;对战;斗地主;蜘蛛纸牌;UNO;骗子酒馆;三国杀;联机,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws4xring;xmws441;xmws4,
 com.lightland.velaai,VelaAI,quick_app,light-land,velaai,8f8dcf6,media/139116.png,media/139357.png,ai;工具;聊天;deepseek,xiaomi,xmb9p;xmrw5;xmrw5xring;xmrw6;xmb10p,
 com.keal.wristpingpong,腕上乒乓球,quick_app,Weal445,pingpong,02eed81,media/13923.jpg,media/13953.jpg,乒乓球;腕上小游戏;运动;球类,xiaomi,xmrw5xring;xmrw6;xmb10p;xmb9p;xmrw5;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
 com.keal.wristfishing,腕上钓鱼,quick_app,Weal445,astrobox-resource-com-keal-wristfishing,aab90f3,media/14018.png,media/14027.png,钓鱼;像素游戏;钓鱼佬;娱乐休闲,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
@@ -740,3 +739,4 @@ icu.sxm2027.endfield,环上终末地,quick_app,SXM081115,astrobox-resource-icu-s
 com.lkjhg.bandbox,BandBox,quick_app,lkjhg10576,MiBandBox,2bcad4d,media/icon_astrobox.png,media/BandBox 头图 1200x800.png,工具箱;小米手环10;免费;小米手环10 Pro;小米手环9 Pro,xiaomi,xmb10;xmb10nfc;xmb10p;xmb9p;xmb11;xmb11nfc;xmb9;xmrw5;xmrw6;xmrw5xring,
 fileman,FileMan文件管理器,canopus,play3yy,astrobox-resource-fileman,a83fab1,media/63391.jpg,media/63424.jpg,文件;管理;模块;fixed,xiaomi,xmrw6;xmb10;xmb11;xmb10p;xmb9p;xmb9,
 com.hazenotea.bandlink.watch,环讯,quick_app,HazeNoTea,HNT_BandLink_vela,e1bb714,media/方logo.png,media/宣传图.png,通信;工具;蓝牙通信;文字通信,xiaomi,xmb11;xmb11nfc;xmb10p;xmb10;xmb10nfc;xmb9p,
+com.hazenotea.cardbox.watch,天空牌盒,quick_app,HazeNoTea,HNT_CardBox_vela,b502ba8,media/logo256.png,media/大图.png,卡牌;策略;对战;斗地主;蜘蛛纸牌;UNO;骗子酒馆;三国杀;联机,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws4xring;xmws441;xmws4,
