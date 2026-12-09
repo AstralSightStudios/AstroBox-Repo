@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "delete",
+  "original_id": "com.akirin.dfsearch",
+  "base_entry_digest": "2d0d4b3c2f7bb5874dab9ebe6c355b970465875787dab09bbfd4d4ccd2258668",
+  "base_catalog_commit": "a8b995deaa0474ad1417bab8e5219a99aa5c5660",
+  "client": {
+    "version": "0.5.1",
+    "git_commit_hash": "1edf221",
+    "build_time": "2026-11-12T23:11:02.415222700+08:00",
+    "build_user": "runneradmin"
+  }
+}
