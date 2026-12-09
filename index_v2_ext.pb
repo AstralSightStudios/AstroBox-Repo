@@ -1,4 +1,4 @@
- �k����$"Va�KE�1�u����4n��Z�
+ ��Մ�>�z����t�wQ���ʒ;uY|����
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1360,8 +1360,7 @@ force_paidp�
 979843059080OS27模块表盘	watchface"
 Hobjl-lian*astrobox-resource-9798430590802d9d993a:media/Frame 16.pngBmedia/Ab头图1.pngJHobjlJ表盘J照片表盘J相册表盘RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pb
-force_paidp�
-org.bandmetronome.app手环节拍器	quick_app"kyn0v*astrobox-xiaomi-band-metronome20587d3b:media/icon.pngBmedia/cover.pngJ音乐J	节拍器J实用工具J免费RxiaomiZxmb9pZxmb10pZxmrw6p�
+force_paidp�
 $com.hachimi.watch.thatsnotmyneighbor那不是我的邻居	quick_app"XuebaoHachimi*6astrobox-resource-com-hachimi-watch-thatsnotmyneighbor2d37eb90:media/icon-round.pngBmedia/tnmn-cover-3x2-v2.jpgJ游戏J悬疑J推理J伪人J娱乐RxiaomiZxmrw5Zxmrw6Zxmb10Zxmb10pZxmb11Zxmb9pZxmb9Z
 xmrw5xringbpaidp�
 
@@ -2138,4 +2137,5 @@ force_paidp�
 com.yg.geckoGecko	quick_app"sinmyz*astrobox-resource-com-yg-gecko2a456104:media/4486.pngBmedia/5391.webpJ游戏J	快应用J益智RxiaomiZxmrw6Zxmws3b
 force_paidp�
 979821471859超级橘喵播放器	watchface"wyq94nb-code*super-orange-cat-player-release2b821054:'media/nikugirl_mint_player_icon_100.pngBmedia/切图 3 (3).pngJ音乐J视频J	播放器J播放J短剧J休闲JMP4JMP3J橘喵J超级橘喵播放器J喵喵RxiaomiZxmb10pZxmb11Zxmb11nfcZxmb10Zxmb10nfcb
-force_paidp
+force_paidp�
+org.bandmetronome.app手环节拍器	quick_app"kyn0v*astrobox-xiaomi-band-metronome2dc40caa:media/icon.pngBmedia/cover.pngJ音乐J	节拍器J实用工具J免费RxiaomiZxmb9pZxmb10pZxmrw6Zxmrw5Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmws3Zxmws441Zxmws4Zxmws541Zxmws5p
