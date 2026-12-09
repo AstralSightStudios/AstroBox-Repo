@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.tfdc.aircraft",
+  "base_entry_digest": "58402fbfd6d59c80333c6a36b78c29e81f5da0124f76b2b18ad9aab1d55c16c5",
+  "base_catalog_commit": "7548404767a32d3ca3dc14f7e21561f22ed4bc11",
+  "client": {
+    "version": "0.5.3",
+    "git_commit_hash": "8f7e70d",
+    "build_time": "2026-11-30T00:52:16.560694100+08:00",
+    "build_user": "runneradmin"
+  }
+}
