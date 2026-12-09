@@ -614,7 +614,6 @@ com.skillman.study,方寸学堂,quick_app,QiYongWu,astrobox-resource-com-skillma
 979824987032,马克85,watchface,mechanic42d-alt,astrobox-resource-979824987032,9988d64,media/马克85-圆形反应堆.webp,media/codex-clipboard-39a3643a-661c-4763-8c74-4400256a44ad.webp,互动表盘;全息读时;360°旋转,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 com.hazenotea.cardbox.watch,天空牌盒,quick_app,HazeNoTea,HNT_CardBox_vela,2eb414f,media/logo256.png,media/大图.png,卡牌;策略;对战;斗地主;蜘蛛纸牌;UNO;骗子酒馆;三国杀;联机,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws4xring;xmws441;xmws4,
 com.lightland.velaai,VelaAI,quick_app,light-land,velaai,8f8dcf6,media/139116.png,media/139357.png,ai;工具;聊天;deepseek,xiaomi,xmb9p;xmrw5;xmrw5xring;xmrw6;xmb10p,
-com.hazenotea.bandlink.watch,环讯,quick_app,HazeNoTea,HNT_BandLink_vela,9ca8e87,media/方logo.png,media/宣传图.png,通信;工具;蓝牙通信;文字通信,xiaomi,xmb11;xmb11nfc;xmb10p,
 com.keal.wristpingpong,腕上乒乓球,quick_app,Weal445,pingpong,02eed81,media/13923.jpg,media/13953.jpg,乒乓球;腕上小游戏;运动;球类,xiaomi,xmrw5xring;xmrw6;xmb10p;xmb9p;xmrw5;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
 com.keal.wristfishing,腕上钓鱼,quick_app,Weal445,astrobox-resource-com-keal-wristfishing,aab90f3,media/14018.png,media/14027.png,钓鱼;像素游戏;钓鱼佬;娱乐休闲,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
 com.andred.onlydoor,只有一道门,quick_app,andred-1,astrobox-resource-com-andred-onlydoor,7310a72,media/1000041422.png,media/1000041417.webp,只有一道门;一道门;只有,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
@@ -740,3 +739,4 @@ icu.sxm2027.endfield,环上终末地,quick_app,SXM081115,astrobox-resource-icu-s
 979837889892,小恶魔压力表盘,watchface,HavenMark,astrobox-resource-979837889892,e77b1ca,media/devil-icon.webp,media/2026年12月9日 00_17_33.webp,压力检测;GTA6;数字时钟,xiaomi,xmrw6;xmrw5;xmb11,
 com.lkjhg.bandbox,BandBox,quick_app,lkjhg10576,MiBandBox,2bcad4d,media/icon_astrobox.png,media/BandBox 头图 1200x800.png,工具箱;小米手环10;免费;小米手环10 Pro;小米手环9 Pro,xiaomi,xmb10;xmb10nfc;xmb10p;xmb9p;xmb11;xmb11nfc;xmb9;xmrw5;xmrw6;xmrw5xring,
 fileman,FileMan文件管理器,canopus,play3yy,astrobox-resource-fileman,a83fab1,media/63391.jpg,media/63424.jpg,文件;管理;模块;fixed,xiaomi,xmrw6;xmb10;xmb11;xmb10p;xmb9p;xmb9,
+com.hazenotea.bandlink.watch,环讯,quick_app,HazeNoTea,HNT_BandLink_vela,e1bb714,media/方logo.png,media/宣传图.png,通信;工具;蓝牙通信;文字通信,xiaomi,xmb11;xmb11nfc;xmb10p;xmb10;xmb10nfc;xmb9p,
