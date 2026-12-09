@@ -633,7 +633,6 @@ top.jursin.hyperschedule,HyperSchedule,quick_app,Jursin,astrobox-resource-top-ju
 979860408480,小宠樱桃,watchface,myyouhh,astrobox-resource-979860408480,d7be08c,media/1.png,media/download.png,小宠校园;小宠;宠物;可爱;萌宠;樱桃;史莱姆;蓝色,xiaomi,xmb10;xmb10nfc;xmb10p;xmb9p;xmb9;xmrw5;xmrw5xring;xmws441;xmws4xring;xmws4;xmws3;xmws541;xmws5;xmrw6;xmb11nfc;xmb11,
 979844758970,腕上棋牌,watchface,Luoyuze111,astrobox-resource-979844758970,ca777b4,media/腕上棋牌-方版1比1.png,media/豆包 (10)_副本.png,联机;宁升;棋牌;斗地主;五子棋;跑得快;象棋;围棋;原生;AI,xiaomi,xmb9p;xmb10p,force_paid
 com.jpf.wrist.sunnyclimb,越岭飞车,quick_app,jip79078-hash,yueling-racer-astrobox,06036cc,media/icon.png,media/cover-review-v3.jpg,游戏;赛车;越野,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmws3;xmws4;xmws4xring;xmws441;xmws5;xmws541;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
-com.application.watch.offlinegames,离线小游戏,quick_app,txcn727-coder,astrobox-resource-com-application-watch-offlinegames,f83275a,media/1000005930.png,media/1000007654.png,游戏;快应用;离线,xiaomi,xmb9p;xmb10p,force_paid
 979820261301,赤狐冒险,watchface,cahkcs,FoxLeap,724fd71,media/icon.png,media/3-2.png,横版跳跃;动作冒险;跑酷;闯关;像素;平台跳跃;休闲;收集;皮肤,xiaomi,xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
 979802608530,『笺』系列表盘,watchface,Hanane571,astrobox-resource-979802608530,4918088,media/1000137199.webp,media/1000137200.webp,二次元;多样式;潮流;创新,xiaomi,xmrw5;xmrw6,force_paid
 979868498959,寻路者,watchface,t1t218,xunluzhe,e264708,media/分组 40.png,media/容器 117.png,数据多功能;多样式;多配色,xiaomi,xmb10p,force_paid
@@ -739,3 +738,4 @@ com.lkjhg.bandbox,BandBox,quick_app,lkjhg10576,MiBandBox,2bcad4d,media/icon_astr
 fileman,FileMan文件管理器,canopus,play3yy,astrobox-resource-fileman,a83fab1,media/63391.jpg,media/63424.jpg,文件;管理;模块;fixed,xiaomi,xmrw6;xmb10;xmb11;xmb10p;xmb9p;xmb9,
 com.hazenotea.bandlink.watch,环讯,quick_app,HazeNoTea,HNT_BandLink_vela,e1bb714,media/方logo.png,media/宣传图.png,通信;工具;蓝牙通信;文字通信,xiaomi,xmb11;xmb11nfc;xmb10p;xmb10;xmb10nfc;xmb9p,
 com.hazenotea.cardbox.watch,天空牌盒,quick_app,HazeNoTea,HNT_CardBox_vela,b502ba8,media/logo256.png,media/大图.png,卡牌;策略;对战;斗地主;蜘蛛纸牌;UNO;骗子酒馆;三国杀;联机,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws4xring;xmws441;xmws4,
+com.application.watch.offlinegames,离线小游戏,quick_app,txcn727-coder,astrobox-resource-com-application-watch-offlinegames,f861aed,media/1000005930.png,media/1000007772.png,游戏;快应用;离线,xiaomi,xmb10p;xmrw5;xmrw6;xmrw5xring;xmb9p,force_paid
