@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "979896150168",
+  "base_entry_digest": "2f0cbcb02db8e88032af9a6da731cb644a353ba958ba0084cc3d1ed5fc4dcddb",
+  "base_catalog_commit": "7548404767a32d3ca3dc14f7e21561f22ed4bc11",
+  "client": {
+    "version": "abcc-cli@0.1.0 (ABCC 0.5.5)",
+    "git_commit_hash": "4861200-dirty",
+    "build_time": "2026-12-05T10:42:44-05:00",
+    "build_user": "abcc-cli, ABCC c1ae767"
+  }
+}
