@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.hazenotea.cardbox.watch",
+  "base_entry_digest": "d4f04240b2f9e5e2dcf295644d6e91f2ad46b2a27f45bc3f18546ecf3413738d",
+  "base_catalog_commit": "17515acdf3595abd9408f91be38cb7704af078b3",
+  "client": {
+    "version": "0.5.4",
+    "git_commit_hash": "5375c3e",
+    "build_time": "2026-12-02T00:22:17.830407900+08:00",
+    "build_user": "runneradmin"
+  }
+}
