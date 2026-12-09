@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "org.bandmetronome.app",
+  "base_entry_digest": "99b89ff26cb3505c25ad5e0e4c974d1c2cf27192156917a39bd0f067a21284fe",
+  "base_catalog_commit": "828eccef9828259801fb10e76a8f68a08a13b90b",
+  "client": {
+    "version": "0.5.3",
+    "git_commit_hash": "8f7e70d",
+    "build_time": "2026-11-30T00:53:51.687559+08:00",
+    "build_user": "runner"
+  }
+}
