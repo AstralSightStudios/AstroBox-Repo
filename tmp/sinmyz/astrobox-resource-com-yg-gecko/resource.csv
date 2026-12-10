@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.yg.gecko,Gecko,quick_app,sinmyz,astrobox-resource-com-yg-gecko,7432de9,media/4486.png,media/5391.webp,游戏;快应用;益智,xiaomi,xmrw6;xmws3;xmrw5;xmws4;xmb10;xmb9,force_paid
