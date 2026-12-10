@@ -1,5 +1,4 @@
- 
-ڏEsrMkE�V)���?�W��֣l�c3�
+ �;�"�8U����.+ ��*��$�J�lF��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -2223,4 +2222,8 @@ force_paidp�
 xmrw5xringZxmrw6Zxmb11Zxmb11nfcZxmb9Zxmb9pp�
 com.kozin.lyrics腕上歌词本	quick_app"laomandakkkk*"astrobox-resource-com-kozin-lyrics2389c794:media/icon.pngB4media/腕上歌词本_头图_v18_俄文播放页.pngJ歌词J工具J	歌词本RxiaomiZxmrw5Zxmb9pZxmws3Zxmws4p�
 filemanFileMan文件管理器canopus"play3yy*astrobox-resource-fileman2d0525a4:media/63391.jpgBmedia/63424.jpgJ文件J管理J模块JfixedRxiaomiZxmb10Zxmb11Zxmb10pZxmb9pp�
-979837889892小恶魔压力表盘	watchface"	HavenMark*astrobox-resource-97983788989228dae9ec:media/devil-icon.webpB$media/2026年12月9日 00_17_33.webpJ压力检测JGTA6J数字时钟RxiaomiZxmrw6Zxmrw5Zxmb11Zxmb10pZxmb9pp
+979837889892小恶魔压力表盘	watchface"	HavenMark*astrobox-resource-97983788989228dae9ec:media/devil-icon.webpB$media/2026年12月9日 00_17_33.webpJ压力检测JGTA6J数字时钟RxiaomiZxmrw6Zxmrw5Zxmb11Zxmb10pZxmb9pp�
+com.ncb.sudoku.astro环间数独	quick_app"
+2167351437*&astrobox-resource-com-ncb-sudoku-astro2a17345a:media/1000184408.webpBmedia/1000184409.webpJ	小游戏J数独J蓝牙联机J益智J休闲J数学RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmb9pZxmrw5Z
+xmrw5xringb
+force_paidp
