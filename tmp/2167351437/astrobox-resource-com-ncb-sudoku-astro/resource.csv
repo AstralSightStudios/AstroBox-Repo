@@ -1,2 +1,0 @@
-id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-com.ncb.sudoku.astro,环间数独,quick_app,2167351437,astrobox-resource-com-ncb-sudoku-astro,a17345a,media/1000184408.webp,media/1000184409.webp,小游戏;数独;蓝牙联机;益智;休闲;数学,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmb9p;xmrw5;xmrw5xring,force_paid
