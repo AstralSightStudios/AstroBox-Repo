@@ -1,4 +1,4 @@
- �>jaih@۴��̧F���kS�wE-1��
+ ��IV����"�R�@�q'�D�k��i���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1557,10 +1557,7 @@ force_paidp�
 979839808745	edc光轨	watchface"mechanic42d-alt*astrobox-resource-9798398087452a67f243:media/光轨.pngB3media/exec-d3261b26-d523-44a6-95d2-dbfd326b9948.pngJedcJ简约J质感RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
 979867685308机械时叙	watchface"mechanic42d-alt*astrobox-resource-9798676853082d0c0e5d:media/download-3.pngBmedia/头图.jpgJedcJ手写J	机械臂RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
-force_paidp�
-com.haooz.cheduleNexio课程表	quick_app"Alittlejelly*NexioSchedule-for-MiBand2eff31a7:media/show_icon.pngBmedia/cover-1.pngJ	课程表J	悬浮tabJ简约课表RxiaomiZxmb10pZxmb10Zxmb11Zxmb10nfcZxmb11nfcZxmrw5Zxmrw6Z
-xmrw5xringZxmb9Zxmb9pZ
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
+force_paidp�
 979865491561数字气球	watchface"mechanic42d-alt*astrobox-resource-97986549156122ae8727:media/download-5.pngBmedia/01-cover.jpgJ数字J气球JedcRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
 979877010630	edc沙漏	watchface"mechanic42d-alt*astrobox-resource-97987701063026927bbd:media/白色沙漏.pngBmedia/01-cover.jpgJedcJ沙漏J简约RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
@@ -2327,4 +2324,7 @@ xmws4xringZxmws441Zxmws4Zxmws541Zxmws5Zxmrw5b
 force_paidp�
 979867148893LUMEN 心跳	watchface"	HavenMark*astrobox-resource-97986714889328bf4571:media/00_图标_1x1.webpBmedia/01_主图_封面.pngJ极简J心率J动态RxiaomiZxmrw5Zxmrw6Zxmb9pZxmb10pp�
 nexio_alertNexio_Alertcanopus"Alittlejelly*Nexio_Alert29b5515d:media/画板 2.pngBmedia/画板 1.pngJNexioJ课表J通知JCanopusRxiaomiZxmb10pZxmb11Zxmb11nfcb
-force_paidp
+force_paidp�
+com.haooz.cheduleNexio课程表	quick_app"Alittlejelly*NexioSchedule-for-MiBand24e66426:media/show_icon.pngBmedia/cover-1.pngJ	课程表J	悬浮tabJ简约课表RxiaomiZxmb10pZxmb10Zxmb11Zxmb10nfcZxmb11nfcZxmrw5Zxmrw6Z
+xmrw5xringZxmb9Zxmb9pZ
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p
