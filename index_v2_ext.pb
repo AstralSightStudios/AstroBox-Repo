@@ -1,4 +1,4 @@
- :;���b����[��(������Q.^j�_AlP�
+ ދqh.��*p�*{�$js�a���ע�@�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -2292,11 +2292,7 @@ force_paidp�
 com.yg.geckoGecko	quick_app"sinmyz*astrobox-resource-com-yg-gecko27432de9:media/4486.pngBmedia/5391.webpJ游戏J	快应用J益智RxiaomiZxmrw6Zxmws3Zxmrw5Zxmws4Zxmb10Zxmb9b
 force_paidp�
 com.jump.tfdc	跳一跳	quick_app"0233-wu*astrobox-resource-com-jump-tfdc2655890d:media/logo.pngBmedia/页面 1.pngJ游戏J	跳一跳J免费RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10nfcZxmb10Zxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
-com.arknights.spoor.gacha环上方舟	quick_app"	SXM081115*+astrobox-resource-com-arknights-spoor-gacha22f5d346:media/icon.pngBmedia/figma_untitled2.webpJ明日方舟J抽卡模拟J环上方舟J基建系统J理智J望J方舟JArknightJ	ArknightsRxiaomiZxmb10pZxmb9pZxmrw5Z
-xmrw5xringZxmrw6Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5Zxmb11Zxmb9Zxmb10b
-force_paidp�
+xmrw5xringZxmrw6Zxmb10nfcZxmb10Zxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 icu.sxm2027.endfield环上终末地	quick_app"	SXM081115*&astrobox-resource-icu-sxm2027-endfield28fcaf8e:media/logo.pngBmedia/coverend_last.pngJ	终末地J	陈千语J诀J明河RxiaomiZxmb10pZxmb9pZxmrw5Z
 xmrw5xringZxmrw6Zxmws441Z
 xmws4xringZxmws4Zxmws541Zxmws5b
@@ -2329,4 +2325,8 @@ force_paidp�
 xmrw5xringZxmb9Zxmb9pZ
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 neomusicNeoMusiccanopus"	OrPudding*NeoMusic-Band-AstroBox-Resource2(6e0136895e72914c9eb030028711c839977470d3:media/icon.webpBmedia/cover.webpJ音乐J	播放器JCanopusJ蓝牙J马达RxiaomiZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
+force_paidp�
+com.arknights.spoor.gacha环上方舟	quick_app"	SXM081115*+astrobox-resource-com-arknights-spoor-gacha2d870dc8:media/icon.pngBmedia/figma_untitled2.webpJ明日方舟J抽卡模拟J环上方舟J基建系统J理智J望J方舟JArknightJ	ArknightsRxiaomiZxmb10pZxmb9pZxmrw5Z
+xmrw5xringZxmrw6Z
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5Zxmb11Zxmb9Zxmb10Zxmb11nfcZxmb10nfcb
 force_paidp
