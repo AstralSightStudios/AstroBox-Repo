@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "create",
+  "original_id": null,
+  "base_entry_digest": null,
+  "base_catalog_commit": "b33c1cba634a94a7157f8ecf7137cb146c6ba4e3",
+  "client": {
+    "version": "0.5.3",
+    "git_commit_hash": "8f7e70d",
+    "build_time": "2026-12-11T23:21:19.985791+08:00",
+    "build_user": "runner"
+  }
+}
