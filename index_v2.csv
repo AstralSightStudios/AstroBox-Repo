@@ -503,7 +503,6 @@ com.hazenotea.richman.watch,环球大富翁,quick_app,HazeNoTea,HNT_RichMan_vela
 979834324999,时间账单,watchface,mechanic42d-alt,astrobox-resource-979834324999,f99adc3,media/download-1.png,media/download-3.jpg,时间账单;edc;昼夜切换,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979839808745,edc光轨,watchface,mechanic42d-alt,astrobox-resource-979839808745,a67f243,media/光轨.png,media/exec-d3261b26-d523-44a6-95d2-dbfd326b9948.png,edc;简约;质感,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979867685308,机械时叙,watchface,mechanic42d-alt,astrobox-resource-979867685308,d0c0e5d,media/download-3.png,media/头图.jpg,edc;手写;机械臂,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
-com.haooz.chedule,Nexio课程表,quick_app,Alittlejelly,NexioSchedule-for-MiBand,eff31a7,media/show_icon.png,media/cover-1.png,课程表;悬浮tab;简约课表,xiaomi,xmb10p;xmb10;xmb11;xmb10nfc;xmb11nfc;xmrw5;xmrw6;xmrw5xring;xmb9;xmb9p;xmws4xring;xmws441;xmws4;xmws541;xmws5,
 979865491561,数字气球,watchface,mechanic42d-alt,astrobox-resource-979865491561,2ae8727,media/download-5.png,media/01-cover.jpg,数字;气球;edc,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979877010630,edc沙漏,watchface,mechanic42d-alt,astrobox-resource-979877010630,6927bbd,media/白色沙漏.png,media/01-cover.jpg,edc;沙漏;简约,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 com.kidming.edcpusher,edc推牌,quick_app,mechanic42d-alt,edc-fidget-slider,d552fdc,media/icon.png,media/cover.jpg,edc;edc推牌;解压玩具,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
@@ -750,3 +749,4 @@ com.migulu.hamidashi,常轨脱离,quick_app,hdhdhdhdh1551,astrobox-resource-com-
 com.migulu.riddlejoker,谜语小丑,quick_app,hdhdhdhdh1551,astrobox-resource-com-migulu-riddlejoker,f2e2dc0,media/29945.png,media/cover-v4.jpg,galgame;快应用;恋爱;nsfw;<__NSFW__>,xiaomi,xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5;xmrw5,force_paid
 979867148893,LUMEN 心跳,watchface,HavenMark,astrobox-resource-979867148893,8bf4571,media/00_图标_1x1.webp,media/01_主图_封面.png,极简;心率;动态,xiaomi,xmrw5;xmrw6;xmb9p;xmb10p,
 nexio_alert,Nexio_Alert,canopus,Alittlejelly,Nexio_Alert,9b5515d,media/画板 2.png,media/画板 1.png,Nexio;课表;通知;Canopus,xiaomi,xmb10p;xmb11;xmb11nfc,force_paid
+com.haooz.chedule,Nexio课程表,quick_app,Alittlejelly,NexioSchedule-for-MiBand,4e66426,media/show_icon.png,media/cover-1.png,课程表;悬浮tab;简约课表,xiaomi,xmb10p;xmb10;xmb11;xmb10nfc;xmb11nfc;xmrw5;xmrw6;xmrw5xring;xmb9;xmb9p;xmws4xring;xmws441;xmws4;xmws541;xmws5,
