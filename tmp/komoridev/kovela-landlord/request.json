@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.komoridev.landlord",
+  "base_entry_digest": "3804ea97207a8a6b827c7c4d14b18082e8c002e7272a0c3f6a69fcae54c64573",
+  "base_catalog_commit": "17d3cbd2a9d1e2eccba17b2b2c08151753c78829",
+  "client": {
+    "version": "0.5.5",
+    "git_commit_hash": "dba2bbe",
+    "build_time": "2026-12-06T15:11:11.585569600+08:00",
+    "build_user": "runneradmin"
+  }
+}
