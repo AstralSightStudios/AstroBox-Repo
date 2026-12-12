@@ -1,4 +1,4 @@
- Ó…Wùİç`şÅÌ}‘Ş9®À¼Åj¹Ö²eÓÚmuÃ
+ õ„¦/p^§»a¶Ò aú	¢9¸tş$ÖõÜb_cÃ
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJå¤åˆ»J	StarfieldJæ˜Ÿç©ºJè¡¨ç›˜Jç®€çº¦RxiaomiZxmws3Zxmws4p¸
 LegacyItem8å–µå–µç”µå­ä¹¦	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJå®ç”¨å·¥å…·J	ç”µå­ä¹¦Jé˜…è¯»Jå°è¯´RxiaomiZxmb10Zxmb10nfcZxmb9pp–
 LegacyItem9è·ƒç•Œ	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJæ™¯æ·±Jå£çº¸Jè¡¨ç›˜Jæ•°æ®å±•ç¤ºRxiaomiZxmb9ppÄ
@@ -2470,8 +2470,4 @@ force_paidp
 force_paidjë
 enWrist in BloomÔWrist in Bloom is a watch face for casual doodling. Dense drawings may slow the band or take longer to save. Tap the time four times to record your digits from 0 to 9 for the active display. The always-on display uses its built-in digits. Double-tap the time to open the canvas. Open the circular tools button to change colors or brush size and use the eraser. Hold the circular button to toggle tilt drawing. Double-tap the canvas to undo and triple-tap to redo. Open the tools, tap the exit icon and confirm to return to the time display.
 
-The wide-screen layout provides more room for the drawing canvas, both tool menus and the in-app guide. The digit-writing area is wider, with larger Cancel, Rewrite and Save buttons.pà
-
-haptic_rtpå°ç±³æ‰‹ç¯éœ‡åŠ¨éŸ³ä¹canopus"	xie100056*
-haptic_rtp26327688:)media/é»‘ç™½éœ‡åŠ¨æ™ºèƒ½æ‰‹ç¯å›¾æ ‡.webpB/media/éœ‡åŠ¨éŸ³ä¹åç«¯æ¨¡å—ç§‘æŠ€æ¨ªå¹….webpJéœ‡åŠ¨JéŸ³ä¹JmusicRxiaomiZxmb10pb
-force_paidp
+The wide-screen layout provides more room for the drawing canvas, both tool menus and the in-app guide. The digit-writing area is wider, with larger Cancel, Rewrite and Save buttons.p
