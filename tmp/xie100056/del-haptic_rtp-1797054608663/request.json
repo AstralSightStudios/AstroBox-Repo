@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "delete",
+  "original_id": "haptic_rtp",
+  "base_entry_digest": "eb9be9e8f30dbc76b29c934af7d066a5efeb58230c6a9f3ecc499e3e79eedd57",
+  "base_catalog_commit": "e9b74fd8b0efb22f8fd4ba0ee6df0f298da5004a",
+  "client": {
+    "version": "0.5.3",
+    "git_commit_hash": "8f7e70d",
+    "build_time": "2026-11-30T00:52:16.560694100+08:00",
+    "build_user": "runneradmin"
+  }
+}
