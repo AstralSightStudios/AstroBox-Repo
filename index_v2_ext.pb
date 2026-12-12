@@ -1,4 +1,4 @@
- ipz/��.-�3xW/3���i9i���\.ܢ|����
+ ��9�6���$����eӬW#F�t�B�Fב��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1670,8 +1670,7 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pp�
 979807892428水果忍者	watchface"andred-1*astrobox-resource-9798078924282f0b6cf6:media/1000041166.pngBmedia/1000041165.jpgJ水果J忍者J水果忍者RxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
 force_paidp�
 979809174298球球大作战	watchface"	sharpice6*astrobox-resource-97980917429829177bfd:media/logo.pngBmedia/qq.pngJ球球大作战J原生J竞技RxiaomiZxmrw6Zxmb10Zxmb11Zxmb10pZxmb9Zxmb9pb
-force_paidp�
-com.yg.game20482048	quick_app"sinmyz*20482980c3f5:media/3974.pngBmedia/3978.pngJ	快应用J免费J	小游戏RxiaomiZxmws3Zxmb9Zxmrw5Zxmb10Zxmrw6Zxmws4p�
+force_paidp�
 app.kageoto.watch影律播放器	quick_app"Sakurakilove*#astrobox-resource-app-kageoto-watch248dec14:media/16108.pngBmedia/29254.jpgJ音乐J	播放器J	快应用RxiaomiZxmrw6Zxmrw5Zxmws4Zxmws5Zxmws441b
 force_paidp�
 979840380251序列_Kipfel	watchface"ChiHuan0807*979840380251_AstroBox_Release2f9f2802:序列LOGO.pngBmedia/画板 1.pngJ池焕J迟缓JKipfelJ可爱J简约J	多模块J	轻动态RxiaomiZxmrw5Z
@@ -2497,4 +2496,5 @@ force_paidp�
 force_paidp�
 979874172183原生MC	watchface"cahkcs*
 yuashengmc286f2516:media/mc_icon_circle_128.pngBmedia/promo_3x2_pixel_v203.pngJ沙盒J像素J联机J创造J生存J开放世界RxiaomiZxmb10Zxmb11Zxmb10nfcZxmb10pZxmb11nfcZxmb9Zxmb9pZxmrw6b
-force_paidp
+force_paidp�
+com.yg.game20482048	quick_app"sinmyz*204820f712cc:media/3974.pngBmedia/3978.pngJ	快应用J免费J	小游戏RxiaomiZxmws3Zxmb9Zxmrw5Zxmb10Zxmrw6Zxmws4p
