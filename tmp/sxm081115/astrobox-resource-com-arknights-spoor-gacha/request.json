@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.arknights.spoor.gacha",
+  "base_entry_digest": "bc0c6e0e0ed93ac76ef234b829b84c4ceced05729837f7314970f238f44aca9b",
+  "base_catalog_commit": "2751ba929c85a286301a8d7bae268815aa2f90d5",
+  "client": {
+    "version": "0.5.5",
+    "git_commit_hash": "455fa47",
+    "build_time": "2026-12-12T16:25:38.401369+08:00",
+    "build_user": "sxm"
+  }
+}
