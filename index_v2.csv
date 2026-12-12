@@ -688,7 +688,7 @@ cn.amakanotwo.qihe,甜蜜女友 2,quick_app,qihe114514,astrobox-resource-cn-amak
 com.tinyshadows.band,小小的身影，重叠的内心,quick_app,mcpotato1123,astrobox-resource-com-tinyshadows-band,f5d1426,media/icon.png,media/cover-1800x1200-简洁.jpg,Galgame;小小身影;游戏,xiaomi,xmb9p,
 com.nekopotato.thewhitenightInlatesummer,夏末白夜,quick_app,mcpotato1123,astrobox-resource-com-nekopotato-thewhitenightinlatesummer,f6cc2ed,media/icon.png,media/cover.webp,视觉小说;Galgame;国产Galgame,xiaomi,xmb9p,
 979829609909,MD CAIRN,watchface,DevonStee,astrobox-resource-979829609909,193d5bb,media/01-图标-1比1.png,media/02-封面-3比2.png,brin;Brin;BRIN;叫我brin就好;叫我Brin就好;Material Design;垒石;蓝色;杏色;大数字;可编辑快捷键;AOD;小米手环9Pro;小米手环10Pro;REDMI Watch 6;红米手表6;REDMI Watch 5;红米手表5,xiaomi,xmb9p;xmb10p;xmrw6;xmrw5;xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
-vib_player,震动播放器,canopus,xie100056,vib_player,783ea6f,media/appicon-final-preview.webp,media/vib_player-promo-icon.webp,vib;player;haptic_rtp;震动;音乐,xiaomi,xmb10p,
+vib_player,震动播放器,canopus,xie100056,vib_player,9f8b600,media/appicon-final-preview.webp,media/vib_player-promo-icon.webp,vib;player;haptic_rtp;震动;音乐,xiaomi,xmb10p,
 com.yg.huarong,华容道,quick_app,sinmyz,astrobox-resource-com-yg-huarong,ed220d9,media/4747.png,media/5059.jpg,快应用;游戏;幼儿益智,xiaomi,xmws3;xmrw6,
 979883425857,双行数字Pro,watchface,yamu81663-dot,Numeral_Duo_Pro,e54147a,media/无标题26_20261025155059.png,media/无标题18_20261025183135.png,简约;大数字;多色,xiaomi,xmb9p;xmb10p,
 xyz.bksystem.qjm,取件码Pro,quick_app,BKbkNB666,QUJIANMAPro,a01a478,media/icon.png,media/640dff729c455e895357c2409a3a9509.png,快递;取件码;物流;取件;取件码Pro,xiaomi,xmrw5xring;xmws3;xmws4;xmb9p;xmb10p;xmb10;xmb9,force_paid
@@ -701,7 +701,6 @@ com.18sxb.donare,DONARE,quick_app,18shixianbei,astrobox-resource-com-dsh-donare,
 io.github.luckywszl.ysyyard,犹格索托斯的庭院,quick_app,luckymolong,astrobox-resource-io-github-luckywszl-ysyyard,046aa71,media/icon.png,media/GPTImage_2026-12-06_171637_gpt-image-2.5-sunburst_1.webp,游戏;模拟经营;剧情;克苏鲁;炼金,xiaomi,xmb10p;xmb9p,force_paid
 979808744900,原创表盘 眩晕,watchface,hrsthrt74,dz-wf-for-astrobox,040bfb6,media/icon.png,media/cover (1).png,原创;创意;简约;进度条;多彩;74;睡眠;AOD;息屏;熄屏;息屏显示;熄屏显示;相册;相册表盘;壁纸,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmws5;xmws4xring;xmws441;xmws4;xmws541,force_paid
 979882565576,指尖射爆,watchface,play3yy,astrobox-resource-979882565576,4332a7f,media/62937.png,media/62941.jpg,射击;9pro;10pro;fixed,xiaomi,xmb9p,
-979870273367,腕上生花表盘,watchface,mechanic42d-alt,astrobox-resource-979870273367,c2fe1b6,media/腕上生花-Box图标.webp,media/腕上生花-表盘款-双机对齐头图.jpg,腕上生花;手写数字;互动表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p;xmb10p,force_paid
 979892146055,贪吃蛇大作战,watchface,sharpice6,astrobox-resource-979892146055,fea3127,media/logo.png,media/tcs.png,贪吃蛇;竞技;原生,xiaomi,xmrw6;xmb10;xmb10p;xmb11;xmb9;xmb9p,force_paid
 979874172183,原生MC,watchface,cahkcs,yuashengmc,eb43713,media/mc_icon_circle_128.png,media/promo_3x2_pixel_v203.png,沙盒;像素;联机;创造;生存;开放世界,xiaomi,xmrw6;xmb10;xmb11;xmb10nfc;xmb10p;xmb11nfc;xmb9;xmb9p,force_paid
 com.jpf.wrist.schoolcrossing,放学过街,quick_app,jip79078-hash,school-crossing-astrobox,8b58cca,media/icon.png,media/cover.jpg,游戏;休闲;街机;无尽,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
@@ -754,3 +753,4 @@ com.komoridev.breakout,打砖块,quick_app,KomoriDev,kovela-breakout,bc676ae,med
 com.akirin.dfsearch,三角洲容器搜索模拟器,quick_app,kuioChaik,astrobox-resource-com-akirin-dfsearch,6b5a755,media/修改内容.png,media/按图修改 (1).png,小米手环;三角洲;容器;模拟器;游戏,xiaomi,xmb10;xmb10nfc;xmb9;xmb11;xmb11nfc,force_paid
 979849519035,腕上生花 pro,watchface,mechanic42d-alt,astrobox-resource-979849519035,3428e79,media/04-笔迹录制-黑底.png,media/腕上生花3.0-圣诞树双机型-横版头图.jpg,绘画表盘;笔迹回放;互动表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p;xmb10p,force_paid
 com.komoridev.billiard,口袋台球,quick_app,KomoriDev,kovela-billiard,c8059fe,media/billiard-logo.png,media/billiard-cover.png,娱乐;游戏;台球;联机;双人,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5;xmrw5;xmrw5xring;xmrw6,force_paid
+979870273367,腕上生花表盘,watchface,mechanic42d-alt,astrobox-resource-979870273367,adf52c6,media/腕上生花-Box图标.webp,media/腕上生花-表盘款-双机对齐头图.jpg,腕上生花;手写数字;互动表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p;xmb10p,force_paid
