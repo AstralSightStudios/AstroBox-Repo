@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.tmcat.formulalib",
+  "base_entry_digest": "7bc110842491997e2afa7fbffc3211a5933e7714648973198663adbe91c5b323",
+  "base_catalog_commit": "0be2bdaa71284f9a6a7301541a53def63c916f78",
+  "client": {
+    "version": "0.5.1",
+    "git_commit_hash": "1edf221",
+    "build_time": "2026-11-12T23:11:02.415222700+08:00",
+    "build_user": "runneradmin"
+  }
+}
