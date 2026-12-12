@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.watch.dic",
+  "base_entry_digest": "1d062da83204ed7b40aec46cee00be8acc84c0ace78ca76112ca79704282e9bc",
+  "base_catalog_commit": "d668327aab2307d488ed4df29e7bf70850142993",
+  "client": {
+    "version": "0.5.4",
+    "git_commit_hash": "5375c3e",
+    "build_time": "2026-12-02T00:22:17.830407900+08:00",
+    "build_user": "runneradmin"
+  }
+}
