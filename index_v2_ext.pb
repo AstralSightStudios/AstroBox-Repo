@@ -1,5 +1,4 @@
- �0�NG*Á�D�
-����]�$�)#�ٶ�\H��
+ [Ё�z6?�Oy����r�ɯ������v��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -706,9 +705,18 @@ To see the animations, AOD and how to use it, head over to Xiaohongshu (RedNote)
 jaEVA UNIT-01�EVA UNIT-01 — 初号機、紫と緑の配色
 初号機の紫と緑の配色です。シンクロ率の欄は実はバッテリー残量で、心拍数と歩数も表示します。ご自由にどうぞ。
 現在、Xiaomi Smart Band 10 / 11に対応しています。
-動きや常時表示(AOD)、使い方は小紅書（RedNote）@叫我Brin就好 をご覧ください。p�
-979804072876地平仪 ATTITUDE HORIZON	watchface"	DevonStee*astrobox-resource-97980407287622d2ee6e:media/01-图标-1比1.pngB!media/02-封面-3比2-双机.webpJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J航空J	地平仪J蓝色J棕色J液晶数字J姿态响应J重力感应JAODRxiaomiZxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
-force_paidp�
+動きや常時表示(AOD)、使い方は小紅書（RedNote）@叫我Brin就好 をご覧ください。p�
+979804072876地平仪 ATTITUDE HORIZON	watchface"	DevonStee*astrobox-resource-9798040728762dcc02fc:media/01-图标-1比1.pngB!media/02-封面-3比2-双机.webpJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J航空J	地平仪J蓝色J棕色J液晶数字J姿态响应J重力感应JAODRxiaomiZxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
+force_paidj�
+enATTITUDE HORIZON�ATTITUDE HORIZON — attitude indicator face, aviation instrument
+
+A mechanical attitude indicator, 
+with the pitch scale used for minutes. Move your wrist and you'll see the horizon turn with it, 
+On screen-on a warning flag appears. This is the battery display animation, and it took 2 days to make.
+
+Currently supports Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro
+Due to AstroBox platform limits, Live Photos can't be uploaded. To see the screen-on and AOD animations, plus detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好
+Paid face resources will be updated later through the Afdian platform built into AstroBoxp�
 979877160986MATERIAL YOU	watchface"	DevonStee*astrobox-resource-97987716098628e6554c:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JMaterial DesignJ蓝色J	小组件J卡片J	大数字J步数J秒钟JAODRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcj�
 enMATERIAL YOU�MATERIAL YOU — blue widgets, rounded cards
 Blue widgets hold hours, minutes, seconds, steps and battery, with large type for the time. Free to take.
@@ -1897,9 +1905,23 @@ xmws4xringZxmws4Zxmws441b
 force_paidp�
 979841690130掘地求生	watchface"liuhua5201314*astrobox-resource-97984169013021cd1fe6:media/65856.pngBmedia/65865.pngJ原生应用J原生J掘地求生J游戏J困难J容易心态崩RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 com.jelly.AirplaneBattle飞机大战	quick_app"Alittlejelly*AirplaneBattle265b7e07:media/画板 8.pngBmedia/画板 1.pngJ飞机J	打飞机J战斗J游戏RxiaomiZxmb10pZxmb10nfcZxmb10Zxmb11nfcZxmb11Zxmb9Zxmb9pb
-force_paidp�
-979807531249航行窗边 WINDOW SEAT	watchface"	DevonStee*astrobox-resource-9798075312492527164a:media/01-图标-1比1.pngBmedia/02-封面-3比2-v3.pngJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J飞机J舷窗J云海J黄昏J夜景J极光J实拍夜景J点阵数字J遮阳板动画J点窗换景JAODRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pZxmrw6b
-force_paidp�
+force_paidp�	
+979807531249航行窗边 WINDOW SEAT	watchface"	DevonStee*astrobox-resource-9798075312492fbc2dd4:media/01-图标-1比1.pngBmedia/02-封面-3比2-v3.pngJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J飞机J舷窗J云海J黄昏J夜景J极光J实拍夜景J点阵数字J遮阳板动画J点窗换景JAODRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pZxmrw6b
+force_paidj�
+enWINDOW SEAT�A window seat, right up against an airplane window, where you can look out at the ground below. It feels like you're really flying hh.
+
+## What's new
+- The real-photo night scenes are clearer now, no longer hazy, and scrolling is smoother
+- REDMI Watch 6 also gets the seven views
+
+## What's outside the window
+- Seven views: early morning, sea of clouds, the day-night terminator, all the way to **real-photo night flights and a starry sky**
+- **Tap the window** to change the view
+
+## Supported devices
+Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6
+
+AstroBox can't host Live Photos. For the screen-on and AOD animations and detailed usage, check Xiaohongshu (RedNote) **@叫我Brin就好**p�
 com.baka.megaslap扇耳光大赛	quick_app"Nyx-233*astrobox-resource-megaslap296781b1:media/app-logo.pngBmedia/download.jpgJ游戏J	加速度J扇巴掌大赛RxiaomiZxmb10pZxmb9pb
 force_paidp�
 979821740601流光 · FLUX	watchface"infatuation326*astrobox-resource-979821740601248c6060:media/logo_flux_512.pngB media/cover_flux_3d_1200x800.pngJ极简J动态表盘J流光J	多配色J液态渐变J	大数字RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
@@ -1973,9 +1995,39 @@ PUFF CROWD	watchface"	DevonStee*astrobox-resource-97981697948227e33caf:media
 米环9ProJ小米手环10ProJ米环10ProJREDMI Watch 6J红米手表6J红米Watch6RxiaomiZxmb9pZxmb10pZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
 979862557057	MD TUNNEL	watchface"	DevonStee*astrobox-resource-97986255705726d83d28:media/01-图标-1比1.pngB media/02-封面-3比2-概念.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JMaterial DesignJ纸雕J蓝色J	陶土色J层叠J	大数字JAODJ小米手环9J米环9JXiaomi Smart Band 9RxiaomiZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pZxmrw6b
-force_paidp�
-979816747762塔罗牌 TAROT ARCANA	watchface"	DevonStee*astrobox-resource-97981674776229446c93:media/01-图标-1比1.pngB media/02-封面-3比2-概念.pngJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J塔罗J大阿卡纳J马赛塔罗J复古J翻牌动画J昼夜切换J深蓝JAODJ小米手环9J米环9JXiaomi Smart Band 9RxiaomiZxmb9Zxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pb
-force_paidp�
+force_paidp�
+979816747762塔罗牌 TAROT ARCANA	watchface"	DevonStee*astrobox-resource-979816747762218e34ba:media/01-图标-1比1.pngB media/02-封面-3比2-概念.pngJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J塔罗J大阿卡纳J马赛塔罗J复古J翻牌动画J昼夜切换J深蓝JAODJ小米手环9J米环9JXiaomi Smart Band 9RxiaomiZxmb9Zxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pb
+force_paidj�
+enTAROT ARCANA�## What's new
+
+- Added **Xiaomi Smart Band 9**
+
+## Supported devices
+
+- Xiaomi Smart Band 10 / 11 (incl. NFC)
+- Xiaomi Smart Band 9
+- Xiaomi Smart Band 9 Pro / 10 Pro
+- REDMI Watch 6
+
+## Description
+
+TAROT ARCANA — Major Arcana tarot face, Tarot de Marseille
+
+Update: 0.0.4: the date moved to the top left, so it's no longer covered by the red dot at the top when there are unread messages
+
+Update: 0.0.2: added battery and date support
+
+Update: 0.0.1: fixed the time display logic based on feedback in the comments
+
+Four Marseille tarot cards stacked together, one card per digit, with all 22 Major Arcana used. From 6 a.m. to 6 p.m. they are day cards on cream paper; at night they switch to night cards on dark-blue paper with gold lines, and even the card backs change
+
+When you raise your wrist and the screen wakes, the four cards lie face down and turn over one by one, starting from the top card. When the minute changes, the cards that changed flip face down first, then turn over as new cards; at 6:00 and 18:00 the whole deck flips together to the other set. In AOD only four dark-gold digits remain
+
+Update: added a REDMI Watch 6 version, and swapped in a rebuilt Pro package
+
+Due to AstroBox platform limits, Live Photos can't be uploaded. To see the screen-on and AOD animations, plus detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好
+
+Paid face resources will be updated later through the Afdian platform built into AstroBoxp�
 979894295773埃菲尔铁塔 EIFFEL STREAK	watchface"	DevonStee*astrobox-resource-97989429577329661736:media/01-图标-1比1.pngB media/02-封面-3比2-概念.pngJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J埃菲尔铁塔J铁塔J巴黎J夜景J拖影J橙色J灯塔J点阵数字J亮屏动画JAODJ小米手环9J米环9JXiaomi Smart Band 9JREDMI Watch 5J红米手表5J红米Watch5RxiaomiZxmb9Zxmrw5Zxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
 979856614572CAT COURT&设计师合作款	watchface"	DevonStee*astrobox-resource-97985661457221baa583:media/01-图标-1比1.pngBmedia/02-封面-3比2-v2.webpJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11JREDMI Watch 6J表盘J小米表盘J猫J猫猫J可爱J	扑克牌J卡牌J手绘J翻牌动画JAODJ小米手环9J米环9JXiaomi Smart Band 9RxiaomiZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb10pZxmb9pZxmrw6b
@@ -2035,14 +2087,88 @@ Feel free to follow me on Xiaohongshu (RedNote) @叫我Brin就好. I'll mainly u
 
 Paid face resources will be updated later through the Afdian platform built into AstroBox
 
-Update: added a REDMI Watch 6 versionp�
+Update: added a REDMI Watch 6 versionp�
 979882971084
-CLOCK GRID	watchface"	DevonStee*astrobox-resource-9798829710842c76d0c9:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J橙色J灰色J指针J网格J亮屏动画JAODJ小米手环9J米环9JXiaomi Smart Band 9JREDMI Watch 5J红米手表5J红米Watch5RxiaomiZxmb9Zxmrw5Zxmrw6Zxmb11Zxmb10Zxmb11nfcZxmb10nfcZxmb9pZxmb10pb
-force_paidp�
-979840213697夜光雷达 LUME RADAR	watchface"	DevonStee*astrobox-resource-9798402136972a988354:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J绿色J雷达JCRTJ	扫描线J横条数字J磷光JAODJ小米手环9J米环9JXiaomi Smart Band 9JREDMI Watch 5J红米手表5J红米Watch5RxiaomiZxmb9Zxmrw5Zxmrw6Zxmb9pZxmb10pZxmb11Zxmb10Zxmb11nfcZxmb10nfcb
-force_paidp�
-979890935902加加林舷窗 VZOR	watchface"	DevonStee*astrobox-resource-979890935902253c2e27:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J地球J航天J舷窗J蓝色J复古地图J姿态响应JAODJ小米手环9J米环9JXiaomi Smart Band 9RxiaomiZxmb9Zxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
-force_paidp�
+CLOCK GRID	watchface"	DevonStee*astrobox-resource-97988297108429df76ad:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J橙色J灰色J指针J网格J亮屏动画JAODJ小米手环9J米环9JXiaomi Smart Band 9JREDMI Watch 5J红米手表5J红米Watch5RxiaomiZxmb9Zxmrw5Zxmrw6Zxmb11Zxmb10Zxmb11nfcZxmb10nfcZxmb9pZxmb10pb
+force_paidj�
+en
+CLOCK GRID�## What's new
+
+- Added **Xiaomi Smart Band 9** and **REDMI Watch 5**
+
+## Supported devices
+
+- Xiaomi Smart Band 10 / 11 (incl. NFC)
+- Xiaomi Smart Band 9
+- Xiaomi Smart Band 9 Pro / 10 Pro
+- REDMI Watch 5 / 6
+
+## Description
+
+CLOCK GRID — clock-hand grid face, orange and gray two-tone
+
+The screen holds 24 small round dials, each with two black hands. The top three rows are orange and form the hours; the bottom three rows are gray and form the minutes. The hands swing to different angles, and six small dials together make one digit
+
+When you raise your wrist and the screen wakes, all the hands spin one full turn together and stop at exactly the current time; in AOD only the dimmed circle outlines and the hands remain
+
+Update: added a REDMI Watch 6 version
+
+Due to AstroBox platform limits, Live Photos can't be uploaded. To see the screen-on and AOD animations, plus detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好
+
+Paid face resources will be updated later through the Afdian platform built into AstroBoxp�
+979840213697夜光雷达 LUME RADAR	watchface"	DevonStee*astrobox-resource-9798402136972b1dd5c9:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J绿色J雷达JCRTJ	扫描线J横条数字J磷光JAODJ小米手环9J米环9JXiaomi Smart Band 9JREDMI Watch 5J红米手表5J红米Watch5RxiaomiZxmb9Zxmrw5Zxmrw6Zxmb9pZxmb10pZxmb11Zxmb10Zxmb11nfcZxmb10nfcb
+force_paidj�
+en
+LUME RADAR�## What's new
+
+- Added **Xiaomi Smart Band 9** and **REDMI Watch 5**
+
+## Supported devices
+
+- Xiaomi Smart Band 10 / 11 (incl. NFC)
+- Xiaomi Smart Band 9
+- Xiaomi Smart Band 9 Pro / 10 Pro
+- REDMI Watch 5 / 6
+
+## Description
+
+LUME RADAR — green radar face, CRT bar digits
+
+The rounded end at the bottom of the screen holds the center of a radar, with most of the scale marks and range rings off-screen. The scan sector, together with the bearing scale, turns 6° each minute, one full turn per hour; the scan line with its afterglow is the second hand, sweeping the whole screen in a minute
+
+The time is green digits made from rows of round-ended bars. Three dots of light below mark heart rate, battery and steps, with the weekday and date at the top; in AOD only the dark-green bar time remains
+
+Update: added a REDMI Watch 6 version
+
+Due to AstroBox platform limits, Live Photos can't be uploaded. To see the screen-on and AOD animations, plus detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好
+
+Paid face resources will be updated later through the Afdian platform built into AstroBoxp�
+979890935902加加林舷窗 VZOR	watchface"	DevonStee*astrobox-resource-9798909359022df6b82e:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J地球J航天J舷窗J蓝色J复古地图J姿态响应JAODJ小米手环9J米环9JXiaomi Smart Band 9RxiaomiZxmb9Zxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
+force_paidj�
+enVZOR�## What's new
+
+- Added **Xiaomi Smart Band 9**
+
+## Supported devices
+
+- Xiaomi Smart Band 10 / 11 (incl. NFC)
+- Xiaomi Smart Band 9
+- Xiaomi Smart Band 9 Pro / 10 Pro
+- REDMI Watch 6
+
+## Description
+
+VZOR — Earth porthole face, Vostok 1
+
+The screen is a porthole looking down. You can only see a curved stretch of horizon at the Earth's upper right: black space above, Prussian-blue sea and ochre land below. The Earth hangs on the minute hand and turns 6° each minute, sliding past Europe, the Arctic, North America, South America and Africa in turn over the hour
+
+Aiming reticle marks are etched on the window glass and sway gently when you move your wrist. The time is written in the empty space; in AOD only the dark-blue time and a line of horizon remain
+
+Update: added a REDMI Watch 6 version, and swapped in a rebuilt Pro package
+
+Due to AstroBox platform limits, Live Photos can't be uploaded. To see the screen-on and AOD animations, plus detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好
+
+Paid face resources will be updated later through the Afdian platform built into AstroBoxp�
 979843871852	MD RIPPLE	watchface"	DevonStee*astrobox-resource-979843871852266a4702:media/01-图标-1比1.pngB$media/02-封面-3比2-三机-v3.webpJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JMaterial DesignJ青色J紫色J花瓣J旋转J	大数字JAODJ小米手环9J米环9JXiaomi Smart Band 9RxiaomiZxmb9Zxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
 pixelwatcha17Pixel Watch A17 - 图标包res_pack"auberdominique23-hash*pixelwatcha1724781b24:media/1000020456.pngBmedia/1000020533.pngJ图标J	资源包J光影J谷歌RxiaomiZxmb11b
