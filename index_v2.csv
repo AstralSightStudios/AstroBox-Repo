@@ -754,3 +754,4 @@ com.akirin.dfsearch,三角洲容器搜索模拟器,quick_app,kuioChaik,astrobox-
 979849519035,腕上生花 pro,watchface,mechanic42d-alt,astrobox-resource-979849519035,3428e79,media/04-笔迹录制-黑底.png,media/腕上生花3.0-圣诞树双机型-横版头图.jpg,绘画表盘;笔迹回放;互动表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p;xmb10p,force_paid
 com.komoridev.billiard,口袋台球,quick_app,KomoriDev,kovela-billiard,c8059fe,media/billiard-logo.png,media/billiard-cover.png,娱乐;游戏;台球;联机;双人,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5;xmrw5;xmrw5xring;xmrw6,force_paid
 979870273367,腕上生花表盘,watchface,mechanic42d-alt,astrobox-resource-979870273367,adf52c6,media/腕上生花-Box图标.webp,media/腕上生花-表盘款-双机对齐头图.jpg,腕上生花;手写数字;互动表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p;xmb10p,force_paid
+haptic_rtp,小米手环震动音乐,canopus,xie100056,haptic_rtp,6327688,media/黑白震动智能手环图标.webp,media/震动音乐后端模块科技横幅.webp,震动;音乐;music,xiaomi,xmb10p,force_paid
