@@ -1,4 +1,4 @@
- �( ��*o:a��͙DM�)��6�G�*��")Q��
+ 9fC���o4�����8`#s>&VM�����M�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -888,10 +888,6 @@ force_paidp�
 979860689210「如初」-相册表盘	watchface"
 shantuskat*astrobox-resource-97986068921021744a41:!media/爱发电_1784820776860.jpgBmedia/画板 18.pngJ相册J	二次元J原神J明日方舟J蔚蓝档案J崩坏星穹铁道RxiaomiZxmb10Zxmb10nfcZxmb9pZxmb10pZxmrw6Zxmrw5Z
 xmrw5xringZxmb11nfcZxmb11b
-force_paidp�
-com.komoridev.billiard口袋台球	quick_app"	KomoriDev*kovela-billiard2d723ba0:media/billiard-logo.pngBmedia/billiard-cover.pngJ娱乐J游戏J台球RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5Zxmrw5Z
-xmrw5xringZxmrw6b
 force_paidp�
 979843618033Wed	watchface"imwjh*astrobox-resource-9798436180332ab1ac74:media/图标.pngBmedia/01_头图_3x2.pngJ星期J设计J	设计感JseegoodJAODJ黑色J简约RxiaomiZxmrw6Zxmb10pZxmrw5Z
 xmrw5xringb
@@ -2467,4 +2463,8 @@ xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 com.akirin.dfsearch三角洲容器搜索模拟器	quick_app"	kuioChaik*%astrobox-resource-com-akirin-dfsearch26b5a755:media/修改内容.pngBmedia/按图修改 (1).pngJ小米手环J	三角洲J容器J	模拟器J游戏RxiaomiZxmb10Zxmb10nfcZxmb9Zxmb11Zxmb11nfcb
 force_paidp�
 979849519035腕上生花 pro	watchface"mechanic42d-alt*astrobox-resource-97984951903523428e79: media/04-笔迹录制-黑底.pngB9media/腕上生花3.0-圣诞树双机型-横版头图.jpgJ绘画表盘J笔迹回放J互动表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pb
+force_paidp�
+com.komoridev.billiard口袋台球	quick_app"	KomoriDev*kovela-billiard2c8059fe:media/billiard-logo.pngBmedia/billiard-cover.pngJ娱乐J游戏J台球J联机J双人RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5Zxmrw5Z
+xmrw5xringZxmrw6b
 force_paidp
