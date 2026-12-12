@@ -5,9 +5,9 @@
   "base_entry_digest": null,
   "base_catalog_commit": "0be2bdaa71284f9a6a7301541a53def63c916f78",
   "client": {
-    "version": "0.5.3",
-    "git_commit_hash": "8f7e70d",
-    "build_time": "2026-11-30T00:54:52.998542470+08:00",
+    "version": "0.5.4",
+    "git_commit_hash": "5375c3e",
+    "build_time": "2026-12-02T00:24:21.781030167+08:00",
     "build_user": "runner"
   }
 }
