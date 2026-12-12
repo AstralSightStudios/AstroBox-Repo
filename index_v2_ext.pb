@@ -1,4 +1,4 @@
- ���/p^��a�� a�	�9�t�$����b_c�
+ =6�a�D�+��5��b7wDr�^��d�,-��k�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -2459,9 +2459,30 @@ xmws4xringp�
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 com.akirin.dfsearch三角洲容器搜索模拟器	quick_app"	kuioChaik*%astrobox-resource-com-akirin-dfsearch26b5a755:media/修改内容.pngBmedia/按图修改 (1).pngJ小米手环J	三角洲J容器J	模拟器J游戏RxiaomiZxmb10Zxmb10nfcZxmb9Zxmb11Zxmb11nfcb
-force_paidp�
-979849519035腕上生花 pro	watchface"mechanic42d-alt*astrobox-resource-97984951903523428e79: media/04-笔迹录制-黑底.pngB9media/腕上生花3.0-圣诞树双机型-横版头图.jpgJ绘画表盘J笔迹回放J互动表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pb
-force_paidp�
+force_paidp�
+979849519035腕上生花 pro	watchface"mechanic42d-alt*astrobox-resource-97984951903522fae186: media/04-笔迹录制-黑底.pngB9media/腕上生花3.0-圣诞树双机型-横版头图.jpgJ绘画表盘J笔迹回放J互动表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pb
+force_paidj�
+enWrist in Bloom Pro�Turn every stroke you draw into a little artwork that replays on your watch face.
+
+**Please read before use: this watch face is for entertainment and casual doodling. Band performance is limited. Too many strokes, dense lines or long drawing sessions may cause lag or slower saving. Draw in short sections and lift your finger to allow processing to finish.**
+
+## Record your own artwork
+Double-tap the time to enter the canvas, choose to start a new drawing, then tap the red button at the bottom to begin recording. It records your actual strokes, colours and drawing order. Tap the red square to pause, then choose Save or Cancel in the dialog.
+
+## Automatic replay
+After saving, return to the time screen to watch the pen redraw your artwork in its original colours and stroke order, on a loop. The four styles include a flower, a butterfly, a pixel heart and a Christmas tree. These default artworks also replay stroke by stroke. You can record your own pictures and handwritten words. Re-enter the canvas to view your previous artwork, start a new drawing or exit.
+
+## Colours and drawing tools
+Tap the round button at the top to open the tools. Choose a colour, adjust line width, open the extended palette, use the eraser or clear the canvas. Opening the tools pauses the recording timer; closing them resumes it. Recording capacity is limited. If a recording-full message appears, pause and save your existing drawing.
+
+## Four time styles
+Choose from handwritten, simple, pixel and italic styles. Long-press the watch face to open the system watch face settings and switch styles. Always-on display uses the selected font. Both the active screen and always-on display show hours and minutes.
+
+## Date settings
+Before recording, long-press the round tool button at the top of the canvas to configure the date display, then confirm to return.
+
+## Save and exit
+Pause and save your artwork before leaving. Open the drawing tools, tap the exit icon and confirm to return to the time screen. The previous-artwork screen also has an exit option. To change your system watch face, first leave the canvas, then use the system long-press action on the time screen.p�
 com.komoridev.billiard口袋台球	quick_app"	KomoriDev*kovela-billiard2c8059fe:media/billiard-logo.pngBmedia/billiard-cover.pngJ娱乐J游戏J台球J联机J双人RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5Zxmrw5Z
 xmrw5xringZxmrw6b
