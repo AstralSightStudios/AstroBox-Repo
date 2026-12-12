@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+haptic_rtp,小米手环震动音乐,canopus,xie100056,haptic_rtp,9176203,media/黑白震动智能手环图标.webp,media/震动音乐后端模块科技横幅.webp,震动;音乐;music,xiaomi,xmb10p,force_paid
