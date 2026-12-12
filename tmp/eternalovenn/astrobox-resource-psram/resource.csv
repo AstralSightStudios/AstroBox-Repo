@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+psram,PSRAM,canopus,Eternalovenn,astrobox-resource-psram,78324f7,media/1000097666.webp,media/1000097860.png,canopus;模块;双列,xiaomi,xmb10p,
