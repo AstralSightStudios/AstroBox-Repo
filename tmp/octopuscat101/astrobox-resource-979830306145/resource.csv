@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+979830306145,Chem,watchface,OctopusCat101,astrobox-resource-979830306145,d530d94,media/chem.png,media/chem-cover.png,模块加载器;原生应用;模块,xiaomi,xmb9;xmb10nfc;xmb10,
