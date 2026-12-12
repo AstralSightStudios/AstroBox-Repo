@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+979802658995,Surf,watchface,skdkzzx,surf-bandface,08185d2,media/icon_512x512.png,media/cover_1200x800.png,surf;冲浪;休闲;排行榜,xiaomi,xmb9;xmb9p;xmb10;xmb10nfc;xmb10p;xmb11nfc;xmb11,force_paid
