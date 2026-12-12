@@ -4,12 +4,6 @@ on:
   pull_request:
     paths:
       - "tmp/**"
-  # 删除申请需要仓库 token 自动合入；pull_request_target 使用默认分支上的
-  # workflow/script，且不 checkout PR 代码，避免执行贡献者提交的内容。
-  pull_request_target:
-    types: [opened, synchronize, reopened]
-    paths:
-      - "tmp/**"
   # 创作者无法自己重开被维护者关闭的 PR，改为发 [ABCC_REOPEN] 评论请求仓库代劳。
   issue_comment:
     types: [created]
@@ -42,31 +36,10 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 .github/scripts/resource_submissions.py validate-pr
 
-  auto-apply-delete:
-    if: github.event_name == 'pull_request_target'
-    runs-on: ubuntu-latest
-    # 删除申请串行处理，避免两个删除 PR 同时改同一行目录；单个 job 只做 API
-    # 校验与合并，不执行 PR 里的任何代码。
-    concurrency:
-      group: resource-delete-apply
-      cancel-in-progress: false
-    permissions:
-      contents: write
-      pull-requests: write
-      # 合并动作由 GITHUB_TOKEN 完成，push 不会触发新 workflow；显式派发
-      # apply-pending 需要 actions: write。
-      actions: write
-    steps:
-      - uses: actions/checkout@v5
-        with:
-          ref: main
-          sparse-checkout: .github/scripts
-          filter: blob:none
-      - name: Validate and apply delete submission
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GITHUB_REPOSITORY: ${{ github.repository }}
-        run: python3 .github/scripts/resource_submissions.py auto-apply-delete
+  # 删除申请自动合入放在独立的 auto-apply-delete.yml：GitHub 现在默认在公开
+  # 仓库拦截 pull_request_target，而 workflow_run 若放在本 workflow 内会造成
+  # 自己触发自己的死循环。独立 workflow 只监听 "Resource catalog"，不执行
+  # PR 代码，只通过 API 校验并合并删除申请。
 
   apply-pending:
     if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
@@ -74,17 +47,33 @@ jobs:
     permissions:
       contents: write
       pull-requests: read
+      actions: write
     steps:
       - uses: actions/checkout@v5
         with:
           ref: main
           fetch-depth: 1
       - name: Apply pending resource submissions
+        id: apply
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_ACTOR: ${{ github.actor }}
           GITHUB_REPOSITORY: ${{ github.repository }}
-        run: python3 .github/scripts/resource_submissions.py apply-pending
+        run: |
+          printf 'before=%s\n' "$(git rev-parse HEAD:index_v2.csv)" >> "$GITHUB_OUTPUT"
+          python3 .github/scripts/resource_submissions.py apply-pending
+      - name: Dispatch optional extension build if the CSV changed
+        if: ${{ !cancelled() && steps.apply.outputs.before != '' }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PREVIOUS_CSV: ${{ steps.apply.outputs.before }}
+        run: |
+          if [ "$PREVIOUS_CSV" != "$(git rev-parse HEAD:index_v2.csv)" ]; then
+            # GITHUB_TOKEN pushes do not trigger downstream push workflows.
+            # Do not wait on the build here; the scheduled job covers dispatch failures.
+            gh workflow run resource-index-extension.yml --ref main
+          fi
 
   reopen-on-request:
     # 创作者（对组织仓库没有写权限）无法自己重开 PR，只能发评论请求；

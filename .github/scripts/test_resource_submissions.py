@@ -146,6 +146,58 @@ class GraphqlRequestTests(unittest.TestCase):
             self.assertEqual(rs.graphql_request("q"), {"repository": {"x": 1}})
 
 
+class AutoApplyDeleteEventTests(unittest.TestCase):
+    """auto-apply-delete reads PR metadata from pull_request or workflow_run."""
+
+    def setUp(self) -> None:
+        env = mock.patch.dict(
+            os.environ, {"GITHUB_TOKEN": "t", "GITHUB_REPOSITORY": "o/r"}
+        )
+        env.start()
+        self.addCleanup(env.stop)
+
+    def test_pull_request_event_uses_payload_directly(self) -> None:
+        pull = {"number": 12, "state": "open"}
+        with mock.patch.object(rs, "pull_info") as info:
+            result = rs.pull_from_apply_event({"pull_request": pull})
+        self.assertEqual(result, pull)
+        info.assert_not_called()
+
+    def test_workflow_run_event_fetches_pull_by_number(self) -> None:
+        pull = {"number": 34, "state": "open"}
+        event = {
+            "workflow_run": {"pull_requests": [{"number": 34}]},
+        }
+        with mock.patch.object(rs, "pull_info", return_value=pull) as info:
+            result = rs.pull_from_apply_event(event)
+        self.assertEqual(result, pull)
+        info.assert_called_once_with(34)
+
+    def test_workflow_run_event_falls_back_to_head_branch(self) -> None:
+        pull = {"number": 56, "state": "open"}
+        event = {
+            "workflow_run": {
+                "pull_requests": [],
+                "head_branch": "astrobox-submit-123",
+                "head_repository": {"full_name": "fork/o"},
+            }
+        }
+        with mock.patch.object(
+            rs,
+            "api_request",
+            return_value=[{"number": 56}],
+        ) as request:
+            with mock.patch.object(rs, "pull_info", return_value=pull):
+                result = rs.pull_from_apply_event(event)
+        self.assertEqual(result, pull)
+        self.assertIn("head=fork:astrobox-submit-123", request.call_args.args[1])
+
+    def test_workflow_run_event_without_pr_raises(self) -> None:
+        with mock.patch.object(rs, "api_request", return_value=[]):
+            with self.assertRaisesRegex(rs.SubmissionError, "PR 编号"):
+                rs.pull_from_apply_event({"workflow_run": {"pull_requests": []}})
+
+
 class ParseEventTests(unittest.TestCase):
     @staticmethod
     def write_event(payload: dict) -> str:
