@@ -1,4 +1,4 @@
- ��O��z��/G^0�=��APwY��5��.)����
+ ��s�y��K�>��78�7���B,GU_��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -403,8 +403,7 @@ force_paidp�
 979843426542	亮点＋	watchface"SL9325*979843426107_AstroBox_Release2fe2ba89:media/46444.pngBmedia/44887.jpgJSL9325JSLWFJ	蓝色系J	多样式J显秒J表盘RxiaomiZxmb10pZxmb9pp�
 979872442818Dot UI风格图标包	watchface"
 shantuskat*astrobox-resource-97987244281827948bb5:media/画板 1.pngBmedia/介个.pngJ	图标包Jdot uiJ风格J系统JuiJ美化J主题RxiaomiZxmb10pb
-force_paidp�
-com.komoridev.breakout	打砖块	quick_app"	KomoriDev*kovela-breakout2cd8f55a:media/breakout-logo.pngBmedia/breakout-cover.pngJ趣味J游戏RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcp�
+force_paidp�
 online.soodok.wordsearch词海	quick_app"Soodok*!astrobox-resource-vela-wordsearch26e241a5:0media/词海-图标-100（应用内实际）.pngB)media/词海-头图-设计版-900x600.jpgJ英语J词典J学习J工具RxiaomiZxmb9Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb10p�
 com.baka.dinoT-REX RUNNER	quick_app"Nyx-233*astrobox-resource-com-baka-dino260ea509:media/logo.pngBmedia/cover.pngJ游戏RxiaomiZxmb9pZxmb10pZxmb11Zxmb11nfcp�
 979850337126玻璃点阵渐变	watchface"Cannyworks29*CAR_GLASS_5254aa77f:media/4 副本q.pngBmedia/封面.pngJ模拟J数字屏幕J复古J液晶J点阵J中古RxiaomiZxmb9pZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb10nfcZxmb10p�
@@ -2336,4 +2335,7 @@ xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
 force_paidp�
 com.watch.dic腕上词典	quick_app"pcai7296*com.watch.dic_AstroBox_Release23216694:media/logo.pngBmedia/cover.pngJ离线J英语J学习J词典J免费RxiaomiZxmb10nfcZxmb9Zxmb9pZxmws4Zxmrw5Z
 xmrw5xringZxmb10pZxmb11Zxmb11nfcZxmws441Zxmrw6Zxmb10Z
-xmws4xringp
+xmws4xringp�
+com.komoridev.breakout	打砖块	quick_app"	KomoriDev*kovela-breakout2bc676ae:media/breakout-logo.pngBmedia/breakout-cover.pngJ趣味J游戏J休闲RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p
