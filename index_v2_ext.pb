@@ -1,4 +1,4 @@
- =6�a�D�+��5��b7wDr�^��d�,-��k�
+ �R�I#�W�-�4��`�5htE̃�v��i�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -2389,9 +2389,7 @@ xmrw5xringb
 force_paidp�
 979847661515LUMEN 霜光	watchface"	HavenMark*astrobox-resource-97984766151527b9aca8: media/lumen_watch6_icon_1x1.webpBmedia/01_主图_封面.webpJ极简J高斯模糊J动态RxiaomiZxmrw6Zxmrw5p�
 com.yg.geckoGecko	quick_app"sinmyz*astrobox-resource-com-yg-gecko2ddb4169:media/4486.pngBmedia/5391.webpJ游戏J	快应用J益智RxiaomiZxmrw6Zxmws3Zxmrw5Zxmws4Zxmb10Zxmb9b
-force_paidp�
-com.jump.tfdc	跳一跳	quick_app"0233-wu*astrobox-resource-com-jump-tfdc2655890d:media/logo.pngBmedia/页面 1.pngJ游戏J	跳一跳J免费RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10nfcZxmb10Zxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
+force_paidp�
 com.kozin.lyrics腕上歌词本	quick_app"laomandakkkk*"astrobox-resource-com-kozin-lyrics230c4fd3:media/icon.pngB1media/腕上歌词本_头图_v19_卖点放大.pngJ歌词J工具J	歌词本RxiaomiZxmrw5Zxmb9pZxmws3Zxmws4Z
 xmrw5xringZxmrw6p�
 979808745100探索 for S5	watchface"	hrsthrt74*tansuo-for-astrobox2fac744e:media/Frame 445.pngBmedia/cover.pngJ探索J74J移植J<__UNLISTED_SEARCHABLE__>RxiaomiZxmws5p�
@@ -2491,4 +2489,6 @@ force_paidp�
 force_paidj�
 enWrist in Bloom�Wrist in Bloom is a watch face for casual doodling. Dense drawings may slow the band or take longer to save. Tap the time four times to record your digits from 0 to 9 for the active display. The always-on display uses its built-in digits. Double-tap the time to open the canvas. Open the circular tools button to change colors or brush size and use the eraser. Hold the circular button to toggle tilt drawing. Double-tap the canvas to undo and triple-tap to redo. Open the tools, tap the exit icon and confirm to return to the time display.
 
-The wide-screen layout provides more room for the drawing canvas, both tool menus and the in-app guide. The digit-writing area is wider, with larger Cancel, Rewrite and Save buttons.p
+The wide-screen layout provides more room for the drawing canvas, both tool menus and the in-app guide. The digit-writing area is wider, with larger Cancel, Rewrite and Save buttons.p�
+com.jump.tfdc	跳一跳	quick_app"0233-wu*astrobox-resource-com-jump-tfdc2e2f90bf:media/logo.pngBmedia/页面 1.pngJ游戏J	跳一跳J免费RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10nfcZxmb10Zxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp
