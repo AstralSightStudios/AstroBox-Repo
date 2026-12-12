@@ -548,7 +548,6 @@ com.pengminglang.edcdotbeat,edc光律,quick_app,mechanic42d-alt,edc-rhythm-light
 979853846871,「拾刻」相册表盘,watchface,shantuskat,astrobox-resource-979853846871,13dbfcb,media/icon.png,media/Cover.png,相册;原神;明日方舟;终末地;壁纸;照片;喵喵喵;绝区零,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,
 979807892428,水果忍者,watchface,andred-1,astrobox-resource-979807892428,f0b6cf6,media/1000041166.png,media/1000041165.jpg,水果;忍者;水果忍者,xiaomi,xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
 979809174298,球球大作战,watchface,sharpice6,astrobox-resource-979809174298,9177bfd,media/logo.png,media/qq.png,球球大作战;原生;竞技,xiaomi,xmrw6;xmb10;xmb11;xmb10p;xmb9;xmb9p,force_paid
-com.yg.game2048,2048,quick_app,sinmyz,2048,980c3f5,media/3974.png,media/3978.png,快应用;免费;小游戏,xiaomi,xmws3;xmb9;xmrw5;xmb10;xmrw6;xmws4,
 app.kageoto.watch,影律播放器,quick_app,Sakurakilove,astrobox-resource-app-kageoto-watch,48dec14,media/16108.png,media/29254.jpg,音乐;播放器;快应用,xiaomi,xmrw6;xmrw5;xmws4;xmws5;xmws441,force_paid
 979840380251,序列_Kipfel,watchface,ChiHuan0807,979840380251_AstroBox_Release,f9f2802,序列LOGO.png,media/画板 1.png,池焕;迟缓;Kipfel;可爱;简约;多模块;轻动态,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p,force_paid
 979820440803,可爱奶娃,watchface,mechanic42d-alt,astrobox-resource-979820440803,f2ac8e8,media/可爱奶娃-圆头无边图标.png,media/可爱奶娃-头图.jpg,互动表盘;可爱奶娃;熄屏显示;<__NSFW__>,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
@@ -758,3 +757,4 @@ com.h.box,box工具箱,quick_app,henrrybyhao,astrobox-resource-com-h-box,1b686be
 979837369080,图文表盘,watchface,t1t218,shendebiaopan,f68a178,media/分组 41.png,media/容器 128.png,数据多功能;多配色;完整息屏,xiaomi,xmb10p,force_paid
 979872709126,随心超 (超频器),watchface,Kocoe,astrobox-resource-979872709126,5f17e45,media/1000050797.webp,media/1000050789.jpg,系统;性能优化;超频;系统优化;系统修改;流畅度优化,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb10p;xmb9p,force_paid
 979874172183,原生MC,watchface,cahkcs,yuashengmc,86f2516,media/mc_icon_circle_128.png,media/promo_3x2_pixel_v203.png,沙盒;像素;联机;创造;生存;开放世界,xiaomi,xmb10;xmb11;xmb10nfc;xmb10p;xmb11nfc;xmb9;xmb9p;xmrw6,force_paid
+com.yg.game2048,2048,quick_app,sinmyz,2048,0f712cc,media/3974.png,media/3978.png,快应用;免费;小游戏,xiaomi,xmws3;xmb9;xmrw5;xmb10;xmrw6;xmws4,
