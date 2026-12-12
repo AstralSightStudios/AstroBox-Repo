@@ -1,5 +1,4 @@
- D?╠┬Х
-╛⌠ю`'─tТ╪?z+02Я╨ЛUoж4╞·l█ц
+ з/%■═|┌]╛u9╜gе╨'0╠#беbo%▐┴Нn╠ц
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJЕ╓█Е┬╩J	StarfieldJФ≤÷Г╘╨JХ║╗Г⌡≤JГ╝─Г╨╕RxiaomiZxmws3Zxmws4p╦
 LegacyItem8Е√╣Е√╣Г■╣Е╜░Д╧╕	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJЕ╝·Г■╗Е╥╔Е┘╥J	Г■╣Е╜░Д╧╕JИ≤┘Х╞╩JЕ╟▐Х╞╢RxiaomiZxmb10Zxmb10nfcZxmb9pp√
 LegacyItem9Х╥┐Г∙▄	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJФ≥╞Ф╥╠JЕё│Г╨╦JХ║╗Г⌡≤JФ∙╟Ф█╝Е╠∙Г╓╨RxiaomiZxmb9ppд
@@ -2491,4 +2490,5 @@ xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
 force_paidp╡
 com.haooz.cheduleNexioХ╞╬Г╗▀Х║╗	quick_app"Alittlejelly*NexioSchedule-for-MiBand241f913e:media/show_icon.pngBmedia/cover-1.pngJ	Х╞╬Г╗▀Х║╗J	Ф┌╛Ф╣╝tabJГ╝─Г╨╕Х╞╬Х║╗RxiaomiZxmb10pZxmb10Zxmb11Zxmb10nfcZxmb11nfcZxmrw5Zxmrw6Z
 xmrw5xringZxmb9Zxmb9pZ
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p╞
+com.naoh.paintХ┘∙Д╦┼Г■╩Ф²©	quick_app"CHEN-EXE*	velapaint22e42f55:media/paimticon.pngBmedia/Х┘∙Д╦┼Г■╩Ф²©.pngJГ╩≤Г■╩JЕ╟▐Г╠ЁФ┴▀Г▌╞9ProJГ■╩Е⌡╬RxiaomiZxmb9pZxmb10pp
