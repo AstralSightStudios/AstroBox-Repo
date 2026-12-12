@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.skillman.english",
+  "base_entry_digest": "b529be64048fb62e1d9f4f42c2af1976251e6e8cf46756ec819268f95311119e",
+  "base_catalog_commit": "bfffcde09b63d18cc04f212580791ee208d6b39a",
+  "client": {
+    "version": "0.5.4",
+    "git_commit_hash": "5375c3e",
+    "build_time": "2026-12-02T00:22:17.830407900+08:00",
+    "build_user": "runneradmin"
+  }
+}
