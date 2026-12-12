@@ -1,4 +1,4 @@
- �B+2W�	͊������p=����n{�u���
+ ��o���d�P�Q E�_t΍=�c͛���Ђ>��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -2152,13 +2152,7 @@ force_paidp�
 
 Big time digits; the four rings are heart rate, calories, exercise and steps
 
-To see the animated effects, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好p�
-cn.qihe.cafestella星光咖啡馆与死神之蝶	quick_app"
-qihe114514*$astrobox-resource-cn-cafestella-qihe2d5d01fe:media/icon.pngB*media/0390c973512c97dbae13933c299f5a1b.jpgJ星光咖啡馆与死神之蝶J游戏JgalJGalGameJ旮旯J死馆J星光咖啡馆J	枣子姐J四季夏目J
-<__NSFW__>RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmrw6Z
-xmrw5xringZxmrw5Zxmb9pZxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
-force_paidp�
+To see the animated effects, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好p�
 app.kageoto.watch.mi影律播放器模块版	quick_app"Sakurakilove*&astrobox-resource-app-kageoto-watch-mi2ea0a048:media/24341.pngBmedia/29568.webpJ	播放器J音乐J模块J歌曲JcanopousJ蓝牙J音频J拓展RxiaomiZxmb11b
 force_paidp�
 cn.amakanotwo.qihe甜蜜女友 2	quick_app"
@@ -2332,4 +2326,10 @@ force_paidp�
 979820261177soahc应用锁	watchface"SYMX514*astrobox-resource-97982026117722fdb5ac:media/1000033482.webpBmedia/1000033586.webpJ	应用锁JsoahcJsoahc应用锁J锁J应用RxiaomiZxmb10pp�
 com.taskschd.dfwatch三角洲行动	quick_app"taskschd1145*&astrobox-resource-com-taskschd-dfwatch252172ce:media/logo.pngBmedia/IMG_259758_1200x800.jpgJ	搜打撤J战术设计J据点争夺J	三角洲J枪战RxiaomiZxmrw5Zxmrw6Z
 xmrw5xringZxmb10pZxmb9pb
+force_paidp�
+cn.qihe.cafestella星光咖啡馆与死神之蝶	quick_app"
+qihe114514*$astrobox-resource-cn-cafestella-qihe2a314c53:media/icon.pngB*media/0390c973512c97dbae13933c299f5a1b.jpgJ星光咖啡馆与死神之蝶J游戏JgalJGalGameJ旮旯J死馆J星光咖啡馆J	枣子姐J四季夏目J
+<__NSFW__>RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmrw6Z
+xmrw5xringZxmrw5Zxmb9pZxmws3Z
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
 force_paidp
