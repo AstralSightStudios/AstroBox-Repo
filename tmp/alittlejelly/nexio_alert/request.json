@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "nexio_alert",
+  "base_entry_digest": "99d86f5768e1bf0a19c6afb00f1b65eb16a8ce491dfa13668c507d2af527e5be",
+  "base_catalog_commit": "7e3acff7800321b71626816376a1d8f94df2e263",
+  "client": {
+    "version": "0.5.4",
+    "git_commit_hash": "5375c3e",
+    "build_time": "2026-12-02T00:22:17.830407900+08:00",
+    "build_user": "runneradmin"
+  }
+}
