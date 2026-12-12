@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+online.soodok.guwen,古汉语词典,quick_app,Soodok,astrobox-resource-online-soodok-guwen1,7a9d1f1,media/图标-192.png,media/头图-1200x800.png,学生;手环;搜索;古诗;语文;古汉语;字典;学习;考试;学校;神器,xiaomi,xmb9;xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,paid
