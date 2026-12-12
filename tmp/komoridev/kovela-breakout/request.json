@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.komoridev.breakout",
+  "base_entry_digest": "e3ea577af846808dccb91cce3c713c23940090f9382099a1b1756101db80790c",
+  "base_catalog_commit": "2632432405ee8f1932ca9389163d72fb42a20439",
+  "client": {
+    "version": "0.5.5",
+    "git_commit_hash": "dba2bbe",
+    "build_time": "2026-12-06T15:11:11.585569600+08:00",
+    "build_user": "runneradmin"
+  }
+}
