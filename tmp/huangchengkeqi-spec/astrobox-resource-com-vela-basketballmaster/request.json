@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.xiaozhukeqi.basketballmaster",
+  "base_entry_digest": "f7f0463622b7d6f881bbbe1fb685054bd3fd9de6f5a593f92cb1eefa8c1fcf58",
+  "base_catalog_commit": "1fbe3bae280648cf30f8ad88393dda2ff3319091",
+  "client": {
+    "version": "0.5.4",
+    "git_commit_hash": "5375c3e",
+    "build_time": "2026-12-02T00:22:17.830407900+08:00",
+    "build_user": "runneradmin"
+  }
+}
