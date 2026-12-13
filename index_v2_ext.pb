@@ -1,4 +1,4 @@
- ��ʼhm~Z��}��'�6^�S��ᵊ�-�
+ �&Ѐu�3���*���!'%�N��C��!��p�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1650,8 +1650,6 @@ force_paidp�
 com.jpf.wrist.schoolbusjam放学校车站	quick_app"jip79078-hash*school-bus-jam-astrobox2270cba3:media/icon.pngBmedia/cover.jpgJ游戏J休闲J益智J解谜RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
-force_paidp�
-979876108505手势控制	watchface"Eternalovenn*astrobox-resource-97987610850527d23c2f:media/1000095990.pngBmedia/1000096002.jpgJ模块J优化J10proJ控制RxiaomiZxmb10pb
 force_paidp�
 979861473033拳分夺秒	watchface"mechanic42d-alt*astrobox-resource-97986147303327019b7e:&media/拳分夺秒-正方形图标.pngB media/01-拳分夺秒-头图.jpgJ互动表盘J数字拳击J卡通动画J熄屏显示RxiaomiZxmb11Zxmb11nfcZxmb10Zxmb10nfcb
 force_paidp�
@@ -2664,4 +2662,6 @@ xmrw5xringZxmrw6Zxmb10pZxmb9pZxmb9Zxmb11nfcZxmb11Zxmb10nfcZxmb10b
 force_paidp�
 com.pkr.handheld宝可梦肉鸽	quick_app"play3yy*	bkmygv1.226e5b9ca:media/61319.pngBmedia/63627.jpgJ	快应用J	宝可梦J宝可梦肉鸽J小米手环9ProJ离线J像素JfixedJ小米手环10proJ多人联机RxiaomiZxmb9pZxmb10pp�
 979821471859超级橘喵播放器	watchface"wyq94nb-code*super-orange-cat-player-release2003a5b0:'media/nikugirl_mint_player_icon_100.pngBmedia/切图 3 (3).pngJ音乐J视频J	播放器J播放J短剧J休闲JMP4JMP3J橘喵J超级橘喵播放器J喵喵RxiaomiZxmb10pZxmb11Zxmb11nfcZxmb10Zxmb10nfcb
+force_paidp�
+979876108505手势控制	watchface"Eternalovenn*astrobox-resource-9798761085052f5e4558:media/1000095990.pngBmedia/1000096002.jpgJ模块J优化J10proJ控制RxiaomiZxmb10pb
 force_paidp
