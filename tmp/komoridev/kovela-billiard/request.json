@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.komoridev.billiard",
+  "base_entry_digest": "4d1a6ec2e5d3ed432c2a6c19f35077570c9256e79052bb6969089558dfbd418d",
+  "base_catalog_commit": "764e71da2405b129fa33cc2180360cbfbea6d47c",
+  "client": {
+    "version": "0.5.5",
+    "git_commit_hash": "dba2bbe",
+    "build_time": "2026-12-06T15:11:11.585569600+08:00",
+    "build_user": "runneradmin"
+  }
+}
