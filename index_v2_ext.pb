@@ -1,4 +1,4 @@
- TRv�+|�Y8��s}5��R��mF�LoM�Iq���
+ g��ػ4[��yc�P�1�Γ?��<�[�]���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -2685,4 +2685,7 @@ force_paidp�
 force_paidp�
 com.velvetine.wristbili腕上哔哩-WristBili	quick_app"Velvetine13245*0astrobox-resource-com.example.band.bilibili.lite2191fdbd:media/icon.webpBmedia/cover.webpJ	WristBiliJ腕上哔哩JB站RxiaomiZxmb9pZxmrw5Z
 xmrw5xringZxmrw6Zxmws4Zxmws441Z
-xmws4xringZxmws5p
+xmws4xringZxmws5p�
+com.tmcat.tcubeTcube	quick_app"TMcatt*Tcube22d3eabf:media/icon.pngBmedia/tCUBE.pngJ魔方J工具J魔方公式J	计时器JTtimerRxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10pb
+force_paidp
