@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+bandauth,BandAuth,canopus,qihe114514,astrobox-resource-bandauth,fe16ecd,media/9025.png,media/9023.webp,验证码;验证器;TOTP;模块;原生;canopus;bandauth;auth;2fa,xiaomi,xmb11nfc;xmb11;xmb10p,
