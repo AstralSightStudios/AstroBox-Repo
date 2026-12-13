@@ -1,5 +1,5 @@
- ������o�)
-�V2�{�����	_�	��
+ s8o*�&
+;6~�`��,}nT��ςD�|0	�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1476,9 +1476,7 @@ jianding24*pet-bomber-astrobox-release2e3024b4:media/icon.pngBmedia/cover.jp
 force_paidp�
 com.bandbbs.ebook.plus弦电子书	quick_app"youshen2*(astrobox-resource-com-bandbbs-ebook-plus2aeb426d:media/icon.pngBmedia/Frame 22_small.pngJ	电子书J阅读J	阅读器J小说J书籍RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb9Zxmb9pZxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws5Zxmb11Zxmb11nfcZxmws541p�
-recircle重圆res_pack"Alittlejelly*astrobox-resource-recircle2a99bff9:media/icon.pngBmedia/xuanfaTu.pngJ	超椭圆J平滑圆角J200wJ彩色图标J圆形图标RxiaomiZxmb10pZxmb11Zxmb11nfcb
-force_paidp�
+xmws4xringZxmws441Zxmws4Zxmws5Zxmb11Zxmb11nfcZxmws541p�
 979830970243Mirror Flow	watchface"auberdominique23-hash*
 Mirrorflow2406379e:media/1000020500.pngBmedia/1000019566.pngJ液态玻璃J桌面J	大数字J时间感知RxiaomiZxmb9pZxmb10pb
 force_paidp�
@@ -2689,4 +2687,6 @@ xmrw5xringZxmrw6Zxmb10pb
 force_paidp�
 filemanFileMan文件管理器canopus"play3yy*astrobox-resource-fileman2cdbdeb5:media/63391.jpgBmedia/63424.jpgJ文件J管理J模块JfixedRxiaomiZxmb10Zxmb11Zxmb10pZxmb9pZxmb9Zxmb11nfcZxmb10nfcp�
 com.kozin.lyrics腕上歌词本	quick_app"laomandakkkk*"astrobox-resource-com-kozin-lyrics20d00e0b:media/icon.pngB:media/腕上歌词本_头图_v21_2400x1600高分辨率.pngJ歌词J工具J	歌词本J音乐J免费RxiaomiZxmrw5Zxmb9pZxmws3Zxmws4Z
-xmrw5xringZxmrw6p
+xmrw5xringZxmrw6p�
+recircle重圆res_pack"Alittlejelly*astrobox-resource-recircle22561c5e:media/icon.pngBmedia/xuanfaTu.pngJ	超椭圆J平滑圆角J200wJ彩色图标J圆形图标RxiaomiZxmb10pZxmb11Zxmb11nfcZxmb10Zxmb10nfcb
+force_paidp
