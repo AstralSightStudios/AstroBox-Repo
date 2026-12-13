@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.monobeat.silent",
+  "base_entry_digest": "02f9482d422048aa754ce19c81c293442aca84117a9c702a1db9b2dcd2ebc7a9",
+  "base_catalog_commit": "7e557c90ec7da7e8e6ef67983530bc5b70a77e0d",
+  "client": {
+    "version": "0.5.4",
+    "git_commit_hash": "5375c3e",
+    "build_time": "2026-12-02T00:22:17.830407900+08:00",
+    "build_user": "runneradmin"
+  }
+}
