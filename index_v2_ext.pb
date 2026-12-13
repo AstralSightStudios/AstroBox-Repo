@@ -1,4 +1,5 @@
- P�#F�8��� -���T��~�ь���K�����
+ �நK��C�0����s����N
+���$6,��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1737,8 +1738,7 @@ xmrw5xringZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
 force_paidp�
 glazeuiGlaze UI 风格图标包res_pack"
 shantuskat*astrobox-resource-glazeui23279621:media/画板 35.pngBmedia/介个.pngJ	图标包J玻璃J	资源包JiosJ苹果JglazeJ风格J琉璃RxiaomiZxmb10pZxmb11Zxmb11nfcb
-force_paidp�
- com.naoh.bandclass.classschedule	BandClass	quick_app"CHEN-EXE*BandClass_Astrobox2d5db2d6:media/容器 14 (2).pngBmedia/幻灯片 4_3 - 2.pngJ小米手环9ProJ	课程表J	BandClassJ	倒计时J小米手环10ProJ红米手表5J红米手表6RxiaomiZxmrw5Zxmb10pZxmb9pZxmrw6p�
+force_paidp�
 candyuiCandy UI 风格图标包res_pack"
 shantuskat*astrobox-resource-candyui2d18d7c2:media/画板 3(2).pngBmedia/介个.pngJ风格J	图标包JcandyJ糖果J山荼JuiJ个性J主题J	喵喵喵RxiaomiZxmb10pZxmb11Zxmb11nfcb
 force_paidp�
@@ -2666,4 +2666,5 @@ xmrw5xringZxmrw5Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
 force_paidp�
 com.monobeat.silent节奏大师	quick_app"huangchengkeqi-spec*%astrobox-resource-com-monobeat-silent2ce581cb:media/icon.pngB.media/e30d58b5-c976-40ba-9ef4-6c418a870c04.pngJ音游J手速J闯关J反应J	小游戏J挑战RxiaomiZxmb10pZxmb9pp�
-com.hazenotea.bandlink.watch环讯	quick_app"	HazeNoTea*HNT_BandLink_vela28e9cd6e:media/方logo.pngBmedia/宣传图.pngJ通信J工具J蓝牙通信J文字通信RxiaomiZxmb11Zxmb11nfcZxmb10pZxmb10Zxmb10nfcZxmb9pp
+com.hazenotea.bandlink.watch环讯	quick_app"	HazeNoTea*HNT_BandLink_vela28e9cd6e:media/方logo.pngBmedia/宣传图.pngJ通信J工具J蓝牙通信J文字通信RxiaomiZxmb11Zxmb11nfcZxmb10pZxmb10Zxmb10nfcZxmb9pp�
+ com.naoh.bandclass.classschedule	BandClass	quick_app"CHEN-EXE*BandClass_Astrobox2a042fe4:media/容器 14 (2).pngBmedia/幻灯片 4_3 - 2.pngJ小米手环9ProJ	课程表J	BandClassJ	倒计时J小米手环10ProJ红米手表5J红米手表6RxiaomiZxmrw5Zxmrw6Zxmb9pZxmb10pZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmws3Zxmws4Zxmws5p
