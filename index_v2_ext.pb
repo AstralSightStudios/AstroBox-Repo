@@ -1,4 +1,4 @@
- ��;��'�\�&���u���ߋ85"��CA��
+ ��䴄8���5��_Qw�=�6�6Md�:�{���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -2699,4 +2699,6 @@ force_paidp�
 979821471859超级橘喵播放器	watchface"wyq94nb-code*super-orange-cat-player-release2fb25286:'media/nikugirl_mint_player_icon_100.pngBmedia/切图 3 (3).pngJ音乐J视频J	播放器J播放J短剧J休闲JMP4JMP3J橘喵J超级橘喵播放器J喵喵RxiaomiZxmb10pZxmb11Zxmb11nfcZxmb10Zxmb10nfcb
 force_paidp�
 com.jpf.wrist.descend100	下100层	quick_app"jip79078-hash*descend100-astrobox2aa97c08:media/icon.pngBmedia/cover-illustrated-v1.jpgJ游戏J休闲J躲避J重力感应J离线RxiaomiZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb10pZxmb9Zxmrw5Zxmrw6Zxmws5p�
-com.yg.game20482048	quick_app"sinmyz*204823b53440:media/3974.pngBmedia/3978.pngJ	快应用J免费J	小游戏RxiaomiZxmws3Zxmb9Zxmrw5Zxmb10Zxmrw6Zxmws4Zxmb11Zxmws5p
+com.yg.game20482048	quick_app"sinmyz*204823b53440:media/3974.pngBmedia/3978.pngJ	快应用J免费J	小游戏RxiaomiZxmws3Zxmb9Zxmrw5Zxmb10Zxmrw6Zxmws4Zxmb11Zxmws5p�
+com.hwc.ridgedrop小心跌落	quick_app"infatuation326*#astrobox-resource-com-hwc-ridgedrop2b2b21db:media/icon.pngBmedia/cover.pngJ游戏J	像素风J休闲J闯关J下山探险RxiaomiZxmb10pZxmb9pb
+force_paidp
