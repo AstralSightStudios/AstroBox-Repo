@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "recircle",
+  "base_entry_digest": "0088b66b8b04e32aee5799b576af6c6dd14818e2caeeaaead8862a01a3cb57f4",
+  "base_catalog_commit": "5ff499a9ef601786afbcf9f32321f47095da4fbb",
+  "client": {
+    "version": "0.5.4",
+    "git_commit_hash": "5375c3e",
+    "build_time": "2026-12-02T00:22:17.830407900+08:00",
+    "build_user": "runneradmin"
+  }
+}
