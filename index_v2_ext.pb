@@ -1,4 +1,4 @@
- ((�Ťo�P����Ok̹_�4�Lfͥ*C2�
+ ���u4�O��x�a�2�A(A�D�s�2%ە�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -2488,8 +2488,7 @@ force_paidp�
 force_paidp�
 org.bandmetronome.app手环节拍器	quick_app"kyn0v*astrobox-xiaomi-band-metronome2dc40caa:media/icon.pngBmedia/cover.pngJ音乐J	节拍器J实用工具J免费RxiaomiZxmb9pZxmb10pZxmrw6Zxmrw5Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmws3Zxmws441Zxmws4Zxmws541Zxmws5p�
 com.tfdc.aircraft飞机大战	quick_app"0233-wu*#astrobox-resource-com-aircraft-tfdc2f56006e:media/hero_WH_100x100px.jpgBmedia/页面 1 (1).pngJ游戏J操作J休闲RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb11Zxmb11nfcZxmb9Zxmb9pp�
-filemanFileMan文件管理器canopus"play3yy*astrobox-resource-fileman2d0525a4:media/63391.jpgBmedia/63424.jpgJ文件J管理J模块JfixedRxiaomiZxmb10Zxmb11Zxmb10pZxmb9pp�
+xmrw5xringZxmrw6Zxmb11Zxmb11nfcZxmb9Zxmb9pp�
 com.ncb.sudoku.astro环间数独	quick_app"
 2167351437*&astrobox-resource-com-ncb-sudoku-astro2a17345a:media/1000184408.webpBmedia/1000184409.webpJ	小游戏J数独J蓝牙联机J益智J休闲J数学RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmb9pZxmrw5Z
 xmrw5xringb
@@ -2688,4 +2687,5 @@ xmrw5xringZxmrw6Zxmws4Zxmws441Z
 xmws4xringZxmws5p�
 com.tmcat.tcubeTcube	quick_app"TMcatt*Tcube22d3eabf:media/icon.pngBmedia/tCUBE.pngJ魔方J工具J魔方公式J	计时器JTtimerRxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10pb
-force_paidp
+force_paidp�
+filemanFileMan文件管理器canopus"play3yy*astrobox-resource-fileman2cdbdeb5:media/63391.jpgBmedia/63424.jpgJ文件J管理J模块JfixedRxiaomiZxmb10Zxmb11Zxmb10pZxmb9pZxmb9Zxmb11nfcZxmb10nfcp
