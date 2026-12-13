@@ -1,0 +1,42 @@
+name: Auto apply delete
+
+# GitHub 默认在公开仓库拦截 pull_request_target；改用 workflow_run 在默认分支
+# 上下文获得写权限。独立文件避免自己触发自己的死循环：本 workflow 只监听
+# "Resource catalog" 的完成事件，且只在 pull_request 验证成功后处理删除申请。
+# job 只读取 PR 元数据并调用 API，不检出、不执行贡献者提交的代码。
+on:
+  workflow_run:
+    workflows: ["Resource catalog"]
+    types: [completed]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  auto-apply-delete:
+    if: >-
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.event == 'pull_request'
+    runs-on: ubuntu-latest
+    # 删除申请串行处理，避免两个删除 PR 同时改同一行目录。
+    concurrency:
+      group: resource-delete-apply
+      cancel-in-progress: false
+    permissions:
+      contents: write
+      pull-requests: write
+      # 合并动作由 GITHUB_TOKEN 完成，push 不会触发新 workflow；显式派发
+      # apply-pending 需要 actions: write。
+      actions: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          sparse-checkout: .github/scripts
+          filter: blob:none
+      - name: Validate and apply delete submission
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python3 .github/scripts/resource_submissions.py auto-apply-delete

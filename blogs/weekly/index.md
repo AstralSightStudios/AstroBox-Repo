@@ -1,52 +1,70 @@
 ---
 type: "公告"
-title: "AstroBox 2.1 正式发布"
-subtitle: "事事顺心，环间有序。"
+title: "AstroBox 2.2.5 更新日志"
+subtitle: "全新的模块安装方式，iOS 与 Linux 体验升级，创作者功能增强"
 author: "AstroBox"
-date: 2026-08-18
-cover: "https://raw.githubusercontent.com/AstralSightStudios/AstroBox-Repo/refs/heads/main/blogs/weekly/cover.jpg"
+date: 2026-11-1
+cover: "https://raw.githubusercontent.com/AstralSightStudios/AstroBox-Repo/refs/heads/main/blogs/weekly/cover1.jpg"
 ---
 
-V2.1.0 是 2.0有史以来最大的更新，这是一个在方方面面都重新斟酌的全新版本，我们希望在这个版本中为你带来更加完整、精致、优秀的穿戴设备第三方体验，无论是视觉还是用户体验上，都能让你眼前一亮。
+嗨喽各位！距离 2.2 的发布已经过了一些时日了，在此期间，我们接到了不少问题反馈，并持续积极推送热更新对它们进行修复。当然，2.2.5 的更新也带来了不少新功能与体验改进，接下来请让我为你介绍它们！
 
-iOS 版现已上架 App Store，若你在使用 iOS/iPadOS，请前往 App Store 搜索 AstroBox 下载并更新。
+## 全新的模块、资源包安装方式
 
-## 新增功能
+Canopus 与 Corona 已于近期完成了一次完整重构。自该版本起，在新版 Canopus 管理器的加持下，你可以直接使用 AstroBox 安装 `.canopus` 模块包文件，而无需通过表盘进行释放。我们还为插件提供了 `canopusconnect` 接口，允许插件通过 Canopus 专有的蓝牙通道进行通信，并提供极高的速度。
 
-- 账号体系重构：新增应用内登录、第三方账号（Github / 爱发电 / 米坛 / Apple）绑定与解绑，支持显示名称修改、Apple 原生登录，未登录时引导登录以解锁付费资源下载。
-- 浅色模式与主题系统：全面新增浅色模式并支持跟随系统自动切换；增加基于 MD3 配色的全新主题系统，可自选主题色或导入图片生成配色。
-- 表盘壁纸系统：新增多表盘壁纸支持、表盘壁纸生成器、表盘壁纸记录持久化，统一壁纸编辑页与表盘编辑交互。
-- 测速重构：测速改为真实图片下载耗时而非 HEAD 探测，按五级色阶分级配色；打开时自动选中最佳线路并沿用上次 CDN，可后台自动静默切换。
-- 小米账号联动：登录小米账号后自动导入设备；支持启动时自动同步、AuthKey 自动覆盖；开启固件共享计划后自动检查并上报所有小米导入设备的版本。
-- 固件增量包识别：支持识别小米增量固件包。
-- 资源类型扩展：新增模块类型（canopus）资源支持、捆绑资源（manifest）支持、官方源图标展示。
-- 设备页小组件系统：全新小组件框架，多尺寸可拖动、支持导入导出配置。
-- 新增许可协议页面、内容最大宽度设置、窗口大小位置记忆（桌面端）、ServerLink API 控制开关、文件关联图标补全（mwz 等）。
-- 评论放开：有 AB 账号即可评论，未登录时有引导提示。
-- 新增韩、法、德、西、意 5 种语言，全部语言包重新审计补全。
+> **注意**：如果你曾安装过旧版的 Canopus 与模块，请先完全移除它们，再升级到新版。最快速的方法是在激活表盘按两次 `Clear Env` 然后重启设备删除表盘。
 
-## 体验与界面
-- 探索页、全部资源页全面重构：新顶部区域、可滑动预览图卡片、统一加载占位、下拉刷新、离线提示、文章可关联单个或多个资源，支持自定义栏目。。
-- 插件市场与全部资源页新增顶部悬浮搜索框，搜索时展示对应插件图标。
-- 重做表盘编辑页面与移动端操作面板，表盘 ID 显示与自动重试。
-- 重做队列卡片：报错信息优化、「前往文档」跳转、重连按钮、断连清空队列与断点续传。
-- 重做 OOBE 初始化流程并新增个性化设置步骤；重做个人主页（含自定义 HTML 板块 iframe API、骨架屏、失败重试）。
-- 全新 dialog 统一组件、drawer 统一把手、导航栏经典/极简样式切换、底部 Tab 紧凑模式与跑马灯。
-- 深浅主题切换动效（View Transitions 淡化）；修复系统字体缩放导致的布局异常（锁定根字号）。
-- 资源详情页、插件详情页重做；支持宽屏下双行布局；赞助页全面优化（含 HyperOS 背景、触控滑动）。
+此外，Bluetooth Audio 模块与 Lyra Player 模块也得到了从 UI 到体验的全面改进，欢迎更新尝试！
 
-## 问题修复
-- 修复 iOS 跟随系统深浅色每次打开都是浅色的问题；修复 macOS 深浅色切换红绿灯移位（常驻 watchdog 校准）。
-- 修复插件打开导致全局锁死深色、热重载后 UI 刷新、加载失败页卸载放行等问题。
-- 修复多资源同时安装报错、切换 CDN 后刷新初始化顺序、设备页编辑按钮无响应、键盘弹出后页面可滑动等大量交互问题。
-- 修复文件无法正常选取问题
-- 修复 Chromium 模糊、WebKit 标题阴影裁剪、宽屏 dialog 按钮布局等跨平台细节。
-- 修复同名表盘跨设备编辑缓存互相串用、队列终态显示、iOS 图标实际生效（AstroBox V2 图标）。
+## iOS 用户体验
 
----
+自 AstroBox 上架 App Store 后，我们的 iOS 用户占比持续增长，目前已达近 50%，数量接近 100 万。同时，我们接到许多用户的反馈，称他们在资源安装过程中经常遇到“设备响应超时”的提示，即便已按照标准流程操作。经过我们的持续调查，发现该问题是“小米运动健康”与“AstroBox”抢夺设备连接导致。因此在该版本中，我们针对这种情况追加了一些可能的提示来引导用户关闭“小米运动健康”的蓝牙权限以解决该问题，你也可以直接按照下面的动图来操作：
 
-如果你有任何建议，欢迎大家通过填写下方的问卷向我们反馈各种问题、提出建议。我们会在后续持续更新、优化这个应用。
+![在 iOS/iPadOS 设置中关闭“小米运动健康”的蓝牙权限](https://raw.githubusercontent.com/AstralSightStudios/AstroBox-Repo/refs/heads/main/blogs/weekly/mifit-bt-off.webp)
 
-[https://xykong-technology.feishu.cn/share/base/form/shrcnZScNiXcdtK7xhoDo4Fwysd](https://xykong-technology.feishu.cn/share/base/form/shrcnZScNiXcdtK7xhoDo4Fwysd)
+同时，为响应苹果号召，在该版本更新中，我们也提供了完整的 iPhone Duo 适配：
 
-期待 AstroBox 未来能与大家共同成长，持续构建一个优秀的第三方穿戴设备工具箱。
+![iPhone Duo 适配演示](https://raw.githubusercontent.com/AstralSightStudios/AstroBox-Repo/refs/heads/main/blogs/weekly/iphone-duo.webp)
+
+此外，我们也将于近期通过热更新推送更多适用于 iOS/iPad OS 的前端体验改进，尽情期待。
+
+## Linux 用户体验
+
+我们深知 AstroBox 在 Linux 平台上的严重性能问题。简单地说，这是由于 Tauri V2 在 Linux 上仅使用 GTK WebView 渲染前端，而其基于的 WebKit 内核在 Linux 上性能表现过于糟糕，近乎处于不可用状态。临近 Tauri V3 的发布，我们先将其包含的新特性“Linux CEF WebView”移植到了 Tauri V2，并已于该版本实装。由 Chromium 内核驱动的前端现已能在 Linux 上得到十分优秀的性能表现。
+
+## 创作者服务
+
+众所周知，AstroBox 官方源并不允许上架测试类的资源，因为测试资源的频繁更新会给我们带来严重的审核压力，但广大创作者需要更合理便捷的测试资源分发渠道的需求切实存在。为此，受苹果 TestFlight 启发，我们在 CreatorConsole 中推出了“测试分发”功能。
+
+只要你拥有 CreatorPlus 或 CreatorPro 会员，即可使用该功能，不同会员档次包含不同的用量限制。它的使用方法非常简单：
+
+前往“测试分发”页面，创建一个测试资源，填写相关信息：
+
+![创建测试资源](https://raw.githubusercontent.com/AstralSightStudios/AstroBox-Repo/refs/heads/main/blogs/weekly/test-create.webp)
+
+选择“添加版本”，输入版本信息，并添加包体与其对应的设备，然后将其发布：
+
+![发布测试版本](https://raw.githubusercontent.com/AstralSightStudios/AstroBox-Repo/refs/heads/main/blogs/weekly/test-publish-version.webp)
+
+点击“成员”，在这里你有三种方法邀请你的用户加入测试：
+
+**1. 使用邀请码**
+
+![使用邀请码邀请](https://raw.githubusercontent.com/AstralSightStudios/AstroBox-Repo/refs/heads/main/blogs/weekly/test-invite-code.webp)
+
+**2. 使用邀请链接**
+
+![使用邀请链接邀请](https://raw.githubusercontent.com/AstralSightStudios/AstroBox-Repo/refs/heads/main/blogs/weekly/test-invite-link.webp)
+
+**3. 根据账号 ID 邀请**
+
+![根据账号 ID 邀请](https://raw.githubusercontent.com/AstralSightStudios/AstroBox-Repo/refs/heads/main/blogs/weekly/test-invite-id.webp)
+
+三种方法均可达成相同的效果，各位创作者可以根据自己的需求选择合适的方式。
+
+在“测试分发”中创建资源和发布资源版本不需要等待审核，一切操作都是实时的。你的资源文件也不会被上传到 GitHub 等三方平台，而是由 AstroBox 服务器本身承载存储服务。当然，这不意味着测试资源分发没有审核，我们仍会不定时检查测试资源的合法合规性，以防止有害内容的传播。
+
+此外，我们注意到部分创作者会对资源审核的规范产生一些异议，因此我们推出了一套更完整的[资源内容规范](https://abox.run/docs/creator-tools/resource-std/content)。
+
+如果你不知道将你的资源上传到 AstroBox 有什么意义，欢迎阅读 [Why AstroBox](https://abox.run/docs/creator-tools/why-astrobox)。

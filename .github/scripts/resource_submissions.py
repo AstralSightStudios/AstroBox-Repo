@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""AstroBox v2 resource submission CLI.
+"""AstroBox v2 resource catalog CLI.
 
 Commands:
-  validate-index   Strictly validate index_v2.csv.
-  validate-pr      Validate one PR containing tmp staging files.
-  apply-pending    Apply merged pending submissions to index_v2.csv.
+  validate-index      Strictly validate index_v2.csv.
+  validate-pr         Validate one PR containing tmp staging files.
+  apply-pending       Apply merged pending submissions to index_v2.csv.
+  auto-apply-delete   Validate and merge a delete submission PR.
+  reopen-on-request   Reopen a PR on the creator's [ABCC_REOPEN] comment.
 
 The script uses only the standard library and the GitHub REST API through
 urllib.request. It intentionally does not run any code from contributor PRs.
@@ -18,10 +20,12 @@ import hashlib
 import io
 import json
 import os
+import random
 import re
 import shutil
 import subprocess
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -59,6 +63,30 @@ INVISIBLE_CHARACTERS = {
 }
 PATH_SEGMENT_RE = re.compile(r"^[a-z0-9](?:[a-z0-9._-]*[a-z0-9])?$")
 API_BASE = "https://api.github.com"
+GRAPHQL_URL = f"{API_BASE}/graphql"
+MERGE_PR_MESSAGE_RE = re.compile(r"Merge pull request #(\d+)")
+# 创作者发出的重开请求，以及审核成员发出的拒绝标签。两者都必须出现在评论开头，
+# 与客户端 app/logic/publish/review-status.ts 的 COMMENT_PATTERN 口径一致，
+# 避免评论里被引用（blockquote）的标签误触发。
+REOPEN_REQUEST_RE = re.compile(r"^\s*\[ABCC_REOPEN\]", re.IGNORECASE)
+REFUSE_TAG_RE = re.compile(r"^\s*\[ABCC_REFUSE\]", re.IGNORECASE)
+RETRY_BACKOFF_SECONDS = (1.0, 2.0, 4.0)
+RETRY_CAP_SECONDS = 15.0
+API_STATS = {"rest": 0, "graphql": 0}
+
+
+def apply_log(message: str) -> None:
+    print(f"[apply-pending] {message}")
+
+
+def retry_delay(attempt_index: int, retry_after: str | None) -> float:
+    delay = RETRY_BACKOFF_SECONDS[min(attempt_index, len(RETRY_BACKOFF_SECONDS) - 1)]
+    if retry_after:
+        try:
+            delay = max(delay, min(float(retry_after), RETRY_CAP_SECONDS))
+        except ValueError:
+            pass
+    return min(delay + random.uniform(0, 0.5), RETRY_CAP_SECONDS)
 
 
 class SubmissionError(RuntimeError):
@@ -82,12 +110,15 @@ class Request:
     base_catalog_commit: str | None
 
 
+def escape_annotation(message: str) -> str:
+    return message.replace("%", "%25").replace("\r", "%0D").replace("\n", "%0A")
+
+
 def annotation(message: str, file: str = CATALOG_PATH, line: int | None = None) -> None:
-    message = message.replace("%", "%25").replace("\r", "%0D").replace("\n", "%0A")
     location = f"file={file}"
     if line is not None:
         location += f",line={line}"
-    print(f"::error {location}::{message}")
+    print(f"::error {location}::{escape_annotation(message)}")
 
 
 def github_token() -> str:
@@ -113,20 +144,72 @@ def api_request(method: str, path: str, body: Any | None = None) -> Any:
     if body is not None:
         data = json.dumps(body).encode("utf-8")
         headers["Content-Type"] = "application/json"
-    request = urllib.request.Request(url, data=data, headers=headers, method=method)
+    # Only idempotent GETs are retried; every write in this script goes
+    # through git push, so POST/PUT would have nothing to retry anyway.
+    attempts = 3 if method.upper() == "GET" else 1
+    last_error: SubmissionError | None = None
+    for attempt in range(attempts):
+        request = urllib.request.Request(url, data=data, headers=headers, method=method)
+        API_STATS["rest"] += 1
+        try:
+            with urllib.request.urlopen(request, timeout=30) as response:
+                raw = response.read()
+                if not raw:
+                    return None
+                return json.loads(raw)
+        except urllib.error.HTTPError as exc:
+            detail = exc.read().decode("utf-8", errors="replace")
+            last_error = SubmissionError(
+                f"GitHub API {exc.code} {path}: {detail[:300]}"
+            )
+            last_error.__cause__ = exc
+            retry_after = exc.headers.get("Retry-After") if exc.headers else None
+            if (
+                method.upper() != "GET"
+                or exc.code < 500
+                or attempt == attempts - 1
+            ):
+                raise last_error
+            time.sleep(retry_delay(attempt, retry_after))
+        except (urllib.error.URLError, TimeoutError) as exc:
+            last_error = SubmissionError(f"GitHub API 网络错误 {path}: {exc}")
+            last_error.__cause__ = exc
+            if method.upper() != "GET" or attempt == attempts - 1:
+                raise last_error
+            time.sleep(retry_delay(attempt, None))
+    raise last_error  # pragma: no cover - defensive
+
+
+def graphql_request(query: str, variables: dict[str, Any] | None = None) -> dict[str, Any]:
+    payload = json.dumps({"query": query, "variables": variables or {}}).encode("utf-8")
+    request = urllib.request.Request(
+        GRAPHQL_URL,
+        data=payload,
+        headers={
+            "Accept": "application/vnd.github+json",
+            "Authorization": f"Bearer {github_token()}",
+            "User-Agent": "astrobox-resource-submissions",
+            "Content-Type": "application/json",
+        },
+        method="POST",
+    )
+    API_STATS["graphql"] += 1
     try:
         with urllib.request.urlopen(request, timeout=30) as response:
-            raw = response.read()
-            if not raw:
-                return None
-            return json.loads(raw)
+            data = json.loads(response.read())
     except urllib.error.HTTPError as exc:
         detail = exc.read().decode("utf-8", errors="replace")
-        raise SubmissionError(
-            f"GitHub API {exc.code} {path}: {detail[:300]}"
-        ) from exc
-    except urllib.error.URLError as exc:
-        raise SubmissionError(f"GitHub API 网络错误 {path}: {exc}") from exc
+        raise SubmissionError(f"GitHub GraphQL HTTP {exc.code}：{detail[:300]}") from exc
+    except (urllib.error.URLError, TimeoutError) as exc:
+        raise SubmissionError(f"GitHub GraphQL 网络错误：{exc}") from exc
+    errors = data.get("errors")
+    if errors:
+        summary = "; ".join(str(item.get("message", item))[:200] for item in errors[:3])
+        raise SubmissionError(f"GitHub GraphQL 查询错误：{summary}")
+    result = data.get("data")
+    if not isinstance(result, dict):
+        raise SubmissionError("GitHub GraphQL 响应缺少 data。")
+    return result
 
 
 def read_text(path: str | Path) -> str:
@@ -254,14 +337,14 @@ def parse_request_json(text: str, path: str) -> Request:
     if not isinstance(data, dict) or data.get("schema_version") != 1:
         raise SubmissionError(f"{path} schema_version 必须为 1。")
     mode = data.get("mode")
-    if mode not in {"create", "edit"}:
-        raise SubmissionError(f"{path} mode 必须为 create 或 edit。")
+    if mode not in {"create", "edit", "delete"}:
+        raise SubmissionError(f"{path} mode 必须为 create、edit 或 delete。")
     original_id = data.get("original_id")
     digest = data.get("base_entry_digest")
     commit = data.get("base_catalog_commit")
-    if mode == "edit" and (not original_id or not digest or not commit):
+    if mode in {"edit", "delete"} and (not original_id or not digest or not commit):
         raise SubmissionError(
-            f"{path} edit 请求必须提供 original_id、base_entry_digest、base_catalog_commit。"
+            f"{path} {mode} 请求必须提供 original_id、base_entry_digest、base_catalog_commit。"
         )
     return Request(
         mode=mode,
@@ -355,6 +438,65 @@ def validate_edit_or_create(
     return original
 
 
+def find_delete_target(
+    entries: list[Entry],
+    entry: Entry,
+    request: Request,
+    author_login: str,
+) -> Entry | None:
+    """定位删除目标；行已消失时返回 None（用于 apply 的幂等跳过）。"""
+    original_id = (request.original_id or "").strip()
+    if not original_id:
+        raise SubmissionError("delete 请求缺少 original_id。")
+    if entry.get("id").strip().lower() != original_id.lower():
+        raise SubmissionError(
+            f"提交行 ID {entry.get('id')} 与 original_id {original_id} 不一致。"
+        )
+    if canonical_digest(entry) != request.base_entry_digest:
+        raise SubmissionError("提交行与 base_entry_digest 不一致。")
+
+    original = find_entry(entries, original_id)
+    if original is None:
+        return None
+    if canonical_digest(original) != request.base_entry_digest:
+        raise SubmissionError(f"原资源 {original_id} 的目录行 digest 已过期。")
+
+    owner = (original.get("repo_owner") or "").strip()
+    author = (author_login or "").strip()
+    if not author:
+        raise SubmissionError("无法确认 PR 作者，拒绝删除申请。")
+    if owner.lower() != author.lower():
+        raise SubmissionError(
+            f"PR 作者 {author} 不是资源所有者 {owner}，拒绝删除申请。"
+        )
+    return original
+
+
+def validate_delete(
+    entries: list[Entry],
+    entry: Entry,
+    request: Request,
+    author_login: str,
+) -> Entry:
+    original = find_delete_target(entries, entry, request, author_login)
+    if original is None:
+        raise SubmissionError(
+            f"未找到原资源 ID {(request.original_id or '').strip()}。"
+        )
+    return original
+
+
+def validate_submission(
+    entries: list[Entry],
+    entry: Entry,
+    request: Request,
+    author_login: str,
+) -> Entry | None:
+    if request.mode == "delete":
+        return validate_delete(entries, entry, request, author_login)
+    return validate_edit_or_create(entries, entry, request)
+
+
 def normalize_repo_path(path: str) -> str:
     normalized = path.replace("\\", "/").strip()
     if not normalized or normalized.startswith("/") or ".." in normalized.split("/"):
@@ -430,16 +572,51 @@ def package_blob_set(owner: str, repo: str, commit_sha: str) -> frozenset[str]:
     return frozenset(result)
 
 
-def merged_pull_numbers() -> list[int]:
-    data = api_request(
-        "GET",
-        f"/repos/{github_repo()}/pulls?state=closed&per_page=100&sort=updated&direction=desc",
-    )
-    result: list[int] = []
-    for pr in data:
-        if pr.get("merged_at"):
-            result.append(pr["number"])
-    return result
+PULL_REQUEST_WINDOW_QUERY = """
+query($owner: String!, $name: String!) {
+  repository(owner: $owner, name: $name) {
+    pullRequests(states: MERGED, orderBy: {field: UPDATED_AT, direction: DESC}, first: 100) {
+      nodes {
+        number
+        title
+        mergedAt
+        updatedAt
+        files(first: 100) { nodes { path } }
+      }
+    }
+  }
+}
+"""
+
+
+def parse_pr_numbers_from_event(event_path: str | None = None) -> list[int]:
+    """Extract candidate merged-PR numbers from the push event payload."""
+    path = event_path or os.environ.get("GITHUB_EVENT_PATH", "")
+    if not path or not Path(path).is_file():
+        apply_log("未找到 GITHUB_EVENT_PATH，跳过快路径。")
+        return []
+    try:
+        payload = json.loads(Path(path).read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        apply_log(f"事件 payload 读取失败，跳过快路径：{exc}")
+        return []
+    messages: list[str] = []
+    head = payload.get("head_commit") if isinstance(payload, dict) else None
+    if isinstance(head, dict) and head.get("message"):
+        messages.append(str(head["message"]))
+    commits = payload.get("commits") if isinstance(payload, dict) else None
+    if isinstance(commits, list):
+        for commit in commits:
+            if isinstance(commit, dict) and commit.get("message"):
+                messages.append(str(commit["message"]))
+    numbers: list[int] = []
+    for message in messages:
+        match = MERGE_PR_MESSAGE_RE.search(message)
+        if match:
+            number = int(match.group(1))
+            if number not in numbers:
+                numbers.append(number)
+    return numbers
 
 
 def pull_files(pr_number: int) -> list[dict[str, Any]]:
@@ -450,19 +627,390 @@ def pull_info(pr_number: int) -> dict[str, Any]:
     return api_request("GET", f"/repos/{github_repo()}/pulls/{pr_number}")
 
 
-def map_submission_paths_to_prs() -> tuple[dict[str, int], dict[int, str]]:
-    path_to_pr: dict[str, int] = {}
-    pr_merged_at: dict[int, str] = {}
-    for number in merged_pull_numbers():
+def pull_from_apply_event(event: dict[str, Any]) -> dict[str, Any]:
+    """Return PR metadata for auto-apply-delete from the triggering event.
+
+    pull_request events carry the full PR payload. workflow_run only carries a
+    PR number, so fetch the same metadata via the API; the rest of the delete
+    validation then works identically.
+    """
+    pull = event.get("pull_request") or {}
+    if pull.get("number"):
+        return pull
+    run = event.get("workflow_run") or {}
+    numbers = [
+        item.get("number")
+        for item in (run.get("pull_requests") or [])
+        if isinstance(item, dict) and item.get("number")
+    ]
+    if not numbers:
+        head_branch = run.get("head_branch") or ""
+        if head_branch:
+            head_repo = ((run.get("head_repository") or {}).get("full_name") or "")
+            owner = head_repo.split("/", 1)[0] or github_repo().split("/", 1)[0]
+            matches = api_request(
+                "GET",
+                f"/repos/{github_repo()}/pulls?state=open"
+                f"&head={owner}:{head_branch}&per_page=100",
+            )
+            numbers = [
+                item.get("number")
+                for item in (matches or [])
+                if isinstance(item, dict) and item.get("number")
+            ]
+    if not numbers:
+        raise SubmissionError("无法从 workflow_run 事件中定位 PR 编号。")
+    return pull_info(int(numbers[0]))
+
+
+def _submission_dirs_from_files(files: list[dict[str, Any]], key: str) -> list[str]:
+    directories = []
+    for file in files:
+        directory = submission_dir_from_file((file.get(key) or "") if isinstance(file, dict) else "")
+        if directory and directory not in directories:
+            directories.append(directory)
+    return directories
+
+
+class _PrMapping:
+    """dir -> owning merged PR, preferring the most recently updated PR."""
+
+    def __init__(self) -> None:
+        self.path_to_pr: dict[str, int] = {}
+        self.infos: dict[int, dict[str, Any]] = {}
+
+    def add(self, number: int, info: dict[str, Any], directories: list[str]) -> None:
+        self.infos[number] = info
+        updated_at = str(info.get("updated_at") or "")
+        for directory in directories:
+            current = self.path_to_pr.get(directory)
+            if current is None:
+                self.path_to_pr[directory] = number
+                continue
+            current_updated = str(self.infos[current].get("updated_at") or "")
+            if updated_at > current_updated:
+                self.path_to_pr[directory] = number
+
+    def merged_at_map(self) -> dict[int, str]:
+        return {
+            number: str(info["merged_at"])
+            for number, info in self.infos.items()
+            if info.get("merged_at")
+        }
+
+
+def read_repo_text(repo_full_name: str, path: str, ref: str) -> str:
+    safe_path = urllib.parse.quote(path, safe="")
+    safe_ref = urllib.parse.quote(ref, safe="")
+    data = api_request(
+        "GET",
+        f"/repos/{repo_full_name}/contents/{safe_path}?ref={safe_ref}",
+    )
+    content = data.get("content", "")
+    if data.get("encoding", "base64") != "base64":
+        raise SubmissionError("不支持的非 base64 文件内容。")
+    return base64.b64decode(content).decode("utf-8-sig")
+
+
+def list_open_pulls() -> list[dict[str, Any]]:
+    pulls: list[dict[str, Any]] = []
+    page = 1
+    while True:
+        batch = api_request(
+            "GET",
+            f"/repos/{github_repo()}/pulls?state=open&per_page=100&page={page}",
+        )
+        if not isinstance(batch, list) or not batch:
+            break
+        pulls.extend(batch)
+        if len(batch) < 100:
+            break
+        page += 1
+    return pulls
+
+
+def pr_file_text(
+    head_repo_full_name: str,
+    head_sha: str,
+    file: dict[str, Any],
+) -> str:
+    filename = str(file.get("filename") or "")
+    sha = file.get("sha")
+    if sha:
+        try:
+            data = api_request(
+                "GET",
+                f"/repos/{github_repo()}/git/blobs/{sha}",
+            )
+            if data.get("encoding", "base64") == "base64":
+                return base64.b64decode(data.get("content", "")).decode(
+                    "utf-8-sig"
+                )
+        except SubmissionError:
+            pass
+    if head_repo_full_name and head_sha:
+        try:
+            return read_repo_text(head_repo_full_name, filename, head_sha)
+        except SubmissionError:
+            pass
+    patch = str(file.get("patch") or "")
+    lines = [
+        line[1:]
+        for line in patch.splitlines()
+        if line.startswith("+") and not line.startswith("+++")
+    ]
+    if lines:
+        return "\n".join(lines) + "\n"
+    raise SubmissionError(f"无法读取 PR 文件内容：{filename}")
+
+
+def submission_references_resource(
+    files: list[dict[str, Any]],
+    head_repo_full_name: str,
+    head_sha: str,
+    resource_id: str,
+) -> bool:
+    needle = resource_id.strip().lower()
+    for file in files:
+        filename = str(file.get("filename") or "")
+        if not submission_dir_from_file(filename):
+            continue
+        try:
+            text = pr_file_text(head_repo_full_name, head_sha, file)
+            if filename.endswith(SUBMISSION_REQUEST_FILE):
+                request = parse_request_json(text, filename)
+                if (
+                    request.mode in {"edit", "delete"}
+                    and request.original_id
+                    and request.original_id.strip().lower() == needle
+                ):
+                    return True
+            elif filename.endswith(SUBMISSION_CSV_FILE):
+                entry = parse_submission_csv(text, filename)
+                if entry.get("id").strip().lower() == needle:
+                    return True
+        except SubmissionError:
+            continue
+    return False
+
+
+def close_conflicting_submission_prs(
+    resource_id: str,
+    current_pr_number: int,
+) -> list[int]:
+    closed: list[int] = []
+    for pull in list_open_pulls():
+        number = pull.get("number")
+        if not isinstance(number, int) or number == current_pr_number:
+            continue
+        head = pull.get("head") or {}
+        head_repo = (head.get("repo") or {}).get("full_name") or ""
+        head_sha = head.get("sha") or ""
+        if not head_repo or not head_sha:
+            continue
+        try:
+            files = pull_files(number)
+        except SubmissionError:
+            # 单个 PR 读不到文件不应阻塞删除；digest 校验仍会兜底。
+            continue
+        if not submission_references_resource(
+            files,
+            str(head_repo),
+            str(head_sha),
+            resource_id,
+        ):
+            continue
+        api_request(
+            "PATCH",
+            f"/repos/{github_repo()}/pulls/{number}",
+            {"state": "closed"},
+        )
+        try:
+            api_request(
+                "POST",
+                f"/repos/{github_repo()}/issues/{number}/comments",
+                {
+                    "body": (
+                        "资源已被作者删除，此提交被仓库 Action 自动关闭。"
+                        f"删除申请见 PR #{current_pr_number}。"
+                    )
+                },
+            )
+        except SubmissionError:
+            pass
+        closed.append(number)
+    return closed
+
+
+def command_auto_apply_delete() -> int:
+    event_path = os.environ.get("GITHUB_EVENT_PATH")
+    if not event_path or not Path(event_path).exists():
+        print("::warning::本地缺少 GITHUB_EVENT_PATH，跳过删除申请自动应用。")
+        return 0
+    pr_number: int | None = None
+    try:
+        event = json.loads(Path(event_path).read_text(encoding="utf-8"))
+        pull = pull_from_apply_event(event)
+        number = pull.get("number") or event.get("number")
+        if not number:
+            raise SubmissionError("无法从 GitHub event 中读取 PR 编号。")
+        pr_number = int(number)
+        if pull.get("state") != "open":
+            print(f"PR #{pr_number} 不是 open 状态，跳过。")
+            return 0
+        if pull.get("draft"):
+            print(f"PR #{pr_number} 是 draft，跳过。")
+            return 0
+
+        author_login = ((pull.get("user") or {}).get("login") or "")
+        head = pull.get("head") or {}
+        head_repo = (head.get("repo") or {}).get("full_name") or ""
+        head_sha = head.get("sha") or ""
+        base = pull.get("base") or {}
+        base_sha = base.get("sha") or ""
+        base_ref = base.get("ref") or "main"
+        if not head_repo or not head_sha or not base_sha:
+            raise SubmissionError("PR 缺少 head/base 信息，无法读取提交文件。")
+
+        files = pull_files(pr_number)
+        dirs: set[str] = set()
+        for file in files:
+            directory = submission_dir_from_file(str(file.get("filename") or ""))
+            if directory:
+                dirs.add(directory)
+        if len(dirs) != 1:
+            raise SubmissionError(
+                f"删除 PR 必须恰好包含一个 submission 目录，当前为 {len(dirs)} 个。"
+            )
+        directory = next(iter(dirs))
+        validate_delete_submission_files(files, directory)
+
+        by_name = {str(file.get("filename") or ""): file for file in files}
+        csv_file = by_name.get(f"{directory}/{SUBMISSION_CSV_FILE}")
+        request_file = by_name.get(f"{directory}/{SUBMISSION_REQUEST_FILE}")
+        if not csv_file or not request_file:
+            raise SubmissionError("删除 PR 缺少 resource.csv 或 request.json。")
+        entry = parse_submission_csv(
+            pr_file_text(str(head_repo), str(head_sha), csv_file),
+            f"{directory}/{SUBMISSION_CSV_FILE}",
+        )
+        request = parse_request_json(
+            pr_file_text(str(head_repo), str(head_sha), request_file),
+            f"{directory}/{SUBMISSION_REQUEST_FILE}",
+        )
+        if request.mode != "delete":
+            print(f"PR #{pr_number} 不是删除申请，跳过自动应用。")
+            return 0
+
+        base_entries, _ = parse_csv_rows(
+            read_remote_text(CATALOG_PATH, str(base_sha)),
+            CATALOG_PATH,
+        )
+        validate_delete(base_entries, entry, request, author_login)
+
+        resource_id = (request.original_id or "").strip()
+        closed = close_conflicting_submission_prs(resource_id, pr_number)
+        if closed:
+            print(
+                f"已关闭资源 {resource_id} 的其他进行中提交："
+                + ", ".join(f"#{number}" for number in closed)
+            )
+
+        latest_entries, _ = parse_csv_rows(
+            read_remote_text(CATALOG_PATH, str(base_ref)),
+            CATALOG_PATH,
+        )
+        validate_delete(latest_entries, entry, request, author_login)
+
+        api_request(
+            "PUT",
+            f"/repos/{github_repo()}/pulls/{pr_number}/merge",
+            {"merge_method": "merge"},
+        )
+        # 用 GITHUB_TOKEN 合并产生的 push 不会触发新的 workflow，必须显式
+        # 派发 apply-pending，否则目录行和 tmp 目录会一直留着。
+        try:
+            api_request(
+                "POST",
+                f"/repos/{github_repo()}/actions/workflows/resource-submissions.yml/dispatches",
+                {"ref": base_ref},
+            )
+        except SubmissionError as exc:
+            raise SubmissionError(
+                f"PR #{pr_number} 已合并，但触发 apply-pending 失败：{exc}"
+            ) from exc
+        print(f"已自动应用删除申请 PR #{pr_number}（资源 {resource_id}）。")
+        return 0
+    except SubmissionError as exc:
+        annotation(str(exc))
+        if pr_number is not None:
+            try:
+                api_request(
+                    "POST",
+                    f"/repos/{github_repo()}/issues/{pr_number}/comments",
+                    {
+                        "body": (
+                            "删除申请未通过自动校验，未执行合并。\n\n"
+                            f"原因：{exc}"
+                        )
+                    },
+                )
+            except SubmissionError:
+                pass
+        return 1
+
+
+def map_submission_paths_to_prs(
+    wanted_directories: set[str],
+) -> tuple[dict[str, int], dict[int, str], dict[int, dict[str, Any]]]:
+    """Map pending submission dirs to their owning merged PR.
+
+    Fast path inspects only PRs referenced by the push event payload;
+    a single GraphQL window scan fills in whatever is left (backlog,
+    squash merges, workflow_dispatch). Returns (dir->PR, PR->merged_at,
+    cached pull_info per PR).
+    """
+    mapping = _PrMapping()
+
+    for number in parse_pr_numbers_from_event():
         info = pull_info(number)
-        merged_at = info.get("merged_at")
-        if merged_at:
-            pr_merged_at[number] = str(merged_at)
-        for file in pull_files(number):
-            directory = submission_dir_from_file(file.get("filename", ""))
-            if directory and directory not in path_to_pr:
-                path_to_pr[directory] = number
-    return path_to_pr, pr_merged_at
+        if not info.get("merged_at"):
+            continue
+        files = pull_files(number)
+        mapping.add(number, info, _submission_dirs_from_files(files, "filename"))
+
+    unmapped = {
+        directory
+        for directory in wanted_directories
+        if directory not in mapping.path_to_pr
+    }
+    if not unmapped:
+        return mapping.path_to_pr, mapping.merged_at_map(), mapping.infos
+
+    owner, name = github_repo().split("/", 1)
+    data = graphql_request(PULL_REQUEST_WINDOW_QUERY, {"owner": owner, "name": name})
+    repository = data.get("repository") or {}
+    nodes = ((repository.get("pullRequests") or {}).get("nodes")) or []
+    for node in nodes:
+        number = node.get("number")
+        if not number or not node.get("mergedAt"):
+            continue
+        existing_info = mapping.infos.get(int(number))
+        info = existing_info or {
+            "number": number,
+            "merged_at": node.get("mergedAt"),
+            "updated_at": node.get("updatedAt"),
+            "merge_commit_sha": None,
+        }
+        files = (node.get("files") or {}).get("nodes") or []
+        directories = [
+            directory
+            for directory in _submission_dirs_from_files(files, "path")
+            if directory in unmapped
+        ]
+        mapping.add(int(number), info, directories)
+
+    return mapping.path_to_pr, mapping.merged_at_map(), mapping.infos
 
 
 def commit_author(sha: str) -> tuple[str, str]:
@@ -502,7 +1050,18 @@ def prepare_apply_action(
     entries: list[Entry],
     entry: Entry,
     request: Request,
+    author_login: str = "",
 ) -> dict[str, Any]:
+    if request.mode == "delete":
+        original = find_delete_target(entries, entry, request, author_login)
+        return {
+            "skip": original is None,
+            "delete": True,
+            "entry": entry,
+            "request": request,
+            "original": original,
+        }
+
     original = validate_edit_or_create(entries, entry, request)
     if request.mode == "create":
         existing = find_entry(entries, entry.get("id"))
@@ -592,6 +1151,30 @@ def command_validate_index() -> int:
         return 1
 
 
+def validate_delete_submission_files(
+    files: list[dict[str, Any]],
+    directory: str,
+) -> None:
+    """删除 PR 只允许固定的两个文件，且不能删除/重命名文件。"""
+    expected = {
+        f"{directory}/{SUBMISSION_CSV_FILE}",
+        f"{directory}/{SUBMISSION_REQUEST_FILE}",
+    }
+    actual = {str(file.get("filename") or "") for file in files}
+    if actual != expected:
+        raise SubmissionError(
+            "删除 PR 必须只包含 "
+            f"{directory}/{SUBMISSION_CSV_FILE} 和 {directory}/{SUBMISSION_REQUEST_FILE}；"
+            f"实际包含：{', '.join(sorted(actual)) or '无'}。"
+        )
+    for file in files:
+        status = str(file.get("status") or "").lower()
+        if status not in {"added", "modified"}:
+            raise SubmissionError(
+                f"删除 PR 只能新增或修改固定文件，当前 {file.get('filename')} 的状态为 {status or 'unknown'}。"
+            )
+
+
 def command_validate_pr() -> int:
     event_path = os.environ.get("GITHUB_EVENT_PATH")
     if not event_path or not Path(event_path).exists():
@@ -602,6 +1185,10 @@ def command_validate_pr() -> int:
         pr_number = event.get("number") or event.get("pull_request", {}).get("number")
         if not pr_number:
             raise SubmissionError("无法从 GitHub event 中读取 PR 编号。")
+        author_login = (
+            ((event.get("pull_request") or {}).get("user") or {}).get("login")
+            or ""
+        )
         files = pull_files(int(pr_number))
         dirs: set[str] = set()
         for file in files:
@@ -632,7 +1219,9 @@ def command_validate_pr() -> int:
 
         for directory in dirs:
             entry, request = read_submission(directory)
-            validate_edit_or_create(base_entries, entry, request)
+            if request.mode == "delete":
+                validate_delete_submission_files(files, directory)
+            validate_submission(base_entries, entry, request, author_login)
             print(
                 f"PR #{pr_number} 的 {directory} 通过本地结构校验："
                 f"{request.mode} {entry.get('id')}"
@@ -644,7 +1233,10 @@ def command_validate_pr() -> int:
 
 
 def command_apply_pending() -> int:
+    started_at = time.monotonic()
     errors = 0
+    applied = 0
+    skipped = 0
     try:
         current_text = read_text(CATALOG_PATH)
         current_entries, _ = parse_csv_rows(current_text, CATALOG_PATH)
@@ -653,23 +1245,46 @@ def command_apply_pending() -> int:
         annotation(str(exc))
         return 1
 
-    path_to_pr, merged_at = map_submission_paths_to_prs()
+    submission_dirs = list_submission_dirs()
+    apply_log(f"待处理目录：{len(submission_dirs)} 个")
+    if not submission_dirs:
+        apply_log("tmp/ 下无待处理提交，跳过扫描与应用。")
+        _print_summary(started_at, applied, skipped, errors)
+        return 0
+
+    path_to_pr, merged_at, pr_infos = map_submission_paths_to_prs(set(submission_dirs))
     directories = [
-        directory for directory in list_submission_dirs() if directory in path_to_pr
+        directory for directory in submission_dirs if directory in path_to_pr
     ]
+    unmapped = [
+        directory for directory in submission_dirs if directory not in path_to_pr
+    ]
+    if unmapped:
+        apply_log(
+            "警告：以下目录未找到对应的已合并 PR，保持原样：" + ", ".join(unmapped)
+        )
     directories.sort(key=lambda directory: merged_at.get(path_to_pr[directory], ""))
 
     for directory in directories:
         pr_number = path_to_pr[directory]
-        info = pull_info(pr_number)
+        info = pr_infos.get(pr_number)
+        if not isinstance(info, dict) or not info.get("merge_commit_sha"):
+            info = pull_info(pr_number)
         merge_commit_sha = info.get("merge_commit_sha")
         if not merge_commit_sha:
             annotation(f"PR #{pr_number} 缺少 merge_commit_sha，无法确定维护者。")
             errors += 1
             continue
+        entry: Entry | None = None
         try:
             entry, request = read_submission(directory)
-            action = prepare_apply_action(current_entries, entry, request)
+            author_login = ((info.get("user") or {}).get("login") or "")
+            action = prepare_apply_action(
+                current_entries,
+                entry,
+                request,
+                author_login,
+            )
             if action.get("skip"):
                 delete_submission_dir(directory)
                 run_git(["add", "-A"])
@@ -681,10 +1296,23 @@ def command_apply_pending() -> int:
                     author_email,
                     coauthor,
                 )
+                skipped += 1
+                apply_log(
+                    f"{directory}（PR #{pr_number}）：内容与当前目录一致，跳过并清理。"
+                )
                 continue
 
             if request.mode == "create":
                 current_entries.append(entry)
+            elif request.mode == "delete":
+                original = action.get("original")
+                if original is not None:
+                    original_index = find_entry_index(
+                        current_entries,
+                        original.get("id"),
+                    )
+                    if original_index is not None:
+                        current_entries.pop(original_index)
             else:
                 original = action["original"]
                 original_index = find_entry_index(current_entries, original.get("id"))
@@ -712,17 +1340,143 @@ def command_apply_pending() -> int:
                 author_email,
                 coauthor,
             )
+            applied += 1
+            apply_log(
+                f"{directory}（PR #{pr_number}）：已应用 {request.mode} "
+                f"{entry.get('id')}，新 digest {canonical_digest(entry)[:12]}…"
+            )
         except SubmissionError as exc:
             annotation(
                 f"{directory}（PR #{pr_number}）应用失败：{exc}。"
-                f"目标资源：{entry.get('id') if 'entry' in locals() else 'unknown'}",
+                f"目标资源：{entry.get('id') if entry is not None else 'unknown'}",
                 file=directory,
             )
             errors += 1
             continue
 
-    print(f"apply-pending 完成，错误数：{errors}")
+    _print_summary(started_at, applied, skipped, errors)
     return 1 if errors else 0
+
+
+def _print_summary(started_at: float, applied: int, skipped: int, errors: int) -> None:
+    elapsed = time.monotonic() - started_at
+    apply_log(
+        f"完成：应用 {applied} / 跳过 {skipped} / 失败 {errors}，"
+        f"REST 调用 {API_STATS['rest']} 次、GraphQL {API_STATS['graphql']} 次，"
+        f"耗时 {elapsed:.1f}s"
+    )
+
+
+def list_issue_comments(pr_number: int, max_pages: int = 5) -> list[dict[str, Any]]:
+    repo = github_repo()
+    comments: list[dict[str, Any]] = []
+    for page in range(1, max_pages + 1):
+        batch = api_request(
+            "GET",
+            f"/repos/{repo}/issues/{pr_number}/comments?per_page=100&page={page}",
+        )
+        if not isinstance(batch, list):
+            break
+        comments.extend(batch)
+        if len(batch) < 100:
+            break
+    return comments
+
+
+def list_pull_reviews(pr_number: int, max_pages: int = 5) -> list[dict[str, Any]]:
+    repo = github_repo()
+    reviews: list[dict[str, Any]] = []
+    for page in range(1, max_pages + 1):
+        batch = api_request(
+            "GET",
+            f"/repos/{repo}/pulls/{pr_number}/reviews?per_page=100&page={page}",
+        )
+        if not isinstance(batch, list):
+            break
+        reviews.extend(batch)
+        if len(batch) < 100:
+            break
+    return reviews
+
+
+def submission_is_refused(pr_number: int) -> bool:
+    """PR 上只要出现过 [ABCC_REFUSE] 标签，就视为已被拒绝。
+
+    与客户端判定 refused 的口径保持一致（见 app/logic/publish/resources.ts）：
+    REFUSE 由审核成员通过 issue 评论发出，review 正文里也可能携带，因此两处都扫。
+    """
+    for comment in list_issue_comments(pr_number):
+        if REFUSE_TAG_RE.match((comment.get("body") or "").strip()):
+            return True
+    for review in list_pull_reviews(pr_number):
+        if REFUSE_TAG_RE.match((review.get("body") or "").strip()):
+            return True
+    return False
+
+
+def command_reopen_on_request() -> int:
+    """按创作者的 [ABCC_REOPEN] 请求代为重开 PR。
+
+    外部贡献者对组织仓库只有读权限，GitHub 不允许他们自己重开被维护者关闭的
+    PR（返回没有任何明细的 422）。这里由仓库自己的 GITHUB_TOKEN 执行重开，
+    避免同一个资源只能靠不断新建 PR 来更新。
+    """
+    event_path = os.environ.get("GITHUB_EVENT_PATH")
+    if not event_path or not Path(event_path).exists():
+        print("::warning::本地缺少 GITHUB_EVENT_PATH，跳过重开请求。")
+        return 0
+    try:
+        event = json.loads(Path(event_path).read_text(encoding="utf-8"))
+        issue = event.get("issue") if isinstance(event, dict) else None
+        comment = event.get("comment") if isinstance(event, dict) else None
+        if not isinstance(issue, dict) or not isinstance(comment, dict):
+            print("事件缺少 issue/comment 字段，跳过重开请求。")
+            return 0
+        if not issue.get("pull_request"):
+            print("非 PR 评论事件，跳过重开请求。")
+            return 0
+        body = (comment.get("body") or "").strip()
+        if not REOPEN_REQUEST_RE.match(body):
+            print("评论未以 [ABCC_REOPEN] 开头，跳过重开请求。")
+            return 0
+
+        pr_number = issue.get("number")
+        if not isinstance(pr_number, int):
+            raise SubmissionError("无法从 GitHub event 中读取 PR 编号。")
+
+        # 只有 PR 作者本人才能自助请求重开，避免评论者替别人的 PR 触发重开。
+        author = ((issue.get("user") or {}).get("login") or "").strip()
+        commenter = ((comment.get("user") or {}).get("login") or "").strip()
+        if not author or commenter.lower() != author.lower():
+            print(
+                f"重开请求必须由 PR 作者本人发出"
+                f"（作者 {author or '?'}、评论者 {commenter or '?'}），跳过。"
+            )
+            return 0
+
+        repo = github_repo()
+        pr = api_request("GET", f"/repos/{repo}/pulls/{pr_number}")
+        if not isinstance(pr, dict):
+            raise SubmissionError(f"无法读取 PR #{pr_number} 的状态。")
+        state = pr.get("state")
+        if state != "closed":
+            print(f"PR #{pr_number} 当前状态为 {state}，无需重开。")
+            return 0
+        if pr.get("merged_at"):
+            print(f"PR #{pr_number} 已合并，无法重开。")
+            return 0
+
+        # 被拒绝的资源不允许创作者自助重开，必须由维护者人工处理。
+        if submission_is_refused(pr_number):
+            print(f"PR #{pr_number} 已被 [ABCC_REFUSE] 拒绝，跳过自动重开。")
+            return 0
+
+        api_request("PATCH", f"/repos/{repo}/pulls/{pr_number}", {"state": "open"})
+        print(f"已按创作者请求重新打开 PR #{pr_number}。")
+        return 0
+    except SubmissionError as exc:
+        print(f"::error::{escape_annotation(str(exc))}")
+        return 1
 
 
 def main() -> int:
@@ -733,6 +1487,10 @@ def main() -> int:
         return command_validate_pr()
     if command == "apply-pending":
         return command_apply_pending()
+    if command == "auto-apply-delete":
+        return command_auto_apply_delete()
+    if command == "reopen-on-request":
+        return command_reopen_on_request()
     print(f"未知命令：{command}")
     return 2
 
