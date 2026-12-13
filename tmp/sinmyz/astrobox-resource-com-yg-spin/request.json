@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.yg.spin",
+  "base_entry_digest": "9bfb809da861068504022bb50a0e4a4d3095d230c1cce0d2835dfc2cf00b542e",
+  "base_catalog_commit": "c2165586cb53e03ab21666e88f756f5fa98807a0",
+  "client": {
+    "version": "0.5.4",
+    "git_commit_hash": "5375c3e",
+    "build_time": "2026-12-02T00:24:21.781030167+08:00",
+    "build_user": "runner"
+  }
+}
