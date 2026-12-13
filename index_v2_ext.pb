@@ -1,4 +1,4 @@
- o�/9��%&`T����7ժOf,�7����
+ C���� >xe�B�8� �+_R��(��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -578,13 +578,17 @@ force_paidp�
 tonxinyuan2e949029:media/icon.pngBmedia/容器 24.pngJ简约J指针J	自定义J	多配色RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb11Zxmb11nfcZxmb10pb
 force_paidp�
-com.arknights.gpoor.gacha明日方舟抽卡模拟	quick_app"	SXM081115*+astrobox-resource-com-arknights-gpoor-gacha2ca1d094:media/logo.pngBmedia/1-small.pngJ明日方舟J抽卡J银灰J	能天使RxiaomiZxmb10pZxmb9pp�
-979842555965SEXTANT M3 SHAPES	watchface"	DevonStee*astrobox-resource-97984255596528f769ba:media/01-图标-1比1.pngB!media/02-封面-3比2-双机.webpJ小米J谷歌JMDRxiaomiZxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
+com.arknights.gpoor.gacha明日方舟抽卡模拟	quick_app"	SXM081115*+astrobox-resource-com-arknights-gpoor-gacha2ca1d094:media/logo.pngBmedia/1-small.pngJ明日方舟J抽卡J银灰J	能天使RxiaomiZxmb10pZxmb9pp�
+979842555965SEXTANT M3 SHAPES	watchface"	DevonStee*astrobox-resource-97984255596522a81a96:media/01-图标-1比1.pngB!media/02-封面-3比2-双机.webpJ小米J谷歌JMDRxiaomiZxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidj�
 enSEXTANT M3 SHAPES�Original — MD block, Xiaomi Smart Band 11/10 face. Following Material Design ... 
 Feel free to follow me on Xiaohongshu (RedNote) @叫我Brin就好. I'll mainly update resources on the AstroBox platform
 Paid face resources will be updated later through the Afdian platform built into AstroBox
-Supports Xiaomi Smart Band 9 Pro / 10 Prop�
+Supports Xiaomi Smart Band 9 Pro / 10 Proj�
+jaSEXTANT M3 SHAPES�オリジナル — MD block、Xiaomi Smart Band 11/10 文字盤。Material Design に沿って ... 
+小紅書（RedNote）で @叫我Brin就好 をフォローしてもらえると嬉しいです。リソースは主に AstroBox で更新していきます
+今後、有料文字盤のリソースは AstroBox に組み込まれた Afdian を通じて更新していきます
+Xiaomi Smart Band 9 Pro / 10 Pro に対応p�
 979810067295逐梦效应	watchface"
 Hobjl-lian*astrobox-resource-97981006729524ece599:media/icon.pngBmedia/cover.pngJHobjlJ表盘J小米手环RxiaomiZxmb9pZxmb10pb
 force_paidp�
@@ -1300,15 +1304,27 @@ xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
 force_paidp�
 me.cjack.b2048n2048N	quick_app"
 CJackHwang*2048N_AstroBox_Release20743455:media/1000133642.jpgBmedia/1000133648.pngJ免费J开源J2048J游戏J	快应用J小米手环9J小米手环10J小米手环11J小米手环9ProJ小米手环10ProJ红米手表6J红米手表5J红米手表5 eSIMRxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmrw5Z
-xmrw5xringZxmrw6p�
-979849880415"黑洞刻度 ZOOM DIAL SINGULARITY	watchface"	DevonStee*astrobox-resource-97984988041526b54420:media/01-icon.pngBmedia/02-cover.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J黑洞J激光J放大刻度J	机械臂J点云J绿色J重力感应JAODJ小米手环表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pb
-force_paidp�
-979896150168ANIME BIG NAME	watchface"	DevonStee*astrobox-resource-9798961501682b4dddac:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J动漫J	二次元J动画J	标题卡J黑白J	明朝体J	大数字J日文J星期JAODRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pj�
+xmrw5xringZxmrw6p�
+979849880415"黑洞刻度 ZOOM DIAL SINGULARITY	watchface"	DevonStee*astrobox-resource-9798498804152c994e2b:media/01-icon.pngBmedia/02-cover.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J黑洞J激光J放大刻度J	机械臂J点云J绿色J重力感应JAODJ小米手环表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pb
+force_paidj�
+enZOOM DIAL SINGULARITY�ZOOM DIAL SINGULARITY — zoomed dial, a laser shooting into a black hole
+
+Just look at the pictures, my brain cells are dead
+The new version is out, with a more three-dimensional black hole effect.
+
+Currently supports Xiaomi Smart Band 10 / 11 (incl. NFC) / 9 Pro / 10 Pro
+See the animated effects on Xiaohongshu (RedNote); follow me @叫我Brin就好.p�	
+979896150168ANIME BIG NAME	watchface"	DevonStee*astrobox-resource-97989615016829f4ac94:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J动漫J	二次元J动画J	标题卡J黑白J	明朝体J	大数字J日文J星期JAODRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pj�
 enANIME BIG NAME�ANIME BIG NAME — anime title card, big black-and-white type
 No detailed description, sorry~
 Changed the screen-on animation (removed it, so there's no animation now) and added the Pro version
 Currently supports Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro
-To see the animated effects, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好p�
+To see the animated effects, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好j�
+jaANIME BIG NAME�ANIME BIG NAME — アニメのタイトルカード、白黒の大きな文字
+詳しい説明はありません、すみません～
+画面点灯時のアニメーションを変更し（削除したので、今はアニメーションがありません）、Pro版を追加しました
+現在 Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro に対応しています
+動きのある効果、常時表示(AOD)、使い方は、小紅書（RedNote）の @叫我Brin就好 をご覧くださいp�
 com.skillman.bwlb保卫萝卜	quick_app"QiYongWu*#astrobox-resource-com-skillman-bwlb2e648990:media/logo.pngBmedia/分组_2 (1).pngJ保卫萝卜J塔防J游戏J经典J经典塔防游戏RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
@@ -1322,9 +1338,20 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb11nfcZxmb11Zxmb10pZxmb9Zxmb9pZxmws4Z
 force_paidp�
 com.xbstudio.xiugoumetro修狗地铁逃生	quick_app"xbtnb**astrobox-resource-com-xbstudio-xiugoumetro2c475bc6:media/73854.pngBmedia/73852.jpgJ撤离J动作J战备J搜集RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws4Zxmws5b
-force_paidp�
-979809915926摇晃骰子 DICE CLOCK	watchface"	DevonStee*astrobox-resource-9798099159262b6454c1:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J骰子J	摇一摇J红色J黑色J游戏J互动JAODRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pZxmb9Zxmws541Zxmrw6b
-force_paidp�
+force_paidp�
+979809915926摇晃骰子 DICE CLOCK	watchface"	DevonStee*astrobox-resource-97980991592625ca3a28:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J骰子J	摇一摇J红色J黑色J游戏J互动JAODRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pZxmb9Zxmws541Zxmrw6b
+force_paidj�
+en
+DICE CLOCK�DICE CLOCK — dice clock, shake to roll. Read the time from dice pips; shake it and it also works as dice, fun for parties.
+
+
+2026.11.9 update: added support for Smart Band 9, S5 41mm and REDMI Watch 6; shaking can now roll 1 / 3 / 5 dice; fixed the screen-on animation getting slow
+
+2026.11.8 was a fairly big optimization update: 1. Optimized the animation structure, 2. Changed the dice color to ivory white, 3. Changed the number of dice to 1, 3, 5 (based on community feedback); apparently 5 dice actually get used at drinking games, I don't drink so I wouldn't know hh 4. (Logic improvement) The result after shaking now stays fixed, and goes away after you tap the screen
+
+Currently supports Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro (10 / 11 incl. NFC). REDMI Watch seems to be able to load the band's bin, a strange logic, but people in the community have been found using it~
+
+2026.11.2 small update: added date and battery, and also made a Smart Band 9 Pro / 10 Pro version. To see it in action and detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好p�
 com.SkillMan.wrist-chessroom环间桌游	quick_app"QiYongWu*.astrobox-resource-com-skillman-wrist-chessroom2349308c:media/icon.pngBmedia/分组_3 (1).pngJ桌游J扑克牌游戏J21点J	斗地主J	炸金花J三公J牛牛J德州扑克J皇帝牌对决J	大富翁J谁是卧底J骗子酒馆RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5bpaidp�
@@ -1396,17 +1423,29 @@ xmrw5xringZxmrw5Zxmrw6Zxmws5Zxmws4p�
 xmrw5xringZxmrw6p�
 com.uzens.calculator矩阵计算器	quick_app"jes-benjamin*com.uzens.calculator2770e125:media/29793.pngBmedia/29908.pngJ实用工具J	计算机J工具RxiaomiZxmws4Z
 xmws4xringZxmws3Zxmws441Zxmws5Zxmrw5Z
-xmrw5xringZxmrw6Zxmb10nfcZxmb10Zxmb10pZxmb9pZxmb9Zxmb11Zxmws541Zxmb11nfcp�
-979834306768剧院 OPERA MARQUEE	watchface"	DevonStee*astrobox-resource-9798343067682983dc62:media/01-icon.pngBmedia/02-cover.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J剧院J灯泡J点阵J彩色J复古J秒数J	大数字J黑色JAODJ小米手环表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pj�
+xmrw5xringZxmrw6Zxmb10nfcZxmb10Zxmb10pZxmb9pZxmb9Zxmb11Zxmws541Zxmb11nfcp�
+979834306768剧院 OPERA MARQUEE	watchface"	DevonStee*astrobox-resource-9798343067682e1834b7:media/01-icon.pngBmedia/02-cover.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J剧院J灯泡J点阵J彩色J复古J秒数J	大数字J黑色JAODJ小米手环表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pj�
 enOPERA MARQUEE�OPERA MARQUEE — theater, colored light-bulb dot matrix
 An experiment in dot-style animation, free to take
 Currently supports Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro
-To see the animated effects, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好p�
-979864763804碎光锦鲤 KOI HALO	watchface"	DevonStee*astrobox-resource-979864763804298d648f:media/01-icon.pngBmedia/02-cover.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J锦鲤J鱼J颗粒光晕J点阵数字J互动J摸鱼J黑色JAODJ小米手环10J小米手环11J小米手环10ProRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pb
-force_paidp�
-com.ysnb.sgs	三国杀	quick_app"sbsb1008*sgs208cce17:!media/Image_1794650726798_863.jpgB$media/宣传图-浅色版-大图.jpgJ	三国杀J免费J游戏RxiaomiZxmb10pZxmb11Zxmb11nfcZxmb10Zxmb10nfcZxmb9pp�
-979832242055白色机器人 TRICOLOR FRAME	watchface"	DevonStee*astrobox-resource-979832242055282ed2ab:media/01-icon.pngBmedia/02-cover.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J	机器人J机甲J白色J	红蓝黄J	驾驶舱J	大数字J心率J电量JAODJ小米手环表盘RxiaomiZxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
-force_paidp�
+To see the animated effects, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好j�
+ja劇場 OPERA MARQUEE�OPERA MARQUEE — 劇場、カラフルな電球のドットマトリクス
+ドット状のアニメーションを試してみました。ご自由にどうぞ
+現在 Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro に対応しています
+動きのある効果、常時表示(AOD)、使い方は、小紅書（RedNote）の @叫我Brin就好 をご覧くださいp�
+979864763804碎光锦鲤 KOI HALO	watchface"	DevonStee*astrobox-resource-97986476380425ebc2c8:media/01-icon.pngBmedia/02-cover.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J锦鲤J鱼J颗粒光晕J点阵数字J互动J摸鱼J黑色JAODJ小米手环10J小米手环11J小米手环10ProRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pb
+force_paidj�
+enKOI HALO�KOI HALO — shattered-light koi, particle halo, dot-matrix digits
+Koi that turn into shattered-light particles when tapped. "Drunk, I forgot the sky was in the water; a boat full of clear dreams weighs down the river of stars"
+Currently supports Xiaomi Smart Band 10 / 11 (incl. NFC) / 9 Pro / 10 Pro
+For more animations and AOD effects, see Xiaohongshu (RedNote) @叫我Brin就好.p�
+com.ysnb.sgs	三国杀	quick_app"sbsb1008*sgs208cce17:!media/Image_1794650726798_863.jpgB$media/宣传图-浅色版-大图.jpgJ	三国杀J免费J游戏RxiaomiZxmb10pZxmb11Zxmb11nfcZxmb10Zxmb10nfcZxmb9pp�
+979832242055白色机器人 TRICOLOR FRAME	watchface"	DevonStee*astrobox-resource-9798322420552a3fd95b:media/01-icon.pngBmedia/02-cover.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J	机器人J机甲J白色J	红蓝黄J	驾驶舱J	大数字J心率J电量JAODJ小米手环表盘RxiaomiZxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
+force_paidj�
+enTRICOLOR FRAME�TRICOLOR FRAME — white robot, white, blue, red and yellow
+Not much more to say haha, it'll be updated gradually; I think some mecha motion features could be added
+Currently supports Xiaomi Smart Band 10 / 11 (incl. NFC) / 9 Pro / 10 Pro
+All content and ideas can be viewed on Xiaohongshu (RedNote) @叫我Brin就好p�
 979820260926Chaos	watchface"WenHuaYiYang*astrobox-resource-97982026092629688b7e:media/chaos_icon_resized.pngBmedia/desc.pngJ模块J美化JChaosJ工具RxiaomiZxmb10pZxmb9pp�
 com.arenatiles.band别踩白块	quick_app"huangchengkeqi-spec*%astrobox-resource-com-arenatiles-band29c7a481:/media/钢琴块-应用图标-480x480-压缩.pngB.media/ad5d0312-acc7-407c-b1cd-7ba99e627829.pngJ休闲J即时J娱乐J手速J反应J动作RxiaomiZxmb10pp�
 com.doom.wadloaderDOOM WAD LOADER	quick_app"IRKBI*$astrobox-resource-com-doom-wadloader223ee4ce:media/icon.pngBmedia/IMG_20261115_090853.pngJdoomJ工具J	接收器RxiaomiZxmb10pp�
@@ -1896,12 +1935,34 @@ Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6
 AstroBox can't host Live Photos. For the screen-on and AOD animations and detailed usage, check Xiaohongshu (RedNote) **@叫我Brin就好**p�
 com.baka.megaslap扇耳光大赛	quick_app"Nyx-233*astrobox-resource-megaslap296781b1:media/app-logo.pngBmedia/download.jpgJ游戏J	加速度J扇巴掌大赛RxiaomiZxmb10pZxmb9pb
 force_paidp�
-979821740601流光 · FLUX	watchface"infatuation326*astrobox-resource-979821740601248c6060:media/logo_flux_512.pngB media/cover_flux_3d_1200x800.pngJ极简J动态表盘J流光J	多配色J液态渐变J	大数字RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
-979896836797拿好登机牌 BOARDING PASS	watchface"	DevonStee*astrobox-resource-9798968367972d92ecc7:media/01-图标-1比1.pngBmedia/02-封面-3比2-pro.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J	五合一J合集J	多款式J航空J机场J雷达J	地平仪J舷窗J地球JAODJ小米手环9ProJ小米手环10ProRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pb
-force_paidp�
+979821740601流光 · FLUX	watchface"infatuation326*astrobox-resource-979821740601248c6060:media/logo_flux_512.pngB media/cover_flux_3d_1200x800.pngJ极简J动态表盘J流光J	多配色J液态渐变J	大数字RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
+979896836797拿好登机牌 BOARDING PASS	watchface"	DevonStee*astrobox-resource-9798968367972e2f1527:media/01-图标-1比1.pngBmedia/02-封面-3比2-pro.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J	五合一J合集J	多款式J航空J机场J雷达J	地平仪J舷窗J地球JAODJ小米手环9ProJ小米手环10ProRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pb
+force_paidj�
+enBOARDING PASS�At users' request, I tried merging several flight-themed faces into one face. It only takes up one face slot, and **long-press to switch**, so it's easier to rotate between them, and you can fit more faces too😂
+
+## This update
+- The window is split into two styles: **Night Flight Photos** and **Day & Night Journey**, for six styles in total
+- The window now has a black cabin wall and a larger opening, so the night photos look clearer
+- Day & Night Journey brings back the drawn night-flight city
+
+## What's inside
+- Baggage carousel
+- Attitude indicator
+- Radar
+- Window, Night Flight Photos: harbor, aurora, orbital airglow, starry coastline
+- Window, Day & Night Journey: early morning, sea of clouds, terminator line, night-flight city
+- Vzor
+
+## Old friends
+If you bought **three or more** flight-series faces before November 2, you'll automatically get a redemption code for this one. If I forget, just remind me through the Afdian backend.
+
+## Supported devices
+Xiaomi Smart Band 10 / 11 (incl. NFC) / 9 Pro / 10 Pro
+
+Follow me on Xiaohongshu (RedNote) **@叫我Brin就好** and join the group chatp�
 com.tmcat.timerTtimer	quick_app"TMcatt*Ttimer2267977b:media/icon.pngBmedia/Ttimer封面new3.pngJ魔方J工具J	计时器RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10pp�
-979888279251MD EDGE TRACK	watchface"	DevonStee*astrobox-resource-9798882792512210ec80:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J简约设计J	大数字J	进度环J步数J	卡路里J运动J紫色J黑色JAODJ小米手环表盘J小米手环9J小米手环9ProJ小米手环10ProJREDMI Watch 5J红米手表5JREDMI Watch 6J红米手表6RxiaomiZxmb9Zxmb9pZxmb10pZxmrw6Zxmrw5Zxmb10Zxmb10nfcZxmb11Zxmb11nfcj�
+xmrw5xringZxmrw6Zxmb10pp�
+979888279251MD EDGE TRACK	watchface"	DevonStee*astrobox-resource-9798882792512fbdfe1f:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J简约设计J	大数字J	进度环J步数J	卡路里J运动J紫色J黑色JAODJ小米手环表盘J小米手环9J小米手环9ProJ小米手环10ProJREDMI Watch 5J红米手表5JREDMI Watch 6J红米手表6RxiaomiZxmb9Zxmb9pZxmb10pZxmrw6Zxmrw5Zxmb10Zxmb10nfcZxmb11Zxmb11nfcj�
 enMD EDGE TRACK�## This update
 
 - Added **Xiaomi Smart Band 9**, **Xiaomi Smart Band 9 Pro / 10 Pro**, **REDMI Watch 5 / 6**
@@ -1917,7 +1978,23 @@ xmrw5xringZxmrw6Zxmb10pp�
 
 A progress ring along the edge, big time digits. YES GOOGLE YES
 
-Come over to Xiaohongshu (RedNote) @叫我Brin就好 to share, chat and enter giveawaysp�
+Come over to Xiaohongshu (RedNote) @叫我Brin就好 to share, chat and enter giveawaysj�
+jaMD EDGE TRACK�## 今回のアップデート
+
+- **Xiaomi Smart Band 9**、**Xiaomi Smart Band 9 Pro / 10 Pro**、**REDMI Watch 5 / 6** に対応しました
+
+## 対応デバイス
+
+- Xiaomi Smart Band 10 / 11（NFC版含む）
+- Xiaomi Smart Band 9
+- Xiaomi Smart Band 9 Pro / 10 Pro
+- REDMI Watch 5 / 6
+
+## 説明
+
+縁に沿った進捗リングと、大きな文字の時刻。YES GOOGLE YES
+
+小紅書（RedNote）の @叫我Brin就好 で、シェアや交流、プレゼント抽選にぜひご参加くださいp�
 979810658478MD COOKIE CLOCK	watchface"	DevonStee*astrobox-resource-9798106584782f123b26:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JMaterial DesignJ紫色J指针J饼干J日期J步数JAODJ小米手环9J米环9JXiaomi Smart Band 9RxiaomiZxmb9Zxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidj�
 enMD COOKIE CLOCK�## This update
@@ -1939,8 +2016,8 @@ Read the time from the hands on the cookie; the space below is for the date and 
 
 Update: made Smart Band 9 Pro / 10 Pro versions, and also added a REDMI Watch 6 version
 
-To see the animations, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好p�
-979879234523MD EDGE PATTERN	watchface"	DevonStee*astrobox-resource-979879234523278691e3:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J点阵J	大数字J花纹J步数J天气J	多配色J粉色J简约设计JAODJ小米手环表盘J小米手环9J小米手环9ProJ小米手环10ProJREDMI Watch 5J红米手表5JREDMI Watch 6J红米手表6RxiaomiZxmb9Zxmb9pZxmb10pZxmrw6Zxmrw5Zxmb10Zxmb10nfcZxmb11Zxmb11nfcj�
+To see the animations, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好p�
+979879234523MD EDGE PATTERN	watchface"	DevonStee*astrobox-resource-9798792345232da3967a:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J点阵J	大数字J花纹J步数J天气J	多配色J粉色J简约设计JAODJ小米手环表盘J小米手环9J小米手环9ProJ小米手环10ProJREDMI Watch 5J红米手表5JREDMI Watch 6J红米手表6RxiaomiZxmb9Zxmb9pZxmb10pZxmrw6Zxmrw5Zxmb10Zxmb10nfcZxmb11Zxmb11nfcj�
 enMD EDGE PATTERN�## This update
 
 - Added **Xiaomi Smart Band 9**, **Xiaomi Smart Band 9 Pro / 10 Pro**, **REDMI Watch 5 / 6**
@@ -1956,8 +2033,24 @@ To see the animations, AOD and how to use it, head over to Xiaohongshu (RedNote)
 
 Dot-pattern digits in seven selectable colors. A recreation of a Fitbit face
 
-To see the animated effects, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好p�
-979810764711MD EDGE SPORT	watchface"	DevonStee*astrobox-resource-979810764711255ba96f:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J七段数字J	大数字J运动J篮球J网球J足球J	羽毛球J	多样式JAODJ小米手环表盘J小米手环9JREDMI Watch 5J红米手表5JREDMI Watch 6J红米手表6RxiaomiZxmb9Zxmrw6Zxmrw5Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pj�
+To see the animated effects, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好j�
+jaMD EDGE PATTERN�## 今回のアップデート
+
+- **Xiaomi Smart Band 9**、**Xiaomi Smart Band 9 Pro / 10 Pro**、**REDMI Watch 5 / 6** に対応しました
+
+## 対応デバイス
+
+- Xiaomi Smart Band 10 / 11（NFC版含む）
+- Xiaomi Smart Band 9
+- Xiaomi Smart Band 9 Pro / 10 Pro
+- REDMI Watch 5 / 6
+
+## 説明
+
+ドット模様の数字で、7色から選べます。Fitbit の文字盤の再現です
+
+動きのある効果、常時表示(AOD)、使い方は、小紅書（RedNote）の @叫我Brin就好 をご覧くださいp�
+979810764711MD EDGE SPORT	watchface"	DevonStee*astrobox-resource-9798107647112c05a2ca:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J七段数字J	大数字J运动J篮球J网球J足球J	羽毛球J	多样式JAODJ小米手环表盘J小米手环9JREDMI Watch 5J红米手表5JREDMI Watch 6J红米手表6RxiaomiZxmb9Zxmrw6Zxmrw5Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pj�
 enMD EDGE SPORT�## This update
 
 - Added **Xiaomi Smart Band 9**, **REDMI Watch 5 / 6**
@@ -1973,17 +2066,99 @@ To see the animated effects, AOD and how to use it, head over to Xiaohongshu (Re
 
 Hours, minutes and seconds in three rows of large seven-segment digits; long-press to switch among four styles: basketball, tennis, soccer and badminton. A recreation of a Fitbit face
 
-To see the animated effects, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好p�
-979883638886	SEGMENT34	watchface"	DevonStee*astrobox-resource-97988363888628ef8101:media/01-icon.pngBmedia/02-cover-styles.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J	Segment34J34段码J段码J复古J	琥珀色J月相J天气J	大数字JAODJ小米手环10J小米手环11J小米手环10ProJ	战术红J红色J	多样式J中文天气JREDMI Watch 6J红米手表6J小米手环9RxiaomiZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pZxmrw6b
-force_paidp�
+To see the animated effects, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好j�
+jaMD EDGE SPORT�## 今回のアップデート
+
+- **Xiaomi Smart Band 9**、**REDMI Watch 5 / 6** に対応しました
+
+## 対応デバイス
+
+- Xiaomi Smart Band 10 / 11（NFC版含む）
+- Xiaomi Smart Band 9
+- Xiaomi Smart Band 9 Pro / 10 Pro
+- REDMI Watch 5 / 6
+
+## 説明
+
+時・分・秒を3行の大きな7セグメント数字で表示し、長押しでバスケットボール／テニス／サッカー／バドミントンの4つのスタイルを切り替えられます。Fitbit の文字盤の再現です
+
+動きのある効果、常時表示(AOD)、使い方は、小紅書（RedNote）の @叫我Brin就好 をご覧くださいp�
+
+979883638886	SEGMENT34	watchface"	DevonStee*astrobox-resource-97988363888620c3f4ad:media/01-icon.pngBmedia/02-cover-styles.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J	Segment34J34段码J段码J复古J	琥珀色J月相J天气J	大数字JAODJ小米手环10J小米手环11J小米手环10ProJ	战术红J红色J	多样式J中文天气JREDMI Watch 6J红米手表6J小米手环9RxiaomiZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pZxmrw6b
+force_paidj�
+en	SEGMENT34�## This update
+
+- Added **Xiaomi Smart Band 9**, also with the Amber and Tactical Red styles; long-press the face and switch under "Styles"
+
+## Supported devices
+
+- Xiaomi Smart Band 10 / 11 (incl. NFC)
+- Xiaomi Smart Band 9
+- Xiaomi Smart Band 9 Pro / 10 Pro
+- REDMI Watch 6
+
+## Notes
+
+Includes moon phase, sunrise and sunset times, weather, battery and temperature. Although it's a port of an open-source face (based on ludw's Segment34 MkII, MIT), it took a lot more effort than expected; for example, layouts that didn't fit and the positioning were all optimized
+
+**To receive weather, wind direction and similar info, after connecting with AstroBox, ⚠️ reconnect to Mi Fitness (you have to remove the Bluetooth pairing each time). A bit of a hassle, sorry**
+
+More animations and AOD effects on Xiaohongshu (RedNote) @叫我Brin就好p�
 com.zb26.cc.mfstd.jiahaokuaipao嘉豪快跑	quick_app"jinmohan*.astrobox-resource-com-zb26-mfstd-jiahaokuaipao21b88271:media/logo.pngBmedia/haibao.pngJ跑酷J地铁跑酷J休闲J摸鱼J养成J酷跑J抽卡J收集J动作J解压J游戏J奶龙J嘉豪J嘉豪快跑RxiaomiZxmrw5Zxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pb
-force_paidp�
-979812491371傅里叶 EPICYCLE CLOCK	watchface"	DevonStee*astrobox-resource-9798124913712cc9d13e:media/01-icon.pngBmedia/02-cover-v3.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J轨道J	傅里叶J	黑白橙J数字时钟JAODJ小米手环10J小米手环11JREDMI Watch 6J红米手表6J红米Watch6RxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pb
-force_paidp�
+force_paidp�
+979812491371傅里叶 EPICYCLE CLOCK	watchface"	DevonStee*astrobox-resource-9798124913712b5f18a9:media/01-icon.pngBmedia/02-cover-v3.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J轨道J	傅里叶J	黑白橙J数字时钟JAODJ小米手环10J小米手环11JREDMI Watch 6J红米手表6J红米Watch6RxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pb
+force_paidj�
+enEPICYCLE CLOCK�## This update
+
+- Added **REDMI Watch 6**
+
+## Supported devices
+
+- Xiaomi Smart Band 10 / 11 (incl. NFC)
+- Xiaomi Smart Band 9 Pro / 10 Pro
+- REDMI Watch 6
+
+## Notes
+
+EPICYCLE CLOCK — digits drawn by epicycles, black, white and orange
+
+Math has no design feel? Digit animations can all be described as the motion of pixels. How to observe them, and give them the feel of a mechanical movement ticking.
+
+A Bezier curve with 4 variables can describe a great many motions, pauses and light sweeps. This is my attempt.
+
+As for live photos, the animation and AOD effects can be seen on Xiaohongshu (RedNote) @叫我Brin就好.
+
+This update adds the Pro square-screen version, and the background is now pure black.p�
 979816979482
-PUFF CROWD	watchface"	DevonStee*astrobox-resource-97981697948227e33caf:media/01-icon.pngBmedia/02-cover.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J气球J	大数字J彩色J天空J	双样式JAODJ小米手环表盘J可爱J飞翔J糖果J少女J清新J简明J简单数字J小米手环9ProJ
+PUFF CROWD	watchface"	DevonStee*astrobox-resource-9798169794822207daf5:media/01-icon.pngBmedia/02-cover.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J气球J	大数字J彩色J天空J	双样式JAODJ小米手环表盘J可爱J飞翔J糖果J少女J清新J简明J简单数字J小米手环9ProJ
 米环9ProJ小米手环10ProJ米环10ProJREDMI Watch 6J红米手表6J红米Watch6RxiaomiZxmb9pZxmb10pZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcb
-force_paidp�
+force_paidj�
+en
+PUFF CROWD�## This update
+
+- Added **Xiaomi Smart Band 9 Pro / 10 Pro** and **REDMI Watch 6**
+
+## Supported devices
+
+- Xiaomi Smart Band 10 / 11 (incl. NFC)
+- Xiaomi Smart Band 9 Pro / 10 Pro
+- REDMI Watch 6
+
+## Notes
+
+PUFF CROWD — balloon digits, sky and night
+
+Colorful digits, soft, cute and crowded like balloons, full of a lively breathing feel.
+
+On screen-on, the digits gradually puff up from thin lines; every time the minute changes, the digits softly re-inflate.
+
+It also has two built-in backgrounds, "Summer Sky" and "Pure Black Night"; night mode saves even more power.
+
+The small balloon in the bottom right shrinks and changes color with the battery level, and the bottom left shows a simple date.
+
+This face is [actually] offered for free; you're welcome to join the group chat and take part in events!!! Of course, you're also very welcome to buy it to support future independent work.
+
+Fan perk: follow @叫我Brin就好 on Xiaohongshu (RedNote) and join the fan group chat! I'll try to give out redemption codes for specific paid faces in the group every month, as thanks for everyone's support and company.p�
 979862557057	MD TUNNEL	watchface"	DevonStee*astrobox-resource-9798625570572435f931:media/01-图标-1比1.pngB media/02-封面-3比2-概念.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JMaterial DesignJ纸雕J蓝色J	陶土色J层叠J	大数字JAODJ小米手环9J米环9JXiaomi Smart Band 9RxiaomiZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pZxmrw6b
 force_paidj�
 en	MD TUNNEL�## This update
@@ -2063,9 +2238,33 @@ The beacon at the top of the tower flashes toward you about every 4 seconds, and
 
 Update: added a REDMI Watch 6 version
 
-Due to AstroBox platform limits, Live Photos can't be uploaded. To see the screen-on and AOD animations, plus detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好p�
-979856614572CAT COURT&设计师合作款	watchface"	DevonStee*astrobox-resource-97985661457221baa583:media/01-图标-1比1.pngBmedia/02-封面-3比2-v2.webpJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11JREDMI Watch 6J表盘J小米表盘J猫J猫猫J可爱J	扑克牌J卡牌J手绘J翻牌动画JAODJ小米手环9J米环9JXiaomi Smart Band 9RxiaomiZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb10pZxmb9pZxmrw6b
-force_paidp�
+Due to AstroBox platform limits, Live Photos can't be uploaded. To see the screen-on and AOD animations, plus detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好p�
+979856614572CAT COURT&设计师合作款	watchface"	DevonStee*astrobox-resource-9798566145722dd5613f:media/01-图标-1比1.pngBmedia/02-封面-3比2-v2.webpJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11JREDMI Watch 6J表盘J小米表盘J猫J猫猫J可爱J	扑克牌J卡牌J手绘J翻牌动画JAODJ小米手环9J米环9JXiaomi Smart Band 9RxiaomiZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb10pZxmb9pZxmrw6b
+force_paidj�
+en	CAT COURT�## This update
+
+- Added **Xiaomi Smart Band 9**
+
+## Supported devices
+
+- Xiaomi Smart Band 10 / 11 (incl. NFC)
+- Xiaomi Smart Band 9
+- Xiaomi Smart Band 9 Pro / 10 Pro
+- REDMI Watch 6
+
+## Notes
+
+CAT COURT — cat cards, hand-drawn cat court cards
+
+Ten hand-drawn cats take turns being the digits, four stacked cards show the time, and the cards flip when you raise your wrist. Mostly about being cute.
+
+Supports Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro, REDMI Watch 6
+
+Because of AstroBox platform limits, live photos can't be uploaded. To see the screen-on and AOD animations, plus detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好
+
+Shares a purchase link with the earlier tarot card-flip face TAROT ARCANA. If you already bought the tarot one, you don't need to buy again.
+
+The illustrator is Xiaohongshu (RedNote) @鱼丸不是丸, collaborating with permission. Secretly my personal favorite.p�
 979884106337彩虹弹簧 RAINBOW SLINKY	watchface"	DevonStee*astrobox-resource-9798841063372b7c5155:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J彩虹J弹簧J玩具J彩色J	大数字J亮屏动画JAODJ小米手环9J米环9JXiaomi Smart Band 9RxiaomiZxmb9Zxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidj�
 enRAINBOW SLINKY�## This update
@@ -2087,12 +2286,46 @@ The time is hidden in a rainbow slinky; a face I made purely for fun
 
 Update: made Smart Band 9 Pro / 10 Pro versions, and also added a REDMI Watch 6 version
 
-Due to AstroBox platform limits, Live Photos can't be uploaded. To see how it actually looks, and detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好p�
-979867498017红色机器人 CRIMSON VISOR	watchface"	DevonStee*astrobox-resource-979867498017298074bd:media/01-icon.pngBmedia/02-cover.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J机甲J红色J	机器人J装甲J	大数字J心率J电量JAODJ小米手环表盘J小米手环10 ProJREDMI Watch 6J红米手表6J红米Watch6RxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pb
-force_paidp�
-979815191696唱针时刻 VINYL CUT	watchface"	DevonStee*astrobox-resource-97981519169629acf48c:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J黑胶J唱片J唱针J复古J红色J秒J	电量灯JAODJ小米手环表盘JREDMI Watch 6J红米手表6J红米Watch6JREDMI Watch 5J红米手表5J红米Watch5RxiaomiZxmrw6Zxmrw5Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pb
-force_paidp�	
-979873680166高迪碎瓷 GAUDI	watchface"	DevonStee*astrobox-resource-9798736801662e1b55b2:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJ小米J高迪J瓷J五彩J小米手环9J米环9JXiaomi Smart Band 9JREDMI Watch 5J红米手表5J红米Watch5RxiaomiZxmb9Zxmrw5Zxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
+Due to AstroBox platform limits, Live Photos can't be uploaded. To see how it actually looks, and detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好p�
+979867498017红色机器人 CRIMSON VISOR	watchface"	DevonStee*astrobox-resource-97986749801728cbe45e:media/01-icon.pngBmedia/02-cover.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J机甲J红色J	机器人J装甲J	大数字J心率J电量JAODJ小米手环表盘J小米手环10 ProJREDMI Watch 6J红米手表6J红米Watch6RxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pb
+force_paidj�
+enCRIMSON VISOR�## This update
+
+- Added **REDMI Watch 6**
+
+## Supported devices
+
+- Xiaomi Smart Band 10 / 11 (incl. NFC)
+- Xiaomi Smart Band 9 Pro / 10 Pro
+- REDMI Watch 6
+
+## Notes
+
+CRIMSON VISOR — red robot, mecha color scheme
+
+Time, red armor, visor.
+
+All content and ideas can be viewed on Xiaohongshu (RedNote) @叫我Brin就好p�
+979815191696唱针时刻 VINYL CUT	watchface"	DevonStee*astrobox-resource-9798151916962e8e1133:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J黑胶J唱片J唱针J复古J红色J秒J	电量灯JAODJ小米手环表盘JREDMI Watch 6J红米手表6J红米Watch6JREDMI Watch 5J红米手表5J红米Watch5RxiaomiZxmrw6Zxmrw5Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pb
+force_paidj�
+en	VINYL CUT�## This update
+
+- Added **REDMI Watch 5 / 6**
+
+## Supported devices
+
+- Xiaomi Smart Band 10 / 11 (incl. NFC)
+- Xiaomi Smart Band 9 Pro / 10 Pro
+- REDMI Watch 5 / 6
+
+## Notes
+
+VINYL CUT — stylus moment, vinyl record
+
+A spinning vinyl record; going down, it's seconds, minutes, then hours
+
+See the animated effects on Xiaohongshu (RedNote); follow me @叫我Brin就好.p�
+979873680166高迪碎瓷 GAUDI	watchface"	DevonStee*astrobox-resource-9798736801662642e919:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJ小米J高迪J瓷J五彩J小米手环9J米环9JXiaomi Smart Band 9JREDMI Watch 5J红米手表5J红米Watch5RxiaomiZxmb9Zxmrw5Zxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidj�
 enGAUDI�## What's new
 
@@ -2117,7 +2350,31 @@ Feel free to follow me on Xiaohongshu (RedNote) @叫我Brin就好. I'll mainly u
 
 This resource uses the Afdian platform linked with AstroBox and is a paid face resource
 
-Update: added a REDMI Watch 6 versionp�	
+Update: added a REDMI Watch 6 versionj�
+jaガウディのタイル GAUDI�## 今回の更新
+
+- **Xiaomi Smart Band 9**、**REDMI Watch 5** を追加
+
+## 対応デバイス
+
+- Xiaomi Smart Band 10 / 11（NFC版含む）
+- Xiaomi Smart Band 9
+- Xiaomi Smart Band 9 Pro / 10 Pro
+- REDMI Watch 5 / 6
+
+## 説明
+
+GAUDI — ガウディの割れタイルモザイク文字盤、コラージュ数字
+
+オリジナル — ガウディの割れタイルを Xiaomi Smart Band に。ずっとガウディ建築の…が好きで...
+
+青と白の割れタイルのコラージュ、骨のような形のモザイク数字、丸い印章の中に曜日と日付。画面点灯時は陽の光がタイルの表面をなでるように通り過ぎ、常時表示(AOD)では暗いモザイクの時刻だけが残ります
+
+小紅書（RedNote）で @叫我Brin就好 をフォローしてもらえると嬉しいです。リソースは主に AstroBox で更新していきます
+
+このリソースは AstroBox と連携した Afdian を利用する有料文字盤です
+
+更新：REDMI Watch 6 版を追加しましたp�	
 979894087442ASCII 艺术 ASCII LEDGER	watchface"	DevonStee*astrobox-resource-97989408744224bcbcfb:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJASCIIJ	琥珀色J	字符画J账本JAODJ	大数字J黄色J简约设计JASCII艺术J小米手环表盘JbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J小米手环9J米环9JXiaomi Smart Band 9JREDMI Watch 5J红米手表5J红米Watch5RxiaomiZxmb9Zxmrw5Zxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidj�
 enASCII ASCII LEDGER�## What's new
@@ -2252,8 +2509,8 @@ XunriPhoto2c3fbbb2:icon.pngB	cover.pngJ实用工具J图库J	快应用J漫�
 xmrw5xringZxmrw6Zxmws4Zxmb10pZxmws5Zxmb11Zxmb11nfcb
 force_paidp�
 979832587903登山赛车	watchface"	sharpice6*astrobox-resource-9798325879032753bde1:media/logo.pngBmedia/dssc.pngJ登山赛车J越野J闯关J原生J横屏RxiaomiZxmb9Zxmb10Zxmb10pZxmb11Zxmb9pZxmrw6b
-force_paidp�
-979895704089ZOOM DIAL MIRROR	watchface"	DevonStee*astrobox-resource-979895704089267dbf5e:media/01-icon.pngBmedia/02-cover.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J放大刻度J指针J橙色J黑色J简约设计J镜像JAODJ小米手环表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pZxmrw6Zxmrw5Zxmb9j�
+force_paidp�
+979895704089ZOOM DIAL MIRROR	watchface"	DevonStee*astrobox-resource-979895704089239e206e:media/01-icon.pngBmedia/02-cover.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J放大刻度J指针J橙色J黑色J简约设计J镜像JAODJ小米手环表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pZxmrw6Zxmrw5Zxmb9j�
 
 enZOOM DIAL MIRROR�	**Zoomed dial · Mirror edition**
 
@@ -2277,7 +2534,30 @@ Next there's a derivative face based on this one, very flashy, using a green lig
 - Xiaomi Smart Band 9 Pro / 10 Pro
 - REDMI Watch 5 / 6
 
-Follow me on Xiaohongshu (RedNote) **@叫我Brin就好**; we drop redemption codes for paid faces every month.p�
+Follow me on Xiaohongshu (RedNote) **@叫我Brin就好**; we drop redemption codes for paid faces every month.j�
+jaZOOM DIAL MIRROR�**拡大した目盛り盤・ミラー版**
+
+ミラー版と呼んでいるのは、私のオリジナル版が実は右下を指しているからです。今回公開するのはミラー版で、グループのメンバーが提案してくれたより自然な見え方です。小紅書（RedNote）のグループメンバーの貴重なアドバイスに感謝します。これは私が初めて作った、数字シリーズ以外の針の文字盤です。
+
+**省電力がこの文字盤の唯一の目的です。** 電池、歩数、心拍数など、時刻の目盛り以外の情報はほぼすべて取り除きました。
+
+考えてみたかったのは、時刻の目盛りを1つだけ残し、背景は真っ黒、余計な光は一切ない、ということです。さて、かっこつけた話はここまでです。本当はもう少し後で公開するつもりでしたが、グループの仲間が早く使いたいと言ってくれたので……
+
+この後、この文字盤をもとにした派生の文字盤も出す予定で、緑の光のグレーティングリングの効果を使ったとても派手なものです。でも正直に言うと、私はやはりこの無料の作品が好きです。
+
+## 今回のアップデート
+
+- 常時表示(AOD)を作り直し、目盛りと数字をより明るくしました
+- Xiaomi Smart Band 9、REDMI Watch 5 / 6 に対応しました
+
+## 対応デバイス
+
+- Xiaomi Smart Band 9
+- Xiaomi Smart Band 10 / 11（NFC版含む）
+- Xiaomi Smart Band 9 Pro / 10 Pro
+- REDMI Watch 5 / 6
+
+小紅書（RedNote）で **@叫我Brin就好** をフォローしてください。毎月、有料文字盤の引き換えコードを配布しています。p�
 979848662443复古未来CRT BULGE	watchface"	DevonStee*astrobox-resource-97984866244324ade572:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘JCRTJ复古J终端J绿色J	荧光屏J	扫描线J雪花J流动J像素字体JAODJ小米手环9J米环9JXiaomi Smart Band 9J小米J红米手表5J红米手表6RxiaomiZxmb9pZxmb10pZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
 force_paidj�
 en	CRT BULGE�## This update
@@ -2305,10 +2585,24 @@ Update: made Smart Band 9 Pro / 10 Pro versions, and also added a REDMI Watch 6 
 
 Pixel font: PxPlus IBM VGA 8x16, by VileR (int10h.org), CC BY-SA 4.0
 
-Oh, and head over to Xiaohongshu (RedNote) @叫我Brin就好 for more details and to share your ideas with mep�
-979874411702NIXIE TUBE PRO	watchface"	DevonStee*astrobox-resource-97987441170225281009:media/01-图标.pngBmedia/02-封面.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J	辉光管JNIXIEJ
+Oh, and head over to Xiaohongshu (RedNote) @叫我Brin就好 for more details and to share your ideas with mep�
+979874411702NIXIE TUBE PRO	watchface"	DevonStee*astrobox-resource-9798744117022323d51b:media/01-图标.pngBmedia/02-封面.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J	辉光管JNIXIEJ
 NIXIE TUBEJ复古J橙色J	大数字JAODJ小米手环10ProJ小米手环9ProJREDMI Watch 6J红米手表6JREDMI Watch 5J红米手表5RxiaomiZxmb9pZxmb10pZxmrw6Zxmrw5b
-force_paidp�
+force_paidj�
+enNIXIE TUBE PRO�## Notes
+
+The square-screen version of the Nixie tube digit face. It doesn't reuse the original NIXIE TUBE line-drawn casing
+
+This version has no screen-on animation
+
+## Supported devices
+
+- Xiaomi Smart Band 9 Pro / 10 Pro
+- REDMI Watch 6 / REDMI Watch 5
+
+For Smart Band 10 / 11, please use the other face, "NIXIE TUBE"
+
+More shared on Xiaohongshu (RedNote) @叫我Brin就好p�
 979865726308地铁跑酷	watchface"	sharpice6*astrobox-resource-97986572630823995ec8:media/logo.pngBmedia/dt.pngJ地铁跑酷J跑酷J刺激RxiaomiZxmb10Zxmb11Zxmb9pZxmb9Zxmb10pZxmrw6b
 force_paidp�
 com.pengminglang.ovalracing像素环线	quick_app"mechanic42d-alt*-astrobox-resource-com-pengminglang-ovalracing2f68fbaa:!media/像素环线-Box图标.webpB"media/像素环线-3比2头图.jpgJ像素环线J赛车游戏J像素街机RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
@@ -2358,8 +2652,8 @@ The animated effects are on Xiaohongshu (RedNote); follow me **@叫我Brin就好
 
 動きのある効果は小紅書（RedNote）でご覧いただけます。**@叫我Brin就好** をぜひフォローしてください。p�
 com.xiaochong.campus小宠校园	quick_app"myyouhh*&astrobox-resource-com-xiaochong-campus2481d604:media/logo.pngBmedia/bu.pngJ养成J宠物J	小游戏J	史莱姆J动画J像素JQ版J萌宠J萌J可爱J街机J抽卡J	回合制J战斗J种田J种植J农场J模拟经营J单机J休闲J治愈J互动J装备J装扮J养殖J小鸡J饲养J家禽RxiaomiZxmb9pZxmb10pb
-force_paidp�
-979866159539MD EDGE MODULAR	watchface"	DevonStee*astrobox-resource-9798661595392a7e0b8f:media/01-图标-1比1.pngBmedia/cover-preview-cw.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JFitbitJfitbitJFITBITJ圆环J心率J	卡路里J步数J天气J紫色J	大数字J简约设计JAODJ小米手环表盘J小米手环9J小米手环9ProJ小米手环10ProJREDMI Watch 5J红米手表5JREDMI Watch 6J红米手表6RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmb9pZxmb10pZxmrw6Zxmrw5j�
+force_paidp�
+979866159539MD EDGE MODULAR	watchface"	DevonStee*astrobox-resource-9798661595392470c943:media/01-图标-1比1.pngBmedia/cover-preview-cw.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JFitbitJfitbitJFITBITJ圆环J心率J	卡路里J步数J天气J紫色J	大数字J简约设计JAODJ小米手环表盘J小米手环9J小米手环9ProJ小米手环10ProJREDMI Watch 5J红米手表5JREDMI Watch 6J红米手表6RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmb9pZxmb10pZxmrw6Zxmrw5j�
 enMD EDGE MODULAR�## This update
 
 - Added **Xiaomi Smart Band 9**, **Xiaomi Smart Band 9 Pro / 10 Pro**, **REDMI Watch 5 / 6**
@@ -2375,10 +2669,26 @@ force_paidp�
 
 Big time digits; the four rings are heart rate, calories, exercise and steps
 
-To see the animated effects, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好p�
+To see the animated effects, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好j�
+jaMD EDGE MODULAR�## 今回のアップデート
+
+- **Xiaomi Smart Band 9**、**Xiaomi Smart Band 9 Pro / 10 Pro**、**REDMI Watch 5 / 6** に対応しました
+
+## 対応デバイス
+
+- Xiaomi Smart Band 10 / 11（NFC版含む）
+- Xiaomi Smart Band 9
+- Xiaomi Smart Band 9 Pro / 10 Pro
+- REDMI Watch 5 / 6
+
+## 説明
+
+大きな文字の時刻で、4つのリングは心拍数、消費カロリー、運動、歩数です
+
+動きのある効果、常時表示(AOD)、使い方は、小紅書（RedNote）の @叫我Brin就好 をご覧くださいp�
 app.kageoto.watch.mi影律播放器模块版	quick_app"Sakurakilove*&astrobox-resource-app-kageoto-watch-mi2ea0a048:media/24341.pngBmedia/29568.webpJ	播放器J音乐J模块J歌曲JcanopousJ蓝牙J音频J拓展RxiaomiZxmb11b
-force_paidp�
-979828324364MD EDGE BOLD TYPE	watchface"	DevonStee*astrobox-resource-9798283243642c0ea03e:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JFitbitJfitbitJFITBITJ大字J	大数字J窄体J粗体J字体J日期J天气J绿色J简约设计JAODJ小米手环表盘J小米手环9J小米手环9ProJ小米手环10ProJREDMI Watch 5J红米手表5JREDMI Watch 6J红米手表6RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmb9pZxmb10pZxmrw6Zxmrw5j�
+force_paidp�
+979828324364MD EDGE BOLD TYPE	watchface"	DevonStee*astrobox-resource-979828324364223e50e5:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JFitbitJfitbitJFITBITJ大字J	大数字J窄体J粗体J字体J日期J天气J绿色J简约设计JAODJ小米手环表盘J小米手环9J小米手环9ProJ小米手环10ProJREDMI Watch 5J红米手表5JREDMI Watch 6J红米手表6RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmb9pZxmb10pZxmrw6Zxmrw5j�
 enMD EDGE BOLD TYPE�## This update
 
 - Added **Xiaomi Smart Band 9**, **Xiaomi Smart Band 9 Pro / 10 Pro**, **REDMI Watch 5 / 6**
@@ -2394,7 +2704,23 @@ force_paidp�
 
 Three rows of large condensed type: time, weekday and date, and temperature
 
-To see the animated effects, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好p�
+To see the animated effects, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好j�
+jaMD EDGE BOLD TYPE�## 今回のアップデート
+
+- **Xiaomi Smart Band 9**、**Xiaomi Smart Band 9 Pro / 10 Pro**、**REDMI Watch 5 / 6** に対応しました
+
+## 対応デバイス
+
+- Xiaomi Smart Band 10 / 11（NFC版含む）
+- Xiaomi Smart Band 9
+- Xiaomi Smart Band 9 Pro / 10 Pro
+- REDMI Watch 5 / 6
+
+## 説明
+
+3行の幅の狭い大きな文字で、時刻、曜日と日付、気温を表示します
+
+動きのある効果、常時表示(AOD)、使い方は、小紅書（RedNote）の @叫我Brin就好 をご覧くださいp�
 com.tinyshadows.band!小小的身影，重叠的内心	quick_app"mcpotato1123*&astrobox-resource-com-tinyshadows-band2f5d1426:media/icon.pngB media/cover-1800x1200-简洁.jpgJGalgameJ小小身影J游戏RxiaomiZxmb9pp�
 (com.nekopotato.thewhitenightInlatesummer夏末白夜	quick_app"mcpotato1123*:astrobox-resource-com-nekopotato-thewhitenightinlatesummer2f6cc2ed:media/icon.pngBmedia/cover.webpJ视觉小说JGalgameJ国产GalgameRxiaomiZxmb9pp�
 979829609909MD CAIRN	watchface"	DevonStee*astrobox-resource-97982960990926be34a6:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JMaterial DesignJ垒石J蓝色J杏色J	大数字J可编辑快捷键JAODJ小米手环9ProJ小米手环10ProJREDMI Watch 6J红米手表6JREDMI Watch 5J红米手表5RxiaomiZxmb9pZxmb10pZxmrw6Zxmrw5Zxmb10Zxmb10nfcZxmb11Zxmb11nfcb
@@ -2417,9 +2743,25 @@ haptic_rtpJ震动J音乐RxiaomiZxmb10pp�
 com.yg.huarong	华容道	quick_app"sinmyz* astrobox-resource-com-yg-huarong2ed220d9:media/4747.pngBmedia/5059.jpgJ	快应用J游戏J幼儿益智RxiaomiZxmws3Zxmrw6p�
 xyz.bksystem.qjm取件码Pro	quick_app"	BKbkNB666*QUJIANMAPro2a01a478:media/icon.pngB*media/640dff729c455e895357c2409a3a9509.pngJ快递J	取件码J物流J取件J取件码ProRxiaomiZ
 xmrw5xringZxmws3Zxmws4Zxmb9pZxmb10pZxmb10Zxmb9b
-force_paidp�
-979837752457橙卡 COLOR CARDS	watchface"	DevonStee*astrobox-resource-97983775245725c46ad1:media/01-icon.pngBmedia/02-cover-v2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J彩色卡片J五色切换J	大数字J圆润JAODJProJ小米手环表盘J红米手表6JREDMI Watch 6J红米手表5JREDMI Watch 5RxiaomiZxmrw6Zxmrw5Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmb9pZxmb10pb
-force_paidp�
+force_paidp�
+979837752457橙卡 COLOR CARDS	watchface"	DevonStee*astrobox-resource-97983775245727c01930:media/01-icon.pngBmedia/02-cover-v2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J彩色卡片J五色切换J	大数字J圆润JAODJProJ小米手环表盘J红米手表6JREDMI Watch 6J红米手表5JREDMI Watch 5RxiaomiZxmrw6Zxmrw5Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmb9pZxmb10pb
+force_paidj�
+enCOLOR CARDS�COLOR CARDS — colorful data cards, four-color switching
+The upper part shows the calendar, steps, heart rate and battery, and each can be tapped to open the matching app on the band
+
+Below that, I show the time in a fairly large, very clear font
+
+The idea for this face came from the Xiaohongshu (RedNote) community: a healthcare worker replied to me at around 3 a.m., hoping to be able to read some information while keeping it fairly simple, so they could see some messages. For a long time I didn't know how to do it, so I thought I'd go with a direct, natural arrangement,
+
+Showing lots of information on a face without it getting cluttered is a real design problem. It's hard because providing information and providing a clean screen pull in opposite directions; big-and-complete is just simple piling up, and I didn't want that. This is one of my very early faces (from around September '26), and I'm releasing it now for friends who need it,
+
+Also, the Pro version has been updated, supporting Xiaomi Smart Band 10, Xiaomi Smart Band 11 and the numbered and NFC series, as well as Xiaomi Smart Band 9, Xiaomi Smart Band 9 Pro and Xiaomi Smart Band 10 Pro, plus REDMI Watch 6 and REDMI Watch 5.
+
+Also, I'll donate this face's income from November and December through Tencent Charity, and will post it on my Afdian page at that time
+
+One More Thing: this one should be the free giveaway for December 2026; you can join my Xiaohongshu (RedNote) group (@叫我Brin就好) early and wait for the new event hh.
+
+Thanks, everyone, for clicking in and reading; the community's support, feedback and comments are what keep me making thesep�
 com.keal.countdowndays腕上倒数日	quick_app"Weal445*daoshu2ae6e503:media/14578.pngBmedia/14608.pngJ	倒数日J时间J	小工具RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
 force_paidp�
