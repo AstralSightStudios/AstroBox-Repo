@@ -1,4 +1,4 @@
- ����2�AGP��5�O��:��Ȟ�<�[�@��
+ f��Uz�e����?%kS�a��{e���5T�[��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1377,8 +1377,14 @@ Just look at the pictures, my brain cells are dead
 The new version is out, with a more three-dimensional black hole effect.
 
 Currently supports Xiaomi Smart Band 10 / 11 (incl. NFC) / 9 Pro / 10 Pro
-See the animated effects on Xiaohongshu (RedNote); follow me @叫我Brin就好.p�	
-979896150168ANIME BIG NAME	watchface"	DevonStee*astrobox-resource-97989615016829f4ac94:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J动漫J	二次元J动画J	标题卡J黑白J	明朝体J	大数字J日文J星期JAODRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pj�
+See the animated effects on Xiaohongshu (RedNote); follow me @叫我Brin就好.p�
+979896150168ANIME BIG NAME	watchface"	DevonStee*astrobox-resource-97989615016826728832:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J动漫J	二次元J动画J	标题卡J黑白J	明朝体J	大数字J日文J星期JAODJ
+Mi Band 10JXiaomi Smart Band 10J小米手环10J
+Mi Band 11JXiaomi Smart Band 11J小米手环11JMi Band 9 ProJ小米手环9ProJMi Band 10 ProJ小米手环10ProJ
+watch faceJXiaomiJXiaomi Smart BandJMi BandJ小米手环表盘JウォッチフェイスJ	文字盤JシャオミJスマートバンドJanimeJ	アニメJotakuJanimatedJアニメーションJ
+title cardJタイトルカードJ
+monochromeJモノクロJMinchoJ
+big digitsJ大きい数字JJapaneseJ	日本語JweekdayJ曜日JfreeJ無料RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pj�
 enANIME BIG NAME�ANIME BIG NAME — anime title card, big black-and-white type
 No detailed description, sorry~
 Changed the screen-on animation (removed it, so there's no animation now) and added the Pro version
