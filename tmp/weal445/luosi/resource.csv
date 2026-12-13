@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-com.wrist.screwpuzzle,打个螺丝,quick_app,Weal445,luosi,e0bd1fe,media/14859.png,media/14858.png,打螺丝;益智;闯关;解谜,xiaomi,xmrw5;xmrw6;xmrw5xring;xmb9p;xmb10p;xmb9;xmb11nfc;xmb11;xmb10nfc;xmb10,force_paid
+cc.kealnb.screwpuzzle,打个螺丝,quick_app,Weal445,luosi,19cac92,media/14859.png,media/14858.png,打螺丝;益智;闯关;解谜,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
