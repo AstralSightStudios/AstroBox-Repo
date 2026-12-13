@@ -1,4 +1,4 @@
- |�q����P��[��'$o�P�=��,�(��
+ ����2�AGP��5�O��:��Ȟ�<�[�@��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -2578,8 +2578,12 @@ XunriPhoto2c3fbbb2:icon.pngB	cover.pngJ实用工具J图库J	快应用J漫�
 xmrw5xringZxmrw6Zxmws4Zxmb10pZxmws5Zxmb11Zxmb11nfcb
 force_paidp�
 979832587903登山赛车	watchface"	sharpice6*astrobox-resource-9798325879032753bde1:media/logo.pngBmedia/dssc.pngJ登山赛车J越野J闯关J原生J横屏RxiaomiZxmb9Zxmb10Zxmb10pZxmb11Zxmb9pZxmrw6b
-force_paidp�
-979895704089ZOOM DIAL MIRROR	watchface"	DevonStee*astrobox-resource-979895704089239e206e:media/01-icon.pngBmedia/02-cover.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J放大刻度J指针J橙色J黑色J简约设计J镜像JAODJ小米手环表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pZxmrw6Zxmrw5Zxmb9j�
+force_paidp�
+979895704089ZOOM DIAL MIRROR	watchface"	DevonStee*astrobox-resource-979895704089281b0a88:media/01-icon.pngBmedia/02-cover.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J放大刻度J指针J橙色J黑色J简约设计J镜像JAODJ小米手环表盘J
+Mi Band 10JXiaomi Smart Band 10J小米手环10J
+Mi Band 11JXiaomi Smart Band 11J小米手环11JMi Band 9 ProJ小米手环9ProJMi Band 10 ProJ小米手环10ProJRedmi Watch 6J红米手表6JRedmi Watch 5J红米手表5J	Mi Band 9JXiaomi Smart Band 9J小米手环9J
+watch faceJXiaomiJXiaomi Smart BandJMi BandJウォッチフェイスJ	文字盤JシャオミJスマートバンドJzoomed dialJ拡大目盛りJanalogJアナログJ
+minimalistJミニマルJmirrorJ	ミラーJfreeJ無料JorangeJオレンジJblackJ黒RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pZxmrw6Zxmrw5Zxmb9j�
 
 enZOOM DIAL MIRROR�	**Zoomed dial · Mirror edition**
 
