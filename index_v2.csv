@@ -750,7 +750,6 @@ app.kageoto.watch,影律播放器,quick_app,Sakurakilove,astrobox-resource-app-k
 979887660254,表情球,watchface,KomoriDev,kovela-emotion-balls,638649a,media/icon.png,media/cover.png,动态;萌宠;互动;大数字;AOD;多样式,xiaomi,xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,paid
 com.akirin.dfsearch,三角洲容器搜索模拟器,quick_app,kuioChaik,astrobox-resource-com-akirin-dfsearch,15e49d8,media/修改内容.png,media/按图修改 (1).png,小米手环;三角洲;容器;模拟器;游戏,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 io.github.guoxinyang.ddz,更好斗地主,quick_app,guoxinyangnb-png,astrobox-resource-com-xiaomi-vela-ddz,e273897,media/8578.webp,media/8624.png,斗地主;免费;排位赛,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmws4xring;xmws4;xmws5,
-bc_notify,bc_notify,canopus,CHEN-EXE,astrobox-resource-bc_notify,42ace83,media/logo (2).png,media/bcnor0.png,通知提醒;课程表;小米手环9Pro;小米手环10Pro,xiaomi,xmb9p;xmb10p,
 com.keal.zyhzpro,桌游盒子pro,quick_app,Weal445,zhuoyou,a911fce,media/14848.png,media/14847.png,桌游;多人;合集,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
 979891674201,「印象集」- 相册表盘,watchface,jawnd,astrobox-resource-979891674201,c424801,media/2-图标.webp,media/印象集-双屏版-封面.webp,相册;表盘;相册表盘;自定义;简约;DIY;杂志风;印象集,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb10p;xmb9p,force_paid
 com.velvetine.wristbili,腕上哔哩-WristBili,quick_app,Velvetine13245,astrobox-resource-com.example.band.bilibili.lite,191fdbd,media/icon.webp,media/cover.webp,WristBili;腕上哔哩;B站,xiaomi,xmb9p;xmrw5;xmrw5xring;xmrw6;xmws4;xmws441;xmws4xring;xmws5,
@@ -778,3 +777,4 @@ com.lkjhg.bandbox,BandBox,quick_app,lkjhg10576,MiBandBox,1002109,media/icon_astr
 com.Dreamqiu.parsecs,60秒太空避难所,quick_app,Dreamqiucn,astrobox-resource-com-dreamqiu-parsecs,1983a6c,media/logo.png,media/60秒太空避难所.png,60秒避难所;游戏;60,xiaomi;vivo,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9;vivowgt2,force_paid
 com.liyh.aichat,腕上AI,quick_app,LiYH2008,miband10pro-ai,49c5c9c,media/watchaiicon.webp,media/watchai-cover-1200x800-aligned.webp,AI;聊天;助手;工具;免费,xiaomi,xmb10p,
 com.pkr.handheld,宝可梦肉鸽,quick_app,play3yy,bkmygv1.2,e9c90b9,media/61319.png,media/63627.jpg,快应用;宝可梦;宝可梦肉鸽;小米手环9Pro;离线;像素;fixed;小米手环10pro;多人联机;rw6;小米手环10,xiaomi,xmb9p;xmb10p;xmrw5;xmrw6;xmb10;xmb10nfc;xmb11nfc;xmb11;xmb9,
+bc_notify,bc_notify,canopus,CHEN-EXE,astrobox-resource-bc_notify,aeda4c1,media/logo (2).png,media/bcnor0.png,通知提醒;课程表;小米手环9Pro;小米手环10Pro,xiaomi,xmb9p;xmb10p,
