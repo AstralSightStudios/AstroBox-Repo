@@ -86,6 +86,18 @@
           "resBackgroundColorGradient": ["#FFEDDD", "#F9CEA8"]
         },
         {
+          "type": "multi_resource_blog",
+          "title": "坐了几趟飞机，做了几块表盘",
+          "tag": "资源推荐",
+          "textToBlack": true,
+          "introduction": "一些在路上想到的、想戴在手腕上的东西。",
+          "backgroundImg": "Brin-flight/cover-b.jpg",
+          "backgroundColor": "#FFFFFF",
+          "url": "Brin-flight/index.md",
+          "resourceIds": ["979840213697", "979804072876", "979807531249", "979890935902", "979877970294", "979896836797"],
+          "resBackgroundColorGradient": ["#414141", "#000000"]
+        },
+        {
           "type": "resource",
           "resourceId": "979855356624",
           "resBackgroundColorGradient": ["#642109", "#3E2E1A"]
