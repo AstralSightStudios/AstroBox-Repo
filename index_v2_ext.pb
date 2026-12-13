@@ -1,4 +1,4 @@
- ��1K��W_�eI5=V��2���h�H�CF���
+ aߏZy�u�����8�W��.LVu�x�e��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -2614,10 +2614,6 @@ force_paidp�
 com.komoridev.minicraft	Minicraft	quick_app"	KomoriDev*kovela-minicraft2e4bc97c:media/logo.pngBmedia/cover.pngJ像素J生存J沙盒J冒险J建造RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
-force_paidp�
-com.yg.geckoGecko	quick_app"sinmyz*astrobox-resource-com-yg-gecko26c401e6:media/5608.pngBmedia/5391.webpJ游戏J	快应用J益智RxiaomiZxmb9Zxmb10Zxmrw5Zxmws5Zxmws4Z
-xmrw5xringZxmrw6Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmws3Z
-xmws4xringb
 force_paidp�
 bandauthBandAuthcanopus"
 qihe114514*astrobox-resource-bandauth2fe16ecd:media/9025.pngBmedia/9023.webpJ	验证码J	验证器JTOTPJ模块J原生JcanopusJbandauthJauthJ2faRxiaomiZxmb11nfcZxmb11Zxmb10pp�
@@ -2688,4 +2684,8 @@ xmrw5xringZxmrw6p�
 force_paidp�
 com.taskschd.dfwatch三角洲行动	quick_app"taskschd1145*&astrobox-resource-com-taskschd-dfwatch2279998a:media/logo.pngBmedia/图片2-压缩.jpgJ	搜打撤J战术设计J据点争夺J	三角洲J枪战RxiaomiZxmrw5Zxmrw6Z
 xmrw5xringZxmb10pZxmb9pb
+force_paidp�
+com.yg.geckoGecko	quick_app"sinmyz*astrobox-resource-com-yg-gecko20ec95fa:media/5608.pngBmedia/5391.webpJ游戏J	快应用J益智J	高难度RxiaomiZxmb9Zxmb10Zxmrw5Zxmws5Zxmws4Z
+xmrw5xringZxmrw6Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmws3Z
+xmws4xringb
 force_paidp
