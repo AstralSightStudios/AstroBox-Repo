@@ -729,7 +729,7 @@ com.naoh.paint,腕上画板,quick_app,CHEN-EXE,velapaint,2e42f55,media/paimticon
 979851557572,Natural flow,watchface,auberdominique23-hash,naturalflow,fe82f27,media/1000020676.png,media/1000020677.png,液态玻璃;自然;动物;多字体;多样式;可编辑,xiaomi,xmb10p;xmb9p,force_paid
 com.h.box,box工具箱,quick_app,henrrybyhao,astrobox-resource-com-h-box,1b686be,media/app_icon.png,media/box头图1.webp,工具;工具箱;便利;实用;功能;盒子,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
 979837369080,图文表盘,watchface,t1t218,shendebiaopan,f68a178,media/分组 41.png,media/容器 128.png,数据多功能;多配色;完整息屏,xiaomi,xmb10p,force_paid
-979872709126,随心超,watchface,Kocoe,astrobox-resource-979872709126,77d5bd8,media/1000050797.webp,media/1000050789.jpg,系统;性能优化;超频;系统优化;系统修改;流畅度优化,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb10p;xmb9p,force_paid
+979872709126,随心超频器,watchface,Kocoe,astrobox-resource-979872709126,ac461a6,media/1000050797.webp,media/1000050789.jpg,系统;性能优化;超频;系统优化;系统修改;流畅度优化,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb10p;xmb9p,force_paid
 979874172183,原生MC,watchface,cahkcs,yuashengmc,86f2516,media/mc_icon_circle_128.png,media/promo_3x2_pixel_v203.png,沙盒;像素;联机;创造;生存;开放世界,xiaomi,xmb10;xmb11;xmb10nfc;xmb10p;xmb11nfc;xmb9;xmb9p;xmrw6,force_paid
 com.yg.game2048,2048,quick_app,sinmyz,2048,0f712cc,media/3974.png,media/3978.png,快应用;免费;小游戏,xiaomi,xmws3;xmb9;xmrw5;xmb10;xmrw6;xmws4,
 nexio_alert,Nexio_Alert,canopus,Alittlejelly,Nexio_Alert,7088674,media/画板 2.png,media/画板 1.png,Nexio;课表;通知;Canopus,xiaomi,xmb10p;xmb11;xmb11nfc;xmb10nfc;xmb10;xmb9p,force_paid
@@ -766,3 +766,6 @@ app.kageoto.watch,影律播放器,quick_app,Sakurakilove,astrobox-resource-app-k
 979887660254,表情球,watchface,KomoriDev,kovela-emotion-balls,638649a,media/icon.png,media/cover.png,动态;萌宠;互动;大数字;AOD;多样式,xiaomi,xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,paid
 com.akirin.dfsearch,三角洲容器搜索模拟器,quick_app,kuioChaik,astrobox-resource-com-akirin-dfsearch,15e49d8,media/修改内容.png,media/按图修改 (1).png,小米手环;三角洲;容器;模拟器;游戏,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 dual_files,MF管理器,canopus,xhxvjdg,astrobox-resource-dual_files,eddc215,media/logo.png,media/871e791c-6f1e-452a-bb13-1c4ad4c38e4e.png,文件管理器;文件;模块,xiaomi,xmb10p;xmb9p,force_paid
+io.github.guoxinyang.ddz,更好斗地主,quick_app,guoxinyangnb-png,astrobox-resource-com-xiaomi-vela-ddz,e273897,media/8578.webp,media/8624.png,斗地主;免费;排位赛,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmws4xring;xmws4;xmws5,
+bc_notify,bc_notify,canopus,CHEN-EXE,astrobox-resource-bc_notify,42ace83,media/logo (2).png,media/bcnor0.png,通知提醒;课程表;小米手环9Pro;小米手环10Pro,xiaomi,xmb9p;xmb10p,
+com.keal.zyhzpro,桌游盒子pro,quick_app,Weal445,zhuoyou,a911fce,media/14848.png,media/14847.png,桌游;多人;合集,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
