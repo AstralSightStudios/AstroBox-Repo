@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "bandauth",
+  "base_entry_digest": "07f34eaa26823dcd90a73947f6d7fc8fc535155e6d3210d6a31d0ac9e505921c",
+  "base_catalog_commit": "a2729b3c80c38e9b6b210531557807aee4812fa0",
+  "client": {
+    "version": "0.5.5",
+    "git_commit_hash": "943b4b1",
+    "build_time": "2026-12-12T18:32:04.929462527+08:00",
+    "build_user": "runner"
+  }
+}
