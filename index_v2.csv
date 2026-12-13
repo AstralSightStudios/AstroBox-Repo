@@ -717,7 +717,6 @@ com.ygame.dwct,动物餐馆,quick_app,sharpice6,astrobox-resource-com-ygame-dwct
 979812100901,旅行喵伴,watchface,jianding24,astrobox-resource-979812100901,5864426,media/icon.webp,media/cover.webp,阿呜;小猫;互动;旅行;明信片;喵伴,xiaomi,xmb9p;xmb10p;xmrw6;xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979820261177,soahc应用锁,watchface,SYMX514,astrobox-resource-979820261177,2fdb5ac,media/1000033482.webp,media/1000033586.webp,应用锁;soahc;soahc应用锁;锁;应用,xiaomi,xmb10p,
 com.watch.dic,腕上词典,quick_app,pcai7296,com.watch.dic_AstroBox_Release,9be46b5,media/logo.png,media/cover.png,离线;英语;学习;词典;免费,xiaomi,xmb10nfc;xmb9;xmb9p;xmws4;xmrw5;xmrw5xring;xmb10p;xmb11;xmb11nfc;xmws441;xmrw6;xmb10;xmws4xring,
-com.akirin.dfsearch,三角洲容器搜索模拟器,quick_app,kuioChaik,astrobox-resource-com-akirin-dfsearch,6b5a755,media/修改内容.png,media/按图修改 (1).png,小米手环;三角洲;容器;模拟器;游戏,xiaomi,xmb10;xmb10nfc;xmb9;xmb11;xmb11nfc,force_paid
 979849519035,腕上生花 pro,watchface,mechanic42d-alt,astrobox-resource-979849519035,2fae186,media/04-笔迹录制-黑底.png,media/腕上生花3.0-圣诞树双机型-横版头图.jpg,绘画表盘;笔迹回放;互动表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p;xmb10p,force_paid
 979870273367,腕上生花表盘,watchface,mechanic42d-alt,astrobox-resource-979870273367,adf52c6,media/腕上生花-Box图标.webp,media/腕上生花-表盘款-双机对齐头图.jpg,腕上生花;手写数字;互动表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p;xmb10p,force_paid
 com.jump.tfdc,跳一跳,quick_app,0233-wu,astrobox-resource-com-jump-tfdc,e2f90bf,media/logo.png,media/页面 1.png,游戏;跳一跳;免费,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10nfc;xmb10;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
@@ -765,3 +764,4 @@ com.xiaozhukeqi.tankmaze,坦克迷阵,quick_app,huangchengkeqi-spec,astrobox-res
 app.kageoto.watch,影律播放器,quick_app,Sakurakilove,astrobox-resource-app-kageoto-watch,5033f2d,media/16108.png,media/29254.jpg,音乐;播放器;快应用,xiaomi,xmrw6;xmrw5;xmws4;xmws5;xmws441,force_paid
 979830726583,「蓝调」- 音乐控制,watchface,ChiHuan0807,astrobox-resource-979830726583,4969a9b,media/Frame 5.webp,media/Frame 3.png,简约;音乐;唱片;池焕;迟缓;克莱因蓝,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,force_paid
 979887660254,表情球,watchface,KomoriDev,kovela-emotion-balls,638649a,media/icon.png,media/cover.png,动态;萌宠;互动;大数字;AOD;多样式,xiaomi,xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,paid
+com.akirin.dfsearch,三角洲容器搜索模拟器,quick_app,kuioChaik,astrobox-resource-com-akirin-dfsearch,15e49d8,media/修改内容.png,media/按图修改 (1).png,小米手环;三角洲;容器;模拟器;游戏,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
