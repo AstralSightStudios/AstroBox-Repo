@@ -759,7 +759,6 @@ bc_notify,bc_notify,canopus,CHEN-EXE,astrobox-resource-bc_notify,42ace83,media/l
 com.keal.zyhzpro,桌游盒子pro,quick_app,Weal445,zhuoyou,a911fce,media/14848.png,media/14847.png,桌游;多人;合集,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
 com.pkr.handheld,宝可梦肉鸽,quick_app,play3yy,bkmygv1.2,1d35b53,media/61319.png,media/63627.jpg,快应用;宝可梦;宝可梦肉鸽;小米手环9Pro;离线;像素;fixed;小米手环10pro;多人联机;rw6;小米手环10,xiaomi,xmb9p;xmb10p;xmrw5;xmrw6;xmb10;xmb10nfc;xmb11nfc;xmb11,
 979891674201,「印象集」- 相册表盘,watchface,jawnd,astrobox-resource-979891674201,c424801,media/2-图标.webp,media/印象集-双屏版-封面.webp,相册;表盘;相册表盘;自定义;简约;DIY;杂志风;印象集,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb10p;xmb9p,force_paid
-979821471859,超级橘喵播放器,watchface,wyq94nb-code,super-orange-cat-player-release,1879df9,media/nikugirl_mint_player_icon_100.png,media/切图 3 (3).png,音乐;视频;播放器;播放;短剧;休闲;MP4;MP3;橘喵;超级橘喵播放器;喵喵,xiaomi,xmb10p;xmb11;xmb11nfc;xmb10;xmb10nfc,force_paid
 com.velvetine.wristbili,腕上哔哩-WristBili,quick_app,Velvetine13245,astrobox-resource-com.example.band.bilibili.lite,191fdbd,media/icon.webp,media/cover.webp,WristBili;腕上哔哩;B站,xiaomi,xmb9p;xmrw5;xmrw5xring;xmrw6;xmws4;xmws441;xmws4xring;xmws5,
 com.tmcat.tcube,Tcube,quick_app,TMcatt,Tcube,2d3eabf,media/icon.png,media/tCUBE.png,魔方;工具;魔方公式;计时器;Ttimer,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p,force_paid
 fileman,FileMan文件管理器,canopus,play3yy,astrobox-resource-fileman,cdbdeb5,media/63391.jpg,media/63424.jpg,文件;管理;模块;fixed,xiaomi,xmb10;xmb11;xmb10p;xmb9p;xmb9;xmb11nfc;xmb10nfc,
@@ -776,3 +775,4 @@ com.application.watch.offlinegames,离线小游戏,quick_app,txcn727-coder,astro
 979872709126,随心超频器,watchface,Kocoe,astrobox-resource-979872709126,5ebdd9f,media/1000050797.webp,media/1000050886.jpg,系统;性能优化;超频;系统优化;系统修改;流畅度优化,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb10p;xmb9p,force_paid
 com.yg.spin,转盘,quick_app,sinmyz,astrobox-resource-com-yg-spin,12be97b,media/6070.png,media/6078.webp,快应用;实用;社交,xiaomi,xmrw5;xmrw6;xmws3;xmws4;xmws5,
 979812130401,候鸟四时,watchface,jianding24,astrobox-resource-979812130401,dcf2ba3,media/icon.png,media/astrobox-cover.jpg,表盘;山水;插画;多主题;息屏,xiaomi,xmb9p;xmb10p;xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc;xmrw5;xmrw5xring;xmrw6;xmws3;xmws4;xmws4xring;xmws441;xmws541;xmws5,force_paid
+979821471859,超级橘喵播放器,watchface,wyq94nb-code,super-orange-cat-player-release,fb25286,media/nikugirl_mint_player_icon_100.png,media/切图 3 (3).png,音乐;视频;播放器;播放;短剧;休闲;MP4;MP3;橘喵;超级橘喵播放器;喵喵,xiaomi,xmb10p;xmb11;xmb11nfc;xmb10;xmb10nfc,force_paid
