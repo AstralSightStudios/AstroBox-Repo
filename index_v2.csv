@@ -723,7 +723,6 @@ com.naoh.paint,腕上画板,quick_app,CHEN-EXE,velapaint,2e42f55,media/paimticon
 com.h.box,box工具箱,quick_app,henrrybyhao,astrobox-resource-com-h-box,1b686be,media/app_icon.png,media/box头图1.webp,工具;工具箱;便利;实用;功能;盒子,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
 979837369080,图文表盘,watchface,t1t218,shendebiaopan,f68a178,media/分组 41.png,media/容器 128.png,数据多功能;多配色;完整息屏,xiaomi,xmb10p,force_paid
 979874172183,原生MC,watchface,cahkcs,yuashengmc,86f2516,media/mc_icon_circle_128.png,media/promo_3x2_pixel_v203.png,沙盒;像素;联机;创造;生存;开放世界,xiaomi,xmb10;xmb11;xmb10nfc;xmb10p;xmb11nfc;xmb9;xmb9p;xmrw6,force_paid
-com.yg.game2048,2048,quick_app,sinmyz,2048,0f712cc,media/3974.png,media/3978.png,快应用;免费;小游戏,xiaomi,xmws3;xmb9;xmrw5;xmb10;xmrw6;xmws4,
 nexio_alert,Nexio_Alert,canopus,Alittlejelly,Nexio_Alert,7088674,media/画板 2.png,media/画板 1.png,Nexio;课表;通知;Canopus,xiaomi,xmb10p;xmb11;xmb11nfc;xmb10nfc;xmb10;xmb9p,force_paid
 979867148893,LUMEN 心跳,watchface,HavenMark,astrobox-resource-979867148893,4588c5f,media/00_图标_1x1.webp,media/01_主图_封面.png,极简;心率;动态,xiaomi,xmb9p;xmb10p;xmrw5;xmrw6,
 com.xiaozhukeqi.basketballmaster,篮球高手,quick_app,huangchengkeqi-spec,astrobox-resource-com-vela-basketballmaster,7e4085a,media/logo_icon_round_192.png,media/9881.webp,游戏;竞技;热血;即时;篮球;运动,xiaomi,xmb10p;xmb9p,
@@ -776,3 +775,4 @@ com.yg.spin,转盘,quick_app,sinmyz,astrobox-resource-com-yg-spin,12be97b,media/
 979812130401,候鸟四时,watchface,jianding24,astrobox-resource-979812130401,dcf2ba3,media/icon.png,media/astrobox-cover.jpg,表盘;山水;插画;多主题;息屏,xiaomi,xmb9p;xmb10p;xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc;xmrw5;xmrw5xring;xmrw6;xmws3;xmws4;xmws4xring;xmws441;xmws541;xmws5,force_paid
 979821471859,超级橘喵播放器,watchface,wyq94nb-code,super-orange-cat-player-release,fb25286,media/nikugirl_mint_player_icon_100.png,media/切图 3 (3).png,音乐;视频;播放器;播放;短剧;休闲;MP4;MP3;橘喵;超级橘喵播放器;喵喵,xiaomi,xmb10p;xmb11;xmb11nfc;xmb10;xmb10nfc,force_paid
 com.jpf.wrist.descend100,下100层,quick_app,jip79078-hash,descend100-astrobox,aa97c08,media/icon.png,media/cover-illustrated-v1.jpg,游戏;休闲;躲避;重力感应;离线,xiaomi,xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb10p;xmb9;xmrw5;xmrw6;xmws5,
+com.yg.game2048,2048,quick_app,sinmyz,2048,3b53440,media/3974.png,media/3978.png,快应用;免费;小游戏,xiaomi,xmws3;xmb9;xmrw5;xmb10;xmrw6;xmws4;xmb11;xmws5,
