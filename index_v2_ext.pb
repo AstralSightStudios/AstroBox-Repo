@@ -1,4 +1,4 @@
- `��FUB�a��}k��QkΟ���r���P��
+ 4p��yoS�·zݻ���+N�H;$�R�E�l���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1628,10 +1628,7 @@ force_paidp�
 force_paidp�
 979816164653铁道时刻	watchface"mechanic42d-alt*astrobox-resource-979816164653215d08eb:media/download-10.pngBmedia/铁道时刻-头图.jpgJ铁道时刻J高铁J互动表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
-979848210857下一站此刻	watchface"mechanic42d-alt*astrobox-resource-9798482108572adef383:2media/下一站此刻-正方形图标-100KB内.pngB media/下一站此刻-头图.jpgJ下一站此刻J复古电梯J互动表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
-com.komoridev.angrybirds愤怒的小鸟	quick_app"	KomoriDev*kovela-angrybirds20bf17a5:media/logo.pngBmedia/cover.pngJ游戏J休闲J趣味J童年RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5bpaidp�
+979848210857下一站此刻	watchface"mechanic42d-alt*astrobox-resource-9798482108572adef383:2media/下一站此刻-正方形图标-100KB内.pngB media/下一站此刻-头图.jpgJ下一站此刻J复古电梯J互动表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
 979864051998浮时 · Time Afloat	watchface"mechanic42d-alt*astrobox-resource-9798640519982b1a633a: media/浮时-正方形图标.pngB&media/00-浮时-分钟刻度头图.jpgJ液体表盘J重力感应J液位读时J熄屏显示RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
 com.jpf.wrist.schoolbusjam放学校车站	quick_app"jip79078-hash*school-bus-jam-astrobox2270cba3:media/icon.pngBmedia/cover.jpgJ游戏J休闲J益智J解谜RxiaomiZxmrw5Z
@@ -2499,4 +2496,7 @@ xmrw5xringZxmrw6b
 force_paidp�
 com.komoridev.breakout	打砖块	quick_app"	KomoriDev*kovela-breakout26d8169e:media/breakout-logo.pngBmedia/breakout-cover.pngJ趣味J游戏J休闲RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
+com.komoridev.angrybirds愤怒的小鸟	quick_app"	KomoriDev*kovela-angrybirds2c7cb815:media/logo.pngBmedia/cover.pngJ游戏J休闲J趣味J童年RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5bpaidp
