@@ -1,4 +1,4 @@
- e����DHg�P@��9�oIf��a��,��~����
+ �m�o��Y�]�t�s{���`��K�a�����U�>�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3841,9 +3841,7 @@ force_paidp�
 com.pkr.handheld宝可梦肉鸽	quick_app"play3yy*	bkmygv1.22e9c90b9:media/61319.pngBmedia/63627.jpgJ	快应用J	宝可梦J宝可梦肉鸽J小米手环9ProJ离线J像素JfixedJ小米手环10proJ多人联机Jrw6J小米手环10RxiaomiZxmb9pZxmb10pZxmrw5Zxmrw6Zxmb10Zxmb10nfcZxmb11nfcZxmb11Zxmb9p�
 	bc_notify	bc_notifycanopus"CHEN-EXE*astrobox-resource-bc_notify2aeda4c1:media/logo (2).pngBmedia/bcnor0.pngJ通知提醒J	课程表J小米手环9ProJ小米手环10ProRxiaomiZxmb9pZxmb10pp�
 	dsh.ab.lr人生重开模拟器	quick_app"
-xiaowu8848*liferestart-ab2aafa031:media/icon.pngBmedia/Image_1797174256110.pngJ模拟J经营J重开J人生J人生重开RxiaomiZxmrw5Zxmrw6p�
-979810558294像素火影	watchface"xbtnb*astrobox-resource-9798105582942383e808:media/77230.pngBmedia/77229.jpgJ像素J格斗J火影J蓝牙联机J原生RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmrw6Zxmb9b
-force_paidp�
+xiaowu8848*liferestart-ab2aafa031:media/icon.pngBmedia/Image_1797174256110.pngJ模拟J经营J重开J人生J人生重开RxiaomiZxmrw5Zxmrw6p�
 com.leshi.fumiao.watch6欢乐斗地主	quick_app"leshimeiwei*)astrobox-resource-com-leshi-fumiao-watch62ca7a434:media/icon.pngBmedia/cover.jpgJ	斗地主J单机J棋牌J	扑克牌J休闲RxiaomiZxmrw6p�
 com.skillman.qqfarmQQ农场	quick_app"QiYongWu*%astrobox-resource-com-skillman-qqfarm24e9c032:media/logo.pngBmedia/QQ农场-海报.pngJQQ游戏JQQJQQ农场JQQ经典农场J种植J农场J种田J宠物J偷菜J种菜J收获RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
@@ -3855,4 +3853,6 @@ force_paidp�
 lkjhg10576*	MiBandBox27ebab4f:media/icon_astrobox.pngB!media/BandBox 头图 1200x800.pngJ	工具箱J小米手环10J免费J小米手环10 ProJ小米手环9 ProRxiaomiZxmb10Zxmb10nfcZxmb10pZxmb9pZxmb11Zxmb11nfcZxmb9Zxmrw5Zxmrw6Z
 xmrw5xringZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
-com.liyh.aichat腕上AI	quick_app"LiYH2008*miband10pro-ai2f880542:media/watchaiicon.webpB)media/watchai-cover-1200x800-aligned.webpJAIJ聊天J助手J工具J免费RxiaomiZxmb10pp
+com.liyh.aichat腕上AI	quick_app"LiYH2008*miband10pro-ai2f880542:media/watchaiicon.webpB)media/watchai-cover-1200x800-aligned.webpJAIJ聊天J助手J工具J免费RxiaomiZxmb10pp�
+979810558294像素火影	watchface"xbtnb*astrobox-resource-97981055829421a1522a:media/77230.pngBmedia/77229.jpgJ像素J格斗J火影J蓝牙联机J原生RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmrw6Zxmb9b
+force_paidp
