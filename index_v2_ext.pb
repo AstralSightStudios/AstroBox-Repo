@@ -1,4 +1,4 @@
- `gGD��:�� "�_z��ϐ{�'��i��h���
+ *t��X�'�Ɔ"C�SQ��W� �T����
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3890,4 +3890,5 @@ force_paidp�
 force_paidp�
 979837889892小恶魔压力表盘	watchface"	HavenMark*astrobox-resource-9798378898922df0e1fa:media/devil-icon.webpB$media/2026年12月9日 00_17_33.webpJ压力检测JGTA6J数字时钟RxiaomiZxmrw6Zxmrw5Zxmb11Zxmb10pZxmb9pZxmb9Zxmb10Zxmws4p�
 com.tntawa666.huanjian_calc环间计算器	quick_app"	tntawa666*astrobox-resource-pub-275-www24639905:media/icon-1024.webpBmedia/cover-1200x800.webpJ	计算器J环间J科学计算RxiaomiZxmb10pZxmb9pZxmb11Zxmb11nfcZxmb10Zxmb10nfcZxmrw5Z
-xmrw5xringZxmrw6Zxmb9p
+xmrw5xringZxmrw6Zxmb9p�
+com.mocchiyn.randomizer随机数生成器	quick_app"corlanri*)astrobox-resource-com-mocchiyn-randomizer275a393b:media/icon.pngBmedia/cover.webpJ抽卡J实用工具J	生成器J随机RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9p
