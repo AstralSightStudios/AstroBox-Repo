@@ -1,4 +1,4 @@
- ��@ܙ�׬Ʉ{0xB�g�o]�o'R]�
+ �c�eNב-A�׍Oe�L��T�N�jI��*�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -2580,8 +2580,12 @@ CLOCK GRID — 針のグリッド文字盤、オレンジとグレーの2色
 
 AstroBox の仕様上、ライブフォトをアップロードできません。画面点灯時と AOD のアニメーションや、詳しい使い方の説明は、小紅書（RedNote）の @叫我Brin就好 をご覧ください
 
-今後、有料文字盤のリソースは AstroBox に組み込まれた Afdian を通じて更新していきますp�
-979840213697夜光雷达 LUME RADAR	watchface"	DevonStee*astrobox-resource-9798402136972b1dd5c9:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J绿色J雷达JCRTJ	扫描线J横条数字J磷光JAODJ小米手环9J米环9JXiaomi Smart Band 9JREDMI Watch 5J红米手表5J红米Watch5RxiaomiZxmb9Zxmrw5Zxmrw6Zxmb9pZxmb10pZxmb11Zxmb10Zxmb11nfcZxmb10nfcb
+今後、有料文字盤のリソースは AstroBox に組み込まれた Afdian を通じて更新していきますp�
+979840213697夜光雷达 LUME RADAR	watchface"	DevonStee*astrobox-resource-979840213697244d9034:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J绿色J雷达JCRTJ	扫描线J横条数字J磷光JAODJ小米手环9J米环9JXiaomi Smart Band 9JREDMI Watch 5J红米手表5J红米Watch5J	Mi Band 9JRedmi Watch 6J红米手表6JMi Band 9 ProJ小米手环9ProJMi Band 10 ProJ小米手环10ProJ
+Mi Band 11JXiaomi Smart Band 11J
+Mi Band 10JXiaomi Smart Band 10J
+watch faceJXiaomiJXiaomi Smart BandJMi BandJ小米手环表盘JウォッチフェイスJ	文字盤JシャオミJスマートバンドJradarJレーダーJ	scanlinesJ	走査線J
+bar digitsJphosphorJ蓄光JgreenJ緑RxiaomiZxmb9Zxmrw5Zxmrw6Zxmb9pZxmb10pZxmb11Zxmb10Zxmb11nfcZxmb10nfcb
 force_paidj�
 en
 LUME RADAR�## What's new
@@ -2607,7 +2611,33 @@ Update: added a REDMI Watch 6 version
 
 Due to AstroBox platform limits, Live Photos can't be uploaded. To see the screen-on and AOD animations, plus detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好
 
-Paid face resources will be updated later through the Afdian platform built into AstroBoxp�
+Paid face resources will be updated later through the Afdian platform built into AstroBoxj�
+
+ja夜光レーダー LUME RADAR�
+## 今回の更新
+
+- **Xiaomi Smart Band 9**、**REDMI Watch 5** を追加
+
+## 対応デバイス
+
+- Xiaomi Smart Band 10 / 11（NFC版含む）
+- Xiaomi Smart Band 9
+- Xiaomi Smart Band 9 Pro / 10 Pro
+- REDMI Watch 5 / 6
+
+## 説明
+
+LUME RADAR — 緑のレーダー文字盤、CRT 風の横棒数字
+
+画面下部の丸い端にレーダーの中心があり、目盛りや距離環のほとんどは画面の外にあります。スキャン扇形は方位目盛りと一緒に 1 分ごとに 6° 回り、1 時間でひと回りします。残光を引くスキャンラインが秒針で、1 分で画面全体を掃きます
+
+時刻は端の丸い横棒を何列も並べた緑の数字です。下の三つの光点が心拍数、バッテリー、歩数を示し、上には曜日と日付があります。常時表示(AOD)では暗い緑の横棒の時刻だけが残ります
+
+更新：REDMI Watch 6 版を追加しました
+
+AstroBox の仕様上、ライブフォトをアップロードできません。画面点灯時と AOD のアニメーションや、詳しい使い方の説明は、小紅書（RedNote）の @叫我Brin就好 をご覧ください
+
+今後、有料文字盤のリソースは AstroBox に組み込まれた Afdian を通じて更新していきますp�
 979890935902加加林舷窗 VZOR	watchface"	DevonStee*astrobox-resource-97989093590222a71e3e:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J地球J航天J舷窗J蓝色J复古地图J姿态响应JAODJ小米手环9J米环9JXiaomi Smart Band 9J	Mi Band 9JRedmi Watch 6J红米手表6JMi Band 9 ProJ小米手环9ProJMi Band 10 ProJ小米手环10ProJ
 Mi Band 10JXiaomi Smart Band 10J
 Mi Band 11JXiaomi Smart Band 11J
