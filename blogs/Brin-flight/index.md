@@ -12,7 +12,9 @@ cover: "https://raw.githubusercontent.com/AstralSightStudios/AstroBox-Repo/refs/
 做一些小米手环的表盘，本质上是件取悦自己的事。
 这组表盘从构思到打磨前后大概用了一个多礼拜，但更多时候是在回想自己匆匆而过的旅程：等飞机的时候自己在想些什么，在飞机上又在想些什么，昏昏沉沉的路途上，思绪又飘去了哪里？我想把这些旅程刻画下来，出门也因此多了一个习惯，看到什么有意思的东西就会下意识想一下，也就带来了这些元素。
 
-![这一组表盘](https://raw.githubusercontent.com/AstralSightStudios/AstroBox-Repo/refs/heads/main/blogs/Brin-flight/group.jpg)
+![《飞行系列》](https://raw.githubusercontent.com/AstralSightStudios/AstroBox-Repo/refs/heads/main/blogs/Brin-flight/group.jpg)
+
+## **机场的塔台**
 
 比如，会在候机厅找个靠窗的位置坐下，不买机场里价格高昂的食物，接一壶水，远远看着机场的塔台。
 
@@ -24,9 +26,11 @@ cover: "https://raw.githubusercontent.com/AstralSightStudios/AstroBox-Repo/refs/
 
 做完之后我自己还是挺喜欢的，特别是晚上抬手看它的时候。
 
-![夜光雷达](https://raw.githubusercontent.com/AstralSightStudios/AstroBox-Repo/refs/heads/main/blogs/Brin-flight/radar.jpg)
+![《夜光雷达》](https://raw.githubusercontent.com/AstralSightStudios/AstroBox-Repo/refs/heads/main/blogs/Brin-flight/radar.jpg)
 
 ::resource{id=979840213697}
+
+## **驾驶舱里**
 
 飞机起飞后，特别是刚刚起飞的时候，身体能很明显地感觉到飞机在改变角度。
 
@@ -36,9 +40,11 @@ cover: "https://raw.githubusercontent.com/AstralSightStudios/AstroBox-Repo/refs/
 
 最后成品如下
 
-![地平仪](https://raw.githubusercontent.com/AstralSightStudios/AstroBox-Repo/refs/heads/main/blogs/Brin-flight/attitude.jpg)
+![《地平仪》](https://raw.githubusercontent.com/AstralSightStudios/AstroBox-Repo/refs/heads/main/blogs/Brin-flight/attitude.jpg)
 
 ::resource{id=979804072876}
+
+## **靠窗的位置**
 
 我坐飞机还是比较喜欢靠窗。
 
@@ -50,9 +56,11 @@ cover: "https://raw.githubusercontent.com/AstralSightStudios/AstroBox-Repo/refs/
 
 后来我也陆续更新过一些新的画面，不过好像还是很难让所有人满意。想了想，之后大概只会修改一些 bug，会比较少再去添加新画面了。
 
-![舷窗](https://raw.githubusercontent.com/AstralSightStudios/AstroBox-Repo/refs/heads/main/blogs/Brin-flight/window.jpg)
+![《航行窗边》](https://raw.githubusercontent.com/AstralSightStudios/AstroBox-Repo/refs/heads/main/blogs/Brin-flight/window.jpg)
 
 ::resource{id=979807531249}
+
+## **再往高处飞**
 
 后来飞机落地，在等行李的时候，我又会有一些和实际旅程无关的幻想：飞机会不会飞得再高一点？如果再往上飞一点，人看到的地面会是什么样子？
 
@@ -64,9 +72,11 @@ cover: "https://raw.githubusercontent.com/AstralSightStudios/AstroBox-Repo/refs/
 
 平时戴着它的时候，我也会认真看一会儿那颗小小的水色球体。
 
-![VZOR](https://raw.githubusercontent.com/AstralSightStudios/AstroBox-Repo/refs/heads/main/blogs/Brin-flight/vzor.jpg)
+![《加加林舷窗》](https://raw.githubusercontent.com/AstralSightStudios/AstroBox-Repo/refs/heads/main/blogs/Brin-flight/vzor.jpg)
 
 ::resource{id=979890935902}
+
+## **等行李**
 
 行李等了挺久。
 
@@ -76,9 +86,11 @@ cover: "https://raw.githubusercontent.com/AstralSightStudios/AstroBox-Repo/refs/
 
 这个表盘做得就比较生活化了，里面有红色和蓝色的行李箱、小小的履带板，还有机场里很常见的指示牌，平时要看的步数、心率和电量也放在了里面。画箱子的时候，仔细看能发现我特意给它们加上了轮子和把手，想让整个画面模拟得更真实一些。
 
-![行李转盘](https://raw.githubusercontent.com/AstralSightStudios/AstroBox-Repo/refs/heads/main/blogs/Brin-flight/baggage.jpg)
+![《行李转盘》](https://raw.githubusercontent.com/AstralSightStudios/AstroBox-Repo/refs/heads/main/blogs/Brin-flight/baggage.jpg)
 
 ::resource{id=979877970294}
+
+## **拿好登机牌**
 
 后来又做了一个叫“拿好登机牌”的合集，为了手环的表盘装不下的朋友更加方便的收藏~
 
