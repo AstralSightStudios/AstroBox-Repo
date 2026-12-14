@@ -771,7 +771,6 @@ com.yg.game2048,2048,quick_app,sinmyz,2048,3b53440,media/3974.png,media/3978.png
 com.hwc.ridgedrop,小心跌落,quick_app,infatuation326,astrobox-resource-com-hwc-ridgedrop,b2b21db,media/icon.png,media/cover.png,游戏;像素风;休闲;闯关;下山探险,xiaomi,xmb10p;xmb9p,force_paid
 979821471859,超级橘喵播放器,watchface,wyq94nb-code,super-orange-cat-player-release,259e825,media/nikugirl_mint_player_icon_100.png,media/切图 3 (3).png,音乐;视频;播放器;播放;短剧;休闲;MP4;MP3;橘喵;超级橘喵播放器;喵喵,xiaomi,xmb10p;xmb11;xmb11nfc;xmb10;xmb10nfc,force_paid
 979883425857,双行数字Pro,watchface,yamu81663-dot,Numeral_Duo_Pro,37025a8,media/5333.png,media/5293.png,简约;大数字;多色,xiaomi,xmb9p;xmb10p,
-com.lkjhg.bandbox,BandBox,quick_app,lkjhg10576,MiBandBox,1002109,media/icon_astrobox.png,media/BandBox 头图 1200x800.png,工具箱;小米手环10;免费;小米手环10 Pro;小米手环9 Pro,xiaomi,xmb10;xmb10nfc;xmb10p;xmb9p;xmb11;xmb11nfc;xmb9;xmrw5;xmrw6;xmrw5xring;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
 com.Dreamqiu.parsecs,60秒太空避难所,quick_app,Dreamqiucn,astrobox-resource-com-dreamqiu-parsecs,1983a6c,media/logo.png,media/60秒太空避难所.png,60秒避难所;游戏;60,xiaomi;vivo,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9;vivowgt2,force_paid
 com.liyh.aichat,腕上AI,quick_app,LiYH2008,miband10pro-ai,49c5c9c,media/watchaiicon.webp,media/watchai-cover-1200x800-aligned.webp,AI;聊天;助手;工具;免费,xiaomi,xmb10p,
 com.pkr.handheld,宝可梦肉鸽,quick_app,play3yy,bkmygv1.2,e9c90b9,media/61319.png,media/63627.jpg,快应用;宝可梦;宝可梦肉鸽;小米手环9Pro;离线;像素;fixed;小米手环10pro;多人联机;rw6;小米手环10,xiaomi,xmb9p;xmb10p;xmrw5;xmrw6;xmb10;xmb10nfc;xmb11nfc;xmb11;xmb9,
@@ -781,3 +780,4 @@ dsh.ab.lr,人生重开模拟器,quick_app,xiaowu8848,liferestart-ab,aafa031,medi
 com.leshi.fumiao.watch6,欢乐斗地主,quick_app,leshimeiwei,astrobox-resource-com-leshi-fumiao-watch6,ca7a434,media/icon.png,media/cover.jpg,斗地主;单机;棋牌;扑克牌;休闲,xiaomi,xmrw6,
 com.skillman.qqfarm,QQ农场,quick_app,QiYongWu,astrobox-resource-com-skillman-qqfarm,4e9c032,media/logo.png,media/QQ农场-海报.png,QQ游戏;QQ;QQ农场;QQ经典农场;种植;农场;种田;宠物;偷菜;种菜;收获,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
 recircle,重圆,res_pack,Alittlejelly,astrobox-resource-recircle,4c9018a,media/icon.png,media/xuanfaTu.png,超椭圆;平滑圆角;200w;彩色图标;圆形图标,xiaomi,xmb10p;xmb11;xmb11nfc;xmb10;xmb10nfc,force_paid
+com.lkjhg.bandbox,BandBox,quick_app,lkjhg10576,MiBandBox,7ebab4f,media/icon_astrobox.png,media/BandBox 头图 1200x800.png,工具箱;小米手环10;免费;小米手环10 Pro;小米手环9 Pro,xiaomi,xmb10;xmb10nfc;xmb10p;xmb9p;xmb11;xmb11nfc;xmb9;xmrw5;xmrw6;xmrw5xring;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
