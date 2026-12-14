@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-com.captiveinacage.infinitysword,笼中囚徒,quick_app,skdkzzx,lzqt-band,1a8139b,media/icon_512x512.webp,media/lzqt-cover.jpg,原创;密室逃脱;策略;小游戏;单双人;回合制,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
+com.captiveinacage.infinitysword,笼中囚徒,quick_app,skdkzzx,lzqt-band,aaef631,media/icon_512x512.webp,media/lzqt-cover.jpg,原创;密室逃脱;策略;小游戏;单双人;回合制,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
