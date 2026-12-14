@@ -1,4 +1,4 @@
- �m�o��Y�]�t�s{���`��K�a�����U�>�
+ �����eV[�h�|����߳�ݲ�r��D�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3855,4 +3855,33 @@ xmrw5xringZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 com.liyh.aichat腕上AI	quick_app"LiYH2008*miband10pro-ai2f880542:media/watchaiicon.webpB)media/watchai-cover-1200x800-aligned.webpJAIJ聊天J助手J工具J免费RxiaomiZxmb10pp�
 979810558294像素火影	watchface"xbtnb*astrobox-resource-97981055829421a1522a:media/77230.pngBmedia/77229.jpgJ像素J格斗J火影J蓝牙联机J原生RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmrw6Zxmb9b
-force_paidp
+force_paidp�
+979871789313等高线 CONTOUR DRIFT	watchface"	DevonStee*astrobox-resource-97987178931329dd0044:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J	等高线J	地形图J地图J线条J像素数字J	大数字J黑白J灰色J简约设计JAODJ小米手环表盘J小米手环10J小米手环11J小米手环10ProJ小米手环9ProJ红米手表5J红米手表6JXiaomi Smart Band 10J
+Mi Band 10JMi Band 9 ProJMi Band 10 ProJREDMI Watch 5JRedmi Watch 6J
+watch faceJcontourJtopographicJtopo mapJpixel digitsJウォッチフェイスJ	等高線J	地形図RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pZxmrw6Zxmrw5j�
+enCONTOUR DRIFT�## Supported devices
+
+- Xiaomi Smart Band 10 / 11 (incl. NFC)
+- Xiaomi Smart Band 9 Pro / 10 Pro
+- REDMI Watch 5 / 6
+
+## Description
+
+CONTOUR DRIFT — black and grey topographic map
+
+Winding contour lines fill the screen; one row of chunky pixel digits in the middle tells the time. The AOD keeps only the time in dim grey.
+
+Follow me on Xiaohongshu (RedNote) @叫我Brin就好 — I mainly publish my faces on AstroBoxj�
+ja等高線 CONTOUR DRIFT�## 対応デバイス
+
+- Xiaomi Smart Band 10 / 11（NFC版含む）
+- Xiaomi Smart Band 9 Pro / 10 Pro
+- REDMI Watch 5 / 6
+
+## 説明
+
+CONTOUR DRIFT — 黒とグレーの地形図
+
+画面いっぱいに曲がりくねった等高線、真ん中の太いピクセル数字で時刻を表示します。常時表示(AOD)では暗いグレーの時刻だけが残ります
+
+小紅書（RedNote）で @叫我Brin就好 をフォローしてください。文字盤は主に AstroBox で公開していますp
