@@ -1,4 +1,4 @@
- -��l���wT���W��f}��S=�EW|}�s�
+ ��I�]F�'�gJ₶�����[W'��g@����
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3311,11 +3311,7 @@ force_paidp�
 force_paidp�
 979821471859超级橘喵播放器	watchface"wyq94nb-code*super-orange-cat-player-release2259e825:'media/nikugirl_mint_player_icon_100.pngBmedia/切图 3 (3).pngJ音乐J视频J	播放器J播放J短剧J休闲JMP4JMP3J橘喵J超级橘喵播放器J喵喵RxiaomiZxmb10pZxmb11Zxmb11nfcZxmb10Zxmb10nfcb
 force_paidp�
-979883425857双行数字Pro	watchface"yamu81663-dot*Numeral_Duo_Pro237025a8:media/5333.pngBmedia/5293.pngJ简约J	大数字J多色RxiaomiZxmb9pZxmb10pp�
-com.lkjhg.bandboxBandBox	quick_app"
-lkjhg10576*	MiBandBox21002109:media/icon_astrobox.pngB!media/BandBox 头图 1200x800.pngJ	工具箱J小米手环10J免费J小米手环10 ProJ小米手环9 ProRxiaomiZxmb10Zxmb10nfcZxmb10pZxmb9pZxmb11Zxmb11nfcZxmb9Zxmrw5Zxmrw6Z
-xmrw5xringZxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
+979883425857双行数字Pro	watchface"yamu81663-dot*Numeral_Duo_Pro237025a8:media/5333.pngBmedia/5293.pngJ简约J	大数字J多色RxiaomiZxmb9pZxmb10pp�
 com.Dreamqiu.parsecs60秒太空避难所	quick_app"
 Dreamqiucn*&astrobox-resource-com-dreamqiu-parsecs21983a6c:media/logo.pngBmedia/60秒太空避难所.pngJ60秒避难所J游戏J60RxiaomiRvivoZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9Zvivowgt2b
@@ -3333,4 +3329,8 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
 force_paidp�
 recircle重圆res_pack"Alittlejelly*astrobox-resource-recircle24c9018a:media/icon.pngBmedia/xuanfaTu.pngJ	超椭圆J平滑圆角J200wJ彩色图标J圆形图标RxiaomiZxmb10pZxmb11Zxmb11nfcZxmb10Zxmb10nfcb
-force_paidp
+force_paidp�
+com.lkjhg.bandboxBandBox	quick_app"
+lkjhg10576*	MiBandBox27ebab4f:media/icon_astrobox.pngB!media/BandBox 头图 1200x800.pngJ	工具箱J小米手环10J免费J小米手环10 ProJ小米手环9 ProRxiaomiZxmb10Zxmb10nfcZxmb10pZxmb9pZxmb11Zxmb11nfcZxmb9Zxmrw5Zxmrw6Z
+xmrw5xringZxmws3Z
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p
