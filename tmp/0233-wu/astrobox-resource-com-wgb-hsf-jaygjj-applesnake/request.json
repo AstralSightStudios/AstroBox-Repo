@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.wgb.hsf.jaygjj.applesnake",
+  "base_entry_digest": "12f68fef47dc75b6c949cd1cdc5f6adde7bd863a9abcd110f76e3d9c4d337824",
+  "base_catalog_commit": "4ac6c3d5e74ef39344a23fe4263a1e858073911a",
+  "client": {
+    "version": "0.5.3",
+    "git_commit_hash": "8f7e70d",
+    "build_time": "2026-11-30T00:52:16.560694100+08:00",
+    "build_user": "runneradmin"
+  }
+}
