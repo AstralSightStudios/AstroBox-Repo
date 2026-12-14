@@ -74,6 +74,17 @@
           "resBackgroundColorGradient": ["#414141", "#000000"]
         },
         {
+          "type": "multi_resource_blog",
+          "title": "复古屏幕显示",
+          "tag": "资源推荐",
+          "introduction": "字符账本、辉光管、老显像管和黄色灯墙，给手环换四副老面孔。",
+          "backgroundImg": "Brin-time/cover-b.jpg",
+          "backgroundColor": "#FFFFFF",
+          "url": "Brin-time/index.md",
+          "resourceIds": ["979842683750", "979848662443", "979894087442", "979888789385"],
+          "resBackgroundColorGradient": ["#414141", "#000000"]
+        },
+        {
           "type": "single_resource_blog",
           "title": "把锤子桌面搬上手表！",
           "tag": "资源推荐",
