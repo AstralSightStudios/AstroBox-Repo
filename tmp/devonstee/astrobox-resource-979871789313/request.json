@@ -5,9 +5,9 @@
   "base_entry_digest": null,
   "base_catalog_commit": "964125c3d6e55b8452e29db5b94a3cbf1bf13df2",
   "client": {
-    "version": "abcc-cli@0.1.0 (ABCC 0.5.5)",
-    "git_commit_hash": "4861200-dirty",
-    "build_time": "2026-12-05T10:42:44-05:00",
-    "build_user": "abcc-cli, ABCC c1ae767"
+    "version": "0.5.4",
+    "git_commit_hash": "c86ff88",
+    "build_time": "2026-12-06T14:07:34.004487+08:00",
+    "build_user": "black_knife_air"
   }
 }
