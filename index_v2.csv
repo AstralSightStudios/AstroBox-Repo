@@ -697,7 +697,6 @@ com.tfdc.aircraft,飞机大战,quick_app,0233-wu,astrobox-resource-com-aircraft-
 com.ncb.sudoku.astro,环间数独,quick_app,2167351437,astrobox-resource-com-ncb-sudoku-astro,a17345a,media/1000184408.webp,media/1000184409.webp,小游戏;数独;蓝牙联机;益智;休闲;数学,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmb9p;xmrw5;xmrw5xring,force_paid
 979847661515,LUMEN 霜光,watchface,HavenMark,astrobox-resource-979847661515,7b9aca8,media/lumen_watch6_icon_1x1.webp,media/01_主图_封面.webp,极简;高斯模糊;动态,xiaomi,xmrw6;xmrw5,
 979808745100,探索 for S5,watchface,hrsthrt74,tansuo-for-astrobox,fac744e,media/Frame 445.png,media/cover.png,探索;74;移植;<__UNLISTED_SEARCHABLE__>,xiaomi,xmws5,
-com.wgb.hsf.jaygjj.applesnake,贪吃的苹果蛇,quick_app,0233-wu,astrobox-resource-com-wgb-hsf-jaygjj-applesnake,71d259e,media/logo.png,media/页面 1 (1).png,游戏;益智;免费,xiaomi,xmb9p,
 com.hz12863.jpdict,日语词典,quick_app,hz12863,astrobox-resource-com-hz12863-jpdict,15e5ad6,media/icon.png,media/cover.jpg,日语;词典;学习;离线,xiaomi,xmb10;xmb10nfc,
 com.migulu.hamidashi,常轨脱离,quick_app,hdhdhdhdh1551,astrobox-resource-com-migulu-hamidashi,f3e529e,media/39300.png,media/39299.jpg,galgame;gal;快应用;游戏;恋爱;<__NSFW__>,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmws5;xmws541;xmws4;xmws441;xmws4xring;xmws3;xmb9p;xmb9;xmb11nfc,force_paid
 com.migulu.riddlejoker,谜语小丑,quick_app,hdhdhdhdh1551,astrobox-resource-com-migulu-riddlejoker,f2e2dc0,media/29945.png,media/cover-v4.jpg,galgame;快应用;恋爱;nsfw;<__NSFW__>,xiaomi,xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5;xmrw5,force_paid
@@ -786,3 +785,4 @@ com.mocchiyn.randomizer,随机数生成器,quick_app,corlanri,astrobox-resource-
 979812100901,旅行喵伴,watchface,jianding24,astrobox-resource-979812100901,565bf23,media/icon.webp,media/cover.webp,阿呜;小猫;互动;旅行;明信片;喵伴,xiaomi,xmws4;xmws4xring;xmws441;xmws541;xmws5;xmb9p;xmb10p;xmrw6;xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 dsh.ab.lr,人生重开模拟器,quick_app,xiaowu8848,liferestart-ab,2c56049,media/icon.png,media/Image_1797174256110.png,模拟;经营;重开;人生;人生重开,xiaomi,xmrw5;xmrw6,
 com.migulu.amakano3,甜蜜女友3,quick_app,hdhdhdhdh1551,astrobox-resource-com-migulu-amakano3,f673d882,media/29583.png,media/31482.jpg,galgame;快应用;nsfw;恋爱;<__NSFW__>,xiaomi,xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5;xmrw5,force_paid
+com.wgb.hsf.jaygjj.applesnake,贪吃的苹果蛇,quick_app,0233-wu,astrobox-resource-com-wgb-hsf-jaygjj-applesnake,a43c543,media/logo.png,media/页面 1 (1).png,游戏;益智;免费,xiaomi,xmb9p,
