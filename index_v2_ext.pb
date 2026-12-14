@@ -1,4 +1,4 @@
- �fI<y��a�[�i�^��:��Bf�L��?c3X�
+ ��@ܙ�׬Ʉ{0xB�g�o]�o'R]�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -2607,8 +2607,11 @@ Update: added a REDMI Watch 6 version
 
 Due to AstroBox platform limits, Live Photos can't be uploaded. To see the screen-on and AOD animations, plus detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好
 
-Paid face resources will be updated later through the Afdian platform built into AstroBoxp�
-979890935902加加林舷窗 VZOR	watchface"	DevonStee*astrobox-resource-9798909359022df6b82e:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J地球J航天J舷窗J蓝色J复古地图J姿态响应JAODJ小米手环9J米环9JXiaomi Smart Band 9RxiaomiZxmb9Zxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
+Paid face resources will be updated later through the Afdian platform built into AstroBoxp�
+979890935902加加林舷窗 VZOR	watchface"	DevonStee*astrobox-resource-97989093590222a71e3e:media/01-图标-1比1.pngB!media/02-封面-3比2-三机.webpJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J地球J航天J舷窗J蓝色J复古地图J姿态响应JAODJ小米手环9J米环9JXiaomi Smart Band 9J	Mi Band 9JRedmi Watch 6J红米手表6JMi Band 9 ProJ小米手环9ProJMi Band 10 ProJ小米手环10ProJ
+Mi Band 10JXiaomi Smart Band 10J
+Mi Band 11JXiaomi Smart Band 11J
+watch faceJXiaomiJXiaomi Smart BandJMi BandJ小米手环表盘JウォッチフェイスJ	文字盤JシャオミJスマートバンドJEarthJ	地球儀JspaceflightJ宇宙飛行JportholeJ舷窓Jvintage mapJ	古地図Jtilt reactiveJ傾き連動JblueJ青RxiaomiZxmb9Zxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidj�
 enVZOR�## What's new
 
@@ -2633,7 +2636,33 @@ Update: added a REDMI Watch 6 version, and swapped in a rebuilt Pro package
 
 Due to AstroBox platform limits, Live Photos can't be uploaded. To see the screen-on and AOD animations, plus detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好
 
-Paid face resources will be updated later through the Afdian platform built into AstroBoxp�
+Paid face resources will be updated later through the Afdian platform built into AstroBoxj�
+
+jaガガーリンの舷窓 VZOR�
+## 今回の更新
+
+- **Xiaomi Smart Band 9** を追加
+
+## 対応デバイス
+
+- Xiaomi Smart Band 10 / 11（NFC版含む）
+- Xiaomi Smart Band 9
+- Xiaomi Smart Band 9 Pro / 10 Pro
+- REDMI Watch 6
+
+## 説明
+
+VZOR — 地球を望む舷窓の文字盤、ボストーク1号
+
+画面は下を見下ろす舷窓です。見えるのは地球の右上の弧を描く地平線の一部だけで、上は黒い宇宙、下はプルシアンブルーの海と黄土色の陸地です。地球は分針に掛かっていて 1 分ごとに 6° 回り、1 時間のうちにヨーロッパ、北極、北アメリカ、南アメリカ、アフリカを順に通り過ぎます
+
+窓ガラスには照準の目盛りが刻まれていて、手首を振るとそっと揺れます。時刻は宇宙の余白に書かれ、常時表示(AOD)では暗い青の時刻と地平線一本だけが残ります
+
+更新：REDMI Watch 6 版を追加し、作り直した Pro 版パッケージにも差し替えました
+
+AstroBox の仕様上、ライブフォトをアップロードできません。画面点灯時と AOD のアニメーションや、詳しい使い方の説明は、小紅書（RedNote）の @叫我Brin就好 をご覧ください
+
+今後、有料文字盤のリソースは AstroBox に組み込まれた Afdian を通じて更新していきますp�
 979843871852	MD RIPPLE	watchface"	DevonStee*astrobox-resource-979843871852269a9725:media/01-图标-1比1.pngB$media/02-封面-3比2-三机-v3.webpJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JMaterial DesignJ青色J紫色J花瓣J旋转J	大数字JAODJ小米手环9J米环9JXiaomi Smart Band 9RxiaomiZxmb9Zxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidj�
 en	MD RIPPLE�## This update
