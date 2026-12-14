@@ -1,4 +1,4 @@
- �h��>fZO|�z�U�+��۾�d�K>������
+ �mZQj�{Qv�����_ўVhSE@���A�;�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -753,8 +753,13 @@ Paid face resources will be updated later through the Afdian platform built into
 
 現在 Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro に対応しています
 AstroBox の仕様上、ライブフォトをアップロードできません。画面点灯時と AOD のアニメーションや、詳しい使い方の説明は、小紅書（RedNote）の @叫我Brin就好 をご覧ください。
-今後、有料文字盤のリソースは AstroBox に組み込まれた Afdian を通じて更新していきますp�
-979877160986MATERIAL YOU	watchface"	DevonStee*astrobox-resource-97987716098628e6554c:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JMaterial DesignJ蓝色J	小组件J卡片J	大数字J步数J秒钟JAODRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcj�
+今後、有料文字盤のリソースは AstroBox に組み込まれた Afdian を通じて更新していきますp�
+979877160986MATERIAL YOU	watchface"	DevonStee*astrobox-resource-9798771609862536211a:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JMaterial DesignJ蓝色J	小组件J卡片J	大数字J步数J秒钟JAODJGoogleJMaterial YouJPixelJAndroidJ谷歌J安卓JグーグルJマテリアルデザインJ
+Mi Band 10JXiaomi Smart Band 10J小米手环10J
+Mi Band 11JXiaomi Smart Band 11J小米手环11J
+watch faceJXiaomiJXiaomi Smart BandJMi BandJ小米手环表盘JウォッチフェイスJ	文字盤JシャオミJスマートバンドJwidgetsJウィジェットJcardsJ	カードJ
+big digitsJ大きい数字JstepsJ歩数Jsecond handJ秒針JfreeJ無料JblueJ青RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
+force_paidj�
 enMATERIAL YOU�MATERIAL YOU — blue widgets, rounded cards
 Blue widgets hold hours, minutes, seconds, steps and battery, with large type for the time. Free to take.
 Currently supports Xiaomi Smart Band 10 / 11; Pro support coming later
