@@ -1,4 +1,5 @@
- �c�eNב-A�׍Oe�L��T�N�jI��*�
+ �"z
+����ud�X��*�V�;~=��C���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -2275,8 +2276,11 @@ Read the hour from the blue bottom of the hole and the minute from the terracott
 
 Update: made Smart Band 9 Pro / 10 Pro versions, also added a REDMI Watch 6 version, and added battery level under the date
 
-To see the animations, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好p�
-979816747762塔罗牌 TAROT ARCANA	watchface"	DevonStee*astrobox-resource-979816747762218e34ba:media/01-图标-1比1.pngB media/02-封面-3比2-概念.pngJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J塔罗J大阿卡纳J马赛塔罗J复古J翻牌动画J昼夜切换J深蓝JAODJ小米手环9J米环9JXiaomi Smart Band 9RxiaomiZxmb9Zxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pb
+To see the animations, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好p�"
+979816747762塔罗牌 TAROT ARCANA	watchface"	DevonStee*astrobox-resource-97981674776224d05888:media/01-图标-1比1.pngB media/02-封面-3比2-概念.pngJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J塔罗J大阿卡纳J马赛塔罗J复古J翻牌动画J昼夜切换J深蓝JAODJ小米手环9J米环9JXiaomi Smart Band 9Jtarot cardsJタロットカードJ	Mi Band 9JRedmi Watch 6J红米手表6J
+Mi Band 10JXiaomi Smart Band 10J
+Mi Band 11JXiaomi Smart Band 11JMi Band 9 ProJ小米手环9ProJMi Band 10 ProJ小米手环10ProJ
+watch faceJXiaomiJXiaomi Smart BandJMi BandJ小米手环表盘JウォッチフェイスJ	文字盤JシャオミJスマートバンドJtarotJタロットJMajor ArcanaJ大アルカナJTarot de MarseilleJマルセイユ版JretroJ	レトロJ	card flipJカードめくりJ	day nightJ昼夜切替JnavyJ紺色RxiaomiZxmb9Zxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pb
 force_paidj�
 enTAROT ARCANA�## What's new
 
@@ -2307,7 +2311,37 @@ Update: added a REDMI Watch 6 version, and swapped in a rebuilt Pro package
 
 Due to AstroBox platform limits, Live Photos can't be uploaded. To see the screen-on and AOD animations, plus detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好
 
-Paid face resources will be updated later through the Afdian platform built into AstroBoxp�
+Paid face resources will be updated later through the Afdian platform built into AstroBoxj�
+ja"タロットカード TAROT ARCANA�## 今回の更新
+
+- **Xiaomi Smart Band 9** を追加
+
+## 対応デバイス
+
+- Xiaomi Smart Band 10 / 11（NFC版含む）
+- Xiaomi Smart Band 9
+- Xiaomi Smart Band 9 Pro / 10 Pro
+- REDMI Watch 6
+
+## 説明
+
+TAROT ARCANA — タロット大アルカナの文字盤、マルセイユ版タロット
+
+更新：0.0.4：日付を左上に移しました。未読メッセージがあっても、上部の赤い点に隠れなくなりました
+
+更新：0.0.2：バッテリーと日付の表示に対応しました
+
+更新：0.0.1：コメント欄でのフィードバックをもとに、時刻の表示ロジックを修正しました
+
+マルセイユ版タロットのカードが 4 枚重なり、1 枚が 1 桁の数字を表します。22 枚の大アルカナをすべて使っています。朝 6 時から夕方 6 時まではクリーム色の紙の昼のカード、夜は濃紺の紙に金の線の夜のカードに替わり、カードの裏面まで一緒に替わります
+
+手首を上げて画面が点灯すると、伏せられた 4 枚のカードが一番上から 1 枚ずつめくられます。分が変わると、変わったカードだけがいったん伏せられてから新しいカードとしてめくられ、6 時と 18 時にはデッキ全体が一斉にもう一方のセットへめくり替わります。常時表示(AOD)では暗い金色の数字 4 つだけが残ります
+
+更新：REDMI Watch 6 版を追加し、作り直した Pro 版パッケージにも差し替えました
+
+AstroBox の仕様上、ライブフォトをアップロードできません。画面点灯時と AOD のアニメーションや、詳しい使い方の説明は、小紅書（RedNote）の @叫我Brin就好 をご覧ください
+
+今後、有料文字盤のリソースは AstroBox に組み込まれた Afdian を通じて更新していきますp�
 979894295773埃菲尔铁塔 EIFFEL STREAK	watchface"	DevonStee*astrobox-resource-97989429577325063116:media/01-图标-1比1.pngB media/02-封面-3比2-概念.pngJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J埃菲尔铁塔J铁塔J巴黎J夜景J拖影J橙色J灯塔J点阵数字J亮屏动画JAODJ小米手环9J米环9JXiaomi Smart Band 9JREDMI Watch 5J红米手表5J红米Watch5RxiaomiZxmb9Zxmrw5Zxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidj�
 enEIFFEL STREAK�## What's new
