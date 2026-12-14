@@ -146,6 +146,58 @@ class GraphqlRequestTests(unittest.TestCase):
             self.assertEqual(rs.graphql_request("q"), {"repository": {"x": 1}})
 
 
+class AutoApplyDeleteEventTests(unittest.TestCase):
+    """auto-apply-delete reads PR metadata from pull_request or workflow_run."""
+
+    def setUp(self) -> None:
+        env = mock.patch.dict(
+            os.environ, {"GITHUB_TOKEN": "t", "GITHUB_REPOSITORY": "o/r"}
+        )
+        env.start()
+        self.addCleanup(env.stop)
+
+    def test_pull_request_event_uses_payload_directly(self) -> None:
+        pull = {"number": 12, "state": "open"}
+        with mock.patch.object(rs, "pull_info") as info:
+            result = rs.pull_from_apply_event({"pull_request": pull})
+        self.assertEqual(result, pull)
+        info.assert_not_called()
+
+    def test_workflow_run_event_fetches_pull_by_number(self) -> None:
+        pull = {"number": 34, "state": "open"}
+        event = {
+            "workflow_run": {"pull_requests": [{"number": 34}]},
+        }
+        with mock.patch.object(rs, "pull_info", return_value=pull) as info:
+            result = rs.pull_from_apply_event(event)
+        self.assertEqual(result, pull)
+        info.assert_called_once_with(34)
+
+    def test_workflow_run_event_falls_back_to_head_branch(self) -> None:
+        pull = {"number": 56, "state": "open"}
+        event = {
+            "workflow_run": {
+                "pull_requests": [],
+                "head_branch": "astrobox-submit-123",
+                "head_repository": {"full_name": "fork/o"},
+            }
+        }
+        with mock.patch.object(
+            rs,
+            "api_request",
+            return_value=[{"number": 56}],
+        ) as request:
+            with mock.patch.object(rs, "pull_info", return_value=pull):
+                result = rs.pull_from_apply_event(event)
+        self.assertEqual(result, pull)
+        self.assertIn("head=fork:astrobox-submit-123", request.call_args.args[1])
+
+    def test_workflow_run_event_without_pr_raises(self) -> None:
+        with mock.patch.object(rs, "api_request", return_value=[]):
+            with self.assertRaisesRegex(rs.SubmissionError, "PR 编号"):
+                rs.pull_from_apply_event({"workflow_run": {"pull_requests": []}})
+
+
 class ParseEventTests(unittest.TestCase):
     @staticmethod
     def write_event(payload: dict) -> str:
@@ -506,6 +558,131 @@ class ReopenOnRequestTests(unittest.TestCase):
         ) as command, mock.patch.object(sys, "argv", ["prog", "reopen-on-request"]):
             self.assertEqual(rs.main(), 0)
         command.assert_called_once_with()
+
+
+def make_delete_entry(**overrides) -> object:
+    values = dict.fromkeys(rs.HEADER, "")
+    values.update(
+        {
+            "id": "abc",
+            "name": "资源",
+            "restype": "quick_app",
+            "repo_owner": "owner",
+            "repo_name": "repo",
+            "repo_commit_hash": "abcdef0",
+            "icon": "icon.png",
+            "cover": "cover.png",
+            "tags": "tags",
+            "device_vendors": "xiaomi",
+            "devices": "dev",
+            "paid_type": "",
+        }
+    )
+    values.update(overrides)
+    return rs.Entry(values)
+
+
+class DeleteSubmissionTests(unittest.TestCase):
+    def make_request(self, entry, **overrides):
+        data = {
+            "schema_version": 1,
+            "mode": "delete",
+            "original_id": entry.get("id"),
+            "base_entry_digest": rs.canonical_digest(entry),
+            "base_catalog_commit": "catalog-sha",
+        }
+        data.update(overrides)
+        return rs.parse_request_json(json.dumps(data), "request.json")
+
+    def test_parse_delete_request(self) -> None:
+        entry = make_delete_entry()
+        request = self.make_request(entry)
+        self.assertEqual(request.mode, "delete")
+        self.assertEqual(request.original_id, "abc")
+
+    def test_delete_request_requires_baseline(self) -> None:
+        with self.assertRaises(rs.SubmissionError):
+            rs.parse_request_json(
+                '{"schema_version":1,"mode":"delete","original_id":"abc"}',
+                "request.json",
+            )
+
+    def test_validate_delete_accepts_owner_and_matching_digest(self) -> None:
+        entry = make_delete_entry()
+        request = self.make_request(entry)
+        original = rs.validate_delete([entry], entry, request, "Owner")
+        self.assertEqual(original.get("id"), "abc")
+
+    def test_validate_delete_rejects_non_owner(self) -> None:
+        entry = make_delete_entry()
+        request = self.make_request(entry)
+        with self.assertRaises(rs.SubmissionError):
+            rs.validate_delete([entry], entry, request, "other-user")
+
+    def test_validate_delete_rejects_stale_digest(self) -> None:
+        entry = make_delete_entry()
+        request = self.make_request(entry, base_entry_digest="deadbeef")
+        with self.assertRaises(rs.SubmissionError):
+            rs.validate_delete([entry], entry, request, "owner")
+
+    def test_prepare_apply_delete_removes_existing_row(self) -> None:
+        entry = make_delete_entry()
+        request = self.make_request(entry)
+        action = rs.prepare_apply_action([entry], entry, request, "owner")
+        self.assertFalse(action["skip"])
+        self.assertTrue(action["delete"])
+        self.assertEqual(action["original"].get("id"), "abc")
+
+    def test_prepare_apply_delete_is_idempotent_when_row_missing(self) -> None:
+        entry = make_delete_entry()
+        request = self.make_request(entry)
+        action = rs.prepare_apply_action([], entry, request, "owner")
+        self.assertTrue(action["skip"])
+        self.assertTrue(action["delete"])
+        self.assertIsNone(action["original"])
+
+    def test_delete_pr_must_contain_exactly_two_added_files(self) -> None:
+        directory = "tmp/alice/del-abc"
+        files = [
+            {"filename": f"{directory}/resource.csv", "status": "added"},
+            {"filename": f"{directory}/request.json", "status": "added"},
+        ]
+        rs.validate_delete_submission_files(files, directory)
+
+        with self.assertRaises(rs.SubmissionError):
+            rs.validate_delete_submission_files(
+                files
+                + [{"filename": f"{directory}/extra.txt", "status": "added"}],
+                directory,
+            )
+
+        with self.assertRaises(rs.SubmissionError):
+            rs.validate_delete_submission_files(
+                [
+                    {"filename": f"{directory}/resource.csv", "status": "removed"},
+                    {"filename": f"{directory}/request.json", "status": "added"},
+                ],
+                directory,
+            )
+
+        with self.assertRaises(rs.SubmissionError):
+            rs.validate_delete_submission_files(
+                [
+                    {"filename": f"{directory}/resource.csv", "status": "renamed"},
+                    {"filename": f"{directory}/request.json", "status": "added"},
+                ],
+                directory,
+            )
+
+    def test_delete_pr_must_not_touch_catalog_or_workflow(self) -> None:
+        directory = "tmp/alice/del-abc"
+        files = [
+            {"filename": f"{directory}/resource.csv", "status": "added"},
+            {"filename": f"{directory}/request.json", "status": "added"},
+            {"filename": "index_v2.csv", "status": "modified"},
+        ]
+        with self.assertRaises(rs.SubmissionError):
+            rs.validate_delete_submission_files(files, directory)
 
 
 if __name__ == "__main__":
