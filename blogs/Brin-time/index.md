@@ -1,7 +1,7 @@
 ---
 type: "资源推荐"
 title: "复古屏幕显示"
-subtitle: "字符账本、辉光管、老显像管和黄色灯墙，给手环换四副老面孔。"
+subtitle: "ASCII 艺术、辉光管、老显像管和黄色灯墙，给手环换四副老面孔。"
 author: "叫我Brin就好"
 date: 2026-12-13
 cover: "https://raw.githubusercontent.com/AstralSightStudios/AstroBox-Repo/refs/heads/main/blogs/Brin-time/cover-a.jpg"
@@ -40,7 +40,7 @@ cover: "https://raw.githubusercontent.com/AstralSightStudios/AstroBox-Repo/refs/
 
 大的时间花纹的下面，规整地排着读数：日期、星期、步数、步数目标、脉搏、气温、电量。
 
-![《字符账本》](https://raw.githubusercontent.com/AstralSightStudios/AstroBox-Repo/refs/heads/main/blogs/Brin-time/ascii.jpg)
+![《ASCII 艺术》](https://raw.githubusercontent.com/AstralSightStudios/AstroBox-Repo/refs/heads/main/blogs/Brin-time/ascii.jpg)
 
 ::resource{id=979894087442}
 
