@@ -1,4 +1,4 @@
- �e����ꙥU�G�#2~�U]��ϢjxC�G���
+ �":�Q�(>Y�$֍꘵���.�V��/��wQ��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3328,4 +3328,5 @@ force_paidp�
 	dsh.ab.lr人生重开模拟器	quick_app"
 xiaowu8848*liferestart-ab2aafa031:media/icon.pngBmedia/Image_1797174256110.pngJ模拟J经营J重开J人生J人生重开RxiaomiZxmrw5Zxmrw6p�
 979810558294像素火影	watchface"xbtnb*astrobox-resource-9798105582942383e808:media/77230.pngBmedia/77229.jpgJ像素J格斗J火影J蓝牙联机J原生RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmrw6Zxmb9b
-force_paidp
+force_paidp�
+com.leshi.fumiao.watch6欢乐斗地主	quick_app"leshimeiwei*)astrobox-resource-com-leshi-fumiao-watch62ca7a434:media/icon.pngBmedia/cover.jpgJ	斗地主J单机J棋牌J	扑克牌J休闲RxiaomiZxmrw6p
