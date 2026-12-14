@@ -1,5 +1,4 @@
- �"z
-����ud�X��*�V�;~=��C���
+ �e����ꙥU�G�#2~�U]��ϢjxC�G���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1997,8 +1996,13 @@ xmws4xringZxmws4Zxmws441b
 force_paidp�
 979841690130掘地求生	watchface"liuhua5201314*astrobox-resource-97984169013021cd1fe6:media/65856.pngBmedia/65865.pngJ原生应用J原生J掘地求生J游戏J困难J容易心态崩RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 com.jelly.AirplaneBattle飞机大战	quick_app"Alittlejelly*AirplaneBattle265b7e07:media/画板 8.pngBmedia/画板 1.pngJ飞机J	打飞机J战斗J游戏RxiaomiZxmb10pZxmb10nfcZxmb10Zxmb11nfcZxmb11Zxmb9Zxmb9pb
-force_paidp�	
-979807531249航行窗边 WINDOW SEAT	watchface"	DevonStee*astrobox-resource-9798075312492fbc2dd4:media/01-图标-1比1.pngBmedia/02-封面-3比2-v3.pngJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J飞机J舷窗J云海J黄昏J夜景J极光J实拍夜景J点阵数字J遮阳板动画J点窗换景JAODRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pZxmrw6b
+force_paidp�
+979807531249航行窗边 WINDOW SEAT	watchface"	DevonStee*astrobox-resource-979807531249268f2709:media/01-图标-1比1.pngBmedia/02-封面-3比2-v3.pngJBRINJbrinJBrinJ叫我brin就好J叫我Brin就好J小米手环J小米手环10J小米手环11J表盘J小米表盘J飞机J舷窗J云海J黄昏J夜景J极光J实拍夜景J点阵数字J遮阳板动画J点窗换景JAODJ
+Mi Band 10JXiaomi Smart Band 10J
+Mi Band 11JXiaomi Smart Band 11JMi Band 9 ProJ小米手环9ProJMi Band 10 ProJ小米手环10ProJRedmi Watch 6J红米手表6J
+watch faceJXiaomiJXiaomi Smart BandJMi BandJ小米手环表盘JウォッチフェイスJ	文字盤JシャオミJスマートバンドJairplaneJ	飛行機JportholeJ舷窓JcloudsJ雲海JsunsetJ	夕暮れJ
+night viewJauroraJオーロラJcity lightsJ
+dot digitsJドット数字Jwindow shadeJtap to changeJタップで切替RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pZxmrw6b
 force_paidj�
 enWINDOW SEAT�A window seat, right up against an airplane window, where you can look out at the ground below. It feels like you're really flying hh.
 
@@ -2013,7 +2017,21 @@ force_paidj�
 ## Supported devices
 Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6
 
-AstroBox can't host Live Photos. For the screen-on and AOD animations and detailed usage, check Xiaohongshu (RedNote) **@叫我Brin就好**p�
+AstroBox can't host Live Photos. For the screen-on and AOD animations and detailed usage, check Xiaohongshu (RedNote) **@叫我Brin就好**j�
+ja機内の窓辺 WINDOW SEAT�窓側の席で、飛行機の窓にぴったり寄り添って、外の地上を眺められます。本当に飛んでいるみたいな気分にｗ
+
+## 今回の更新
+- 実写の夜景がくっきりして、もうもやがかからず、スクロールもなめらかになりました
+- REDMI Watch 6 も 7 種類の景色になりました
+
+## 窓の外には
+- 7 種類の景色：早朝、雲海、昼と夜の境界線、そして**実写の夜間飛行と星空**まで
+- **窓をタップ**すると景色が切り替わります
+
+## 対応デバイス
+Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6
+
+AstroBox にはライブフォトを載せられません。画面点灯時と AOD のアニメーション、詳しい使い方は小紅書（RedNote）の **@叫我Brin就好** をご覧くださいp�
 com.baka.megaslap扇耳光大赛	quick_app"Nyx-233*astrobox-resource-megaslap296781b1:media/app-logo.pngBmedia/download.jpgJ游戏J	加速度J扇巴掌大赛RxiaomiZxmb10pZxmb9pb
 force_paidp�
 979821740601流光 · FLUX	watchface"infatuation326*astrobox-resource-979821740601248c6060:media/logo_flux_512.pngB media/cover_flux_3d_1200x800.pngJ极简J动态表盘J流光J	多配色J液态渐变J	大数字RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
