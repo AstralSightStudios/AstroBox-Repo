@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-com.sweetpotato.wristball,歪歪小球,quick_app,digua-sweetpotato-527921,vela-band11-wristball,4439fe5,media/33318.png,media/33327.png,体感;游戏;体感游戏;迷宫;闯关,xiaomi,xmb11;xmb11nfc,force_paid
+com.sweetpotato.wristball,歪歪小球,quick_app,digua-sweetpotato-527921,vela-band11-wristball,f9f3da1,media/33318.png,media/33341.png,体感;游戏;体感游戏;迷宫;闯关,xiaomi,xmb11;xmb11nfc,force_paid
