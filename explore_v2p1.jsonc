@@ -26,7 +26,35 @@
     {
       "id": "default",
       "type": "default",
-      "cards": []
+      "cards": [
+
+        // | 卡片类型                | 字段                                                                              |     说明     |
+        // | ---------------------- | -------------------------------------------------------------------------------- | -----------  |
+        // | `blog`                 | `title`, `tag`, `introduction`, `backgroundImg`, `backgroundColor`（单色）, `url` | 基础博客卡片   |
+        // | `single_resource_blog` | 继承 blog 全部字段 + `resourceId`, `resBackgroundColorGradient`（双色数组）          | 单资源推荐    |
+        // | `multi_resource_blog`  | 继承单资源全部字段 + `resourceIds`（字符串数组）                                      | 多资源推荐     |
+        // | `resource`             | `resourceId`, `resBackgroundColorGradient`（双色数组）                             | 方块状标准资源 |
+        // | `author`               | `id`, `name`, `description`, `avatarUrl`                                         | 作者介绍      |
+
+        {
+            "type": "blog",
+            "title": "AstroBox 2.2.5 更新日志",
+            "tag": "版本更新",
+            "introduction": "全新的模块安装方式，iOS 与 Linux 体验升级，创作者功能增强",
+            "backgroundImg": "weekly/cover.png",
+            "backgroundColor": "#DBD7C7",
+            "url": "weekly/index.md"
+        },
+        {
+          "type": "blog",
+          "title": "快速上手文档",
+          "tag": "Tips",
+          "introduction": "或许你可以从这里开始探索旅途",
+          "backgroundImg": "docs/cover.png",
+          "backgroundColor": "#1a1a2e",
+          "url": "docs/index.md"
+        }
+      ]
     },
     {
       "id": "face",
@@ -35,7 +63,25 @@
       "type": "custom",
       "cards": [
         {
-          "type": "resource",
+          "type": "multi_resource_blog",
+          "title": "时间，本就有很多样子",
+          "tag": "资源推荐",
+          "introduction": "四块表盘，四种理解时间的方式",
+          "backgroundImg": "Kenny2608/cover.png",
+          "backgroundColor": "#FFFFFF",
+          "url": "Kenny2608/index.md",
+          "resourceIds": ["979899954909", "979818864961", "979844731883", "979855569274", "979899954914"],
+          "resBackgroundColorGradient": ["#414141", "#000000"]
+        },
+        {
+          "type": "single_resource_blog",
+          "title": "把锤子桌面搬上手表！",
+          "tag": "资源推荐",
+          "textToBlack": true,
+          "introduction": "不太合潮流 也不打算合潮流的拟物表盘",
+          "backgroundImg": "jg/Cover.png",
+          "backgroundColor": "#FFFFFF",
+          "url": "jg/index.md",
           "resourceId": "979837445867",
           "resBackgroundColorGradient": ["#FFEDDD", "#F9CEA8"]
         },
@@ -77,6 +123,26 @@
       "description": "日常所需，随手即用。",
       "type": "custom",
       "cards": [
+        {
+          "type": "blog",
+          "title": "手表上的 AI，终于能自己动手了",
+          "tag": "资源推荐",
+          "textToBlack": false,
+          "introduction": "Eclipse 星语：把每一次抬腕，都变成一次真实的对话",
+          "backgroundImg": "eclipse/banner_square.png",
+          "backgroundColor": "#181617",
+          "url": "eclipse/index.md",
+        },
+        {
+          "type": "single_resource_blog",
+          "title": "Hyper Box 已支持 小米手环11",
+          "tag": "独家速报",
+          "introduction": "一款拥有20+功能和超绝UI的万能宝盒",
+          "backgroundImg": "hyperbox/ab-square.png",
+          "resBackgroundColorGradient": ["#1a1a2e","#1a1a2e"],
+          "url": "hyperbox/index.md",
+          "resourceId": "com.charlie.hyperbox",
+        },
         {
           "type": "resource",
           "resourceId": "com.bandbbs.ebook.plus",
