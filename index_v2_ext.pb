@@ -1,4 +1,4 @@
- 9�\���A<n[fֱW5��Om��X�E�ǹ�!�
+ ����S�}lפ����rvxRR���+�W3��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3916,4 +3916,6 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 com.shatangju.redwing赤翼航线	quick_app"andros92*'astrobox-resource-com-shatangju-redwing2e6709cc:media/icon.pngBmedia/封面.pngJ飞行J投递J物理RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 com.shatangju.buzzerlane街角压哨	quick_app"andros92**astrobox-resource-com-shatangju-buzzerlane25e219ef:media/icon.pngBmedia/封面.pngJ篮球J街球J动作RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
+com.shatangju.gullregatta帆影竞渡	quick_app"andros92*+astrobox-resource-com-shatangju-gullregatta2b440eab:media/icon.pngBmedia/封面.pngJ帆船J竞速J回放RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp
