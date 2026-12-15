@@ -578,7 +578,6 @@ moe.mcns.Eclipse,Eclipse星语,quick_app,FelixFan-CN,astrobox-resource-moe-mcns-
 979873086943,翻点 fandian,watchface,Hobjl-lian,astrobox-resource-979873086943,2d810ab,media/icon-256.png,media/cover-1200x800.png,Hobjl;表盘;免费,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,
 979859386844,玻璃时间,watchface,mechanic42d-alt,kidming-glass-time,dc90685,media/icon.webp,media/cover.jpg,玻璃时间;重力感应;互动表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979831798173,赤刻,watchface,mechanic42d-alt,kidming-crimson-hour,5a92045,media/icon.webp,media/cover.jpg,赤刻;骨架;互动表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
-com.naoh.chemistryhelper,化学易,quick_app,CHEN-EXE,astrobox-resource-com-naoh-chemistryhelper,dbe2089,media/icon.png,media/mastergo_vela.png,化学;学习工具;小米手环9Pro;小米手环10Pro;红米手表5;红米手表6;化学易;免费,xiaomi,xmrw5;xmrw6;xmb10p;xmb9p,
 979843039249,时之自由,watchface,mechanic42d-alt,kidming-thread-time,75b851f,media/icon.png,media/时之自由-铁门冷白字头图.jpg,时之自由;细线;互动表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979815116831,机械胶囊,watchface,mechanic42d-alt,kidming-mechanical-capsule,2a6c987,media/icon.webp,media/cover.jpg,机械胶囊;滚轮;互动表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 com.xbstudio.arespreview,阿瑞斯病毒,quick_app,xbtnb,astrobox-resource-com-xbstudio-arespreview,6dc3441,media/75055.png,media/75213.jpg,生存;剧情;解谜,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws4;xmws5,force_paid
@@ -801,3 +800,4 @@ com.shatangju.redsand,赤砂机团,quick_app,andros92,astrobox-resource-com-shat
 fileman,FileMan文件管理器,canopus,play3yy,astrobox-resource-fileman,37efb66,media/63391.jpg,media/63424.jpg,文件;管理;模块;fixed,xiaomi,xmb10;xmb11;xmb10p;xmb9p;xmb9;xmb11nfc;xmb10nfc,
 com.pkr.handheld,宝可梦肉鸽,quick_app,play3yy,bkmygv1.2,df9b1dc,media/61319.png,media/63627.jpg,快应用;宝可梦;宝可梦肉鸽;小米手环9Pro;离线;像素;fixed;小米手环10pro;多人联机;rw6;小米手环10,xiaomi,xmb9p;xmb10p;xmrw5;xmrw6;xmb10;xmb10nfc;xmb11nfc;xmb11;xmb9,
 bc_notify,bc_notify,canopus,CHEN-EXE,astrobox-resource-bc_notify,e3fb35a,media/logo (2).png,media/bcnor0.png,通知提醒;课程表;小米手环9Pro;小米手环10Pro,xiaomi,xmb9p;xmb10p,
+com.naoh.chemistryhelper,化学易,quick_app,CHEN-EXE,astrobox-resource-com-naoh-chemistryhelper,a7e6865,media/icon.png,media/mastergo_vela.png,化学;学习工具;小米手环9Pro;小米手环10Pro;红米手表5;红米手表6;化学易;免费,xiaomi,xmrw5;xmrw6;xmb10p;xmb9p,
