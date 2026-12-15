@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "create",
+  "original_id": null,
+  "base_entry_digest": null,
+  "base_catalog_commit": "52865b1f4293ebe4237ba667387d8973b5eee186",
+  "client": {
+    "version": "0.5.5",
+    "git_commit_hash": "b1b7588",
+    "build_time": "2026-12-14T22:54:48.490919+08:00",
+    "build_user": "sxm"
+  }
+}
