@@ -758,7 +758,6 @@ com.yg.game2048,2048,quick_app,sinmyz,2048,3b53440,media/3974.png,media/3978.png
 com.hwc.ridgedrop,小心跌落,quick_app,infatuation326,astrobox-resource-com-hwc-ridgedrop,b2b21db,media/icon.png,media/cover.png,游戏;像素风;休闲;闯关;下山探险,xiaomi,xmb10p;xmb9p,force_paid
 979821471859,超级橘喵播放器,watchface,wyq94nb-code,super-orange-cat-player-release,259e825,media/nikugirl_mint_player_icon_100.png,media/切图 3 (3).png,音乐;视频;播放器;播放;短剧;休闲;MP4;MP3;橘喵;超级橘喵播放器;喵喵,xiaomi,xmb10p;xmb11;xmb11nfc;xmb10;xmb10nfc,force_paid
 com.Dreamqiu.parsecs,60秒太空避难所,quick_app,Dreamqiucn,astrobox-resource-com-dreamqiu-parsecs,1983a6c,media/logo.png,media/60秒太空避难所.png,60秒避难所;游戏;60,xiaomi;vivo,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9;vivowgt2,force_paid
-com.pkr.handheld,宝可梦肉鸽,quick_app,play3yy,bkmygv1.2,e9c90b9,media/61319.png,media/63627.jpg,快应用;宝可梦;宝可梦肉鸽;小米手环9Pro;离线;像素;fixed;小米手环10pro;多人联机;rw6;小米手环10,xiaomi,xmb9p;xmb10p;xmrw5;xmrw6;xmb10;xmb10nfc;xmb11nfc;xmb11;xmb9,
 com.skillman.qqfarm,QQ农场,quick_app,QiYongWu,astrobox-resource-com-skillman-qqfarm,4e9c032,media/logo.png,media/QQ农场-海报.png,QQ游戏;QQ;QQ农场;QQ经典农场;种植;农场;种田;宠物;偷菜;种菜;收获,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
 recircle,重圆,res_pack,Alittlejelly,astrobox-resource-recircle,4c9018a,media/icon.png,media/xuanfaTu.png,超椭圆;平滑圆角;200w;彩色图标;圆形图标,xiaomi,xmb10p;xmb11;xmb11nfc;xmb10;xmb10nfc,force_paid
 com.lkjhg.bandbox,BandBox,quick_app,lkjhg10576,MiBandBox,7ebab4f,media/icon_astrobox.png,media/BandBox 头图 1200x800.png,工具箱;小米手环10;免费;小米手环10 Pro;小米手环9 Pro,xiaomi,xmb10;xmb10nfc;xmb10p;xmb9p;xmb11;xmb11nfc;xmb9;xmrw5;xmrw6;xmrw5xring;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
@@ -801,3 +800,4 @@ com.shatangju.snowdash,雪线飞驰,quick_app,andros92,astrobox-resource-com-sha
 com.shatangju.redsand,赤砂机团,quick_app,andros92,astrobox-resource-com-shatangju-redsand,ab5a1ca,media/icon.png,media/封面.png,机甲;拳击;闪避,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
 979883425857,双行数字Pro,watchface,yamu81663-dot,Numeral_Duo_Pro,363a519,media/5333.png,media/5501.png,简约;大数字;多色;aw,xiaomi,xmb9p;xmb10p,
 fileman,FileMan文件管理器,canopus,play3yy,astrobox-resource-fileman,37efb66,media/63391.jpg,media/63424.jpg,文件;管理;模块;fixed,xiaomi,xmb10;xmb11;xmb10p;xmb9p;xmb9;xmb11nfc;xmb10nfc,
+com.pkr.handheld,宝可梦肉鸽,quick_app,play3yy,bkmygv1.2,df9b1dc,media/61319.png,media/63627.jpg,快应用;宝可梦;宝可梦肉鸽;小米手环9Pro;离线;像素;fixed;小米手环10pro;多人联机;rw6;小米手环10,xiaomi,xmb9p;xmb10p;xmrw5;xmrw6;xmb10;xmb10nfc;xmb11nfc;xmb11;xmb9,
