@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.liyh.aichat",
+  "base_entry_digest": "b5a427b0c4aa3b6dcd1b5ca4bfc795b47b4f4514837809e62dec1244ee509902",
+  "base_catalog_commit": "4ac6c3d5e74ef39344a23fe4263a1e858073911a",
+  "client": {
+    "version": "0.5.3",
+    "git_commit_hash": "8f7e70d",
+    "build_time": "2026-11-30T00:52:16.560694100+08:00",
+    "build_user": "runneradmin"
+  }
+}
