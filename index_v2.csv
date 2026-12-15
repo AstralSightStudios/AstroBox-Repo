@@ -777,7 +777,6 @@ com.wgb.hsf.jaygjj.applesnake,贪吃的苹果蛇,quick_app,0233-wu,astrobox-reso
 com.jump.tfdc,跳一跳,quick_app,0233-wu,astrobox-resource-com-jump-tfdc,7bf17f9,media/logo.png,media/页面 1.png,游戏;跳一跳;免费,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10nfc;xmb10;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
 com.leshi.fumiao.watch6,欢乐斗地主,quick_app,leshimeiwei,astrobox-resource-com-leshi-fumiao-watch6,50544f2,media/icon.png,media/cover.jpg,斗地主;单机;棋牌;扑克牌;休闲,xiaomi,xmrw6;xmrw5;xmrw5xring;xmb9p;xmb10p,
 bc_notify,bc_notify,canopus,CHEN-EXE,astrobox-resource-bc_notify,df4d459,media/logo (2).png,media/bcnor0.png,通知提醒;课程表;小米手环9Pro;小米手环10Pro,xiaomi,xmb9p;xmb10p,
-979883425857,双行数字Pro,watchface,yamu81663-dot,Numeral_Duo_Pro,d2846fc,media/5333.png,media/5293.png,简约;大数字;多色,xiaomi,xmb9p;xmb10p,
 com.naoh.bandclass.classschedule,BandClass,quick_app,CHEN-EXE,BandClass_Astrobox,54f8f78,media/容器 14 (2).png,media/幻灯片 4_3 - 2.png,小米手环9Pro;课程表;BandClass;倒计时;小米手环10Pro;红米手表5;红米手表6,xiaomi,xmrw5;xmrw6;xmb10nfc;xmb10;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4;xmws5,
 com.jpf.wrist.swordforge,铸剑大师,quick_app,jip79078-hash,sword-master,09eeb19,media/icon.png,media/cover-v16.jpg,游戏;锻造;策略,xiaomi,xmrw5;xmrw6;xmb9p;xmb10p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmws3;xmws4;xmws441;xmws541;xmws5;xmws4xring;xmrw5xring,force_paid
 com.wrist.tarotdraw,塔罗牌抽卡,quick_app,corlanri,astrobox-resource-com-wrist-tarotdraw,e5eccb6,media/图标.png,media/极简塔罗抽牌横幅.webp,塔罗牌;抽卡;小游戏;抽牌;趣味,xiaomi,xmb10;xmb9;xmb11;xmb10nfc;xmb11nfc,
@@ -801,3 +800,4 @@ com.shatangju.gullregatta,帆影竞渡,quick_app,andros92,astrobox-resource-com-
 com.shatangju.fossilcrew,化石挖掘队,quick_app,andros92,astrobox-resource-com-shatangju-fossilcrew,2aebda4,media/icon.png,media/封面.png,考古;挖掘;收集,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
 com.shatangju.snowdash,雪线飞驰,quick_app,andros92,astrobox-resource-com-shatangju-snowdash,06cd782,media/icon.png,media/封面.png,滑雪;竞速;跳台,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
 com.shatangju.redsand,赤砂机团,quick_app,andros92,astrobox-resource-com-shatangju-redsand,ab5a1ca,media/icon.png,media/封面.png,机甲;拳击;闪避,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
+979883425857,双行数字Pro,watchface,yamu81663-dot,Numeral_Duo_Pro,363a519,media/5333.png,media/5501.png,简约;大数字;多色;aw,xiaomi,xmb9p;xmb10p,
