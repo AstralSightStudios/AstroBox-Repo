@@ -1,5 +1,4 @@
- |��|!R�b'1C܆�I��R�
-�R���U��	�
+ 'o墉}Gv����F��|�WF�;y�܎Y�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3876,8 +3875,7 @@ force_paidp�
 xmrw5xringZxmrw6Zxmb10nfcZxmb10Zxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 com.leshi.fumiao.watch6欢乐斗地主	quick_app"leshimeiwei*)astrobox-resource-com-leshi-fumiao-watch6250544f2:media/icon.pngBmedia/cover.jpgJ	斗地主J单机J棋牌J	扑克牌J休闲RxiaomiZxmrw6Zxmrw5Z
 xmrw5xringZxmb9pZxmb10pp�
-	bc_notify	bc_notifycanopus"CHEN-EXE*astrobox-resource-bc_notify2df4d459:media/logo (2).pngBmedia/bcnor0.pngJ通知提醒J	课程表J小米手环9ProJ小米手环10ProRxiaomiZxmb9pZxmb10pp�
-979883425857双行数字Pro	watchface"yamu81663-dot*Numeral_Duo_Pro2d2846fc:media/5333.pngBmedia/5293.pngJ简约J	大数字J多色RxiaomiZxmb9pZxmb10pp�
+	bc_notify	bc_notifycanopus"CHEN-EXE*astrobox-resource-bc_notify2df4d459:media/logo (2).pngBmedia/bcnor0.pngJ通知提醒J	课程表J小米手环9ProJ小米手环10ProRxiaomiZxmb9pZxmb10pp�
  com.naoh.bandclass.classschedule	BandClass	quick_app"CHEN-EXE*BandClass_Astrobox254f8f78:media/容器 14 (2).pngBmedia/幻灯片 4_3 - 2.pngJ小米手环9ProJ	课程表J	BandClassJ	倒计时J小米手环10ProJ红米手表5J红米手表6RxiaomiZxmrw5Zxmrw6Zxmb10nfcZxmb10Zxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Zxmws4Zxmws5p�
 com.jpf.wrist.swordforge铸剑大师	quick_app"jip79078-hash*sword-master209eeb19:media/icon.pngBmedia/cover-v16.jpgJ游戏J锻造J策略RxiaomiZxmrw5Zxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmws3Zxmws4Zxmws441Zxmws541Zxmws5Z
 xmws4xringZ
@@ -3925,4 +3923,5 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 com.shatangju.snowdash雪线飞驰	quick_app"andros92*(astrobox-resource-com-shatangju-snowdash206cd782:media/icon.pngBmedia/封面.pngJ滑雪J竞速J跳台RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 com.shatangju.redsand赤砂机团	quick_app"andros92*'astrobox-resource-com-shatangju-redsand2ab5a1ca:media/icon.pngBmedia/封面.pngJ机甲J拳击J闪避RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
+979883425857双行数字Pro	watchface"yamu81663-dot*Numeral_Duo_Pro2363a519:media/5333.pngBmedia/5501.pngJ简约J	大数字J多色JawRxiaomiZxmb9pZxmb10pp
