@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.naoh.chemistryhelper",
+  "base_entry_digest": "bb92e284acee4eeaa6165618e2d3bf1b625dd950ff381e1700586a20b774983d",
+  "base_catalog_commit": "4bc5ab56b7eb75bf1f9960101c277b4f9b8c254f",
+  "client": {
+    "version": "0.5.4",
+    "git_commit_hash": "5375c3e",
+    "build_time": "2026-12-02T00:24:21.781030167+08:00",
+    "build_user": "runner"
+  }
+}
