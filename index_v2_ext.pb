@@ -1,4 +1,4 @@
- »Ì3ÒÒ:ºô´˜øÆÆ‡gÙ÷„Ö,2³‚$`ÂA’Ã
+ ·é¸ø.Åüù£Y;lâÂòcHJ²"£ ¸ĞW¿ÒÃ
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJå¤åˆ»J	StarfieldJæ˜Ÿç©ºJè¡¨ç›˜Jç®€çº¦RxiaomiZxmws3Zxmws4p¸
 LegacyItem8å–µå–µç”µå­ä¹¦	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJå®ç”¨å·¥å…·J	ç”µå­ä¹¦Jé˜…è¯»Jå°è¯´RxiaomiZxmb10Zxmb10nfcZxmb9pp–
 LegacyItem9è·ƒç•Œ	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJæ™¯æ·±Jå£çº¸Jè¡¨ç›˜Jæ•°æ®å±•ç¤ºRxiaomiZxmb9ppÄ
@@ -3940,4 +3940,5 @@ jianding24*astrobox-resource-9798121305022cf79f3e:media/icon.pngBmedia/astro
 xmrw5xringZxmrw6Zxmws3Zxmws4Z
 xmws4xringZxmws441Zxmws541Zxmws5b
 force_paidpÑ
-com.lsmw.snowride.liteé˜¿å°”æ‰˜çš„å†’é™©	quick_app"leshimeiwei*(astrobox-resource-com-lsmw-snowride-lite2efc1176:media/icon.pngBmedia/cover.jpgJæ»‘é›ªJè·‘é…·Jå•æœºJä¼‘é—²Jä½“è‚²RxiaomiZxmrw6p
+com.lsmw.snowride.liteé˜¿å°”æ‰˜çš„å†’é™©	quick_app"leshimeiwei*(astrobox-resource-com-lsmw-snowride-lite2efc1176:media/icon.pngBmedia/cover.jpgJæ»‘é›ªJè·‘é…·Jå•æœºJä¼‘é—²Jä½“è‚²RxiaomiZxmrw6p·
+com.leshimeiwei.mahjongè…•ä¸Šéº»å°†	quick_app"leshimeiwei*AstroBox-Repo23450e5c:media/icon.pngBmedia/cover.jpgJéº»å°†Jæ£‹ç‰ŒJå•æœºJä¼‘é—²Jå››å·éº»å°†RxiaomiZxmrw6p
