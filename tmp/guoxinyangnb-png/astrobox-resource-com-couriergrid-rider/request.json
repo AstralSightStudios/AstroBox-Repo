@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.couriergrid.rider",
+  "base_entry_digest": "437df72296dbec737de37a95e02068c9e8977e3dfe895b68741726f346d37ad4",
+  "base_catalog_commit": "7ff35ecffcd98fd323bfb04b879a62a111f0061a",
+  "client": {
+    "version": "0.5.3",
+    "git_commit_hash": "8f7e70d",
+    "build_time": "2026-11-30T00:54:52.998542470+08:00",
+    "build_user": "runner"
+  }
+}
