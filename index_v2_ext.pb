@@ -1,4 +1,4 @@
- bN%sTv��mmO��f��<��@�S	��j��B��
+ a��_c:j���`�66�@���� ����՚���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3930,11 +3930,7 @@ xmrw5xringZxmrw6Zxmws3Zxmws4Z
 xmws4xringZxmws441Zxmws541Zxmws5b
 force_paidp�
 com.lsmw.snowride.lite阿尔托的冒险	quick_app"leshimeiwei*(astrobox-resource-com-lsmw-snowride-lite2efc1176:media/icon.pngBmedia/cover.jpgJ滑雪J跑酷J单机J休闲J体育RxiaomiZxmrw6p�
-com.leshimeiwei.mahjong腕上麻将	quick_app"leshimeiwei*AstroBox-Repo23450e5c:media/icon.pngBmedia/cover.jpgJ麻将J棋牌J单机J休闲J四川麻将RxiaomiZxmrw6p�
-com.sxm.sxgames.daoguan一起来倒管	quick_app"	SXM081115*)astrobox-resource-com-sxm-sxgames-daoguan2acc6f8d:media/icon.pngB*media/cb3c3241faeaf2ef615a4341d9edb106.jpgJ倒管J休闲益智J液体分类J	排行榜J一起来倒管J小米手环10J小米手环9J小米手环10 proJ小米手环11J小米手环9 nfcJ小米手环10 nfcJ小米手环11 nfcJRedmi WatchJXiaomi WatchRxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZ
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
-force_paidp�
+com.leshimeiwei.mahjong腕上麻将	quick_app"leshimeiwei*AstroBox-Repo23450e5c:media/icon.pngBmedia/cover.jpgJ麻将J棋牌J单机J休闲J四川麻将RxiaomiZxmrw6p�
 com.ncb.sudoku.astro环间数独	quick_app"
 2167351437*&astrobox-resource-com-ncb-sudoku-astro24d01f7d:media/1000184408.webpBmedia/1000184409.webpJ	小游戏J数独J蓝牙联机J益智J休闲J数学RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmb9pZxmrw5Z
 xmrw5xringp�
@@ -3946,4 +3942,8 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZ
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
 force_paidp�
 979855813564小懒猫 | Lazy cat	watchface"HelloAttachment*Xiaomi_LazyCat20f8f106:media/02_icon_192.pngBmedia/01_cover_1200x800_v4.pngJ猫咪J动物J可爱J动画J简约RxiaomiZxmb10Zxmb11b
+force_paidp�
+com.sxm.sxgames.daoguan一起来倒管	quick_app"	SXM081115*)astrobox-resource-com-sxm-sxgames-daoguan20133b39:media/icon.pngB*media/cb3c3241faeaf2ef615a4341d9edb106.jpgJ倒管J休闲益智J液体分类J	排行榜J一起来倒管J小米手环10J小米手环9J小米手环10 proJ小米手环11J小米手环9 nfcJ小米手环10 nfcJ小米手环11 nfcJRedmi WatchJXiaomi WatchRxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZ
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
 force_paidp
