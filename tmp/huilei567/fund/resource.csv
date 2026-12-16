@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-com.fundband.app,基金看板,quick_app,huilei567,fund,3fcdfe9,media/logo.png,media/封面-3比2.png,基金;ETF;小米手环10pro,xiaomi,xmb10p,
+com.huilei567.fundband,基金看板,quick_app,huilei567,fund,d4ca60b,media/logo.png,media/封面-3比2.png,基金;ETF;小米手环10pro,xiaomi,xmb10p,
