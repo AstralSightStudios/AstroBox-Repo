@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.couriergrid.rider,极速外卖员,quick_app,guoxinyangnb-png,astrobox-resource-com-couriergrid-rider,88b0760,media/10033.png,media/10034.png,跑酷;竞速;休闲,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmws4xring;xmws4;xmws5,force_paid
