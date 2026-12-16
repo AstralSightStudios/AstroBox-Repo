@@ -1,5 +1,4 @@
- �-
-�o.��R螬�1�y������0��
+ bN%sTv��mmO��f��<��@�S	��j��B��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3945,4 +3944,6 @@ force_paidp�
 com.sxm.sxgames.humanfollow	人从众	quick_app"	SXM081115*-astrobox-resource-com-sxm-sxgames-humanfollow20caa922:media/icon.pngBmedia/人从众-封面.jpgJ益智游戏J	人从众J小米手环10JrwJ精品游戏JSX游戏世界RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZ
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
+force_paidp�
+979855813564小懒猫 | Lazy cat	watchface"HelloAttachment*Xiaomi_LazyCat20f8f106:media/02_icon_192.pngBmedia/01_cover_1200x800_v4.pngJ猫咪J动物J可爱J动画J简约RxiaomiZxmb10Zxmb11b
 force_paidp
