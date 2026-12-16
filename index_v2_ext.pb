@@ -1,4 +1,4 @@
- �����F��t������O8?MB�0'�X�QD�
+ W{�/ŤL4�<���,%5 �76������^Z�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3774,9 +3774,6 @@ force_paidp�
 com.18sxb.nisekoi爱上了你的冒牌货	quick_app"18shixianbei*#astrobox-resource-com-18sxb-nisekoi24762e45:media/logo.pngBmedia/1797148413916.webpJgalgameJ游戏J移植RxiaomiZxmb9pZxmb10pp�
 cc.kealnb.screwpuzzle打个螺丝	quick_app"Weal445*luosi219cac92:media/14859.pngBmedia/14858.pngJ	打螺丝J益智J闯关J解谜RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
-force_paidp�
-"com.application.watch.offlinegames离线小游戏	quick_app"txcn727-coder*4astrobox-resource-com-application-watch-offlinegames21063880:media/1000005930.pngBmedia/1000007772.pngJ游戏J	快应用J离线RxiaomiZxmb10pZxmrw5Zxmrw6Z
-xmrw5xringZxmb9pb
 force_paidp�
 979872709126随心超频器	watchface"Kocoe*astrobox-resource-97987270912625ebdd9f:media/1000050797.webpBmedia/1000050886.jpgJ系统J性能优化J超频J系统优化J系统修改J流畅度优化RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb10pZxmb9pb
 force_paidp�
@@ -3950,4 +3947,7 @@ xmrw5xringZxmrw6Zxmb11Zxmb11nfcZxmb9Zxmb9pZxmb10pp�
 xmrw5xringZxmrw6Zxmb10pZxmb9pZ
 xmws4xringZxmws4Zxmws5b
 force_paidp�
-com.hz12863.jpdict日语词典	quick_app"hz12863*$astrobox-resource-com-hz12863-jpdict20c2f3f5:media/icon.pngBmedia/cover.jpgJ日语J词典J学习J离线RxiaomiZxmb10Zxmb10nfcZxmb9pZxmb10pp
+com.hz12863.jpdict日语词典	quick_app"hz12863*$astrobox-resource-com-hz12863-jpdict20c2f3f5:media/icon.pngBmedia/cover.jpgJ日语J词典J学习J离线RxiaomiZxmb10Zxmb10nfcZxmb9pZxmb10pp�
+"com.application.watch.offlinegames离线小游戏	quick_app"txcn727-coder*4astrobox-resource-com-application-watch-offlinegames27b4b7e7:media/1000005930.pngBmedia/1000007772.pngJ游戏J	快应用J离线RxiaomiZxmb10pZxmrw5Zxmrw6Z
+xmrw5xringZxmb9pb
+force_paidp
