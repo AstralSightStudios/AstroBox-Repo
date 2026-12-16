@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "dsh.ab.lr",
+  "base_entry_digest": "33ad57e9d7c23f6688bb3885d36fdf52729a3f7b5fd1730f10ef79319841a314",
+  "base_catalog_commit": "a82149e79040962819458c8f2933b3f1636465ed",
+  "client": {
+    "version": "0.5.4",
+    "git_commit_hash": "5375c3e",
+    "build_time": "2026-12-02T00:24:21.781030167+08:00",
+    "build_user": "runner"
+  }
+}
