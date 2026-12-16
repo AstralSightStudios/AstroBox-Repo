@@ -1,4 +1,4 @@
- M���td�;e��m�k�/�2�<Ϗm�`�
+ ����1�ɵ�J������<���ah�I�4���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3916,9 +3916,7 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 com.pkr.handheld宝可梦肉鸽	quick_app"play3yy*	bkmygv1.22df9b1dc:media/61319.pngBmedia/63627.jpgJ	快应用J	宝可梦J宝可梦肉鸽J小米手环9ProJ离线J像素JfixedJ小米手环10proJ多人联机Jrw6J小米手环10RxiaomiZxmb9pZxmb10pZxmrw5Zxmrw6Zxmb10Zxmb10nfcZxmb11nfcZxmb11Zxmb9p�
 	bc_notify	bc_notifycanopus"CHEN-EXE*astrobox-resource-bc_notify2e3fb35a:media/logo (2).pngBmedia/bcnor0.pngJ通知提醒J	课程表J小米手环9ProJ小米手环10ProRxiaomiZxmb9pZxmb10pp�
 com.naoh.chemistryhelper	化学易	quick_app"CHEN-EXE**astrobox-resource-com-naoh-chemistryhelper2a7e6865:media/icon.pngBmedia/mastergo_vela.pngJ化学J学习工具J小米手环9ProJ小米手环10ProJ红米手表5J红米手表6J	化学易J免费RxiaomiZxmrw5Zxmrw6Zxmb10pZxmb9pp�
- com.naoh.bandclass.classschedule	BandClass	quick_app"CHEN-EXE*BandClass_Astrobox2e4eb5e3:media/容器 14 (2).pngBmedia/幻灯片 4_3 - 2.pngJ小米手环9ProJ	课程表J	BandClassJ	倒计时J小米手环10ProJ红米手表5J红米手表6RxiaomiZxmrw5Zxmrw6Zxmb10nfcZxmb10Zxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Zxmws4Zxmws5p�
-979810558294像素火影	watchface"xbtnb*astrobox-resource-979810558294291fad6b:media/77230.pngBmedia/77229.jpgJ像素J格斗J火影J蓝牙联机J原生RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmrw6Zxmb9b
-force_paidp�
+ com.naoh.bandclass.classschedule	BandClass	quick_app"CHEN-EXE*BandClass_Astrobox2e4eb5e3:media/容器 14 (2).pngBmedia/幻灯片 4_3 - 2.pngJ小米手环9ProJ	课程表J	BandClassJ	倒计时J小米手环10ProJ红米手表5J红米手表6RxiaomiZxmrw5Zxmrw6Zxmb10nfcZxmb10Zxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Zxmws4Zxmws5p�
 io.github.guoxinyang.yiyan片语	quick_app"guoxinyangnb-png*,astrobox-resource-io-github-guoxinyang-yiyan2a76c71c:media/9820.webpBmedia/9819.pngJ每日一言J一言J语RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10pZxmb9pZ
 xmws4xringZxmws4Zxmws5p�
@@ -3940,4 +3938,6 @@ xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
 force_paidp�
 com.ncb.sudoku.astro环间数独	quick_app"
 2167351437*&astrobox-resource-com-ncb-sudoku-astro24d01f7d:media/1000184408.webpBmedia/1000184409.webpJ	小游戏J数独J蓝牙联机J益智J休闲J数学RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmb9pZxmrw5Z
-xmrw5xringp
+xmrw5xringp�
+979810558294像素火影	watchface"xbtnb*astrobox-resource-97981055829429afb671:media/77230.pngBmedia/77229.jpgJ像素J格斗J火影J蓝牙联机J原生RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmrw6Zxmb9b
+force_paidp
