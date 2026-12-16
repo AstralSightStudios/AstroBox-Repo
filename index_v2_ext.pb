@@ -1,4 +1,4 @@
- ��(7���ʭ��}0/��ֲ�&9�<��f��
+ �Yj���p�6���p5���u6��~�[���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3764,9 +3764,7 @@ xmrw5xringZxmrw6Zxmws4Zxmws441Z
 xmws4xringZxmws5p�
 com.tmcat.tcubeTcube	quick_app"TMcatt*Tcube22d3eabf:media/icon.pngBmedia/tCUBE.pngJ魔方J工具J魔方公式J	计时器JTtimerRxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10pb
-force_paidp�
-com.kozin.lyrics腕上歌词本	quick_app"laomandakkkk*"astrobox-resource-com-kozin-lyrics20d00e0b:media/icon.pngB:media/腕上歌词本_头图_v21_2400x1600高分辨率.pngJ歌词J工具J	歌词本J音乐J免费RxiaomiZxmrw5Zxmb9pZxmws3Zxmws4Z
-xmrw5xringZxmrw6p�
+force_paidp�
 com.taskschd.dfwatch三角洲行动	quick_app"taskschd1145*&astrobox-resource-com-taskschd-dfwatch2279998a:media/logo.pngBmedia/图片2-压缩.jpgJ	搜打撤J战术设计J据点争夺J	三角洲J枪战RxiaomiZxmrw5Zxmrw6Z
 xmrw5xringZxmb10pZxmb9pb
 force_paidp�
@@ -3946,4 +3944,6 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZ
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
 force_paidp�
 	dsh.ab.lr人生重开模拟器	quick_app"
-xiaowu8848*liferestart-ab2f56d235:media/icon.pngBmedia/Image_1797174256110.pngJ模拟J经营J重开J人生J人生重开JLiferestartJLifeJRestartRxiaomiZxmrw5Zxmrw6Zxmb10pZxmb9pp
+xiaowu8848*liferestart-ab2f56d235:media/icon.pngBmedia/Image_1797174256110.pngJ模拟J经营J重开J人生J人生重开JLiferestartJLifeJRestartRxiaomiZxmrw5Zxmrw6Zxmb10pZxmb9pp�
+com.kozin.lyrics腕上歌词本	quick_app"laomandakkkk*"astrobox-resource-com-kozin-lyrics2dbea82e:media/icon.pngB:media/腕上歌词本_头图_v21_2400x1600高分辨率.pngJ歌词J工具J	歌词本J音乐J免费RxiaomiZxmrw5Zxmb9pZxmws3Zxmws4Z
+xmrw5xringZxmrw6p
