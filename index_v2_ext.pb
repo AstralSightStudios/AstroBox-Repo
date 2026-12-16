@@ -1,6 +1,4 @@
- żY�%�Y
-�S��TQ���]�i��
-�<G��q�
+ N%�Idv +7Vo�{c��P���G��m,Z2���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3852,9 +3850,7 @@ xmrw5xringZxmrw6Zxmb9p�
 979812100901旅行喵伴	watchface"
 jianding24*astrobox-resource-9798121009012565bf23:media/icon.webpBmedia/cover.webpJ阿呜J小猫J互动J旅行J	明信片J喵伴RxiaomiZxmws4Z
 xmws4xringZxmws441Zxmws541Zxmws5Zxmb9pZxmb10pZxmrw6Zxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcb
-force_paidp�
-	dsh.ab.lr人生重开模拟器	quick_app"
-xiaowu8848*liferestart-ab22c56049:media/icon.pngBmedia/Image_1797174256110.pngJ模拟J经营J重开J人生J人生重开RxiaomiZxmrw5Zxmrw6p�
+force_paidp�
 com.migulu.amakano3甜蜜女友3	quick_app"hdhdhdhdh1551*%astrobox-resource-com-migulu-amakano32f673d882:media/29583.pngBmedia/31482.jpgJgalgameJ	快应用JnsfwJ恋爱J
 <__NSFW__>RxiaomiZ
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
@@ -3948,4 +3944,6 @@ force_paidp�
 com.sxm.sxgames.humanfollow	人从众	quick_app"	SXM081115*-astrobox-resource-com-sxm-sxgames-humanfollow2688e25f:media/icon.pngBmedia/人从众-封面.jpgJ益智游戏J	人从众J小米手环10JrwJ精品游戏JSX游戏世界RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZ
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
-force_paidp
+force_paidp�
+	dsh.ab.lr人生重开模拟器	quick_app"
+xiaowu8848*liferestart-ab2f56d235:media/icon.pngBmedia/Image_1797174256110.pngJ模拟J经营J重开J人生J人生重开JLiferestartJLifeJRestartRxiaomiZxmrw5Zxmrw6Zxmb10pZxmb9pp
