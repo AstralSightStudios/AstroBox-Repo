@@ -1,4 +1,4 @@
- M ��CH1��[������zO?W��3؈'��
+ ��&�.όvu2Bԁ�U;�O4I�L$gy�k-p���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3608,9 +3608,7 @@ xmws4xringZxmws5p�
 com.ncb.memorysequence记忆序列	quick_app"
 2167351437*(astrobox-resource-com-ncb-memorysequence23c69758:media/1000184392.webpBmedia/1000184385.webpJ记忆序列J	小游戏JXiaoBinJ记忆训练J益智J休闲J蓝牙联机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
 force_paidp�
-org.bandmetronome.app手环节拍器	quick_app"kyn0v*astrobox-xiaomi-band-metronome2dc40caa:media/icon.pngBmedia/cover.pngJ音乐J	节拍器J实用工具J免费RxiaomiZxmb9pZxmb10pZxmrw6Zxmrw5Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmws3Zxmws441Zxmws4Zxmws541Zxmws5p�
-com.tfdc.aircraft飞机大战	quick_app"0233-wu*#astrobox-resource-com-aircraft-tfdc2f56006e:media/hero_WH_100x100px.jpgBmedia/页面 1 (1).pngJ游戏J操作J休闲RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb11Zxmb11nfcZxmb9Zxmb9pp�
+org.bandmetronome.app手环节拍器	quick_app"kyn0v*astrobox-xiaomi-band-metronome2dc40caa:media/icon.pngBmedia/cover.pngJ音乐J	节拍器J实用工具J免费RxiaomiZxmb9pZxmb10pZxmrw6Zxmrw5Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmws3Zxmws441Zxmws4Zxmws541Zxmws5p�
 979808745100探索 for S5	watchface"	hrsthrt74*tansuo-for-astrobox2fac744e:media/Frame 445.pngBmedia/cover.pngJ探索J74J移植J<__UNLISTED_SEARCHABLE__>RxiaomiZxmws5p�
 com.migulu.hamidashi常轨脱离	quick_app"hdhdhdhdh1551*&astrobox-resource-com-migulu-hamidashi2f3e529e:media/39300.pngBmedia/39299.jpgJgalgameJgalJ	快应用J游戏J恋爱J
 <__NSFW__>RxiaomiZxmrw5Z
@@ -3950,4 +3948,6 @@ force_paidp�
 com.kjsjksjsjaiwjjw.video米环相册	quick_app"33520276q-dotcom*+astrobox-resource-com-kjsjksjsjaiwjjw-video2110b9b9:media/icon_1794060854995.pngB(media/mi-album-cover_v7_1200x800 (1).pngJ视频J相册J手表J手环J图片RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb9pZxmb10pZxmws3Zxmws441Z
 xmws4xringZxmws4Zxmws541Zxmws5b
-force_paidp
+force_paidp�
+com.tfdc.aircraft飞机大战	quick_app"0233-wu*#astrobox-resource-com-aircraft-tfdc2c9bf3f7:media/hero_WH_100x100px.jpgBmedia/页面 1 (1).pngJ游戏J操作J休闲RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb11Zxmb11nfcZxmb9Zxmb9pZxmb10pp
