@@ -1,4 +1,4 @@
- �L�W�7��Z�f]�T���Z3�0>>����
+ ���We���D�ݷQ�����T�}�"4�˵��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3848,9 +3848,7 @@ xmws4xringZxmws441Zxmws4Zxmws541Zxmws5Zxmrw5b
 force_paidp�
 com.wgb.hsf.jaygjj.applesnake贪吃的苹果蛇	quick_app"0233-wu*/astrobox-resource-com-wgb-hsf-jaygjj-applesnake2a43c543:media/logo.pngBmedia/页面 1 (1).pngJ游戏J益智J免费RxiaomiZxmb9pp�
 com.jump.tfdc	跳一跳	quick_app"0233-wu*astrobox-resource-com-jump-tfdc27bf17f9:media/logo.pngBmedia/页面 1.pngJ游戏J	跳一跳J免费RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10nfcZxmb10Zxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
-com.leshi.fumiao.watch6欢乐斗地主	quick_app"leshimeiwei*)astrobox-resource-com-leshi-fumiao-watch6250544f2:media/icon.pngBmedia/cover.jpgJ	斗地主J单机J棋牌J	扑克牌J休闲RxiaomiZxmrw6Zxmrw5Z
-xmrw5xringZxmb9pZxmb10pp�
+xmrw5xringZxmrw6Zxmb10nfcZxmb10Zxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 com.jpf.wrist.swordforge铸剑大师	quick_app"jip79078-hash*sword-master209eeb19:media/icon.pngBmedia/cover-v16.jpgJ游戏J锻造J策略RxiaomiZxmrw5Zxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmws3Zxmws4Zxmws441Zxmws541Zxmws5Z
 xmws4xringZ
 xmrw5xringb
@@ -3961,6 +3959,8 @@ force_paidp�
 com.hazenotea.sheepmatch.watch羊了个羊	quick_app"	HazeNoTea*HNT_SheepMatch_vela2d17b0e3:media/方logo.pngBmedia/封面.webpJ消除J解压J闯关RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZ
 xmws4xringZxmws441Zxmws4p�
-rhodesicons罗德岛终端res_pack"	SXM081115*astrobox-resource-rhodesicons2ad8a95b:media/icon.pngBmedia/00-cover.jpgJ明日方舟J	图标包J	罗德岛J终端J	工业风RxiaomiZxmb10pb
+rhodesicons罗德岛终端res_pack"	SXM081115*astrobox-resource-rhodesicons2476c984:media/icon.pngBmedia/00-cover.jpgJ明日方舟J	图标包J	罗德岛J终端J	工业风RxiaomiZxmb10pb
 force_paidp�
-com.leshimeiwei.catfishing小猫钓鱼	quick_app"leshimeiwei*,astrobox-resource-com-leshimeiwei-catfishing2ceee283:media/icon.pngBmedia/cover.jpgJ休闲游戏J钓鱼J收集J单机J离线RxiaomiZxmb9pZxmb10pZxmrw5Zxmrw6p
+com.leshimeiwei.catfishing小猫钓鱼	quick_app"leshimeiwei*,astrobox-resource-com-leshimeiwei-catfishing2ceee283:media/icon.pngBmedia/cover.jpgJ休闲游戏J钓鱼J收集J单机J离线RxiaomiZxmb9pZxmb10pZxmrw5Zxmrw6p�
+com.leshi.fumiao.watch6欢乐斗地主	quick_app"leshimeiwei*)astrobox-resource-com-leshi-fumiao-watch6286210c2:media/icon.pngBmedia/cover.jpgJ	斗地主J单机J棋牌J	扑克牌J休闲RxiaomiZxmrw6Zxmrw5Z
+xmrw5xringZxmb9pZxmb10pp
