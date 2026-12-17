@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.xkdz.watchagent,腕上Agent,quick_app,xkdz520,dsh-Xiaomiwatch-Online-agent,d0551b3,media/e2f32cc9-03ca-45f9-9653-cd31f970c40a.webp,media/8f652ae3-86a9-4b98-9d50-e25d45fa19bd.png,Agent;DeepSeek;语音;效率;远程控制,xiaomi,xmws5,
