@@ -4,6 +4,7 @@ import json
 import os
 from pathlib import Path
 import re
+import secrets
 import subprocess
 import tempfile
 import time
@@ -24,6 +25,16 @@ def decode(s):
     return base64.urlsafe_b64decode(s + "=" * (-len(s) % 4))
 
 
+def verify_signature(message, signature):
+    with tempfile.TemporaryDirectory() as tmp:
+        key, data, sig = (Path(tmp) / name for name in ("key", "data", "sig"))
+        key.write_text(os.environ["AB_REVIEW_PUBLIC_KEY"])
+        data.write_bytes(message.encode("ascii"))
+        sig.write_bytes(decode(signature))
+        subprocess.run(["openssl", "pkeyutl", "-verify", "-pubin", "-inkey", str(key),
+                        "-rawin", "-in", str(data), "-sigfile", str(sig)], check=True)
+
+
 def verify(event, now):
     comment = event["comment"]
     user = comment["user"]
@@ -33,13 +44,7 @@ def verify(event, now):
     match = re.search(r"<!-- AB_REVIEW_V1 ([\w-]{1,2048})\.([\w-]{86}) -->\s*\Z", comment["body"], re.ASCII)
     check(match, "Invalid envelope")
     message, signature = match.groups()
-    with tempfile.TemporaryDirectory() as tmp:
-        key, data, sig = (Path(tmp) / name for name in ("key", "data", "sig"))
-        key.write_text(os.environ["AB_REVIEW_PUBLIC_KEY"])
-        data.write_bytes(message.encode("ascii"))
-        sig.write_bytes(decode(signature))
-        subprocess.run(["openssl", "pkeyutl", "-verify", "-pubin", "-inkey", str(key),
-                        "-rawin", "-in", str(data), "-sigfile", str(sig)], check=True)
+    verify_signature(message, signature)
     d = json.loads(decode(message))
     check(d["repo"] == REPO and d["pr"] == event["issue"]["number"]
           and re.fullmatch(r"[a-f0-9]{40}", d["sha"])
@@ -92,15 +97,29 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
         return None
 
 
-def callback(d, result):
-    data = {k: d[k] for k in ("pr", "id", "sha")}
-    data["result"] = result
-    request = urllib.request.Request(CALLBACK, data=json.dumps(data).encode(), headers={
+def runner_request(path, data):
+    request = urllib.request.Request(CALLBACK.rsplit("/", 1)[0] + "/" + path, data=json.dumps(data).encode(), headers={
         "Content-Type": "application/json", "X-Review-Execution": os.environ["AB_REVIEW_CALLBACK"],
         "User-Agent": "AstroBox-Review/1.0",
     })
     with urllib.request.build_opener(NoRedirect).open(request, timeout=60) as resp:
-        answer = json.load(resp)
+        return json.load(resp)
+
+
+def probe():
+    nonce = secrets.token_hex(32)
+    signed = runner_request("probe", {"nonce": nonce})["signed"]
+    message, signature = signed.split(".")
+    verify_signature(message, signature)
+    check(json.loads(decode(message)) == {"purpose": "reviewer-probe-v1", "repo": REPO, "nonce": nonce},
+          "Unexpected probe response")
+    print("Production API authenticated this runner and signed the challenge")
+
+
+def callback(d, result):
+    data = {k: d[k] for k in ("pr", "id", "sha")}
+    data["result"] = result
+    answer = runner_request("execution", data)
     check(answer["ok"] is True and answer["action"] == d["action"], "Claim rejected")
     return answer
 

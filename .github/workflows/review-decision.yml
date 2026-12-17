@@ -1,13 +1,33 @@
 name: Execute AstroBox review
 on:
+  workflow_dispatch:
   issue_comment:
     types: [created]
 permissions: {}
 jobs:
+  probe:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && github.repository == 'AstralSightStudios/AstroBox-Repo'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: refs/heads/main
+          sparse-checkout: .github/scripts
+          persist-credentials: false
+      - name: Verify production callback and signature without a live decision
+        working-directory: .github/scripts
+        env:
+          AB_REVIEW_PUBLIC_KEY: ${{ vars.AB_REVIEW_PUBLIC_KEY }}
+          AB_REVIEW_CALLBACK: ${{ secrets.AB_REVIEW_CALLBACK }}
+        run: python3 -c 'import review_decision; review_decision.probe()'
   execute:
     if: >-
       github.repository == 'AstralSightStudios/AstroBox-Repo' &&
       vars.AB_REVIEW_ENABLED == 'true' &&
+      github.event_name == 'issue_comment' &&
       github.event.issue.pull_request &&
       github.event.comment.user.type == 'Bot' &&
       format('{0}', github.event.comment.user.id) == vars.AB_REVIEW_BOT_ID &&
