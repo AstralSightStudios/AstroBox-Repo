@@ -1,4 +1,4 @@
- X7o�V�%���[�O&~�hS�V��q�X���̈́B�
+ b���K�v�fe�����m}�/��j��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1676,10 +1676,7 @@ xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 xmrw5xringZxmrw6Zxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5Zxmb10pZxmb9pp�
 979868320254WavAudio	watchface"DDlhy*astrobox-resource-9798683202542ead41ee:media/logo.pngBmedia/download.jpgJ音乐J播放J表盘RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
-force_paidp�
-com.hazenotea.sheepmatch.watch羊了个羊	quick_app"	HazeNoTea*HNT_SheepMatch_vela2095415f:media/方logo.pngBmedia/封面.pngJ消除J解压J闯关RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZ
-xmws4xringZxmws441Zxmws4p�
+force_paidp�
 979806755310动态芭卡洛儿	watchface"jawnd*astrobox-resource-9798067553102ce766d8:media/icon.pngBmedia/3Frame 4 (3).pngJ动态表盘J重返未来1999J芭卡洛儿RxiaomiZxmb10pZxmb9pp�
 com.andred.stickbadminton3火柴人羽毛球3	quick_app"andred-1*,astrobox-resource-com-andred-stickbadminton3272426a6:media/1000040859.pngBmedia/1000040904.pngJ	火柴人J	羽毛球J火柴人羽毛球3RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
@@ -3960,4 +3957,7 @@ xmws4xringZxmws3Zxmb9pZxmws541Zxmws5p�
 <__NSFW__>RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb9Zxmb11nfcZxmb10pZxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
-force_paidp
+force_paidp�
+com.hazenotea.sheepmatch.watch羊了个羊	quick_app"	HazeNoTea*HNT_SheepMatch_vela2d17b0e3:media/方logo.pngBmedia/封面.webpJ消除J解压J闯关RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZ
+xmws4xringZxmws441Zxmws4p
