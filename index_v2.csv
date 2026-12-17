@@ -788,7 +788,6 @@ com.shatangju.snowdash,雪线飞驰,quick_app,andros92,astrobox-resource-com-sha
 com.shatangju.redsand,赤砂机团,quick_app,andros92,astrobox-resource-com-shatangju-redsand,ab5a1ca,media/icon.png,media/封面.png,机甲;拳击;闪避,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
 fileman,FileMan文件管理器,canopus,play3yy,astrobox-resource-fileman,37efb66,media/63391.jpg,media/63424.jpg,文件;管理;模块;fixed,xiaomi,xmb10;xmb11;xmb10p;xmb9p;xmb9;xmb11nfc;xmb10nfc,
 com.pkr.handheld,宝可梦肉鸽,quick_app,play3yy,bkmygv1.2,df9b1dc,media/61319.png,media/63627.jpg,快应用;宝可梦;宝可梦肉鸽;小米手环9Pro;离线;像素;fixed;小米手环10pro;多人联机;rw6;小米手环10,xiaomi,xmb9p;xmb10p;xmrw5;xmrw6;xmb10;xmb10nfc;xmb11nfc;xmb11;xmb9,
-bc_notify,bc_notify,canopus,CHEN-EXE,astrobox-resource-bc_notify,e3fb35a,media/logo (2).png,media/bcnor0.png,通知提醒;课程表;小米手环9Pro;小米手环10Pro,xiaomi,xmb9p;xmb10p,
 com.naoh.chemistryhelper,化学易,quick_app,CHEN-EXE,astrobox-resource-com-naoh-chemistryhelper,a7e6865,media/icon.png,media/mastergo_vela.png,化学;学习工具;小米手环9Pro;小米手环10Pro;红米手表5;红米手表6;化学易;免费,xiaomi,xmrw5;xmrw6;xmb10p;xmb9p,
 com.naoh.bandclass.classschedule,BandClass,quick_app,CHEN-EXE,BandClass_Astrobox,e4eb5e3,media/容器 14 (2).png,media/幻灯片 4_3 - 2.png,小米手环9Pro;课程表;BandClass;倒计时;小米手环10Pro;红米手表5;红米手表6,xiaomi,xmrw5;xmrw6;xmb10nfc;xmb10;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4;xmws5,
 io.github.guoxinyang.yiyan,片语,quick_app,guoxinyangnb-png,astrobox-resource-io-github-guoxinyang-yiyan,a76c71c,media/9820.webp,media/9819.png,每日一言;一言;语,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmws4xring;xmws4;xmws5,
@@ -809,3 +808,4 @@ com.tfdc.aircraft,飞机大战,quick_app,0233-wu,astrobox-resource-com-aircraft-
 com.hz12863.jpdict,日语词典,quick_app,hz12863,astrobox-resource-com-hz12863-jpdict,0c2f3f5,media/icon.png,media/cover.jpg,日语;词典;学习;离线,xiaomi,xmb10;xmb10nfc;xmb9p;xmb10p,
 com.application.watch.offlinegames,离线小游戏,quick_app,txcn727-coder,astrobox-resource-com-application-watch-offlinegames,7b4b7e7,media/1000005930.png,media/1000007772.png,游戏;快应用;离线,xiaomi,xmb10p;xmrw5;xmrw6;xmrw5xring;xmb9p,force_paid
 com.couriergrid.rider,极速外卖员,quick_app,guoxinyangnb-png,astrobox-resource-com-couriergrid-rider,b4447e0,media/10033.png,media/10034.png,跑酷;竞速;休闲,xiaomi,xmrw5xring;xmrw5;xmrw6;xmb10p;xmb9p;xmws5;xmws4,force_paid
+bc_notify,bc_notify,canopus,CHEN-EXE,astrobox-resource-bc_notify,6324e9a,media/logo (2).png,media/bcnor0.png,通知提醒;课程表;小米手环9Pro;小米手环10Pro,xiaomi,xmb9p;xmb10p,
