@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "mode": "create",
-  "original_id": null,
-  "base_entry_digest": null,
-  "base_catalog_commit": "31067b142731311533e33dd1ada80098b6cd3996",
+  "mode": "edit",
+  "original_id": "com.linote.mu300band.lite",
+  "base_entry_digest": "c421f0539c2b2373f0bba393b68372e4b09079c1050538db5ca2699405300bea",
+  "base_catalog_commit": "ff9797209d9d6e8ae73b8348fe51e1731cd62277",
   "client": {
     "version": "0.5.4",
     "git_commit_hash": "5375c3e",
