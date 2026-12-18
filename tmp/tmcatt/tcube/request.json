@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.tmcat.tcube",
+  "base_entry_digest": "e8dda1cf8f0189e93deae2f962451b4bf8206fa3b1a0cbffc2f5ad5d74f3a97c",
+  "base_catalog_commit": "72041885b97f0597a66c4de853f493116d2fc45c",
+  "client": {
+    "version": "0.5.1",
+    "git_commit_hash": "1edf221",
+    "build_time": "2026-11-12T23:11:02.415222700+08:00",
+    "build_user": "runneradmin"
+  }
+}
