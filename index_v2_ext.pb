@@ -1,4 +1,4 @@
- 5�HoI��1W��1h��Bt=u���d`2�7�$�
+ ���-�s�[SZohڅ��S�R˗k^�7��1�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3963,8 +3963,7 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 rhodesicons罗德岛终端res_pack"	SXM081115*astrobox-resource-rhodesicons2e3b0944:media/icon.pngBmedia/00-cover.jpgJ明日方舟J	图标包J	罗德岛J终端J	工业风RxiaomiZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
-979844312934时阵	watchface"YetYeti*astrobox-resource-97984431293428c3f3b4:media/icon.pngBmedia/封面.jpgJ数字表盘J复古J	多配色J自定义组件J息屏显示RxiaomiZxmb9pp�
-com.linote.mu300band.lite网络面板lite	quick_app"linote99*+astrobox-resource-com-linote-mu300band-lite2983c28b:media/1000037337.pngBmedia/1000037357.pngJf50J网络J信号JopenwrtJ看板JUFIJWiFiRxiaomiZxmb9pZxmb10pp�
+979844312934时阵	watchface"YetYeti*astrobox-resource-97984431293428c3f3b4:media/icon.pngBmedia/封面.jpgJ数字表盘J复古J	多配色J自定义组件J息屏显示RxiaomiZxmb9pp�
 979889683730Shell++(LuaWatchFace)	watchface"IKUN-CXKPRO*astrobox-resource-979889683730203634ea:media/logo.pngBmedia/Shell++封面.pngJ	lua表盘JShell++J工具RxiaomiZxmrw6Zxmb9pZxmb10pp�
 979800721814Ax1s-UI 流萤	watchface"jawnd*astrobox-resource-9798007218142620603b:media/icon.pngBmedia/cover_3x2.webpJ动态表盘J动态J	自定义J	可编辑J流萤J动漫RxiaomiZxmb10pZxmb9pb
 force_paidp�
@@ -3976,4 +3975,7 @@ xmws4xringZxmws441Zxmws541Zxmws5p�
 979812100901旅行喵伴	watchface"
 jianding24*astrobox-resource-97981210090120c0ebb9:media/icon.webpBmedia/cover.webpJ阿呜J小猫J互动J旅行J	明信片J喵伴RxiaomiZxmb9pZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmrw6Zxmb10pZxmws4Z
 xmws4xringZxmws441Zxmws541Zxmws5b
-force_paidp
+force_paidp�
+com.linote.mu300band.lite网络面板lite	quick_app"linote99*+astrobox-resource-com-linote-mu300band-lite205bbd9b:media/1000037337.pngBmedia/1000037336.pngJ网络J流量J信号JopenwrtJ看板Jf50RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p
