@@ -1,4 +1,4 @@
- U��M�Bz>^��8�\�a�;��P�No���%�
+ 1��Q����\Q�k@ס-RJl�C�DQ�p�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3853,10 +3853,7 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 com.shatangju.catcanteen猫巷食堂	quick_app"andros92**astrobox-resource-com-shatangju-catcanteen2a961a23:media/icon.pngBmedia/封面.pngJ经营J烹饪J剧情RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 com.shatangju.bellnight月下狸行	quick_app"andros92*)astrobox-resource-com-shatangju-bellnight2a9d9c5b:media/icon.pngBmedia/封面.pngJ潜行J变身J跑酷RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
-
-dual_filesMF管理器canopus"xhxvjdg*astrobox-resource-dual_files210e940e:media/logo.pngB.media/871e791c-6f1e-452a-bb13-1c4ad4c38e4e.pngJ文件管理器J文件J模块RxiaomiZxmb10pZxmb9pb
-force_paidp�
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 com.liyh.aichat腕上AI	quick_app"LiYH2008*miband10pro-ai28834ed8:media/watchaiicon.webpBmedia/腕上AI-头图.webpJAIJ聊天J助手J工具J免费RxiaomiZxmb10pZxmb9pp�
 979825121152Stone	watchface"HelloAttachment*Xiaomi2e83b3cc:media/Stone_icon_1x1.webpB!media/Stone_hero_3x2_text_v3.webpJ表盘J石纹J简约J黑白J大字J自然RxiaomiZxmb11Zxmb10b
 force_paidp�
@@ -3979,4 +3976,7 @@ force_paidp�
 com.pkr.handheld宝可梦肉鸽	quick_app"play3yy*	bkmygv1.22d65a0a5:media/61319.pngBmedia/63627.jpgJ	快应用J	宝可梦J宝可梦肉鸽J小米手环9ProJ离线J像素JfixedJ小米手环10proJ多人联机Jrw6J小米手环10RxiaomiZxmb9pZxmb10pZxmrw5Zxmrw6Zxmb10Zxmb10nfcZxmb11nfcZxmb11p�
 com.wristnote.band腕记	quick_app"
 Wildchiken*WristNote_AstroBox_Release237dfadf:media/icon.pngBmedia/cover.pngJ实用工具J	记事本J	备忘录J笔记J	输入法RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmrw5Zxmrw6Zxmws4Zxmws441Z
-xmws4xringZxmws5p
+xmws4xringZxmws5p�
+
+dual_filesMF管理器canopus"xhxvjdg*astrobox-resource-dual_files27d8ba3e:media/logo.pngB.media/871e791c-6f1e-452a-bb13-1c4ad4c38e4e.pngJ文件管理器J文件J模块RxiaomiZxmb10pZxmb9pb
+force_paidp
