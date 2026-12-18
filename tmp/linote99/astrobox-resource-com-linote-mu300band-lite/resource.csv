@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.linote.mu300band.lite,网络面板lite,quick_app,linote99,astrobox-resource-com-linote-mu300band-lite,6021416,media/1000037337.png,media/1000037336.png,网络;流量;信号;openwrt;看板;f50,xiaomi,xmb9p;xmb10p,
