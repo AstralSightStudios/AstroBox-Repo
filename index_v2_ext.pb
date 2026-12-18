@@ -1,4 +1,5 @@
- ���Sž�/�Z=TX���B��0�_�;�;�
+ �
+U-�,W�D��g�GD*<#:��6VO�x2��p�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1720,9 +1721,6 @@ force_paidp�
 979810071001萌宠营地	watchface"
 jianding24*$pet-squad-companion-astrobox-release2dd9091a:media/icon.pngBmedia/cover.jpgJ萌宠J免费J营地J日夜J息屏J应用联动RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmb10pZxmrw6Zxmb11Zxmb11nfcp�
 979837545041DOOM LAUNCHER	watchface"IRKBI*doom-launcher2c6ed5dc:media/icon.pngBmedia/IMG_20261120_190504.pngJdoomJ游戏J原生J付费RxiaomiZxmb10pb
-force_paidp�
-com.awu.watch.petbomber萌宠泡泡堂	quick_app"
-jianding24*pet-bomber-astrobox-release2e3024b4:media/icon.pngBmedia/cover.jpgJ萌宠J休闲J	泡泡堂J闯关J电脑对战J随机远征J付费RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmrw5Zxmrw6b
 force_paidp�
 com.bandbbs.ebook.plus弦电子书	quick_app"youshen2*(astrobox-resource-com-bandbbs-ebook-plus2aeb426d:media/icon.pngBmedia/Frame 22_small.pngJ	电子书J阅读J	阅读器J小说J书籍RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb9Zxmb9pZxmws3Z
@@ -3599,7 +3597,7 @@ force_paidp�
 com.ncb.memorysequence记忆序列	quick_app"
 2167351437*(astrobox-resource-com-ncb-memorysequence23c69758:media/1000184392.webpBmedia/1000184385.webpJ记忆序列J	小游戏JXiaoBinJ记忆训练J益智J休闲J蓝牙联机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
 force_paidp�
-org.bandmetronome.app手环节拍器	quick_app"kyn0v*astrobox-xiaomi-band-metronome2dc40caa:media/icon.pngBmedia/cover.pngJ音乐J	节拍器J实用工具J免费RxiaomiZxmb9pZxmb10pZxmrw6Zxmrw5Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmws3Zxmws441Zxmws4Zxmws541Zxmws5p�
+org.bandmetronome.app手环节拍器	quick_app"kyn0v*astrobox-xiaomi-band-metronome209180e4:media/icon.pngBmedia/cover.pngJ音乐J	节拍器J实用工具J免费RxiaomiZxmb9pZxmb10pZxmrw6Zxmrw5Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmws3Zxmws441Zxmws4Zxmws541Zxmws5p�
 979808745100探索 for S5	watchface"	hrsthrt74*tansuo-for-astrobox2fac744e:media/Frame 445.pngBmedia/cover.pngJ探索J74J移植J<__UNLISTED_SEARCHABLE__>RxiaomiZxmws5p�
 com.migulu.hamidashi常轨脱离	quick_app"hdhdhdhdh1551*&astrobox-resource-com-migulu-hamidashi2f3e529e:media/39300.pngBmedia/39299.jpgJgalgameJgalJ	快应用J游戏J恋爱J
 <__NSFW__>RxiaomiZxmrw5Z
@@ -3995,4 +3993,7 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 com.shatangju.retrorelicdeck遗物牌阵	quick_app"andros92*.astrobox-resource-com-shatangju-retrorelicdeck2cfdb506:media/icon.pngBmedia/cover.pngJ卡牌J策略J冒险RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 9798362716213D台球	watchface"	sharpice6*astrobox-resource-9798362716212059dee9:media/tq.pngBmedia/tq.webpJ台球J3DJ联机J竞技RxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
+force_paidp�
+com.awu.watch.petbomber萌宠泡泡堂	quick_app"
+jianding24*pet-bomber-astrobox-release2(2760555554afee90a0fed72dffef2d1af229571f:media/icon.pngBmedia/cover.jpgJ萌宠J休闲J	泡泡堂J闯关J电脑对战J随机远征J付费RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmrw5Zxmrw6b
 force_paidp
