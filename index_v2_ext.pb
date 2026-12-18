@@ -1,4 +1,4 @@
- �N1�v�\>��� i2��`����&y����
+ ��=�9&���]�")��Ϣ﹐��t9�ly�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1785,10 +1785,6 @@ xmrw5xringZxmrw6b
 force_paidp�
 979826102881拴住今天	watchface"
 jianding24*astrobox-resource-97982610288122edd7f9:media/icon.pngBmedia/cover.jpgJ表盘J互动J气球J可爱RxiaomiZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pZxmrw6b
-force_paidp�
-com.Dreamqiu.seconds60秒避难所	quick_app"
-Dreamqiucn*&astrobox-resource-com-dreamqiu-seconds2de5b148:media/logo.pngBmedia/60秒避难所.pngJ游戏J	避难所J60秒避难所RxiaomiRvivoZxmrw5Z
-xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb9pZxmb9Zxmb11Zxmb11nfcZvivowgt2b
 force_paidp�
 com.hazenotea.richman.watch环球大富翁	quick_app"	HazeNoTea*HNT_RichMan_vela2ef7bf97:media/方logo.pngBmedia/封面.pngJ	大富翁J益智J策略J桌游RxiaomiZxmrw5Zxmrw6Z
 xmrw5xringZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZ
@@ -3999,4 +3995,8 @@ force_paidp�
 979843014621滚动的天空	watchface"OctopusCat101*astrobox-resource-9798430146212c71eb7d:media/rolling-sky.pngBmedia/RollingSky-AstroBox.jpgJ游戏J3dJ原生JnativeJ模块J滚动的天空RxiaomiZxmb9b
 force_paidp�
 979844312934时阵	watchface"YetYeti*astrobox-resource-9798443129342c4d7baa:media/icon.pngBmedia/封面.jpgJ数字表盘J复古J	多配色J自定义组件J息屏显示RxiaomiZxmb9pZxmb10pp�
-979891694972红黄蓝的构成	watchface"YetYeti**xiaomi-band-composition-in-red-yellow-blue26130013:media/icon.pngBmedia/cover.jpgJ极简J几何J	三原色J指针J	多样式JAODRxiaomiZxmb9pZxmb10pp
+979891694972红黄蓝的构成	watchface"YetYeti**xiaomi-band-composition-in-red-yellow-blue26130013:media/icon.pngBmedia/cover.jpgJ极简J几何J	三原色J指针J	多样式JAODRxiaomiZxmb9pZxmb10pp�
+com.Dreamqiu.seconds60秒避难所	quick_app"
+Dreamqiucn*&astrobox-resource-com-dreamqiu-seconds23f05465:media/logo.pngBmedia/60秒避难所.pngJ游戏J	避难所J60秒避难所RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb9pZxmb9Zxmb11Zxmb11nfcb
+force_paidp
