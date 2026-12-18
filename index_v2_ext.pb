@@ -1,4 +1,4 @@
- ����XR�S��Yh�U;���稒�ӯ���
+ ��;�O��ۅ�=R�qэ�}|n,���{)�"�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1896,10 +1896,6 @@ force_paidp�
 com.skillman.sgs	三国杀	quick_app"QiYongWu*"astrobox-resource-com-skillman-sgs28901112:media/logo.pngBmedia/分组_2 (1).pngJ	三国杀J桌游J三国演义J经典桌游J多人桌游RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
-force_paidp�
-com.Dreamqiu.disease瘟疫公司	quick_app"
-Dreamqiucn*&astrobox-resource-com-dreamqiu-disease2057dd5f:media/logo.pngBmedia/瘟疫公司 (2) 2.pngJ游戏J瘟疫公司J	小程序RxiaomiRvivoZxmrw5Z
-xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb10pZxmb11nfcZxmb9Zxmb9pZvivowgt2b
 force_paidp�
 com.Dreamqiu.mygo上班模拟器	quick_app"
 Dreamqiucn*#astrobox-resource-com-dreamqiu-mygo2c049cfd:media/logo.pngBmedia/上班模拟器.pngJ游戏J	模拟器J模拟RxiaomiZxmrw5Z
@@ -3999,4 +3995,8 @@ force_paidp�
 Dreamqiucn*&astrobox-resource-com-dreamqiu-seconds23f05465:media/logo.pngBmedia/60秒避难所.pngJ游戏J	避难所J60秒避难所RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb9pZxmb9Zxmb11Zxmb11nfcb
 force_paidp�
-com.naoh.paint腕上画板	quick_app"CHEN-EXE*	velapaint285e04a5:media/paimticon.pngBmedia/腕上画板.pngJ绘画J小米手环9ProJ画图RxiaomiZxmb9pZxmb10pp
+com.naoh.paint腕上画板	quick_app"CHEN-EXE*	velapaint285e04a5:media/paimticon.pngBmedia/腕上画板.pngJ绘画J小米手环9ProJ画图RxiaomiZxmb9pZxmb10pp�
+com.Dreamqiu.disease瘟疫公司	quick_app"
+Dreamqiucn*&astrobox-resource-com-dreamqiu-disease2960c942:media/logo.pngBmedia/瘟疫公司 (2) 2.pngJ游戏J瘟疫公司J	小程序RxiaomiRvivoZxmrw5Z
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb10pZxmb11nfcZxmb9Zxmb9pZvivowgt2b
+force_paidp
