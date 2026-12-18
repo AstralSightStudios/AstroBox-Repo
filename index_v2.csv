@@ -736,7 +736,6 @@ com.keal.zyhzpro,桌游盒子pro,quick_app,Weal445,zhuoyou,a911fce,media/14848.p
 979891674201,「印象集」- 相册表盘,watchface,jawnd,astrobox-resource-979891674201,c424801,media/2-图标.webp,media/印象集-双屏版-封面.webp,相册;表盘;相册表盘;自定义;简约;DIY;杂志风;印象集,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb10p;xmb9p,force_paid
 com.velvetine.wristbili,腕上哔哩-WristBili,quick_app,Velvetine13245,astrobox-resource-com.example.band.bilibili.lite,191fdbd,media/icon.webp,media/cover.webp,WristBili;腕上哔哩;B站,xiaomi,xmb9p;xmrw5;xmrw5xring;xmrw6;xmws4;xmws441;xmws4xring;xmws5,
 com.tmcat.tcube,Tcube,quick_app,TMcatt,Tcube,2d3eabf,media/icon.png,media/tCUBE.png,魔方;工具;魔方公式;计时器;Ttimer,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p,force_paid
-com.taskschd.dfwatch,三角洲行动,quick_app,taskschd1145,astrobox-resource-com-taskschd-dfwatch,279998a,media/logo.png,media/图片2-压缩.jpg,搜打撤;战术设计;据点争夺;三角洲;枪战,xiaomi,xmrw5;xmrw6;xmrw5xring;xmb10p;xmb9p,force_paid
 com.yg.gecko,Gecko,quick_app,sinmyz,astrobox-resource-com-yg-gecko,0ec95fa,media/5608.png,media/5391.webp,游戏;快应用;益智;高难度,xiaomi,xmb9;xmb10;xmrw5;xmws5;xmws4;xmrw5xring;xmrw6;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmws3;xmws4xring,force_paid
 com.band.limelightlemonadejam,LimeLight Lemonade Jam,quick_app,skdkzzx,limelight-lemonade-jam-band,2d3603c,media/astrobox-icon.webp,media/astrobox-cover.jpg,视觉小说;ACG;柚子社;Galgame,xiaomi,xmb9;xmb10;xmb11nfc;xmb11;xmb10nfc,
 com.18sxb.nisekoi,爱上了你的冒牌货,quick_app,18shixianbei,astrobox-resource-com-18sxb-nisekoi,4762e45,media/logo.png,media/1797148413916.webp,galgame;游戏;移植,xiaomi,xmb9p;xmb10p,
@@ -823,3 +822,4 @@ rhodesicons,罗德岛终端,res_pack,SXM081115,astrobox-resource-rhodesicons,e3b
 com.linote.mu300band.lite,网络面板lite,quick_app,linote99,astrobox-resource-com-linote-mu300band-lite,05bbd9b,media/1000037337.png,media/1000037336.png,网络;流量;信号;openwrt;看板;f50,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
 com.Dreamqiu.parsecs,60秒太空避难所,quick_app,Dreamqiucn,astrobox-resource-com-dreamqiu-parsecs,f26845d,media/logo.png,media/60秒太空避难所.png,60秒避难所;游戏;60,xiaomi;vivo,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9;vivowgt2,force_paid
 979888888888,环间冲浪,watchface,0233-wu,astrobox-resource-979888888888,155cf5a,media/7CAEB5BDA82B983FB103F725C72E8FDA.png,media/页面 1 (2).png,游戏;免费;动作,xiaomi,xmb10p;xmb9p,
+com.taskschd.dfwatch,三角洲行动,quick_app,taskschd1145,astrobox-resource-com-taskschd-dfwatch,86d0c4a,media/logo.png,media/图片2-压缩.jpg,搜打撤;战术设计;据点争夺;三角洲;枪战,xiaomi,xmrw5;xmrw6;xmrw5xring;xmb10p;xmb9p,force_paid
