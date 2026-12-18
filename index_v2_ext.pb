@@ -1,4 +1,4 @@
- ���-�s�[SZohڅ��S�R˗k^�7��1�
+ @���2o�|�0M�ӕO�����?{�W}�th5�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3784,10 +3784,6 @@ force_paidp�
 com.hwc.ridgedrop小心跌落	quick_app"infatuation326*#astrobox-resource-com-hwc-ridgedrop2b2b21db:media/icon.pngBmedia/cover.pngJ游戏J	像素风J休闲J闯关J下山探险RxiaomiZxmb10pZxmb9pb
 force_paidp�
 979821471859超级橘喵播放器	watchface"wyq94nb-code*super-orange-cat-player-release2259e825:'media/nikugirl_mint_player_icon_100.pngBmedia/切图 3 (3).pngJ音乐J视频J	播放器J播放J短剧J休闲JMP4JMP3J橘喵J超级橘喵播放器J喵喵RxiaomiZxmb10pZxmb11Zxmb11nfcZxmb10Zxmb10nfcb
-force_paidp�
-com.Dreamqiu.parsecs60秒太空避难所	quick_app"
-Dreamqiucn*&astrobox-resource-com-dreamqiu-parsecs21983a6c:media/logo.pngBmedia/60秒太空避难所.pngJ60秒避难所J游戏J60RxiaomiRvivoZxmrw5Z
-xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9Zvivowgt2b
 force_paidp�
 com.skillman.qqfarmQQ农场	quick_app"QiYongWu*%astrobox-resource-com-skillman-qqfarm24e9c032:media/logo.pngBmedia/QQ农场-海报.pngJQQ游戏JQQJQQ农场JQQ经典农场J种植J农场J种田J宠物J偷菜J种菜J收获RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
@@ -3978,4 +3974,8 @@ xmws4xringZxmws441Zxmws541Zxmws5b
 force_paidp�
 com.linote.mu300band.lite网络面板lite	quick_app"linote99*+astrobox-resource-com-linote-mu300band-lite205bbd9b:media/1000037337.pngBmedia/1000037336.pngJ网络J流量J信号JopenwrtJ看板Jf50RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
+com.Dreamqiu.parsecs60秒太空避难所	quick_app"
+Dreamqiucn*&astrobox-resource-com-dreamqiu-parsecs2f26845d:media/logo.pngBmedia/60秒太空避难所.pngJ60秒避难所J游戏J60RxiaomiRvivoZxmrw5Z
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9Zvivowgt2b
+force_paidp
