@@ -18,7 +18,8 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: resource-submissions-apply
+  # PR validation and bot comments must not displace an index update waiting to run.
+  group: ${{ (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && 'resource-submissions-apply' || format('resource-validation-{0}', github.run_id) }}
   cancel-in-progress: false
 
 permissions:
