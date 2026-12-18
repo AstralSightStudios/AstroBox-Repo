@@ -1,5 +1,4 @@
- �
-U-�,W�D��g�GD*<#:��6VO�x2��p�
+ �������ćJlO*��:GQ��b�M \o�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3996,4 +3995,6 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 force_paidp�
 com.awu.watch.petbomber萌宠泡泡堂	quick_app"
 jianding24*pet-bomber-astrobox-release2(2760555554afee90a0fed72dffef2d1af229571f:media/icon.pngBmedia/cover.jpgJ萌宠J休闲J	泡泡堂J闯关J电脑对战J随机远征J付费RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmrw5Zxmrw6b
-force_paidp
+force_paidp�
+com.xunrix.chunwu16我的青春恋爱物语在游戏中也果然有问题	quick_app"YcFeller*$astrobox-resource-com-xunrix-chunwu12c679c8e:media/chunwuLogo.webpBmedia/01-封面.webpJ春物JGalgameJ视觉小说J比企谷八幡J雪乃RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10pZxmb9pp
