@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.taskschd.dfwatch",
+  "base_entry_digest": "771d2c38bc19226e3cc9f39f5be6ac77994e35d7ac0646ff5d37a915428f7a5e",
+  "base_catalog_commit": "b89c61a8e86382aca3afbe56d569c01617559921",
+  "client": {
+    "version": "0.5.5",
+    "git_commit_hash": "dba2bbe",
+    "build_time": "2026-12-06T15:11:11.585569600+08:00",
+    "build_user": "runneradmin"
+  }
+}
