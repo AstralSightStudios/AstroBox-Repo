@@ -482,7 +482,6 @@ com.Furina.Dreamqiu.cn,腕上芙宁娜Pro,quick_app,Dreamqiucn,Furina_of_band_PR
 979808741600,endID,watchface,hrsthrt74,endID-for-astrobox,c4616da,media/icon.png,media/cover.png,表盘;明日方舟;终末地;明日方舟终末地;二次元,xiaomi,xmrw6;xmrw5xring;xmrw5;xmws4;xmb9p;xmb10;xmb10nfc;xmws5;xmb10p;xmb11;xmb11nfc;xmws4xring;xmws541,
 979811140101,地貌手册,watchface,jianding24,astrobox-resource-979811140101,5503a80,media/icon.png,media/astrobox-cover.jpg,表盘;地貌;自然;多主题;可编辑,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmb9p;xmb10p;xmws3;xmws4;xmws4xring;xmws441;xmws541;xmws5;xmrw5;xmrw5xring;xmrw6,force_paid
 979826102881,拴住今天,watchface,jianding24,astrobox-resource-979826102881,2edd7f9,media/icon.png,media/cover.jpg,表盘;互动;气球;可爱,xiaomi,xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p;xmb10p;xmrw6,force_paid
-com.Dreamqiu.seconds,60秒避难所,quick_app,Dreamqiucn,astrobox-resource-com-dreamqiu-seconds,de5b148,media/logo.png,media/60秒避难所.png,游戏;避难所;60秒避难所,xiaomi;vivo,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb9p;xmb9;xmb11;xmb11nfc;vivowgt2,force_paid
 com.hazenotea.richman.watch,环球大富翁,quick_app,HazeNoTea,HNT_RichMan_vela,ef7bf97,media/方logo.png,media/封面.png,大富翁;益智;策略;桌游,xiaomi,xmrw5;xmrw6;xmrw5xring;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws4xring;xmws441;xmws4,
 979834324999,时间账单,watchface,mechanic42d-alt,astrobox-resource-979834324999,f99adc3,media/download-1.png,media/download-3.jpg,时间账单;edc;昼夜切换,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979839808745,edc光轨,watchface,mechanic42d-alt,astrobox-resource-979839808745,a67f243,media/光轨.png,media/exec-d3261b26-d523-44a6-95d2-dbfd326b9948.png,edc;简约;质感,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
@@ -833,3 +832,4 @@ nexio_alert,Nexio_Alert,canopus,Alittlejelly,Nexio_Alert,a46c6b5,media/画板 2.
 979843014621,滚动的天空,watchface,OctopusCat101,astrobox-resource-979843014621,c71eb7d,media/rolling-sky.png,media/RollingSky-AstroBox.jpg,游戏;3d;原生;native;模块;滚动的天空,xiaomi,xmb9,force_paid
 979844312934,时阵,watchface,YetYeti,astrobox-resource-979844312934,c4d7baa,media/icon.png,media/封面.jpg,数字表盘;复古;多配色;自定义组件;息屏显示,xiaomi,xmb9p;xmb10p,
 979891694972,红黄蓝的构成,watchface,YetYeti,xiaomi-band-composition-in-red-yellow-blue,6130013,media/icon.png,media/cover.jpg,极简;几何;三原色;指针;多样式;AOD,xiaomi,xmb9p;xmb10p,
+com.Dreamqiu.seconds,60秒避难所,quick_app,Dreamqiucn,astrobox-resource-com-dreamqiu-seconds,3f05465,media/logo.png,media/60秒避难所.png,游戏;避难所;60秒避难所,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb9p;xmb9;xmb11;xmb11nfc,force_paid
