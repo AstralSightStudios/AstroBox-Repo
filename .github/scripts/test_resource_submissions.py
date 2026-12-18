@@ -511,13 +511,13 @@ class ReopenOnRequestTests(unittest.TestCase):
         self.assertEqual(self.patches(), [])
 
     def test_refused_pr_is_not_reopened(self) -> None:
-        self.comments = [{"body": "[ABCC_REFUSE] 头图质量过低"}]
+        self.comments = [{"author_association": "MEMBER", "body": "[ABCC_REFUSE] 头图质量过低"}]
         self.write_event()
         self.assertEqual(rs.command_reopen_on_request(), 0)
         self.assertEqual(self.patches(), [])
 
     def test_refuse_in_review_body_blocks_reopen(self) -> None:
-        self.reviews = [{"state": "CHANGES_REQUESTED", "body": "[ABCC_REFUSE] 拒绝"}]
+        self.reviews = [{"author_association": "OWNER", "state": "CHANGES_REQUESTED", "body": "[ABCC_REFUSE] 拒绝"}]
         self.write_event()
         self.assertEqual(rs.command_reopen_on_request(), 0)
         self.assertEqual(self.patches(), [])
