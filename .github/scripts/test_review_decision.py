@@ -74,11 +74,26 @@ class ReviewDecisionTest(unittest.TestCase):
         self.d["exp"] = time.time()+900
         with patch.object(rd, "validate"), patch.object(rd, "callback") as cb, \
                 patch.object(rs, "pull_info", return_value=self.pr), patch.object(rs, "api_request") as api:
-            cb.return_value = {"reason": "OK", "reviewer": "test"}
+            cb.return_value = {
+                "reason": "OK", "reviewer": "test", "reviewerGithub": "tester",
+                "participants": [
+                    {"name": "test", "id": "1", "login": "tester"},
+                    {"name": "helper", "id": "2", "login": "helper-gh"},
+                    {"name": "nogh", "id": "", "login": None},
+                ],
+            }
             api.return_value = {"merged": True}
             rd.execute(self.d)
             self.assertEqual([c.args[1] for c in cb.call_args_list], ["claim", "success"])
             self.assertEqual(api.call_args_list[0].args[2]["sha"], self.d["sha"])
+            message = api.call_args_list[0].args[2]["commit_message"]
+            self.assertIn("审核员：test (@tester)", message)
+            self.assertIn("Co-authored-by: tester <1+tester@users.noreply.github.com>", message)
+            self.assertIn("Co-authored-by: helper-gh <2+helper-gh@users.noreply.github.com>", message)
+            self.assertNotIn("nogh <", message)
+            body = api.call_args_list[2].args[2]["body"]
+            self.assertIn("审核员 test (@tester)", body)
+            self.assertIn("参与审核：helper (@helper-gh)、nogh", body)
             self.assertIn("/dispatches", api.call_args_list[1].args[1])
             self.pr["head"]["sha"] = "b"*40
             api.reset_mock()
@@ -86,6 +101,15 @@ class ReviewDecisionTest(unittest.TestCase):
                 rd.execute(self.d)
             api.assert_not_called()
             self.assertEqual(cb.call_args.args[1], "failure")
+
+    def test_merge_without_github_login(self):
+        self.d["exp"] = time.time()+900
+        with patch.object(rd, "validate"), patch.object(rd, "callback") as cb, \
+                patch.object(rs, "pull_info", return_value=self.pr), patch.object(rs, "api_request") as api:
+            cb.return_value = {"reason": "OK", "reviewer": "test"}
+            api.return_value = {"merged": True}
+            rd.execute(self.d)
+            self.assertEqual(api.call_args_list[0].args[2]["commit_message"], "审核员：test")
 
     def test_ignore_untrusted_refusal(self):
         with patch.object(rs, "list_issue_comments", return_value=[{"body": "[ABCC_REFUSE] NO"}]), \
