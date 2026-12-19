@@ -705,7 +705,6 @@ com.monobeat.silent,节奏大师,quick_app,huangchengkeqi-spec,astrobox-resource
 com.hazenotea.bandlink.watch,环讯,quick_app,HazeNoTea,HNT_BandLink_vela,8e9cd6e,media/方logo.png,media/宣传图.png,通信;工具;蓝牙通信;文字通信,xiaomi,xmb11;xmb11nfc;xmb10p;xmb10;xmb10nfc;xmb9p,
 979856279895,泡泡龙,watchface,myyouhh,astrobox-resource-979856279895,d263425,media/333.jpg,media/03 近景·浅浮雕·原生.png,泡泡龙;打泡泡;原生应用;原生;泡泡,xiaomi,xmb10;xmb10nfc;xmb10p;xmb9;xmb9p,force_paid
 com.xiaozhukeqi.tankmaze,坦克迷阵,quick_app,huangchengkeqi-spec,astrobox-resource-com-example-tankmaze,79a8633,media/icon.png,media/5987427feb5444be7e7d1fe11a6f8e2f.webp,对战;小游戏;坦克;狙击;反弹;物理;道具,xiaomi,xmb10p,
-app.kageoto.watch,影律播放器,quick_app,Sakurakilove,astrobox-resource-app-kageoto-watch,5033f2d,media/16108.png,media/29254.jpg,音乐;播放器;快应用,xiaomi,xmrw6;xmrw5;xmws4;xmws5;xmws441,force_paid
 979830726583,「蓝调」- 音乐控制,watchface,ChiHuan0807,astrobox-resource-979830726583,4969a9b,media/Frame 5.webp,media/Frame 3.png,简约;音乐;唱片;池焕;迟缓;克莱因蓝,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,force_paid
 979887660254,表情球,watchface,KomoriDev,kovela-emotion-balls,638649a,media/icon.png,media/cover.png,动态;萌宠;互动;大数字;AOD;多样式,xiaomi,xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,paid
 io.github.guoxinyang.ddz,更好斗地主,quick_app,guoxinyangnb-png,astrobox-resource-com-xiaomi-vela-ddz,e273897,media/8578.webp,media/8624.png,斗地主;免费;排位赛,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmws4xring;xmws4;xmws5,
@@ -847,3 +846,4 @@ starglide,快应用动画补全,canopus,taskschd1145,astrobox-resource-starglide
 com.xunrix.chunwu1,我的青春恋爱物语在游戏中也果然有问题,quick_app,YcFeller,astrobox-resource-com-xunrix-chunwu1,cd75d9c,media/chunwuLogo.webp,media/01-封面.webp,春物;Galgame;视觉小说;比企谷八幡;雪乃,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p,
 io.github.luckywszl.ysyyard,犹格索托斯的庭院,quick_app,luckymolong,astrobox-resource-io-github-luckywszl-ysyyard,104113c,media/icon.png,media/GPTImage_2026-12-06_171637_gpt-image-2.5-sunburst_1.webp,游戏;模拟经营;剧情;克苏鲁;炼金,xiaomi,xmb10p;xmb9p;xmrw5;xmrw5xring;xmrw6;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
 vibctr,震动控制,canopus,xie100056,vibctr,a851e47,media/黑白震动智能手环图标.webp,media/震动音乐后端模块东方心经.webp,vib;震动;音乐;music;模块;player,xiaomi,xmb10p,force_paid
+app.kageoto.watch,影律播放器,quick_app,Sakurakilove,astrobox-resource-app-kageoto-watch,2d1fbdf,media/16108.png,media/29254.jpg,音乐;播放器;快应用,xiaomi,xmrw6;xmrw5;xmws4;xmws5;xmws441,force_paid
