@@ -8,6 +8,7 @@ import secrets
 import subprocess
 import tempfile
 import time
+import urllib.error
 import urllib.request
 
 import resource_submissions as rs
@@ -97,13 +98,36 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
         return None
 
 
+RUNNER_RETRY_CODES = (409, 502, 503, 504)
+RUNNER_RETRY_DELAYS = (3, 6, 10, 15)
+
+
 def runner_request(path, data):
-    request = urllib.request.Request(CALLBACK.rsplit("/", 1)[0] + "/" + path, data=json.dumps(data).encode(), headers={
+    url = CALLBACK.rsplit("/", 1)[0] + "/" + path
+    payload = json.dumps(data).encode()
+    headers = {
         "Content-Type": "application/json", "X-Review-Execution": os.environ["AB_REVIEW_CALLBACK"],
         "User-Agent": "AstroBox-Review/1.0",
-    })
-    with urllib.request.build_opener(NoRedirect).open(request, timeout=60) as resp:
-        return json.load(resp)
+    }
+    opener = urllib.request.build_opener(NoRedirect)
+    for attempt in range(len(RUNNER_RETRY_DELAYS) + 1):
+        request = urllib.request.Request(url, data=payload, headers=headers)
+        try:
+            with opener.open(request, timeout=60) as resp:
+                return json.load(resp)
+        except urllib.error.HTTPError as exc:
+            if exc.code not in RUNNER_RETRY_CODES or attempt >= len(RUNNER_RETRY_DELAYS):
+                raise
+            exc.close()
+            delay = RUNNER_RETRY_DELAYS[attempt]
+            print(f"Runner callback HTTP {exc.code} on {path}, retrying in {delay}s...", flush=True)
+            time.sleep(delay)
+        except (urllib.error.URLError, TimeoutError) as exc:
+            if attempt >= len(RUNNER_RETRY_DELAYS):
+                raise
+            delay = RUNNER_RETRY_DELAYS[attempt]
+            print(f"Runner callback network error ({exc}) on {path}, retrying in {delay}s...", flush=True)
+            time.sleep(delay)
 
 
 def probe():
