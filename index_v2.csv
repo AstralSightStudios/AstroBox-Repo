@@ -782,7 +782,6 @@ com.leshimeiwei.catfishing,小猫钓鱼,quick_app,leshimeiwei,astrobox-resource-
 com.shatangju.retrobeastwithin,身中异兽,quick_app,andros92,astrobox-resource-com-shatangju-retrobeastwithin,7d22267,media/icon.png,media/cover.png,动作;潜行;像素,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
 com.shatangju.retrocavernrun,地底探险,quick_app,andros92,astrobox-resource-com-shatangju-retrocavernrun,74788b4,media/icon.png,media/cover.png,冒险;平台跳跃;像素,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
 com.shatangju.retrotobudx,飞跃少女DX,quick_app,andros92,astrobox-resource-com-shatangju-retrotobudx,2bcaa0c,media/icon.png,media/cover.png,动作;跳跃;像素,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
-rhodesicons,罗德岛终端,res_pack,SXM081115,astrobox-resource-rhodesicons,e3b0944,media/icon.png,media/00-cover.jpg,明日方舟;图标包;罗德岛;终端;工业风,xiaomi,xmb10p;xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979889683730,Shell++(LuaWatchFace),watchface,IKUN-CXKPRO,astrobox-resource-979889683730,4388f38,media/logo.png,media/Shell++封面.png,lua表盘;Shell++;工具,xiaomi,xmrw6;xmb9p;xmb10p,
 979800721814,Ax1s-UI 流萤,watchface,jawnd,astrobox-resource-979800721814,f0d93c8,media/icon.png,media/cover_3x2.webp,动态表盘;动态;自定义;可编辑;流萤;动漫,xiaomi,xmb10p;xmb9p,force_paid
 979802658995,Surf,watchface,skdkzzx,surf-bandface,c772dfd,media/icon_512x512.png,media/Surf-AstroBox-cover.jpg,surf;冲浪;休闲;排行榜,xiaomi,xmb9;xmb9p;xmb10;xmb10nfc;xmb10p;xmb11nfc;xmb11,force_paid
@@ -843,3 +842,4 @@ com.openblack.map,腕上地图,quick_app,dm1366631,astrobox-resource-com-openbla
 979843014621,滚动的天空,watchface,OctopusCat101,astrobox-resource-979843014621,f1b328f,media/rolling-sky.png,media/RollingSky-AstroBox.jpg,游戏;3d;原生;native;模块;滚动的天空,xiaomi,xmb9;xmb9p,force_paid
 979837676214,伪装手表管理器,watchface,henrrybyhao,astrobox-resource-979837676214,c32c8cb,media/A_极简纯平四格_空框隐藏_192x192.png,media/03_澎湃深蓝_得意黑_错层双屏_1200x800.png,米表;管理;应用;隐藏;清理;伪装,xiaomi,xmb11;xmb11nfc;xmb9;xmb10p;xmb10nfc;xmb10;xmrw6;xmb9p,force_paid
 com.sxm.endfield.cards,妙趣游乐,quick_app,SXM081115,astrobox-resource-com-sxm-endfield-cards,3eaed4b,media/logo.png,media/cover.png,妙趣游乐;终末地;蜃晞芒;sxm;卡牌游戏;斗地主;比大小,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p,force_paid
+rhodesicons,罗德岛终端,res_pack,SXM081115,astrobox-resource-rhodesicons,b6a7004,media/icon.png,media/00-cover.jpg,明日方舟;图标包;罗德岛;终端;工业风,xiaomi,xmb10p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p,force_paid
