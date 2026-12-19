@@ -124,6 +124,32 @@ def callback(d, result):
     return answer
 
 
+def reviewer_name(claim):
+    login = claim.get("reviewerGithub")
+    return f"{claim['reviewer']} (@{login})" if login else claim["reviewer"]
+
+
+def other_participants(claim):
+    names = []
+    for p in claim.get("participants") or []:
+        if p.get("name") == claim.get("reviewer"):
+            continue
+        names.append(f"{p['name']} (@{p['login']})" if p.get("login") else p["name"])
+    return names
+
+
+def coauthor_lines(claim):
+    # GitHub matches the noreply address to an account, which is what renders the avatar.
+    lines, seen = [], set()
+    for p in claim.get("participants") or []:
+        login, uid = str(p.get("login") or ""), str(p.get("id") or "")
+        if not re.fullmatch(r"[A-Za-z0-9-]+", login) or not re.fullmatch(r"[0-9]+", uid) or login in seen:
+            continue
+        seen.add(login)
+        lines.append(f"Co-authored-by: {login} <{uid}+{login}@users.noreply.github.com>")
+    return lines
+
+
 def execute(d):
     validate(d)
     claim = callback(d, "claim")
@@ -135,8 +161,12 @@ def execute(d):
         check(pr["head"]["sha"] == d["sha"] and pr["base"]["ref"] == "main"
               and pr["state"] == "open" and not pr["draft"] and time.time() < d["exp"], "PR changed")
         if d["action"] == "approve":
+            message = f"审核员：{reviewer_name(claim)}"
+            authors = coauthor_lines(claim)
+            if authors:
+                message += "\n\n" + "\n".join(authors)
             merged = rs.api_request("PUT", f"{base}/pulls/{number}/merge",
-                                    {"merge_method": "merge", "sha": d["sha"]})
+                                    {"merge_method": "merge", "sha": d["sha"], "commit_message": message})
             check(merged["merged"], "Merge declined")
             result = "partial"
             rs.api_request("POST", f"{base}/actions/workflows/resource-submissions.yml/dispatches", {"ref": "main"})
@@ -148,7 +178,10 @@ def execute(d):
         else:
             tag = f"[ABCC_NEEDFIX_{d['id']}]"
         reason = claim["reason"].replace("@", "＠")
-        text = f"{tag} {reason}\n\n审核员 {claim['reviewer']} · {d['level']} · `{d['sha'][:10]}` · `{d['id']}`"
+        text = f"{tag} {reason}\n\n审核员 {reviewer_name(claim)} · {d['level']} · `{d['sha'][:10]}` · `{d['id']}`"
+        others = other_participants(claim)
+        if others:
+            text += "\n参与审核：" + "、".join(others)
         rs.api_request("POST", f"{base}/issues/{number}/comments", {"body": text})
         result = "success"
     finally:
