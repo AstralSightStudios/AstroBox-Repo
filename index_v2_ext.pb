@@ -1,4 +1,4 @@
- ��HN91U�!�<,�W3t�����gh~`�v��
+ �9�m��v��JK�sq�������{D`���d��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4028,4 +4028,6 @@ xmrw5xringZxmrw6Zxmb10pZxmb9pp�
 io.github.luckywszl.ysyyard犹格索托斯的庭院	quick_app"luckymolong*-astrobox-resource-io-github-luckywszl-ysyyard2104113c:media/icon.pngB>media/GPTImage_2026-12-06_171637_gpt-image-2.5-sunburst_1.webpJ游戏J模拟经营J剧情J	克苏鲁J炼金RxiaomiZxmb10pZxmb9pZxmrw5Z
 xmrw5xringZxmrw6Zxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
+force_paidp�
+vibctr震动控制canopus"	xie100056*vibctr2a851e47:)media/黑白震动智能手环图标.webpB/media/震动音乐后端模块东方心经.webpJvibJ震动J音乐JmusicJ模块JplayerRxiaomiZxmb10pb
 force_paidp
