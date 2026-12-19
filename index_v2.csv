@@ -796,7 +796,6 @@ com.Dreamqiu.parsecs,60秒太空避难所,quick_app,Dreamqiucn,astrobox-resource
 979888888888,环间冲浪,watchface,0233-wu,astrobox-resource-979888888888,155cf5a,media/7CAEB5BDA82B983FB103F725C72E8FDA.png,media/页面 1 (2).png,游戏;免费;动作,xiaomi,xmb10p;xmb9p,
 com.pkr.handheld,宝可梦肉鸽,quick_app,play3yy,bkmygv1.2,d65a0a5,media/61319.png,media/63627.jpg,快应用;宝可梦;宝可梦肉鸽;小米手环9Pro;离线;像素;fixed;小米手环10pro;多人联机;rw6;小米手环10,xiaomi,xmb9p;xmb10p;xmrw5;xmrw6;xmb10;xmb10nfc;xmb11nfc;xmb11,
 com.wristnote.band,腕记,quick_app,Wildchiken,WristNote_AstroBox_Release,37dfadf,media/icon.png,media/cover.png,实用工具;记事本;备忘录;笔记;输入法,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmrw5;xmrw6;xmws4;xmws441;xmws4xring;xmws5,
-dual_files,MF管理器,canopus,xhxvjdg,astrobox-resource-dual_files,7d8ba3e,media/logo.png,media/871e791c-6f1e-452a-bb13-1c4ad4c38e4e.png,文件管理器;文件;模块,xiaomi,xmb10p;xmb9p,force_paid
 com.shatangju.retrodrilldown,钻地小子,quick_app,andros92,astrobox-resource-com-shatangju-retrodrilldown,ccd1461,media/icon.png,media/cover.png,动作;钻地;街机,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
 com.shatangju.retroalphafight,街头霸王ZERO,quick_app,andros92,astrobox-resource-com-shatangju-retroalphafight,c1d0a6c,media/icon.png,media/cover.png,格斗;街机;动作,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
 com.shatangju.retrotoonrally,乐一通赛车,quick_app,andros92,astrobox-resource-com-shatangju-retrotoonrally,4e201dd,media/icon.png,media/cover.png,竞速;赛车;道具,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
@@ -842,3 +841,4 @@ com.linote.games,游戏合集,quick_app,linote99,astrobox-resource-com-linote-ga
 cc.kealnb.turtlesoup,恐怖海龟汤,quick_app,Weal445,hgt,901b81a,media/15117.png,media/15100.png,海龟汤;桌游;多人;恐怖悬疑;解谜,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb9p;xmb10p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
 com.leshi.fumiao.watch6,欢乐斗地主,quick_app,leshimeiwei,astrobox-resource-com-leshi-fumiao-watch6,d216180,media/icon.png,media/cover.jpg,斗地主;单机;棋牌;扑克牌;休闲,xiaomi,xmrw6;xmrw5;xmrw5xring;xmb9p;xmb10p;xmb10;xmws5;xmws541,
 com.lkjhg.bandbox,BandBox,quick_app,lkjhg10576,MiBandBox,6204421,media/icon_astrobox.png,media/BandBox 头图 1200x800.png,工具箱;小米手环10;免费;小米手环10 Pro;小米手环9 Pro,xiaomi,xmb10;xmb10nfc;xmb10p;xmb9p;xmb11;xmb11nfc;xmb9;xmrw5;xmrw6;xmrw5xring;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
+dual_files,MF管理器,canopus,xhxvjdg,astrobox-resource-dual_files,15f9785,media/logo.png,media/871e791c-6f1e-452a-bb13-1c4ad4c38e4e.png,文件管理器;文件;模块,xiaomi,xmb10p;xmb9p,force_paid
