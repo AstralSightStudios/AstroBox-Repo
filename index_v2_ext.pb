@@ -1,4 +1,4 @@
- 6fR��:�Tnn��a3:Z�%�HWQ�c��
+ v�茥^������q7�W�ڐ����`��E�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3657,8 +3657,6 @@ qihe114514*astrobox-resource-bandauth2fe16ecd:media/9025.pngBmedia/9023.webp
 xmrw5xringZxmrw6Zxmb10pZxmb9pZxmb9Zxmb11nfcZxmb11Zxmb10nfcZxmb10b
 force_paidp�
 979876108505手势控制	watchface"Eternalovenn*astrobox-resource-9798761085052f5e4558:media/1000095990.pngBmedia/1000096002.jpgJ模块J优化J10proJ控制RxiaomiZxmb10pb
-force_paidp�
-979837676214伪装手表管理器	watchface"henrrybyhao*astrobox-resource-97983767621426402ef9:3media/A_极简纯平四格_空框隐藏_192x192.pngB9media/03_澎湃深蓝_得意黑_错层双屏_1200x800.pngJ米表J管理J应用J隐藏J清理J伪装RxiaomiZxmb11Zxmb11nfcZxmb9Zxmb10pZxmb10nfcZxmb10Zxmrw6Zxmb9pb
 force_paidp�
 cn.amakanotwo.qihe甜蜜女友 2	quick_app"
 qihe114514*$astrobox-resource-cn-amakanotwo-qihe2615939a:media/icon.pngBmedia/头头图.jpgJgalJ游戏JgalgameJ
@@ -4019,4 +4017,6 @@ force_paidp�
 com.openblack.map腕上地图	quick_app"	dm1366631*$astrobox-resource-com-openblack-maps2d3a04cf:media/logo.pngB,media/header_wanshang_ditu_1200x800_paid.pngJ地图J离线地图J导航J骑行J徒步J工具RxiaomiZxmb10pb
 force_paidp�
 979843014621滚动的天空	watchface"OctopusCat101*astrobox-resource-9798430146212f1b328f:media/rolling-sky.pngBmedia/RollingSky-AstroBox.jpgJ游戏J3dJ原生JnativeJ模块J滚动的天空RxiaomiZxmb9Zxmb9pb
+force_paidp�
+979837676214伪装手表管理器	watchface"henrrybyhao*astrobox-resource-9798376762142c32c8cb:3media/A_极简纯平四格_空框隐藏_192x192.pngB9media/03_澎湃深蓝_得意黑_错层双屏_1200x800.pngJ米表J管理J应用J隐藏J清理J伪装RxiaomiZxmb11Zxmb11nfcZxmb9Zxmb10pZxmb10nfcZxmb10Zxmrw6Zxmb9pb
 force_paidp
