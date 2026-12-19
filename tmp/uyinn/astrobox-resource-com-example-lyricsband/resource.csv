@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.example.lyricsband,歌词本,quick_app,uYinn,astrobox-resource-com-example-lyricsband,44ab94c,media/1000097554.jpg,media/1000097965.png,音乐;歌词;歌词本,xiaomi,xmb10p,force_paid
