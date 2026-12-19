@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.selflabs.pace.flow213,PACE FLOW,quick_app,tly2245876-ai,astrobox-resource-com-selflabs-pace-flow213,16754ce,media/01_Icon_512x512.webp,media/02_Cover_1200x800.png,专注;番茄钟;时间管理;学习;极简设计,xiaomi,xmb10nfc,force_paid
