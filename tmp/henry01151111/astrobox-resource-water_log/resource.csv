@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+water_log,Water Log (喝水打卡),canopus,henry01151111,astrobox-resource-water_log,a029965,media/icon_96x96.png,media/Gemini_Generated_Image_3e71b22b8b146e7f.webp,喝水;紀錄;打卡,xiaomi,xmb11;xmb11nfc,
