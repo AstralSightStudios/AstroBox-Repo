@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.yg.gecko",
+  "base_entry_digest": "214e6de7b02fae345c6d3ac87ae339616648a9055d0299009e9cb5d7fe42d701",
+  "base_catalog_commit": "ce7ebaba150f762476a184a377c516dac990bcda",
+  "client": {
+    "version": "0.5.4",
+    "git_commit_hash": "5375c3e",
+    "build_time": "2026-12-02T00:24:21.781030167+08:00",
+    "build_user": "runner"
+  }
+}
