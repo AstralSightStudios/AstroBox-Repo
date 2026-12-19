@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.h.box",
+  "base_entry_digest": "c1ee0cdca8c43aa2de7c53733508a0e1794d70184907ad50ad453b77c256fdd1",
+  "base_catalog_commit": "b3e0233fadbf4cd57eaf755a26d52a49f5a8a8ba",
+  "client": {
+    "version": "0.5.5",
+    "git_commit_hash": "714fa25",
+    "build_time": "2026-12-16T12:19:03.550653500+08:00",
+    "build_user": "runneradmin"
+  }
+}
