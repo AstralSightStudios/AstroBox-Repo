@@ -1,5 +1,4 @@
- �J��+�a�>��`��:\	a�NƝ��*��	�
-�
+ 6fR��:�Tnn��a3:Z�%�HWQ�c��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3928,8 +3927,6 @@ piaolingge2c1f89a7:media/画板 6.pngBmedia/画板 1.pngJ票券J收据J票
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
 force_paidp�
 nexio_alertNexio_Alertcanopus"Alittlejelly*Nexio_Alert2a46c6b5:media/画板 2.pngBmedia/画板 1.pngJNexioJ课表J通知JCanopusRxiaomiZxmb10pZxmb11Zxmb11nfcZxmb10nfcZxmb10Zxmb9pb
-force_paidp�
-979843014621滚动的天空	watchface"OctopusCat101*astrobox-resource-9798430146212c71eb7d:media/rolling-sky.pngBmedia/RollingSky-AstroBox.jpgJ游戏J3dJ原生JnativeJ模块J滚动的天空RxiaomiZxmb9b
 force_paidp�
 979844312934时阵	watchface"YetYeti*astrobox-resource-9798443129342c4d7baa:media/icon.pngBmedia/封面.jpgJ数字表盘J复古J	多配色J自定义组件J息屏显示RxiaomiZxmb9pZxmb10pp�
 979891694972红黄蓝的构成	watchface"YetYeti**xiaomi-band-composition-in-red-yellow-blue26130013:media/icon.pngBmedia/cover.jpgJ极简J几何J	三原色J指针J	多样式JAODRxiaomiZxmb9pZxmb10pp�
@@ -4020,4 +4017,6 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
 force_paidp�
 com.openblack.map腕上地图	quick_app"	dm1366631*$astrobox-resource-com-openblack-maps2d3a04cf:media/logo.pngB,media/header_wanshang_ditu_1200x800_paid.pngJ地图J离线地图J导航J骑行J徒步J工具RxiaomiZxmb10pb
+force_paidp�
+979843014621滚动的天空	watchface"OctopusCat101*astrobox-resource-9798430146212f1b328f:media/rolling-sky.pngBmedia/RollingSky-AstroBox.jpgJ游戏J3dJ原生JnativeJ模块J滚动的天空RxiaomiZxmb9Zxmb9pb
 force_paidp
