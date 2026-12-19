@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "starglide",
+  "base_entry_digest": "46fc421d863ca62f41989d7ecf5e637eea116d924b2728f7a460256502d27097",
+  "base_catalog_commit": "a91b07bd386f71854eee57a1bfd1ea9c117df60a",
+  "client": {
+    "version": "0.5.5",
+    "git_commit_hash": "dba2bbe",
+    "build_time": "2026-12-06T15:11:11.585569600+08:00",
+    "build_user": "runneradmin"
+  }
+}
