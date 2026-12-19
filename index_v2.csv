@@ -492,7 +492,6 @@ com.kidming.edctraffic,edc红绿灯,quick_app,mechanic42d-alt,edc-traffic-lights
 979881572625,膨胀大数字,watchface,mechanic42d-alt,astrobox-resource-979881572625,ec946a1,media/exec-be0e1385-2db9-4d99-a882-944361505566.png,media/膨胀大数字-头图-英文左置.jpg,数字;膨胀;edc,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 com.kidming.djtraffic,edc舞台灯,quick_app,mechanic42d-alt,edc-stage-lights,bd4fcfa,media/icon.png,media/cover.jpg,edc;edc舞台灯;舞台灯光,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 com.kidming.edcflywheel,edc飞轮,quick_app,mechanic42d-alt,edc-flywheel,15689b3,media/icon.png,media/cover.jpg,edc;edc飞轮;惯性转子,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
-com.kidming.minihandheld,迷你掌机,quick_app,mechanic42d-alt,kidming-mini-games,9b2d4fd,media/icon.png,media/cover.jpg,edc;迷你掌机;腕上游戏,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979890775248,金鱼百叶,watchface,mechanic42d-alt,watchface-goldfish-blinds,19a0728,media/icon.png,media/cover.jpg,edc;金鱼百叶;百叶窗,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979826192932,纸篮时钟,watchface,mechanic42d-alt,watchface-paper-basket-clock,c6981c3,media/icon.png,media/cover.jpg,edc;纸篮时钟;纸片时钟,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,
 979867742651,音乐小球,watchface,mechanic42d-alt,watchface-music-balls,1fab0c2,media/icon.png,media/cover.jpg,edc;音乐小球;重力感应,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
@@ -848,3 +847,4 @@ com.taskschd.dfwatch,三角洲行动,quick_app,taskschd1145,astrobox-resource-co
 979870273367,腕上生花表盘,watchface,mechanic42d-alt,astrobox-resource-979870273367,e4bcf5b,media/腕上生花-Box图标.webp,media/腕上生花-表盘款-双机对齐头图.jpg,腕上生花;手写数字;互动表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p;xmb10p,force_paid
 com.kjsjksjsjaiwjjw.chess,国际象棋,quick_app,33520276q-dotcom,vale2,86bc0c3,media/icon.png,media/chess_poster_v2_1200x800.png,游戏;快应用;免费,xiaomi,xmrw5;xmrw5xring;xmrw6;xmws4;xmws441;xmws4xring;xmws3;xmb9p;xmws5;xmws541,
 com.cxbloxorz.quickapp,滚动方块,quick_app,yamu81663-dot,astrobox-resource-com-cxbloxorz-quickapp,74a158b,media/无标题15_20261220003438.png,media/无标题14_20261219222048.png,快应用;游戏;伪3D;AI制品;Bloxorz;free,xiaomi,xmb9p;xmb10p,
+com.kidming.minihandheld,迷你掌机,quick_app,mechanic42d-alt,kidming-mini-games,82ac451,media/icon.png,media/cover.jpg,edc;迷你掌机;腕上游戏,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
