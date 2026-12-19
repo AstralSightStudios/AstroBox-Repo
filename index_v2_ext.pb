@@ -1,4 +1,4 @@
- Ҩ��s�g�-Ed]6'�/X8��o�rOʦ�@�
+ �ϣ�ƃ]�$��3�FR��ot3�(M� �h���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -353,8 +353,8 @@ xmrw5xringp�
 qihe114514**astrobox-resource-cn-sabbatofthewitch-qihe29ced339:media/icon_optimized.pngBmedia/封面720.pngJ游戏JglagameJgalRxiaomiZxmb10nfcZxmb10pZxmb10Zxmb9pZxmrw5Z
 xmrw5xringZxmrw6Zxmb9Zxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws5b
-force_paidp�
-com.shell.liangyiShell++	quick_app"IKUN-CXKPRO*#astrobox-resource-com-shell-liangyi2a844015:media/logo.pngBmedia/Shell++封面.pngJ	客户端RxiaomiZxmb9pZxmb10pZxmrw6p�
+force_paidp�
+com.shell.liangyiShell++	quick_app"IKUN-CXKPRO*#astrobox-resource-com-shell-liangyi2a59a9e6:media/logo.pngBmedia/Shell++封面.pngJShell++J工具J	快应用RxiaomiZxmb9pZxmb10pZxmrw6p�
 979808744700宇宙航线	watchface"	hrsthrt74*starway-for-astrobox2a2df0d0:media/icon.pngBmedia/cover.pngJ宇宙JhrsJ简约J黑色J白色J自动切换RxiaomiZxmrw6Zxmb11Zxmb11nfcZxmws5Zxmb10pZxmrw5Z
 xmrw5xringZxmb10Zxmb10nfcb
 force_paidp�
@@ -3883,7 +3883,7 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 rhodesicons罗德岛终端res_pack"	SXM081115*astrobox-resource-rhodesicons2e3b0944:media/icon.pngBmedia/00-cover.jpgJ明日方舟J	图标包J	罗德岛J终端J	工业风RxiaomiZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
-979889683730Shell++(LuaWatchFace)	watchface"IKUN-CXKPRO*astrobox-resource-979889683730203634ea:media/logo.pngBmedia/Shell++封面.pngJ	lua表盘JShell++J工具RxiaomiZxmrw6Zxmb9pZxmb10pp�
+979889683730Shell++(LuaWatchFace)	watchface"IKUN-CXKPRO*astrobox-resource-97988968373024388f38:media/logo.pngBmedia/Shell++封面.pngJ	lua表盘JShell++J工具RxiaomiZxmrw6Zxmb9pZxmb10pp�
 979800721814Ax1s-UI 流萤	watchface"jawnd*astrobox-resource-9798007218142f0d93c8:media/icon.pngBmedia/cover_3x2.webpJ动态表盘J动态J	自定义J	可编辑J流萤J动漫RxiaomiZxmb10pZxmb9pb
 force_paidp�
 979802658995Surf	watchface"skdkzzx*surf-bandface2c772dfd:media/icon_512x512.pngBmedia/Surf-AstroBox-cover.jpgJsurfJ冲浪J休闲J	排行榜RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11nfcZxmb11b
@@ -3903,10 +3903,7 @@ force_paidp�
 com.pkr.handheld宝可梦肉鸽	quick_app"play3yy*	bkmygv1.22d65a0a5:media/61319.pngBmedia/63627.jpgJ	快应用J	宝可梦J宝可梦肉鸽J小米手环9ProJ离线J像素JfixedJ小米手环10proJ多人联机Jrw6J小米手环10RxiaomiZxmb9pZxmb10pZxmrw5Zxmrw6Zxmb10Zxmb10nfcZxmb11nfcZxmb11p�
 com.wristnote.band腕记	quick_app"
 Wildchiken*WristNote_AstroBox_Release237dfadf:media/icon.pngBmedia/cover.pngJ实用工具J	记事本J	备忘录J笔记J	输入法RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmrw5Zxmrw6Zxmws4Zxmws441Z
-xmws4xringZxmws5p�
-
-dual_filesMF管理器canopus"xhxvjdg*astrobox-resource-dual_files27d8ba3e:media/logo.pngB.media/871e791c-6f1e-452a-bb13-1c4ad4c38e4e.pngJ文件管理器J文件J模块RxiaomiZxmb10pZxmb9pb
-force_paidp�
+xmws4xringZxmws5p�
 com.shatangju.retrodrilldown钻地小子	quick_app"andros92*.astrobox-resource-com-shatangju-retrodrilldown2ccd1461:media/icon.pngBmedia/cover.pngJ动作J钻地J街机RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 com.shatangju.retroalphafight街头霸王ZERO	quick_app"andros92*/astrobox-resource-com-shatangju-retroalphafight2c1d0a6c:media/icon.pngBmedia/cover.pngJ格斗J街机J动作RxiaomiZxmrw5Z
@@ -4018,4 +4015,7 @@ xmrw5xringZxmb9pZxmb10pZxmb10Zxmws5Zxmws541p�
 com.lkjhg.bandboxBandBox	quick_app"
 lkjhg10576*	MiBandBox26204421:media/icon_astrobox.pngB!media/BandBox 头图 1200x800.pngJ	工具箱J小米手环10J免费J小米手环10 ProJ小米手环9 ProRxiaomiZxmb10Zxmb10nfcZxmb10pZxmb9pZxmb11Zxmb11nfcZxmb9Zxmrw5Zxmrw6Z
 xmrw5xringZxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
+
+dual_filesMF管理器canopus"xhxvjdg*astrobox-resource-dual_files215f9785:media/logo.pngB.media/871e791c-6f1e-452a-bb13-1c4ad4c38e4e.pngJ文件管理器J文件J模块RxiaomiZxmb10pZxmb9pb
+force_paidp
