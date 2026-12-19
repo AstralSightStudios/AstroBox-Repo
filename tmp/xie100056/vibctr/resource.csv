@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+vibctr,震动控制,canopus,xie100056,vibctr,a851e47,media/黑白震动智能手环图标.webp,media/震动音乐后端模块东方心经.webp,vib;震动;音乐;music;模块;player,xiaomi,xmb10p,force_paid
