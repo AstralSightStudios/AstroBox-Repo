@@ -1,0 +1,41 @@
+syntax = "proto3";
+package astrobox.catalog.v2;
+
+// CSV is authoritative; only overlay localizations for matching resource IDs
+// and repository coordinates. Wire field numbers must never be repurposed.
+message IndexExtension {
+  uint32 schema_version = 1;
+  bytes source_csv_sha256 = 2;
+  repeated Resource resources = 3;
+}
+
+message Resource {
+  string id = 1;
+  string name = 2;
+  string restype = 3;
+  string repo_owner = 4;
+  string repo_name = 5;
+  string repo_commit_hash = 6;
+  string icon = 7;
+  string cover = 8;
+  repeated string tags = 9;
+  repeated string device_vendors = 10;
+  repeated string devices = 11;
+  string paid_type = 12;
+  repeated Localization localizations = 13;
+  // True also covers resources known to have no translations. False is retryable.
+  bool localization_checked = 14;
+}
+
+message Localization {
+  string locale = 1;
+  optional string name = 2;
+  optional string description = 3;
+  optional string icon = 4;
+  optional string cover = 5;
+  PreviewList preview = 6;
+}
+
+message PreviewList {
+  repeated string paths = 1;
+}

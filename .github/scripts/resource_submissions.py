@@ -620,11 +620,50 @@ def parse_pr_numbers_from_event(event_path: str | None = None) -> list[int]:
 
 
 def pull_files(pr_number: int) -> list[dict[str, Any]]:
-    return api_request("GET", f"/repos/{github_repo()}/pulls/{pr_number}/files?per_page=100")
+    files = api_request("GET", f"/repos/{github_repo()}/pulls/{pr_number}/files?per_page=100")
+    if len(files) >= 100:
+        raise SubmissionError("超出单个投稿的文件数量限制。")
+    return files
 
 
 def pull_info(pr_number: int) -> dict[str, Any]:
     return api_request("GET", f"/repos/{github_repo()}/pulls/{pr_number}")
+
+
+def pull_from_apply_event(event: dict[str, Any]) -> dict[str, Any]:
+    """Return PR metadata for auto-apply-delete from the triggering event.
+
+    pull_request events carry the full PR payload. workflow_run only carries a
+    PR number, so fetch the same metadata via the API; the rest of the delete
+    validation then works identically.
+    """
+    pull = event.get("pull_request") or {}
+    if pull.get("number"):
+        return pull
+    run = event.get("workflow_run") or {}
+    numbers = [
+        item.get("number")
+        for item in (run.get("pull_requests") or [])
+        if isinstance(item, dict) and item.get("number")
+    ]
+    if not numbers:
+        head_branch = run.get("head_branch") or ""
+        if head_branch:
+            head_repo = ((run.get("head_repository") or {}).get("full_name") or "")
+            owner = head_repo.split("/", 1)[0] or github_repo().split("/", 1)[0]
+            matches = api_request(
+                "GET",
+                f"/repos/{github_repo()}/pulls?state=open"
+                f"&head={owner}:{head_branch}&per_page=100",
+            )
+            numbers = [
+                item.get("number")
+                for item in (matches or [])
+                if isinstance(item, dict) and item.get("number")
+            ]
+    if not numbers:
+        raise SubmissionError("无法从 workflow_run 事件中定位 PR 编号。")
+    return pull_info(int(numbers[0]))
 
 
 def _submission_dirs_from_files(files: list[dict[str, Any]], key: str) -> list[str]:
@@ -814,7 +853,7 @@ def command_auto_apply_delete() -> int:
     pr_number: int | None = None
     try:
         event = json.loads(Path(event_path).read_text(encoding="utf-8"))
-        pull = event.get("pull_request") or {}
+        pull = pull_from_apply_event(event)
         number = pull.get("number") or event.get("number")
         if not number:
             raise SubmissionError("无法从 GitHub event 中读取 PR 编号。")
@@ -832,7 +871,9 @@ def command_auto_apply_delete() -> int:
         head_sha = head.get("sha") or ""
         base = pull.get("base") or {}
         base_sha = base.get("sha") or ""
-        base_ref = base.get("ref") or "main"
+        base_ref = base.get("ref")
+        if base_ref != "main" or pull.get("changed_files") != 2:
+            raise SubmissionError("删除申请只允许针对 main 的两份标准文件。")
         if not head_repo or not head_sha or not base_sha:
             raise SubmissionError("PR 缺少 head/base 信息，无法读取提交文件。")
 
@@ -889,7 +930,7 @@ def command_auto_apply_delete() -> int:
         api_request(
             "PUT",
             f"/repos/{github_repo()}/pulls/{pr_number}/merge",
-            {"merge_method": "merge"},
+            {"merge_method": "merge", "sha": head_sha},
         )
         # 用 GITHUB_TOKEN 合并产生的 push 不会触发新的 workflow，必须显式
         # 派发 apply-pending，否则目录行和 tmp 目录会一直留着。
@@ -1364,17 +1405,16 @@ def list_pull_reviews(pr_number: int, max_pages: int = 5) -> list[dict[str, Any]
 
 
 def submission_is_refused(pr_number: int) -> bool:
-    """PR 上只要出现过 [ABCC_REFUSE] 标签，就视为已被拒绝。
+    def trusted(item: dict) -> bool:
+        user = item.get("user") or {}
+        return (user.get("id") == 41898282 and user.get("login") == "github-actions[bot]") or (
+            item.get("author_association") in {"OWNER", "MEMBER", "COLLABORATOR"}
+        )
 
-    与客户端判定 refused 的口径保持一致（见 app/logic/publish/resources.ts）：
-    REFUSE 由审核成员通过 issue 评论发出，review 正文里也可能携带，因此两处都扫。
-    """
-    for comment in list_issue_comments(pr_number):
-        if REFUSE_TAG_RE.match((comment.get("body") or "").strip()):
-            return True
-    for review in list_pull_reviews(pr_number):
-        if REFUSE_TAG_RE.match((review.get("body") or "").strip()):
-            return True
+    for items in (list_issue_comments, list_pull_reviews):
+        for item in items(pr_number):
+            if trusted(item) and REFUSE_TAG_RE.match((item.get("body") or "").strip()):
+                return True
     return False
 
 
