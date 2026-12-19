@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.cheel.guessgame,猜数字,quick_app,Lejiya,astrobox-resource-com-cheel-guessgame,0099285,media/软件图标.png,media/12f789c6b74037c555e88c5b951a0a3f.webp,游戏;娱乐;数字;休闲,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,
