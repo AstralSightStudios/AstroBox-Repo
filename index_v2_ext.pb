@@ -1,4 +1,4 @@
- �u�a��!h��ú��Y7$-����m��
+ Ҩ��s�g�-Ed]6'�/X8��o�rOʦ�@�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3732,11 +3732,7 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
 force_paidp�
 recircle重圆res_pack"Alittlejelly*astrobox-resource-recircle24c9018a:media/icon.pngBmedia/xuanfaTu.pngJ	超椭圆J平滑圆角J200wJ彩色图标J圆形图标RxiaomiZxmb10pZxmb11Zxmb11nfcZxmb10Zxmb10nfcb
-force_paidp�
-com.lkjhg.bandboxBandBox	quick_app"
-lkjhg10576*	MiBandBox27ebab4f:media/icon_astrobox.pngB!media/BandBox 头图 1200x800.pngJ	工具箱J小米手环10J免费J小米手环10 ProJ小米手环9 ProRxiaomiZxmb10Zxmb10nfcZxmb10pZxmb9pZxmb11Zxmb11nfcZxmb9Zxmrw5Zxmrw6Z
-xmrw5xringZxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
+force_paidp�
 979871789313等高线 CONTOUR DRIFT	watchface"	DevonStee*astrobox-resource-97987178931329dd0044:media/01-图标-1比1.pngBmedia/02-封面-3比2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J	等高线J	地形图J地图J线条J像素数字J	大数字J黑白J灰色J简约设计JAODJ小米手环表盘J小米手环10J小米手环11J小米手环10ProJ小米手环9ProJ红米手表5J红米手表6JXiaomi Smart Band 10J
 Mi Band 10JMi Band 9 ProJMi Band 10 ProJREDMI Watch 5JRedmi Watch 6J
 watch faceJcontourJtopographicJtopo mapJpixel digitsJウォッチフェイスJ	等高線J	地形図RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pZxmrw6Zxmrw5j�
@@ -4018,4 +4014,8 @@ force_paidp�
 xmrw5xringZxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
 force_paidp�
 com.leshi.fumiao.watch6欢乐斗地主	quick_app"leshimeiwei*)astrobox-resource-com-leshi-fumiao-watch62d216180:media/icon.pngBmedia/cover.jpgJ	斗地主J单机J棋牌J	扑克牌J休闲RxiaomiZxmrw6Zxmrw5Z
-xmrw5xringZxmb9pZxmb10pZxmb10Zxmws5Zxmws541p
+xmrw5xringZxmb9pZxmb10pZxmb10Zxmws5Zxmws541p�
+com.lkjhg.bandboxBandBox	quick_app"
+lkjhg10576*	MiBandBox26204421:media/icon_astrobox.pngB!media/BandBox 头图 1200x800.pngJ	工具箱J小米手环10J免费J小米手环10 ProJ小米手环9 ProRxiaomiZxmb10Zxmb10nfcZxmb10pZxmb9pZxmb11Zxmb11nfcZxmb9Zxmrw5Zxmrw6Z
+xmrw5xringZxmws3Z
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p
