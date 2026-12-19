@@ -778,7 +778,6 @@ com.kozin.lyrics,腕上歌词本,quick_app,laomandakkkk,astrobox-resource-com-ko
 com.kjsjksjsjaiwjjw.video,米环相册,quick_app,33520276q-dotcom,astrobox-resource-com-kjsjksjsjaiwjjw-video,110b9b9,media/icon_1794060854995.png,media/mi-album-cover_v7_1200x800 (1).png,视频;相册;手表;手环;图片,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb9p;xmb10p;xmws3;xmws441;xmws4xring;xmws4;xmws541;xmws5,force_paid
 com.tfdc.aircraft,飞机大战,quick_app,0233-wu,astrobox-resource-com-aircraft-tfdc,c9bf3f7,media/hero_WH_100x100px.jpg,media/页面 1 (1).png,游戏;操作;休闲,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb11;xmb11nfc;xmb9;xmb9p;xmb10p,
 com.hz12863.jpdict,日语词典,quick_app,hz12863,astrobox-resource-com-hz12863-jpdict,0c2f3f5,media/icon.png,media/cover.jpg,日语;词典;学习;离线,xiaomi,xmb10;xmb10nfc;xmb9p;xmb10p,
-com.application.watch.offlinegames,离线小游戏,quick_app,txcn727-coder,astrobox-resource-com-application-watch-offlinegames,7b4b7e7,media/1000005930.png,media/1000007772.png,游戏;快应用;离线,xiaomi,xmb10p;xmrw5;xmrw6;xmrw5xring;xmb9p,force_paid
 com.couriergrid.rider,极速外卖员,quick_app,guoxinyangnb-png,astrobox-resource-com-couriergrid-rider,3e9b1ef,media/10033.png,media/10034.png,跑酷;竞速;休闲,xiaomi,xmrw5xring;xmrw5;xmrw6;xmb10p;xmb9p;xmws5;xmws4,force_paid
 bc_notify,bc_notify,canopus,CHEN-EXE,astrobox-resource-bc_notify,6324e9a,media/logo (2).png,media/bcnor0.png,通知提醒;课程表;小米手环9Pro;小米手环10Pro,xiaomi,xmb9p;xmb10p,
 979849574218,赤刻,watchface,HelloAttachment,Xiaomi_Chike,fa734ed,media/02_icon_192x192.png,media/01_cover_2400x1600.webp,简约;黑红;大数字,xiaomi,xmb10;xmb11,
@@ -836,3 +835,4 @@ starglide,快应用动画补全,canopus,taskschd1145,astrobox-resource-starglide
 com.xiaochong.campus,小宠校园,quick_app,myyouhh,astrobox-resource-com-xiaochong-campus,c34649c,media/logo.png,media/bu.png,养成;宠物;小游戏;史莱姆;动画;像素;Q版;萌宠;萌;可爱;街机;抽卡;回合制;战斗;种田;种植;农场;模拟经营;单机;休闲;治愈;互动;装备;装扮;养殖;小鸡;饲养;家禽,xiaomi,xmb9p;xmb10p,force_paid
 com.taskschd.dfwatch,三角洲行动,quick_app,taskschd1145,astrobox-resource-com-taskschd-dfwatch,ff90ec4,media/logo.png,media/图片2-压缩.jpg,搜打撤;战术设计;据点争夺;三角洲;枪战,xiaomi,xmrw5;xmrw6;xmrw5xring;xmb10p;xmb9p,force_paid
 979883425857,双行数字Pro,watchface,yamu81663-dot,Numeral_Duo_Pro,625a720,media/5333.png,media/5501.png,简约;大数字;多色;aw,xiaomi,xmb9p;xmb10p,
+com.application.watch.offlinegames,离线小游戏,quick_app,txcn727-coder,astrobox-resource-com-application-watch-offlinegames,5502bf9,media/1000005930.png,media/1000007772.png,游戏;快应用;离线,xiaomi,xmb10p;xmrw5;xmrw6;xmrw5xring;xmb9p,force_paid
