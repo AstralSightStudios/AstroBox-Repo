@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.bandbbs.ebook.plus",
+  "base_entry_digest": "9faa3cb968c296e86460795f0b9698669c4d63bc4b959583fb3253ccc174b823",
+  "base_catalog_commit": "ce7ebaba150f762476a184a377c516dac990bcda",
+  "client": {
+    "version": "0.5.4",
+    "git_commit_hash": "5375c3e",
+    "build_time": "2026-12-02T00:23:41.102704+08:00",
+    "build_user": "runner"
+  }
+}
