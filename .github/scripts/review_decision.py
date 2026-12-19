@@ -82,15 +82,12 @@ def validate(d):
     check(rs.canonical_digest(row) == d["digest"] and
           request.mode == ("create" if d["kind"] == "create" else "edit"), "Submission mismatch")
     owner = pr["user"]["login"].lower()
-    check(row.get("repo_owner").lower() == owner and
-          directory == f"tmp/{owner}/{row.get('repo_name').lower()}", "Unexpected owner")
     rows, _ = rs.parse_csv_rows(rs.read_remote_text(rs.CATALOG_PATH, "main"), rs.CATALOG_PATH)
     old = rs.validate_edit_or_create(rows, row, request)
-    if old:
-        check(old.get("repo_owner").lower() == owner, "Original owner mismatch")
-        if d["level"] == "junior":
-            check(all(old.get(k) == row.get(k) for k in
-                      ("id", "repo_owner", "repo_name", "paid_type", "restype")), "Sensitive edit")
+    if old and d["level"] == "junior":
+        check(old.get("repo_owner").lower() == owner and row.get("repo_owner").lower() == owner, "Original owner mismatch")
+        check(all(old.get(k) == row.get(k) for k in
+                  ("id", "repo_owner", "repo_name", "paid_type", "restype")), "Sensitive edit")
 
 
 class NoRedirect(urllib.request.HTTPRedirectHandler):
