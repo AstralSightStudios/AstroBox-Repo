@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.cavendiyu.qrband,传码到手环,quick_app,kwdx1727-maker,mi-band-qr-wechat-scan,06fc279,media/icon.png,media/cover.png,二维码;工具;小米手环;iPhone,xiaomi,xmb10nfc,
