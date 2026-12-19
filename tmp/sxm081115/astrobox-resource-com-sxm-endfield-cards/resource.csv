@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.sxm.endfield.cards,妙趣游乐,quick_app,SXM081115,astrobox-resource-com-sxm-endfield-cards,fca7e6e,media/logo.png,media/cover.png,妙趣游乐;终末地;蜃晞芒;sxm;卡牌游戏;斗地主;比大小,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p,force_paid
