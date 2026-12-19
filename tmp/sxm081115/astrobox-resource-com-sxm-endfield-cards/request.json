@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.sxm.endfield.cards",
+  "base_entry_digest": "4c5088d6c774daff614d348c0ebbf99e7293d43a3d47e9a9ed9f11ee6e14e2ac",
+  "base_catalog_commit": "e7527677f9d9965205e8189af740dacfc0f7d63f",
+  "client": {
+    "version": "0.5.5",
+    "git_commit_hash": "411f7d5",
+    "build_time": "2026-12-19T19:40:09.407717+08:00",
+    "build_user": "runner"
+  }
+}
