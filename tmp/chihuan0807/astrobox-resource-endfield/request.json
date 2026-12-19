@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "endfield",
+  "base_entry_digest": "ab19f3ebe5bb6a8143e0b4df10c174ce5355889d0e5d62550125ba4a7ca7b7b2",
+  "base_catalog_commit": "2dc5e9abc07515ca0a4b3eed902eed88a4be003b",
+  "client": {
+    "version": "0.5.5",
+    "git_commit_hash": "411f7d5",
+    "build_time": "2026-12-19T19:39:11.695837800+08:00",
+    "build_user": "runneradmin"
+  }
+}
