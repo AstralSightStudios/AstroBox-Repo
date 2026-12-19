@@ -6,8 +6,8 @@
   "base_catalog_commit": "a91b07bd386f71854eee57a1bfd1ea9c117df60a",
   "client": {
     "version": "0.5.5",
-    "git_commit_hash": "dba2bbe",
-    "build_time": "2026-12-06T15:11:11.585569600+08:00",
+    "git_commit_hash": "411f7d5",
+    "build_time": "2026-12-19T19:39:11.695837800+08:00",
     "build_user": "runneradmin"
   }
 }
