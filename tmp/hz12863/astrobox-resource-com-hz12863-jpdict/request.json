@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.hz12863.jpdict",
+  "base_entry_digest": "f8166d0d5201570e6760a3ca46fbe89910845596d433a5e488288c137ce86958",
+  "base_catalog_commit": "5d729686781746bb9bbfa0e4ecd3e548673b89a0",
+  "client": {
+    "version": "0.5.3",
+    "git_commit_hash": "8f7e70d",
+    "build_time": "2026-11-30T00:51:07.899885546+08:00",
+    "build_user": "runner"
+  }
+}
