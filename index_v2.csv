@@ -854,3 +854,10 @@ canopus_manager,Canopus 模块管理器,watchface,Searchstars,Canopus-Manager-As
 neomusic,NeoMusic 手环版,canopus,OrPudding,NeoMusic-Band-AstroBox-Resource,c11ea16,media/icon.webp,media/cover.webp,音乐;播放器;Canopus;蓝牙;马达,xiaomi,xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,force_paid
 com.jpf.wrist.speedracer,极速飞车,quick_app,jip79078-hash,speed-racer-astrobox,91a8e74,media/icon.png,media/cover-cartoon-long.jpg,游戏;赛车;漂移;重力感应;离线,xiaomi,xmb9p;xmb10p;xmrw6;xmb10;xmb11;xmb9;xmrw5;xmb10nfc;xmb11nfc,
 tilt_cursor,手势控制,canopus,Eternalovenn,astrobox-resource-tilt_cursor,1262661,media/1000108599.webp,media/1000108601.webp,canopus;第三方;优化;chaos,xiaomi,xmb10p,force_paid
+com.shatangju.play.draw,西部枪决,quick_app,andros92,astrobox-resource-com-shatangju-play-draw,bd883d4,media/icon.png,media/cover.png,射击;街机;像素,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
+com.shatangju.play.manor,幽宅六室,quick_app,andros92,astrobox-resource-com-shatangju-play-manor,d0920aa,media/icon.png,media/cover.png,冒险;生存;像素,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
+com.shatangju.play.frostball,企鹅大战,quick_app,andros92,astrobox-resource-com-shatangju-play-frostball,b4c8682,media/icon.png,media/cover.png,体育;街机;对战,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
+com.tuohai.wanmeimusic,完美网易云,quick_app,guoxinyangnb-png,astrobox-resource-com-tuohai-wanmeimusic,7c9bb1d,media/10739.png,media/10738.png,网易云;免费;听歌,xiaomi,xmrw5xring;xmrw5;xmrw6;xmws5;xmws4,
+appswitcher,AppSwitcher侧边栏,canopus,play3yy,astrobox-resource-appswitcher,fdba695,media/64820.png,media/64827.jpg,模块;侧边栏;fixed;9pro,xiaomi,xmb9p,force_paid
+com.madan.schedule,环间本地日程,quick_app,Sha-ma,astrobox-resource-com-madan-schedule,b375052,media/icon-512.webp,media/cover-3x2-stacked.webp,日程;提醒;效率;工具;离线;本地提醒;时间管理;Canopus;小米手环10Pro,xiaomi,xmb9p;xmb10p,force_paid
+com.hsf.lrusso.angrybirds,愤怒的小鸟,quick_app,0233-wu,astrobox-resource-com-hsf-lrusso-angrybirds,fd59b09,media/logo.png,media/页面 1 (1).png,游戏;免费;益智,xiaomi,xmb10p;xmb9p,
