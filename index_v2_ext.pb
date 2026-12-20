@@ -1,4 +1,4 @@
- ���C�z���/��9�̝�X�9(/�>��J�9�
+ �mQ2s�҄k,����,=L�硫h�f4�����
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4039,4 +4039,5 @@ force_paidp�
 <__NSFW__>RxiaomiZxmb9pb
 force_paidp�
 com.cheel.scheduleinhand掌上小课表	quick_app"Lejiya**astrobox-resource-com-cheel-scheduleinhand239b153c:*media/6ddf833e96598661a0300edf0451018e.pngB+media/f238502ee75054b183e5459bbb463299.webpJ课表J学生J学习J方便J语文J数学J英语RxiaomiZxmb10nfcZxmb10Zxmb11Zxmb11nfcp�
-com.linote.periscope潜望深渊	quick_app"linote99*&astrobox-resource-com-linote-periscope20b33f1b:media/1000037660.pngBmedia/1000037661.pngJ游戏J深渊J射击J大海J潜艇J航母J炸弹RxiaomiZxmb10pZxmb9pp
+com.linote.periscope潜望深渊	quick_app"linote99*&astrobox-resource-com-linote-periscope20b33f1b:media/1000037660.pngBmedia/1000037661.pngJ游戏J深渊J射击J大海J潜艇J航母J炸弹RxiaomiZxmb10pZxmb9pp�
+com.linote.qian	摇签筒	quick_app"linote99*!astrobox-resource-com-linote-qian2dafaeca:media/1000037654.webpBmedia/1000037635.pngJ运势J摇签J运气J游戏J	中国风J喜庆RxiaomiZxmb10pZxmb9pp
