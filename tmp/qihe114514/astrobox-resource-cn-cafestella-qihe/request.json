@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "cn.qihe.cafestella",
+  "base_entry_digest": "23c2f9a7de490ecefbcf663e305a30ba863edb5a0ec6357713d9d501fd65a711",
+  "base_catalog_commit": "6a8a19470f28c9ae2b78709cc5a717f76a0952ab",
+  "client": {
+    "version": "0.5.5",
+    "git_commit_hash": "43f7791",
+    "build_time": "2026-12-20T00:40:29.884981+08:00",
+    "build_user": "runner"
+  }
+}
