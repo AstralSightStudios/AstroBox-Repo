@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "nespro",
+  "base_entry_digest": "c12901b123096edccac74bedefddf3bb555f7ad0aadd4a339be3c4dc945d80ef",
+  "base_catalog_commit": "8596075cbd320597034320b8a67a1a02b2b63218",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:17:07.568030628+08:00",
+    "build_user": "runner"
+  }
+}
