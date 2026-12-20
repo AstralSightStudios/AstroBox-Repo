@@ -1,4 +1,4 @@
- ��`:> ��z��^���rJ��n��Y`�^�P�
+ 6x�,�,�'��D;O�b�ı]�f��`FYB�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3958,8 +3958,7 @@ force_paidp�
 com.kjsjksjsjaiwjjw.video米环相册	quick_app"33520276q-dotcom*+astrobox-resource-com-kjsjksjsjaiwjjw-video2c60d399:media/icon_1794060854995.pngB(media/mi-album-cover_v7_1200x800 (1).pngJ视频J相册J手表J手环J图片RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb9pZxmb10pZxmws3Zxmws441Z
 xmws4xringZxmws4Zxmws541Zxmws5b
-force_paidp�
-	starglide快应用动画补全canopus"taskschd1145*astrobox-resource-starglide2a84a990:media/1000108254.webpBmedia/download.pngJ系统美化J动画补全J交互优化RxiaomiZxmb10pZxmb9pZxmb11Zxmb11nfcZxmb10Zxmb10nfcp�
+force_paidp�
 io.github.luckywszl.ysyyard犹格索托斯的庭院	quick_app"luckymolong*-astrobox-resource-io-github-luckywszl-ysyyard2104113c:media/icon.pngB>media/GPTImage_2026-12-06_171637_gpt-image-2.5-sunburst_1.webpJ游戏J模拟经营J剧情J	克苏鲁J炼金RxiaomiZxmb10pZxmb9pZxmrw5Z
 xmrw5xringZxmrw6Zxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
@@ -4065,4 +4064,5 @@ qihe114514*$astrobox-resource-cn-cafestella-qihe298cd1e4:media/icon.pngB*media
 <__NSFW__>RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmrw6Z
 xmrw5xringZxmrw5Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
-force_paidp
+force_paidp�
+	starglide快应用动画补全canopus"taskschd1145*astrobox-resource-starglide292d461c:media/1000108254.webpBmedia/download.pngJ系统美化J动画补全J交互优化RxiaomiZxmb10pZxmb9pZxmb11Zxmb11nfcZxmb10Zxmb10nfcp
