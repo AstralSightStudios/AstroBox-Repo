@@ -852,7 +852,6 @@ com.madan.schedule,环间本地日程,quick_app,Sha-ma,astrobox-resource-com-mad
 madan_alert,环间本地日程-通知模块,canopus,Sha-ma,astrobox-resource-madan_alert,bb36779,media/icon-512.webp,media/cover-3x2-stacked.webp,日程;提醒;效率;工具;离线;本地提醒;时间管理;Canopus;小米手环10Pro,xiaomi,xmb9p;xmb10p,force_paid
 com.jpf.wrist.swordforge,铸剑大师,quick_app,jip79078-hash,sword-master,2fb9941,media/icon.png,media/cover-v16.jpg,游戏;锻造;策略,xiaomi,xmrw5;xmrw6;xmb9p;xmb10p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmws3;xmws4;xmws441;xmws541;xmws5;xmws4xring;xmrw5xring,force_paid
 979808254647,哒哒快捷栏,watchface,Kocoe,astrobox-resource-979808254647,07018b7,media/1000050973.webp,media/1000051037.webp,优化;快捷栏;侧边;手势;使用体验,xiaomi,xmb10;xmb11;xmb9p;xmb10p;xmb10nfc;xmb11nfc,force_paid
-com.application.watch.offlinegames,离线小游戏,quick_app,txcn727-coder,astrobox-resource-com-application-watch-offlinegames,4ace75c,media/1000005930.png,media/1000007772.png,游戏;快应用;离线,xiaomi,xmb10p;xmrw5;xmrw6;xmrw5xring;xmb9p,force_paid
 com.wgb.hsf.jaygjj.applesnake,贪吃的苹果蛇,quick_app,0233-wu,astrobox-resource-com-wgb-hsf-jaygjj-applesnake,12a1628,media/logo.png,media/页面 1 (1).png,游戏;益智;免费,xiaomi,xmb9p;xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9,
 979878760101,Rivage 海岸,watchface,Norulab,astrobox-resource-979878760101,970d54c,media/icon.png,media/cover.png,表盘;数字;时间;息屏,xiaomi,xmb10,
 com.hsf.lrusso.angrybirds,愤怒的小鸟,quick_app,0233-wu,astrobox-resource-com-hsf-lrusso-angrybirds,678878a,media/logo.png,media/页面 1 (1).png,游戏;免费;益智,xiaomi,xmb10p;xmb9p,
@@ -866,3 +865,4 @@ com.xunrix.chunwu1,我的青春恋爱物语在游戏中也果然有问题,quick_
 com.akirin.dfsearch,三角洲容器搜索模拟器,quick_app,kuioChaik,astrobox-resource-com-akirin-dfsearch,1daabd4,media/修改内容.png,media/宣传图_3比2.png,小米手环;三角洲;容器;模拟器;游戏,xiaomi,xmb11;xmb9p;xmb10;xmb10nfc;xmb10p,force_paid
 cn.qihe.cafestella,星光咖啡馆与死神之蝶,quick_app,qihe114514,astrobox-resource-cn-cafestella-qihe,98cd1e4,media/icon.png,media/0390c973512c97dbae13933c299f5a1b.jpg,星光咖啡馆与死神之蝶;游戏;gal;GalGame;旮旯;死馆;星光咖啡馆;枣子姐;四季夏目;<__NSFW__>,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmrw6;xmrw5xring;xmrw5;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
 starglide,快应用动画补全,canopus,taskschd1145,astrobox-resource-starglide,92d461c,media/1000108254.webp,media/download.png,系统美化;动画补全;交互优化,xiaomi,xmb10p;xmb9p;xmb11;xmb11nfc;xmb10;xmb10nfc,
+com.application.watch.offlinegames,离线小游戏,quick_app,txcn727-coder,astrobox-resource-com-application-watch-offlinegames,f0dd6be,media/1000005930.png,media/1000007772.png,游戏;快应用;离线,xiaomi,xmb10p;xmrw5;xmrw6;xmrw5xring;xmb9p,force_paid
