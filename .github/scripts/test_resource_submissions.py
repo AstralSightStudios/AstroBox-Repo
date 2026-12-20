@@ -723,12 +723,50 @@ class SeriesDependencyGatingTests(unittest.TestCase):
         series_entry = make_delete_entry(
             id="com.example.series",
             restype="series",
-            device_vendors="",
-            devices="",
+            device_vendors="stale_vendor",
+            devices="stale_device",
         )
         rs.enrich_series_entry_devices([child_a, child_b], series_entry, req)
         self.assertEqual(series_entry.get("device_vendors"), "xiaomi;vivo")
         self.assertEqual(series_entry.get("devices"), "o66;n66;w2410")
+
+    def test_aged_deferred_series_beyond_100_pr_window_resolves_via_path_commits(self) -> None:
+        old_dir = "tmp/alice/old-series"
+        fake_pr = {
+            "number": 42,
+            "merged_at": "2026-01-05T12:00:00Z",
+            "updated_at": "2026-01-05T12:00:00Z",
+            "merge_commit_sha": "deadbeef42",
+            "user": {"login": "alice"},
+        }
+
+        def fake_api(method: str, path: str, payload: dict | None = None):
+            if "/commits?path=" in path:
+                self.assertIn("tmp%2Falice%2Fold-series", path)
+                return [{"sha": "commit-sha-42"}]
+            if path.endswith("/commits/commit-sha-42/pulls"):
+                return [
+                    {"number": 41, "merged_at": None},
+                    fake_pr,
+                ]
+            raise AssertionError(f"Unexpected API call: {method} {path}")
+
+        with mock.patch.object(
+            rs, "parse_pr_numbers_from_event", return_value=[]
+        ), mock.patch.object(
+            rs, "github_repo", return_value="owner/repo"
+        ), mock.patch.object(
+            rs,
+            "graphql_request",
+            return_value={"repository": {"pullRequests": {"nodes": []}}},
+        ), mock.patch.object(
+            rs, "api_request", side_effect=fake_api
+        ):
+            path_to_pr, merged_at, infos = rs.map_submission_paths_to_prs({old_dir})
+
+        self.assertEqual(path_to_pr, {old_dir: 42})
+        self.assertEqual(merged_at[42], "2026-01-05T12:00:00Z")
+        self.assertEqual(infos[42]["merge_commit_sha"], "deadbeef42")
 
 
 if __name__ == "__main__":
