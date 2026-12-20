@@ -1,4 +1,4 @@
- M�1|m��E@�U8%�a�`�t�:9�
+ l����X�ۡ�����,��������o,!��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4055,7 +4055,7 @@ xmrw5xringZxmrw6Zxmb10pZxmb9pZ
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
 force_paidp�
 com.cheel.poem.high高中古诗词	quick_app"Lejiya*com.Dreamqiu.poem.high.Cheel228460c7:media/logo.pngBmedia/1000095531.pngJ高中J	古诗词J学习RxiaomiZxmb11nfcZxmb11p�
-com.bantiaoyu.liarstavern骗子酒馆	quick_app"bantiaoyugu**com.bantiaoyu.liarstavern_AstroBox_Release2c9c8821:icon.pngB	cover.pngJ骗子酒馆J推理J手环游戏J小米手环JVela快应用RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcp�
+com.bantiaoyu.liarstavern骗子酒馆	quick_app"bantiaoyugu**com.bantiaoyu.liarstavern_AstroBox_Release20d447c0:icon.pngB	cover.pngJ骗子酒馆J推理J手环游戏J小米手环JVela快应用RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcp�
 979812100901旅行喵伴	watchface"
 jianding24*astrobox-resource-97981210090120a1044d:media/icon.webpBmedia/cover.webpJ阿呜J小猫J互动J旅行J	明信片J喵伴RxiaomiZxmb9pZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmrw6Zxmb10pZxmws4Z
 xmws4xringZxmws441Zxmws541Zxmws5b
