@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.xufrancisco.mail",
+  "base_entry_digest": "1730bc6df2478c0686627a3f00a7c187ed97074c4c4adf75f9faebb6bf83f0de",
+  "base_catalog_commit": "ef91b6cc8c19d4d334d820648599cc51ca23c5fc",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:17:07.568030628+08:00",
+    "build_user": "runner"
+  }
+}
