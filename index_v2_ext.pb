@@ -1,4 +1,4 @@
- Z���ˋ�5fl��Ѹ��c���&B4�
+ �ez�L��򹵗���s�^2{�"5I|y��E�j�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3867,8 +3867,7 @@ piaolingge2c1f89a7:media/画板 6.pngBmedia/画板 1.pngJ票券J收据J票
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
 force_paidp�
 nexio_alertNexio_Alertcanopus"Alittlejelly*Nexio_Alert2a46c6b5:media/画板 2.pngBmedia/画板 1.pngJNexioJ课表J通知JCanopusRxiaomiZxmb10pZxmb11Zxmb11nfcZxmb10nfcZxmb10Zxmb9pb
-force_paidp�
-979891694972红黄蓝的构成	watchface"YetYeti**xiaomi-band-composition-in-red-yellow-blue26130013:media/icon.pngBmedia/cover.jpgJ极简J几何J	三原色J指针J	多样式JAODRxiaomiZxmb9pZxmb10pp�
+force_paidp�
 com.Dreamqiu.seconds60秒避难所	quick_app"
 Dreamqiucn*&astrobox-resource-com-dreamqiu-seconds23f05465:media/logo.pngBmedia/60秒避难所.pngJ游戏J	避难所J60秒避难所RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb9pZxmb9Zxmb11Zxmb11nfcb
@@ -4065,4 +4064,5 @@ force_paidp�
 com.skillman.chinesepoetry中文诗歌	quick_app"QiYongWu*,astrobox-resource-com-skillman-chinesepoetry262fc05e:media/logo.pngBmedia/中文诗歌海报.pngJ中文诗歌J	古诗词J	文言文J学习J古诗J诗歌J唐诗J宋词RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
-force_paidp
+force_paidp�
+979891694972红黄蓝的构成	watchface"YetYeti**xiaomi-band-composition-in-red-yellow-blue2f1174ec:media/icon.pngBmedia/cover.jpgJ极简J几何J	三原色J指针J	多样式JAODRxiaomiZxmb9pZxmb10pp
