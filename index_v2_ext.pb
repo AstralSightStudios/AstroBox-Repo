@@ -1,4 +1,4 @@
- �*�Y�����Ǡe��KWZP�'Z���n`�
+ ٿ�a�����=��С���s�!������6�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4067,8 +4067,7 @@ xmrw5xringZxmrw6p�
 com.linote.pinrescue熔金拔针	quick_app"linote99*&astrobox-resource-com-linote-pinrescue2f7af81a:media/1000037756.pngBmedia/1000037757.pngJ游戏J益智J救援J复古RxiaomiZxmb9pZxmb10pp�
 com.typheye.wgpro	腕管Pro	quick_app"typheye*#astrobox-resource-com-typheye-wgpro238f7a78:media/icon.webpBmedia/cover.webpJ	腕管ProJ	工具箱JTypheyeRxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
-979829955896精准	watchface"Sakurakilove*astrobox-resource-9798299558962ff26ad7:media/30151.pngBmedia/30154.jpgJ表盘J动态JappleJ苹果JwatchOSRxiaomiZxmrw5Zxmrw6Zxmb10Zxmb11Zxmb9Zxmb9pp�
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 com.shatangju.play.frostball企鹅大战	quick_app"andros92*.astrobox-resource-com-shatangju-play-frostball2ab1ab6b:media/icon.pngBmedia/cover.pngJ体育J街机J对战RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 tilt_cursor手势控制canopus"Eternalovenn*astrobox-resource-tilt_cursor2641e5fd:media/1000108599.webpBmedia/1000108601.webpJcanopusJ	第三方J优化JchaosRxiaomiZxmb10pb
@@ -4076,4 +4075,5 @@ force_paidp�
 com.xufrancisco.mail腕上邮箱	quick_app"33520276q-dotcom**astrobox-resource-com-kjsjksjsjaiwjjw-mail2b88b9bb:media/icon_1797256781636.pngBmedia/1000015867.pngJ电子邮件J电子邮箱J手表J手环J手表发邮件RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmws4Zxmws441Zxmws3Z
 xmws4xringZxmb9pZxmws5Zxmws541b
-force_paidp
+force_paidp�
+979829955896精准	watchface"Sakurakilove*astrobox-resource-97982995589625b7df05:media/30151.pngBmedia/30154.jpgJ表盘J动态JappleJ苹果JwatchOSRxiaomiZxmrw6Zxmb10Zxmb11Zxmb9Zxmb9pp
