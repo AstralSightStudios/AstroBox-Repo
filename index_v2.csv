@@ -806,7 +806,7 @@ com.lkjhg.bandbox,BandBox,quick_app,lkjhg10576,MiBandBox,6204421,media/icon_astr
 dual_files,MF管理器,canopus,xhxvjdg,astrobox-resource-dual_files,15f9785,media/logo.png,media/871e791c-6f1e-452a-bb13-1c4ad4c38e4e.png,文件管理器;文件;模块,xiaomi,xmb10p;xmb9p,force_paid
 io.github.wildchiken.wristask,腕问,quick_app,Wildchiken,WristAsk_AstroBox_Release,bfcbb62,media/icon.png,media/cover.png,AI;问答;工具,xiaomi,xmrw5;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws5;xmws541;xmws4;xmws441;xmws4xring,
 com.h.box,box工具箱,quick_app,henrrybyhao,astrobox-resource-com-h-box,f231470,media/app_icon.png,media/box头图1.webp,工具;工具箱;便利;实用;功能;盒子,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
-rhodesicons,罗德岛终端,res_pack,SXM081115,astrobox-resource-rhodesicons,b6a7004,media/icon.png,media/00-cover.jpg,明日方舟;图标包;罗德岛;终端;工业风,xiaomi,xmb10p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p,force_paid
+rhodesicons,罗德岛终端,res_pack,SXM081115,astrobox-resource-rhodesicons,d459a1c,media/icon.png,media/00-cover.jpg,明日方舟;图标包;罗德岛;终端;工业风,xiaomi,xmb10p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p,force_paid
 endfield,帝江号终端,res_pack,ChiHuan0807,astrobox-resource-endfield,43f8d1b,media/Logo 1.webp,media/cover.webp,明日方舟;终末地;池焕;工业;图标,xiaomi,xmb11;xmb11nfc;xmb10;xmb10nfc;xmb10p,force_paid
 com.jpf.wrist.sunnyclimb,越岭飞车,quick_app,jip79078-hash,yueling-racer-astrobox,5577433,media/icon.png,media/cover-review-v3.jpg,游戏;赛车;越野,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmws3;xmws4;xmws4xring;xmws441;xmws5;xmws541;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
 com.cheel.guessgame,猜数字,quick_app,Lejiya,astrobox-resource-com-cheel-guessgame,0099285,media/软件图标.png,media/12f789c6b74037c555e88c5b951a0a3f.webp,游戏;娱乐;数字;休闲,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,
@@ -855,7 +855,6 @@ com.xunrix.chunwu1,我的青春恋爱物语在游戏中也果然有问题,quick_
 com.akirin.dfsearch,三角洲容器搜索模拟器,quick_app,kuioChaik,astrobox-resource-com-akirin-dfsearch,1daabd4,media/修改内容.png,media/宣传图_3比2.png,小米手环;三角洲;容器;模拟器;游戏,xiaomi,xmb11;xmb9p;xmb10;xmb10nfc;xmb10p,force_paid
 cn.qihe.cafestella,星光咖啡馆与死神之蝶,quick_app,qihe114514,astrobox-resource-cn-cafestella-qihe,98cd1e4,media/icon.png,media/0390c973512c97dbae13933c299f5a1b.jpg,星光咖啡馆与死神之蝶;游戏;gal;GalGame;旮旯;死馆;星光咖啡馆;枣子姐;四季夏目;<__NSFW__>,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmrw6;xmrw5xring;xmrw5;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
 starglide,快应用动画补全,canopus,taskschd1145,astrobox-resource-starglide,92d461c,media/1000108254.webp,media/download.png,系统美化;动画补全;交互优化,xiaomi,xmb10p;xmb9p;xmb11;xmb11nfc;xmb10;xmb10nfc,
-com.application.watch.offlinegames,离线小游戏,quick_app,txcn727-coder,astrobox-resource-com-application-watch-offlinegames,f0dd6be,media/1000005930.png,media/1000007772.png,游戏;快应用;离线,xiaomi,xmb10p;xmrw5;xmrw6;xmrw5xring;xmb9p,force_paid
 com.skillman.chinesepoetry,中文诗歌,quick_app,QiYongWu,astrobox-resource-com-skillman-chinesepoetry,62fc05e,media/logo.png,media/中文诗歌海报.png,中文诗歌;古诗词;文言文;学习;古诗;诗歌;唐诗;宋词,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
 979891694972,红黄蓝的构成,watchface,YetYeti,xiaomi-band-composition-in-red-yellow-blue,f1174ec,media/icon.png,media/cover.jpg,极简;几何;三原色;指针;多样式;AOD,xiaomi,xmb9p;xmb10p,
 com.xunripic.watch,Xr图库,quick_app,YcFeller,XunriPhoto,cfc9f9c,icon.png,cover.png,实用工具;图库;快应用;漫画,xiaomi,xmb9p;xmb10;xmb10nfc;xmrw5;xmrw5xring;xmrw6;xmws4;xmb10p;xmws5,force_paid
@@ -873,3 +872,4 @@ tilt_cursor,手势控制,canopus,Eternalovenn,astrobox-resource-tilt_cursor,641e
 com.xufrancisco.mail,腕上邮箱,quick_app,33520276q-dotcom,astrobox-resource-com-kjsjksjsjaiwjjw-mail,b88b9bb,media/icon_1797256781636.png,media/1000015867.png,电子邮件;电子邮箱;手表;手环;手表发邮件,xiaomi,xmrw5;xmrw5xring;xmrw6;xmws4;xmws441;xmws3;xmws4xring;xmb9p;xmws5;xmws541,force_paid
 979829955896,精准,watchface,Sakurakilove,astrobox-resource-979829955896,5b7df05,media/30151.png,media/30154.jpg,表盘;动态;apple;苹果;watchOS,xiaomi,xmrw6;xmb10;xmb11;xmb9;xmb9p,
 com.dixian.bandlink,锦书,quick_app,dixiannb,jinshu,a894bff,media/1000026645.png,media/1000026699.png,手环互联;手环互聊;社交;点对点;蓝牙直连,xiaomi,xmb10p;xmb9p,
+com.application.watch.offlinegames,离线小游戏,quick_app,txcn727-coder,astrobox-resource-com-application-watch-offlinegames,506e172,media/1000005930.png,media/1000007772.png,游戏;快应用;离线,xiaomi,xmb10p;xmrw5;xmrw6;xmrw5xring;xmb9p,force_paid
