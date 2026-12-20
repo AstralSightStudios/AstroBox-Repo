@@ -1,4 +1,5 @@
 import base64
+import io
 import json
 import os
 from pathlib import Path
@@ -6,7 +7,8 @@ import subprocess
 import tempfile
 import time
 import unittest
-from unittest.mock import patch
+import urllib.error
+from unittest.mock import MagicMock, patch
 
 import review_decision as rd
 import resource_submissions as rs
@@ -115,3 +117,31 @@ class ReviewDecisionTest(unittest.TestCase):
         with patch.object(rs, "list_issue_comments", return_value=[{"body": "[ABCC_REFUSE] NO"}]), \
                 patch.object(rs, "list_pull_reviews", return_value=[]):
             self.assertFalse(rs.submission_is_refused(10))
+
+    def test_runner_request_retries_transient_errors(self):
+        ok_resp = MagicMock()
+        ok_resp.__enter__.return_value = io.BytesIO(b'{"ok": true, "action": "changes"}')
+        err_502 = urllib.error.HTTPError("https://example/execution", 502, "Bad Gateway", {}, None)
+        err_409 = urllib.error.HTTPError("https://example/execution", 409, "Conflict", {}, None)
+        err_net = urllib.error.URLError("connection reset")
+        opener = MagicMock()
+        opener.open.side_effect = [err_502, err_409, err_net, ok_resp]
+        with patch.dict(os.environ, AB_REVIEW_CALLBACK="secret"), \
+                patch("urllib.request.build_opener", return_value=opener), \
+                patch.object(rd.time, "sleep") as sleep:
+            res = rd.runner_request("execution", {"pr": 1})
+        self.assertEqual(res, {"ok": True, "action": "changes"})
+        self.assertEqual(opener.open.call_count, 4)
+        self.assertEqual([c.args[0] for c in sleep.call_args_list], [3, 6, 10])
+
+    def test_runner_request_does_not_retry_client_errors(self):
+        err_400 = urllib.error.HTTPError("https://example/execution", 400, "Bad Request", {}, None)
+        opener = MagicMock()
+        opener.open.side_effect = err_400
+        with patch.dict(os.environ, AB_REVIEW_CALLBACK="secret"), \
+                patch("urllib.request.build_opener", return_value=opener), \
+                patch.object(rd.time, "sleep") as sleep:
+            with self.assertRaises(urllib.error.HTTPError):
+                rd.runner_request("execution", {"pr": 1})
+        self.assertEqual(opener.open.call_count, 1)
+        sleep.assert_not_called()
