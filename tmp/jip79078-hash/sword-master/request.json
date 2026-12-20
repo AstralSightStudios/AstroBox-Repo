@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.jpf.wrist.swordforge",
+  "base_entry_digest": "f46fed3c22c7325b6cb1f87300b9e2abcb086d4f7e00456c049d57e0882465ee",
+  "base_catalog_commit": "a4242ae5ca301b02a579fab63d4488b9cdc8b6ec",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:15:00.945251+08:00",
+    "build_user": "runner"
+  }
+}
