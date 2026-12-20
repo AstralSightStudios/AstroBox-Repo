@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.skillman.chinesepoetry",
+  "base_entry_digest": "e93b206036b5e11a6d23baaaead0c52094cdd65bea0e1a9a16ab6264a5ea41d3",
+  "base_catalog_commit": "6a8a19470f28c9ae2b78709cc5a717f76a0952ab",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:16:45.653015+08:00",
+    "build_user": "runneradmin"
+  }
+}
