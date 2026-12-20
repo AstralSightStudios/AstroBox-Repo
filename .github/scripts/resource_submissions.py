@@ -386,14 +386,10 @@ def enrich_series_entry_devices(
 ) -> None:
     if entry.get("restype") != "series" or not request.depends_on_resources:
         return
-    vendors: list[str] = [
-        v.strip() for v in entry.get("device_vendors").split(";") if v.strip()
-    ]
-    devices: list[str] = [
-        d.strip() for d in entry.get("devices").split(";") if d.strip()
-    ]
-    seen_vendors = set(vendors)
-    seen_devices = set(devices)
+    vendors: list[str] = []
+    devices: list[str] = []
+    seen_vendors: set[str] = set()
+    seen_devices: set[str] = set()
     for dep_id in request.depends_on_resources:
         dep_entry = find_entry(entries, dep_id)
         if not dep_entry:
@@ -408,8 +404,9 @@ def enrich_series_entry_devices(
             if d and d not in seen_devices:
                 seen_devices.add(d)
                 devices.append(d)
-    entry.values["device_vendors"] = ";".join(vendors)
-    entry.values["devices"] = ";".join(devices)
+    if vendors or devices:
+        entry.values["device_vendors"] = ";".join(vendors)
+        entry.values["devices"] = ";".join(devices)
 
 
 def submission_dir_from_file(filename: str) -> str | None:

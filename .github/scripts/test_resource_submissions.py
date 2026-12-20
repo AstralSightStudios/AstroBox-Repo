@@ -723,8 +723,8 @@ class SeriesDependencyGatingTests(unittest.TestCase):
         series_entry = make_delete_entry(
             id="com.example.series",
             restype="series",
-            device_vendors="",
-            devices="",
+            device_vendors="stale_vendor",
+            devices="stale_device",
         )
         rs.enrich_series_entry_devices([child_a, child_b], series_entry, req)
         self.assertEqual(series_entry.get("device_vendors"), "xiaomi;vivo")
