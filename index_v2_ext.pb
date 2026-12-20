@@ -1,4 +1,4 @@
- c�BOi��3_X�MjvTD}��¯����k'��
+ KW�ҹ礷^��RD5�FI����jЕ،A����
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4067,4 +4067,6 @@ xmws4xringp�
 cc.febthreth.nightescape《腕上密室：3D夜逃》	quick_app"	febthreth**astrobox-resource-cc-febthreth-nightescape208f4c2c:#media/腕上密室-应用图标.pngB0media/腕上密室-宣传图-3比2-大字版.pngJ恐怖J解密J烧脑RxiaomiZxmb9pZxmb10pp�
 979874172183原生MC	watchface"cahkcs*
 yuashengmc271a51b8:media/mc_icon_circle_128.pngBmedia/promo_3x2_pixel_v203.pngJ沙盒J像素J联机J创造J生存J开放世界RxiaomiZxmb10Zxmb11Zxmb10nfcZxmb10pZxmb11nfcZxmb9Zxmb9pZxmrw6Zxmws4b
+force_paidp�
+979879861091RETRO DIGITAL SOLO	watchface"	DevonStee*astrobox-resource-9798798610912cb88bc3:media/01-图标-1比1.pngBmedia/02-封面-3比2.webpJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J小米JXiaomiJ小米表盘J表盘J	watchfaceJ卡西欧风格J复古J	电子表J液晶J数字J	大数字J	多样式JAODJ小米手环表盘J蓝色J	薄荷绿J步数J快捷按键J小米手环J小米手环9ProJ小米手环10ProJ红米J红米手表5J红米手表6JMi Band 9 ProJMi Band 10 ProJREDMI Watch 5JREDMI Watch 6JretroJdigitalJLCDJXiaomi Smart Band 9 ProJXiaomi Smart Band 10 ProRxiaomiZxmb9pZxmb10pZxmrw6Zxmrw5b
 force_paidp
