@@ -685,5 +685,51 @@ class DeleteSubmissionTests(unittest.TestCase):
             rs.validate_delete_submission_files(files, directory)
 
 
+class SeriesDependencyGatingTests(unittest.TestCase):
+    def test_parses_depends_on_resources_and_deduplicates(self) -> None:
+        raw = json.dumps(
+            {
+                "schema_version": 1,
+                "mode": "create",
+                "depends_on_resources": ["child.a", "child.b", "CHILD.A"],
+            }
+        )
+        req = rs.parse_request_json(raw, "tmp/alice/s1/request.json")
+        self.assertEqual(req.depends_on_resources, ("child.a", "child.b"))
+
+    def test_missing_dependency_ids_and_series_device_aggregation(self) -> None:
+        req = rs.Request(
+            mode="create",
+            original_id=None,
+            base_entry_digest=None,
+            base_catalog_commit=None,
+            depends_on_resources=("child.a", "child.b"),
+        )
+        child_a = make_delete_entry(
+            id="child.a",
+            restype="watchface",
+            device_vendors="xiaomi",
+            devices="o66;n66",
+        )
+        child_b = make_delete_entry(
+            id="child.b",
+            restype="quick_app",
+            device_vendors="vivo",
+            devices="w2410",
+        )
+        self.assertEqual(rs.missing_dependency_ids([child_a], req), ["child.b"])
+        self.assertEqual(rs.missing_dependency_ids([child_a, child_b], req), [])
+
+        series_entry = make_delete_entry(
+            id="com.example.series",
+            restype="series",
+            device_vendors="",
+            devices="",
+        )
+        rs.enrich_series_entry_devices([child_a, child_b], series_entry, req)
+        self.assertEqual(series_entry.get("device_vendors"), "xiaomi;vivo")
+        self.assertEqual(series_entry.get("devices"), "o66;n66;w2410")
+
+
 if __name__ == "__main__":
     unittest.main()

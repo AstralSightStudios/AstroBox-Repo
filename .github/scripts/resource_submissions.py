@@ -108,6 +108,7 @@ class Request:
     original_id: str | None
     base_entry_digest: str | None
     base_catalog_commit: str | None
+    depends_on_resources: tuple[str, ...] = ()
 
 
 def escape_annotation(message: str) -> str:
@@ -346,12 +347,69 @@ def parse_request_json(text: str, path: str) -> Request:
         raise SubmissionError(
             f"{path} {mode} 请求必须提供 original_id、base_entry_digest、base_catalog_commit。"
         )
+    raw_deps = data.get("depends_on_resources")
+    deps: list[str] = []
+    if raw_deps is not None:
+        if not isinstance(raw_deps, list):
+            raise SubmissionError(f"{path} depends_on_resources 必须是字符串数组。")
+        if len(raw_deps) > 24:
+            raise SubmissionError(f"{path} depends_on_resources 最多允许 24 项。")
+        seen_deps: set[str] = set()
+        for item in raw_deps:
+            if not isinstance(item, str) or not item.strip():
+                raise SubmissionError(f"{path} depends_on_resources 包含无效的资源 ID。")
+            cleaned = item.strip()
+            key = cleaned.lower()
+            if key not in seen_deps:
+                seen_deps.add(key)
+                deps.append(cleaned)
     return Request(
         mode=mode,
         original_id=str(original_id).strip() if original_id is not None else None,
         base_entry_digest=str(digest).strip() if digest is not None else None,
         base_catalog_commit=str(commit).strip() if commit is not None else None,
+        depends_on_resources=tuple(deps),
     )
+
+
+def missing_dependency_ids(entries: list[Entry], request: Request) -> list[str]:
+    if not request.depends_on_resources:
+        return []
+    present = {item.get("id").lower() for item in entries}
+    return [dep for dep in request.depends_on_resources if dep.lower() not in present]
+
+
+def enrich_series_entry_devices(
+    entries: list[Entry],
+    entry: Entry,
+    request: Request,
+) -> None:
+    if entry.get("restype") != "series" or not request.depends_on_resources:
+        return
+    vendors: list[str] = [
+        v.strip() for v in entry.get("device_vendors").split(";") if v.strip()
+    ]
+    devices: list[str] = [
+        d.strip() for d in entry.get("devices").split(";") if d.strip()
+    ]
+    seen_vendors = set(vendors)
+    seen_devices = set(devices)
+    for dep_id in request.depends_on_resources:
+        dep_entry = find_entry(entries, dep_id)
+        if not dep_entry:
+            continue
+        for v in dep_entry.get("device_vendors").split(";"):
+            v = v.strip()
+            if v and v not in seen_vendors:
+                seen_vendors.add(v)
+                vendors.append(v)
+        for d in dep_entry.get("devices").split(";"):
+            d = d.strip()
+            if d and d not in seen_devices:
+                seen_devices.add(d)
+                devices.append(d)
+    entry.values["device_vendors"] = ";".join(vendors)
+    entry.values["devices"] = ";".join(devices)
 
 
 def submission_dir_from_file(filename: str) -> str | None:
@@ -1268,8 +1326,18 @@ def command_apply_pending() -> int:
         apply_log(
             "警告：以下目录未找到对应的已合并 PR，保持原样：" + ", ".join(unmapped)
         )
-    directories.sort(key=lambda directory: merged_at.get(path_to_pr[directory], ""))
+    def _sort_key(directory: str) -> tuple[int, str]:
+        has_deps = 0
+        try:
+            _, req = read_submission(directory)
+            has_deps = 1 if req.depends_on_resources else 0
+        except SubmissionError:
+            has_deps = 0
+        return (has_deps, merged_at.get(path_to_pr[directory], ""))
 
+    directories.sort(key=_sort_key)
+
+    deferred = 0
     for directory in directories:
         pr_number = path_to_pr[directory]
         info = pr_infos.get(pr_number)
@@ -1283,6 +1351,16 @@ def command_apply_pending() -> int:
         entry: Entry | None = None
         try:
             entry, request = read_submission(directory)
+            if request.mode != "delete":
+                missing = missing_dependency_ids(current_entries, request)
+                if missing:
+                    deferred += 1
+                    apply_log(
+                        f"{directory}（PR #{pr_number}）：暂缓上架 {entry.get('id')}，"
+                        f"等待依赖资源过审入库：{', '.join(missing)}"
+                    )
+                    continue
+                enrich_series_entry_devices(current_entries, entry, request)
             author_login = ((info.get("user") or {}).get("login") or "")
             action = prepare_apply_action(
                 current_entries,
@@ -1359,14 +1437,20 @@ def command_apply_pending() -> int:
             errors += 1
             continue
 
-    _print_summary(started_at, applied, skipped, errors)
+    _print_summary(started_at, applied, skipped, errors, deferred)
     return 1 if errors else 0
 
 
-def _print_summary(started_at: float, applied: int, skipped: int, errors: int) -> None:
+def _print_summary(
+    started_at: float,
+    applied: int,
+    skipped: int,
+    errors: int,
+    deferred: int = 0,
+) -> None:
     elapsed = time.monotonic() - started_at
     apply_log(
-        f"完成：应用 {applied} / 跳过 {skipped} / 失败 {errors}，"
+        f"完成：应用 {applied} / 跳过 {skipped} / 暂缓等待依赖 {deferred} / 失败 {errors}，"
         f"REST 调用 {API_STATS['rest']} 次、GraphQL {API_STATS['graphql']} 次，"
         f"耗时 {elapsed:.1f}s"
     )
