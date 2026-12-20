@@ -1,4 +1,4 @@
- 4�]*�{��;9&��/�H�������}&G�&7�
+ ��`:> ��z��^���rJ��n��Y`�^�P�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3637,12 +3637,6 @@ qihe114514*$astrobox-resource-cn-amakanotwo-qihe2615939a:media/icon.pngBmedia
 <__NSFW__>RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmws5Zxmws4Z
 xmws4xringZxmws441Zxmws3Zxmb9Zxmb9pZxmb10pZxmb10nfcZxmb10Zxmb11nfcZxmb11Zxmws541b
-force_paidp�
-cn.qihe.cafestella星光咖啡馆与死神之蝶	quick_app"
-qihe114514*$astrobox-resource-cn-cafestella-qihe2c1593a1:media/icon.pngB*media/0390c973512c97dbae13933c299f5a1b.jpgJ星光咖啡馆与死神之蝶J游戏JgalJGalGameJ旮旯J死馆J星光咖啡馆J	枣子姐J四季夏目J
-<__NSFW__>RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmrw6Z
-xmrw5xringZxmrw5Zxmb9pZxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
 force_paidp�
 com.monobeat.silent节奏大师	quick_app"huangchengkeqi-spec*%astrobox-resource-com-monobeat-silent2ce581cb:media/icon.pngB.media/e30d58b5-c976-40ba-9ef4-6c418a870c04.pngJ音游J手速J闯关J反应J	小游戏J挑战RxiaomiZxmb10pZxmb9pp�
 com.hazenotea.bandlink.watch环讯	quick_app"	HazeNoTea*HNT_BandLink_vela28e9cd6e:media/方logo.pngBmedia/宣传图.pngJ通信J工具J蓝牙通信J文字通信RxiaomiZxmb11Zxmb11nfcZxmb10pZxmb10Zxmb10nfcZxmb9pp�
@@ -4065,4 +4059,10 @@ force_paidp�
 com.xunrix.chunwu16我的青春恋爱物语在游戏中也果然有问题	quick_app"YcFeller*$astrobox-resource-com-xunrix-chunwu12bf57f0f:media/chunwuLogo.webpBmedia/01-封面.webpJ春物JGalgameJ视觉小说J比企谷八幡J雪乃RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10pZxmb9pp�
 com.akirin.dfsearch三角洲容器搜索模拟器	quick_app"	kuioChaik*%astrobox-resource-com-akirin-dfsearch21daabd4:media/修改内容.pngBmedia/宣传图_3比2.pngJ小米手环J	三角洲J容器J	模拟器J游戏RxiaomiZxmb11Zxmb9pZxmb10Zxmb10nfcZxmb10pb
+force_paidp�
+cn.qihe.cafestella星光咖啡馆与死神之蝶	quick_app"
+qihe114514*$astrobox-resource-cn-cafestella-qihe298cd1e4:media/icon.pngB*media/0390c973512c97dbae13933c299f5a1b.jpgJ星光咖啡馆与死神之蝶J游戏JgalJGalGameJ旮旯J死馆J星光咖啡馆J	枣子姐J四季夏目J
+<__NSFW__>RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmrw6Z
+xmrw5xringZxmrw5Zxmb9pZxmws3Z
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
 force_paidp
