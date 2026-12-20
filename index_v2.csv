@@ -548,7 +548,6 @@ com.weather.band,微风天气,quick_app,Solan-486,astrobox-resource-com-weather-
 me.hixiaomi.bench,人类极限,quick_app,Hiqming,astrobox-resource-com-huohua-bench,71394e0,media/logo.png,media/fba8e9f448af18d5b1b06f404604537a.jpg,游戏;反应;认知;小游戏;合集;离线,xiaomi,xmrw5;xmrw6;xmrw5xring;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
 glazeui,Glaze UI 风格图标包,res_pack,shantuskat,astrobox-resource-glazeui,3279621,media/画板 35.png,media/介个.png,图标包;玻璃;资源包;ios;苹果;glaze;风格;琉璃,xiaomi,xmb10p;xmb11;xmb11nfc,force_paid
 candyui,Candy UI 风格图标包,res_pack,shantuskat,astrobox-resource-candyui,d18d7c2,media/画板 3(2).png,media/介个.png,风格;图标包;candy;糖果;山荼;ui;个性;主题;喵喵喵,xiaomi,xmb10p;xmb11;xmb11nfc,force_paid
-nespro,nespro,canopus,oraserz,astrobox-resource-nespro,295780e,media/icon-512.png,media/Page 1 (1).jpg,nes;模拟器;模块;游戏,xiaomi,xmb10p,
 io.github.happylzy666.sundial,寻星,quick_app,happylzy666,astrobox-resource-com-dsh-sundial,2a596e8,media/1000066311.png,media/1000066483.png,太阳;寻找;罗盘;天文;指南针;日出日落;月相,xiaomi,xmrw6,
 979847249824,3D后室,watchface,liuhua5201314,astrobox-resource-979847249824,db53c49,media/65250.png,media/65516.jpg,3D;后室;游戏,xiaomi,xmb9;xmb9p,
 979866660001,神庙逃亡,watchface,jinmohan,TempleRun_AstroBox_release,bf8a8c8,media/templerunappicon.png,media/TemleRun_Preview.png,游戏;跑酷;神庙逃亡;体感游戏;原生应用;动作游戏;休闲娱乐;Temple Run;3D 游戏;经典游戏,xiaomi,xmb11;xmb11nfc;xmb10p,force_paid
@@ -866,3 +865,4 @@ com.application.watch.offlinegames,离线小游戏,quick_app,txcn727-coder,astro
 com.skillman.chinesepoetry,中文诗歌,quick_app,QiYongWu,astrobox-resource-com-skillman-chinesepoetry,62fc05e,media/logo.png,media/中文诗歌海报.png,中文诗歌;古诗词;文言文;学习;古诗;诗歌;唐诗;宋词,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
 979891694972,红黄蓝的构成,watchface,YetYeti,xiaomi-band-composition-in-red-yellow-blue,f1174ec,media/icon.png,media/cover.jpg,极简;几何;三原色;指针;多样式;AOD,xiaomi,xmb9p;xmb10p,
 com.xunripic.watch,Xr图库,quick_app,YcFeller,XunriPhoto,cfc9f9c,icon.png,cover.png,实用工具;图库;快应用;漫画,xiaomi,xmb9p;xmb10;xmb10nfc;xmrw5;xmrw5xring;xmrw6;xmws4;xmb10p;xmws5,force_paid
+nespro,nespro,canopus,oraserz,astrobox-resource-nespro,da41f73,media/icon-512.png,media/nespro · Cover 1200×800.png,nes;模拟器;模块;游戏;canopus,xiaomi,xmb10p,
