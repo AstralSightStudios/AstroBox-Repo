@@ -1,4 +1,4 @@
- ͂2�;Tl*����7bQ0\�)N2�i�����
+ M�1|m��E@�U8%�a�`�t�:9�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3965,9 +3965,7 @@ force_paidp�
 xmrw5xringZxmrw6Zxmb9pZxmb10pZxmws3Zxmws441Z
 xmws4xringZxmws4Zxmws541Zxmws5b
 force_paidp�
-	starglide快应用动画补全canopus"taskschd1145*astrobox-resource-starglide2a84a990:media/1000108254.webpBmedia/download.pngJ系统美化J动画补全J交互优化RxiaomiZxmb10pZxmb9pZxmb11Zxmb11nfcZxmb10Zxmb10nfcp�
-com.xunrix.chunwu16我的青春恋爱物语在游戏中也果然有问题	quick_app"YcFeller*$astrobox-resource-com-xunrix-chunwu12cd75d9c:media/chunwuLogo.webpBmedia/01-封面.webpJ春物JGalgameJ视觉小说J比企谷八幡J雪乃RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10pZxmb9pp�
+	starglide快应用动画补全canopus"taskschd1145*astrobox-resource-starglide2a84a990:media/1000108254.webpBmedia/download.pngJ系统美化J动画补全J交互优化RxiaomiZxmb10pZxmb9pZxmb11Zxmb11nfcZxmb10Zxmb10nfcp�
 io.github.luckywszl.ysyyard犹格索托斯的庭院	quick_app"luckymolong*-astrobox-resource-io-github-luckywszl-ysyyard2104113c:media/icon.pngB>media/GPTImage_2026-12-06_171637_gpt-image-2.5-sunburst_1.webpJ游戏J模拟经营J剧情J	克苏鲁J炼金RxiaomiZxmb10pZxmb9pZxmrw5Z
 xmrw5xringZxmrw6Zxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
@@ -4063,4 +4061,6 @@ jianding24*astrobox-resource-97981210090120a1044d:media/icon.webpBmedia/cove
 xmws4xringZxmws441Zxmws541Zxmws5b
 force_paidp�
 979868124850	微文档	watchface"DDlhy*astrobox-resource-9798681248502642153c:*media/35150e27ed304d754075ae9be28f4b57.pngBmedia/下载 (1).webpJ办公J文档JwordJ原生RxiaomiZxmb10pb
-force_paidp
+force_paidp�
+com.xunrix.chunwu16我的青春恋爱物语在游戏中也果然有问题	quick_app"YcFeller*$astrobox-resource-com-xunrix-chunwu12bf57f0f:media/chunwuLogo.webpBmedia/01-封面.webpJ春物JGalgameJ视觉小说J比企谷八幡J雪乃RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10pZxmb9pp
