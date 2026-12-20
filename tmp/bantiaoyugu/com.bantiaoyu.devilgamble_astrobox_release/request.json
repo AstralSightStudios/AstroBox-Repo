@@ -3,9 +3,9 @@
   "mode": "create",
   "original_id": null,
   "base_entry_digest": null,
-  "base_catalog_commit": "9efd3b86b0d7da8a9177a8889ca98f3efa998358",
+  "base_catalog_commit": "aab179fb828260f5e1fe83c7289208a8cb463d7f",
   "client": {
     "version": "0.5.3",
-    "git_commit_hash": "35b49ae"
+    "git_commit_hash": "a5c03cc"
   }
 }
