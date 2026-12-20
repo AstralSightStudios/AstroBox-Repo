@@ -555,7 +555,6 @@ io.github.happylzy666.sundial,寻星,quick_app,happylzy666,astrobox-resource-com
 979866660001,神庙逃亡,watchface,jinmohan,TempleRun_AstroBox_release,bf8a8c8,media/templerunappicon.png,media/TemleRun_Preview.png,游戏;跑酷;神庙逃亡;体感游戏;原生应用;动作游戏;休闲娱乐;Temple Run;3D 游戏;经典游戏,xiaomi,xmb11;xmb11nfc;xmb10p,force_paid
 moe.yzf.comic,腕上漫画,quick_app,sf-yuzifu,bandcomic_Quickapp_AstroBox_Release,a5fe919,icon.png,preview.png,漫画;本地;摸鱼;实用工具;本子;二次元,xiaomi,xmb9p;xmrw5;xmrw6;xmrw5xring;xmws4;xmws441;xmws4xring;xmws3;xmws5;xmb10p,
 979879091405,初音未来,watchface,Hobjl-lian,astrobox-resource-979879091405,7323f90,media/容器 612@1x.png,media/初音未来宣传图.png,Hobjl;表盘;多样式,xiaomi,xmrw5xring;xmrw5;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
-com.jpf.wrist.speedracer,极速飞车,quick_app,jip79078-hash,speed-racer-astrobox,8778384,media/icon.png,media/cover-cartoon-long.jpg,游戏;赛车;漂移;重力感应;离线,xiaomi,xmb9p;xmb10p;xmrw6;xmb10;xmb11;xmb9;xmrw5;xmb10nfc;xmb11nfc,
 979851832216,洛天依,watchface,Hobjl-lian,astrobox-resource-979851832216,971d8c7,media/容器 613@1x.png,media/洛天依宣传图.png,Hobjl;表盘;多样式,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
 game.alex.jokerrevenge,Страж ночи,quick_app,Alex-De-Vep,astrobox-resource-game.alex.jokerrevenge,f14d5b7,icon.png,cover.png,игры;платформер;аркада,xiaomi,xmb10,
 game.alex.spaceintercept,Перехват,quick_app,Alex-De-Vep,astrobox-resource-game.alex.spaceintercept,5c9ad9c,icon.png,cover.png,игры;космос;аркада,xiaomi,xmb10,
@@ -854,3 +853,4 @@ com.h.rsck,人生重开模拟器,quick_app,henrrybyhao,astrobox-resource-com-h-r
 com.linote.mu300band.lite,网络面板,quick_app,linote99,astrobox-resource-com-linote-mu300band-lite,9da7e48,media/1000037337.png,media/1000037674.png,网络;流量;信号;openwrt;看板;f50,xiaomi,xmb9;xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,paid
 canopus_manager,Canopus 模块管理器,watchface,Searchstars,Canopus-Manager-AstroBox-Release,b954cd0,icon.png,cover.png,Canopus;管理器;Manager,xiaomi,xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,
 neomusic,NeoMusic 手环版,canopus,OrPudding,NeoMusic-Band-AstroBox-Resource,c11ea16,media/icon.webp,media/cover.webp,音乐;播放器;Canopus;蓝牙;马达,xiaomi,xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,force_paid
+com.jpf.wrist.speedracer,极速飞车,quick_app,jip79078-hash,speed-racer-astrobox,91a8e74,media/icon.png,media/cover-cartoon-long.jpg,游戏;赛车;漂移;重力感应;离线,xiaomi,xmb9p;xmb10p;xmrw6;xmb10;xmb11;xmb9;xmrw5;xmb10nfc;xmb11nfc,
