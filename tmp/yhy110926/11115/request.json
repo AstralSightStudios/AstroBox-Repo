@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.meihualu.kimi",
+  "base_entry_digest": "64a56f16a302a112773b27ec7298d2ec431fd85622e7d5707c1c891515087308",
+  "base_catalog_commit": "bc9c4f5230ca9f2f74a92f6c474f3ab968970fd4",
+  "client": {
+    "version": "0.5.4",
+    "git_commit_hash": "5375c3e",
+    "build_time": "2026-12-02T00:24:21.781030167+08:00",
+    "build_user": "runner"
+  }
+}
