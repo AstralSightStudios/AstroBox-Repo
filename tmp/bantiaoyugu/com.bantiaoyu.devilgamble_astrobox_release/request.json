@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "mode": "create",
+  "original_id": null,
+  "base_entry_digest": null,
+  "base_catalog_commit": "ec6abae46377ab6e6b73b29adbb5c3f1f66add13",
+  "client": {
+    "version": "0.5.3",
+    "git_commit_hash": "05ddefd"
+  }
+}
