@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.migulu.amakano3",
+  "base_entry_digest": "33a69170b929723e08117d01c01e99108a0114aa9837b6e191e3269a13f47875",
+  "base_catalog_commit": "efdebb8a4661f05d56e0328df25468d18f534e27",
+  "client": {
+    "version": "0.5.5",
+    "git_commit_hash": "1f529e5",
+    "build_time": "2026-12-06T12:05:31.963105961+08:00",
+    "build_user": "runner"
+  }
+}
