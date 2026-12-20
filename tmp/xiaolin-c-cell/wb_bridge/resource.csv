@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-wb_bridge,WorkBuddy 腕上桥,canopus,xiaolin-c-cell,WorkBuddy-Notifications-for-Xiaomi-Smart-Band-Modules,a264a2b,media/icon.png,media/cover.png,WorkBuddy;Canopus;通知;用量;模块,xiaomi,xmb10;xmb10nfc,
+wb_bridge,WorkBuddy 腕上桥,canopus,xiaolin-c-cell,WorkBuddy-Notifications-for-Xiaomi-Smart-Band-Modules,b835892,media/icon.png,media/cover.png,WorkBuddy;Canopus;通知;用量;模块,xiaomi,xmb10;xmb10nfc,
