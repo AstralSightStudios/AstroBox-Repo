@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.cxbloxorz.quickapp",
+  "base_entry_digest": "ae62074173354a138dd5917536b82d75ef18eaa8bb33a83860c37d102ebc623d",
+  "base_catalog_commit": "9efd3b86b0d7da8a9177a8889ca98f3efa998358",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "151d62c",
+    "build_time": "2026-12-20T17:21:38.725218600+08:00",
+    "build_user": "runneradmin"
+  }
+}
