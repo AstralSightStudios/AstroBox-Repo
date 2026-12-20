@@ -1,4 +1,4 @@
- 3��M�T��1< Al�F���ШQHLWR}8��
+ �7�T4+Y��3k�����"��r���J����
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1949,8 +1949,7 @@ shantuskat*astrobox-resource-glazeui23279621:media/画板 35.pngBmedia/介�
 force_paidp�
 candyuiCandy UI 风格图标包res_pack"
 shantuskat*astrobox-resource-candyui2d18d7c2:media/画板 3(2).pngBmedia/介个.pngJ风格J	图标包JcandyJ糖果J山荼JuiJ个性J主题J	喵喵喵RxiaomiZxmb10pZxmb11Zxmb11nfcb
-force_paidp�
-nespronesprocanopus"oraserz*astrobox-resource-nespro2295780e:media/icon-512.pngBmedia/Page 1 (1).jpgJnesJ	模拟器J模块J游戏RxiaomiZxmb10pp�
+force_paidp�
 io.github.happylzy666.sundial寻星	quick_app"happylzy666*!astrobox-resource-com-dsh-sundial22a596e8:media/1000066311.pngBmedia/1000066483.pngJ太阳J寻找J罗盘J天文J	指南针J日出日落J月相RxiaomiZxmrw6p�
 9798472498243D后室	watchface"liuhua5201314*astrobox-resource-9798472498242db53c49:media/65250.pngBmedia/65516.jpgJ3DJ后室J游戏RxiaomiZxmb9Zxmb9pp�
 979866660001神庙逃亡	watchface"jinmohan*TempleRun_AstroBox_release2bf8a8c8:media/templerunappicon.pngBmedia/TemleRun_Preview.pngJ游戏J跑酷J神庙逃亡J体感游戏J原生应用J动作游戏J休闲娱乐J
@@ -4065,4 +4064,5 @@ force_paidp�
 com.xunripic.watchXr图库	quick_app"YcFeller*
 XunriPhoto2cfc9f9c:icon.pngB	cover.pngJ实用工具J图库J	快应用J漫画RxiaomiZxmb9pZxmb10Zxmb10nfcZxmrw5Z
 xmrw5xringZxmrw6Zxmws4Zxmb10pZxmws5b
-force_paidp
+force_paidp�
+nespronesprocanopus"oraserz*astrobox-resource-nespro2da41f73:media/icon-512.pngB#media/nespro · Cover 1200×800.pngJnesJ	模拟器J模块J游戏JcanopusRxiaomiZxmb10pp
