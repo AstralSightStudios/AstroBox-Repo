@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+appswitcher,AppSwitcher侧边栏,canopus,play3yy,astrobox-resource-appswitcher,54b13d8,media/64820.png,media/64827.jpg,模块;侧边栏;fixed;9pro,xiaomi,xmb9p,force_paid
