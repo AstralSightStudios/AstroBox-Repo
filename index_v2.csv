@@ -815,7 +815,6 @@ dual_files,MF管理器,canopus,xhxvjdg,astrobox-resource-dual_files,15f9785,medi
 io.github.wildchiken.wristask,腕问,quick_app,Wildchiken,WristAsk_AstroBox_Release,bfcbb62,media/icon.png,media/cover.png,AI;问答;工具,xiaomi,xmrw5;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws5;xmws541;xmws4;xmws441;xmws4xring,
 979874172183,原生MC,watchface,cahkcs,yuashengmc,2687215,media/mc_icon_circle_128.png,media/promo_3x2_pixel_v203.png,沙盒;像素;联机;创造;生存;开放世界,xiaomi,xmb10;xmb11;xmb10nfc;xmb10p;xmb11nfc;xmb9;xmb9p;xmrw6,force_paid
 com.h.box,box工具箱,quick_app,henrrybyhao,astrobox-resource-com-h-box,f231470,media/app_icon.png,media/box头图1.webp,工具;工具箱;便利;实用;功能;盒子,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
-com.openblack.map,腕上地图,quick_app,dm1366631,astrobox-resource-com-openblack-maps,d3a04cf,media/logo.png,media/header_wanshang_ditu_1200x800_paid.png,地图;离线地图;导航;骑行;徒步;工具,xiaomi,xmb10p,force_paid
 com.sxm.endfield.cards,妙趣游乐,quick_app,SXM081115,astrobox-resource-com-sxm-endfield-cards,fca7e6e,media/logo.png,media/cover.png,妙趣游乐;终末地;蜃晞芒;sxm;卡牌游戏;斗地主;比大小,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p,force_paid
 rhodesicons,罗德岛终端,res_pack,SXM081115,astrobox-resource-rhodesicons,b6a7004,media/icon.png,media/00-cover.jpg,明日方舟;图标包;罗德岛;终端;工业风,xiaomi,xmb10p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p,force_paid
 com.hz12863.jpdict,日语词典,quick_app,hz12863,astrobox-resource-com-hz12863-jpdict,dd91c4e,media/icon.png,media/cover.jpg,日语;词典;学习;离线,xiaomi,xmb9;xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,
@@ -863,3 +862,4 @@ com.application.watch.offlinegames,离线小游戏,quick_app,txcn727-coder,astro
 com.wgb.hsf.jaygjj.applesnake,贪吃的苹果蛇,quick_app,0233-wu,astrobox-resource-com-wgb-hsf-jaygjj-applesnake,12a1628,media/logo.png,media/页面 1 (1).png,游戏;益智;免费,xiaomi,xmb9p;xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9,
 979878760101,Rivage 海岸,watchface,Norulab,astrobox-resource-979878760101,970d54c,media/icon.png,media/cover.png,表盘;数字;时间;息屏,xiaomi,xmb10,
 com.hsf.lrusso.angrybirds,愤怒的小鸟,quick_app,0233-wu,astrobox-resource-com-hsf-lrusso-angrybirds,678878a,media/logo.png,media/页面 1 (1).png,游戏;免费;益智,xiaomi,xmb10p;xmb9p,
+com.openblack.map,腕上地图,quick_app,dm1366631,astrobox-resource-com-openblack-maps,b09b7f8,media/logo.png,media/header_wanshang_ditu_1200x800_paid.png,地图;离线地图;导航;骑行;徒步;工具,xiaomi,xmb10p,force_paid
