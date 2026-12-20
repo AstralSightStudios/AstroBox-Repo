@@ -845,7 +845,6 @@ com.hsf.lrusso.angrybirds,愤怒的小鸟,quick_app,0233-wu,astrobox-resource-co
 com.openblack.map,腕上地图,quick_app,dm1366631,astrobox-resource-com-openblack-maps,b09b7f8,media/logo.png,media/header_wanshang_ditu_1200x800_paid.png,地图;离线地图;导航;骑行;徒步;工具,xiaomi,xmb10p,force_paid
 com.sxm.endfield.cards,妙趣游乐,quick_app,SXM081115,astrobox-resource-com-sxm-endfield-cards,94c3db5,media/logo.png,media/cover.png,妙趣游乐;终末地;蜃晞芒;sxm;卡牌游戏;斗地主;比大小,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
 com.cheel.poem.high,高中古诗词,quick_app,Lejiya,com.Dreamqiu.poem.high.Cheel,28460c7,media/logo.png,media/1000095531.png,高中;古诗词;学习,xiaomi,xmb11nfc;xmb11,
-com.bantiaoyu.liarstavern,骗子酒馆,quick_app,bantiaoyugu,com.bantiaoyu.liarstavern_AstroBox_Release,0d447c0,icon.png,cover.png,骗子酒馆;推理;手环游戏;小米手环;Vela快应用,xiaomi,xmb9;xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,
 979812100901,旅行喵伴,watchface,jianding24,astrobox-resource-979812100901,0a1044d,media/icon.webp,media/cover.webp,阿呜;小猫;互动;旅行;明信片;喵伴,xiaomi,xmb9p;xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc;xmrw6;xmb10p;xmws4;xmws4xring;xmws441;xmws541;xmws5,force_paid
 979868124850,微文档,watchface,DDlhy,astrobox-resource-979868124850,642153c,media/35150e27ed304d754075ae9be28f4b57.png,media/下载 (1).webp,办公;文档;word;原生,xiaomi,xmb10p,force_paid
 com.xunrix.chunwu1,我的青春恋爱物语在游戏中也果然有问题,quick_app,YcFeller,astrobox-resource-com-xunrix-chunwu1,bf57f0f,media/chunwuLogo.webp,media/01-封面.webp,春物;Galgame;视觉小说;比企谷八幡;雪乃,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p,
@@ -873,3 +872,4 @@ com.application.watch.offlinegames,离线小游戏,quick_app,txcn727-coder,astro
 979880763654,太空狼人杀,watchface,Solan-486,astrobox-resource-979880763654,c1a0185,media/太空狼人杀-圆形透明图标-512.png,media/01-封面.jpg,太空狼人杀;原生应用;狼人杀;原生游戏;游戏;推理;悬疑;蓝牙联机;离线,xiaomi,xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
 979843014621,滚动的天空,watchface,OctopusCat101,astrobox-resource-979843014621,6b5a044,media/rolling-sky.png,media/RollingSky-AstroBox.jpg,游戏;3d;原生;native;模块;滚动的天空,xiaomi,xmb9;xmb9p;xmb10p;xmb10nfc;xmb10,force_paid
 com.cxbloxorz.quickapp,滚动方块,quick_app,yamu81663-dot,astrobox-resource-com-cxbloxorz-quickapp,23d809d,media/无标题15_20261220003438.png,media/无标题14_20261219222048.png,快应用;游戏;伪3D;AI制品;Bloxorz;free,xiaomi,xmb9p;xmb10p;xmb10;xmb11,
+com.bantiaoyu.liarstavern,骗子酒馆,quick_app,bantiaoyugu,com.bantiaoyu.liarstavern_AstroBox_Release,5917428,icon.png,cover.png,骗子酒馆;推理;手环游戏;小米手环;红米手表;Vela快应用,xiaomi,xmb9;xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmrw5;xmrw6,
