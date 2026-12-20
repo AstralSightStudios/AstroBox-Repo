@@ -386,14 +386,10 @@ def enrich_series_entry_devices(
 ) -> None:
     if entry.get("restype") != "series" or not request.depends_on_resources:
         return
-    vendors: list[str] = [
-        v.strip() for v in entry.get("device_vendors").split(";") if v.strip()
-    ]
-    devices: list[str] = [
-        d.strip() for d in entry.get("devices").split(";") if d.strip()
-    ]
-    seen_vendors = set(vendors)
-    seen_devices = set(devices)
+    vendors: list[str] = []
+    devices: list[str] = []
+    seen_vendors: set[str] = set()
+    seen_devices: set[str] = set()
     for dep_id in request.depends_on_resources:
         dep_entry = find_entry(entries, dep_id)
         if not dep_entry:
@@ -408,8 +404,9 @@ def enrich_series_entry_devices(
             if d and d not in seen_devices:
                 seen_devices.add(d)
                 devices.append(d)
-    entry.values["device_vendors"] = ";".join(vendors)
-    entry.values["devices"] = ";".join(devices)
+    if vendors or devices:
+        entry.values["device_vendors"] = ";".join(vendors)
+        entry.values["devices"] = ";".join(devices)
 
 
 def submission_dir_from_file(filename: str) -> str | None:
@@ -1023,15 +1020,64 @@ def command_auto_apply_delete() -> int:
         return 1
 
 
+def resolve_pr_by_submission_path(directory: str) -> dict[str, Any] | None:
+    """Resolve an older merged PR for a submission directory via GitHub commit history.
+
+    Used as a fallback when a deferred submission (e.g. a series waiting on
+    child resources) has aged beyond the 100-PR GraphQL window. Works with
+    shallow checkouts (`fetch-depth: 1`) and arbitrary repository history.
+    """
+    repo = github_repo()
+    encoded_path = urllib.parse.quote(directory, safe="")
+    try:
+        commits = api_request(
+            "GET",
+            f"/repos/{repo}/commits?path={encoded_path}&per_page=5",
+        )
+    except SubmissionError as exc:
+        apply_log(f"警告：按路径反查提交历史失败（{directory}）：{exc}")
+        return None
+    if not isinstance(commits, list):
+        return None
+    best: dict[str, Any] | None = None
+    best_merged_at = ""
+    for commit in commits:
+        sha = str((commit or {}).get("sha") or "").strip()
+        if not sha:
+            continue
+        try:
+            pulls = api_request("GET", f"/repos/{repo}/commits/{sha}/pulls")
+        except SubmissionError as exc:
+            apply_log(f"警告：按提交 {sha[:7]} 反查 PR 失败（{directory}）：{exc}")
+            continue
+        if not isinstance(pulls, list):
+            continue
+        for pr in pulls:
+            if not isinstance(pr, dict):
+                continue
+            merged_at = str(pr.get("merged_at") or "").strip()
+            number = pr.get("number")
+            if not merged_at or not number:
+                continue
+            if merged_at >= best_merged_at:
+                best_merged_at = merged_at
+                best = pr
+        if best is not None:
+            break
+    return best
+
+
 def map_submission_paths_to_prs(
     wanted_directories: set[str],
 ) -> tuple[dict[str, int], dict[int, str], dict[int, dict[str, Any]]]:
     """Map pending submission dirs to their owning merged PR.
 
-    Fast path inspects only PRs referenced by the push event payload;
-    a single GraphQL window scan fills in whatever is left (backlog,
-    squash merges, workflow_dispatch). Returns (dir->PR, PR->merged_at,
-    cached pull_info per PR).
+    Three-tier resolution:
+    1. Fast path inspects only PRs referenced by the push event payload.
+    2. A single GraphQL window scan fills in recent backlog / deferred PRs.
+    3. Any remaining directories (e.g. long-deferred series beyond the 100-PR
+       GraphQL window) are resolved directly via GitHub path commit history,
+       eliminating any history window limit even on shallow checkouts.
     """
     mapping = _PrMapping()
 
@@ -1072,6 +1118,21 @@ def map_submission_paths_to_prs(
             if directory in unmapped
         ]
         mapping.add(int(number), info, directories)
+
+    still_unmapped = sorted(
+        directory
+        for directory in wanted_directories
+        if directory not in mapping.path_to_pr
+    )
+    for directory in still_unmapped:
+        pr = resolve_pr_by_submission_path(directory)
+        if not pr:
+            continue
+        number = int(pr["number"])
+        mapping.add(number, pr, [directory])
+        apply_log(
+            f"{directory}：通过路径提交历史反查到已合并 PR #{number}（超出最近 100 条窗口兜底）"
+        )
 
     return mapping.path_to_pr, mapping.merged_at_map(), mapping.infos
 
