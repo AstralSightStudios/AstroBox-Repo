@@ -1,4 +1,4 @@
- b��S��w~�hR�!��)��q��3���)apN�
+ �#����b�CaY'�^u�4	}~**h#���x|.�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3785,9 +3785,7 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZ
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
 force_paidp�
 	dsh.ab.lr人生重开模拟器	quick_app"
-xiaowu8848*liferestart-ab2f56d235:media/icon.pngBmedia/Image_1797174256110.pngJ模拟J经营J重开J人生J人生重开JLiferestartJLifeJRestartRxiaomiZxmrw5Zxmrw6Zxmb10pZxmb9pp�
-com.kozin.lyrics腕上歌词本	quick_app"laomandakkkk*"astrobox-resource-com-kozin-lyrics2dbea82e:media/icon.pngB:media/腕上歌词本_头图_v21_2400x1600高分辨率.pngJ歌词J工具J	歌词本J音乐J免费RxiaomiZxmrw5Zxmb9pZxmws3Zxmws4Z
-xmrw5xringZxmrw6p�
+xiaowu8848*liferestart-ab2f56d235:media/icon.pngBmedia/Image_1797174256110.pngJ模拟J经营J重开J人生J人生重开JLiferestartJLifeJRestartRxiaomiZxmrw5Zxmrw6Zxmb10pZxmb9pp�
 com.tfdc.aircraft飞机大战	quick_app"0233-wu*#astrobox-resource-com-aircraft-tfdc2c9bf3f7:media/hero_WH_100x100px.jpgBmedia/页面 1 (1).pngJ游戏J操作J休闲RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb11Zxmb11nfcZxmb9Zxmb9pZxmb10pp�
 com.couriergrid.rider极速外卖员	quick_app"guoxinyangnb-png*'astrobox-resource-com-couriergrid-rider23e9b1ef:media/10033.pngBmedia/10034.pngJ跑酷J竞速J休闲RxiaomiZ
@@ -4071,4 +4069,6 @@ force_paidp�
 979879861091RETRO DIGITAL SOLO	watchface"	DevonStee*astrobox-resource-9798798610912cb88bc3:media/01-图标-1比1.pngBmedia/02-封面-3比2.webpJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J小米JXiaomiJ小米表盘J表盘J	watchfaceJ卡西欧风格J复古J	电子表J液晶J数字J	大数字J	多样式JAODJ小米手环表盘J蓝色J	薄荷绿J步数J快捷按键J小米手环J小米手环9ProJ小米手环10ProJ红米J红米手表5J红米手表6JMi Band 9 ProJMi Band 10 ProJREDMI Watch 5JREDMI Watch 6JretroJdigitalJLCDJXiaomi Smart Band 9 ProJXiaomi Smart Band 10 ProRxiaomiZxmb9pZxmb10pZxmrw6Zxmrw5b
 force_paidp�
 979852054328RETRO DIGITAL MULTI	watchface"	DevonStee*astrobox-resource-979852054328204c598c:media/01-图标-1比1.pngBmedia/02-封面-3比2.webpJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J小米JXiaomiJ小米表盘J表盘J	watchfaceJ卡西欧风格J复古J	电子表J液晶J数字J	大数字J	多样式JAODJ小米手环表盘J指针J	琥珀色J橙色J三眼J步数J心率J小米手环J小米手环9ProJ小米手环10ProJ红米J红米手表5J红米手表6JMi Band 9 ProJMi Band 10 ProJREDMI Watch 5JREDMI Watch 6JretroJdigitalJLCDJXiaomi Smart Band 9 ProJXiaomi Smart Band 10 ProRxiaomiZxmb9pZxmb10pZxmrw6Zxmrw5b
-force_paidp
+force_paidp�
+com.kozin.lyrics腕上歌词本	quick_app"laomandakkkk*"astrobox-resource-com-kozin-lyrics2a004af4:media/icon.pngB:media/腕上歌词本_头图_v21_2400x1600高分辨率.pngJ歌词J工具J	歌词本J音乐J免费RxiaomiZxmrw5Zxmb9pZxmws3Zxmws4Z
+xmrw5xringZxmrw6p
