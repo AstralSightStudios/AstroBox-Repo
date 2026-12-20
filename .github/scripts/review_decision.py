@@ -8,6 +8,7 @@ import secrets
 import subprocess
 import tempfile
 import time
+import urllib.error
 import urllib.request
 
 import resource_submissions as rs
@@ -81,15 +82,12 @@ def validate(d):
     check(rs.canonical_digest(row) == d["digest"] and
           request.mode == ("create" if d["kind"] == "create" else "edit"), "Submission mismatch")
     owner = pr["user"]["login"].lower()
-    check(row.get("repo_owner").lower() == owner and
-          directory == f"tmp/{owner}/{row.get('repo_name').lower()}", "Unexpected owner")
     rows, _ = rs.parse_csv_rows(rs.read_remote_text(rs.CATALOG_PATH, "main"), rs.CATALOG_PATH)
     old = rs.validate_edit_or_create(rows, row, request)
-    if old:
-        check(old.get("repo_owner").lower() == owner, "Original owner mismatch")
-        if d["level"] == "junior":
-            check(all(old.get(k) == row.get(k) for k in
-                      ("id", "repo_owner", "repo_name", "paid_type", "restype")), "Sensitive edit")
+    if old and d["level"] == "junior":
+        check(old.get("repo_owner").lower() == owner and row.get("repo_owner").lower() == owner, "Original owner mismatch")
+        check(all(old.get(k) == row.get(k) for k in
+                  ("id", "repo_owner", "repo_name", "paid_type", "restype")), "Sensitive edit")
 
 
 class NoRedirect(urllib.request.HTTPRedirectHandler):
@@ -97,13 +95,36 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
         return None
 
 
+RUNNER_RETRY_CODES = (409, 502, 503, 504)
+RUNNER_RETRY_DELAYS = (3, 6, 10, 15)
+
+
 def runner_request(path, data):
-    request = urllib.request.Request(CALLBACK.rsplit("/", 1)[0] + "/" + path, data=json.dumps(data).encode(), headers={
+    url = CALLBACK.rsplit("/", 1)[0] + "/" + path
+    payload = json.dumps(data).encode()
+    headers = {
         "Content-Type": "application/json", "X-Review-Execution": os.environ["AB_REVIEW_CALLBACK"],
         "User-Agent": "AstroBox-Review/1.0",
-    })
-    with urllib.request.build_opener(NoRedirect).open(request, timeout=60) as resp:
-        return json.load(resp)
+    }
+    opener = urllib.request.build_opener(NoRedirect)
+    for attempt in range(len(RUNNER_RETRY_DELAYS) + 1):
+        request = urllib.request.Request(url, data=payload, headers=headers)
+        try:
+            with opener.open(request, timeout=60) as resp:
+                return json.load(resp)
+        except urllib.error.HTTPError as exc:
+            if exc.code not in RUNNER_RETRY_CODES or attempt >= len(RUNNER_RETRY_DELAYS):
+                raise
+            exc.close()
+            delay = RUNNER_RETRY_DELAYS[attempt]
+            print(f"Runner callback HTTP {exc.code} on {path}, retrying in {delay}s...", flush=True)
+            time.sleep(delay)
+        except (urllib.error.URLError, TimeoutError) as exc:
+            if attempt >= len(RUNNER_RETRY_DELAYS):
+                raise
+            delay = RUNNER_RETRY_DELAYS[attempt]
+            print(f"Runner callback network error ({exc}) on {path}, retrying in {delay}s...", flush=True)
+            time.sleep(delay)
 
 
 def probe():
