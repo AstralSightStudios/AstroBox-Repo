@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.akirin.dfsearch",
+  "base_entry_digest": "0c2d9df74154c518804b9a7a5587b267f9d33bc7c5c004ef4317c67a52c27bcb",
+  "base_catalog_commit": "ac01b3807b74e21c2395e514ddb308225b4441d4",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:16:45.653015+08:00",
+    "build_user": "runneradmin"
+  }
+}
