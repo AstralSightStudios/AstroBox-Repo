@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-com.migulu.kimikanojo,君与彼女与彼女之恋,quick_app,YHY110926,11115,1d1037f,media/君与彼女-应用图标-512.webp,media/君与彼女-标题背景-3x2-带标题-高清.webp,gal;美少女;移植,xiaomi,xmb10p;xmrw5;xmrw6;xmb9p,force_paid
+com.migulu.kimi,君与彼女与彼女之恋,quick_app,YHY110926,11115,dcb50b1,media/君与彼女-应用图标-512.webp,media/君与彼女-标题背景-3x2-带标题-高清.webp,gal;美少女;移植,xiaomi,xmb10p;xmrw5;xmrw6;xmb9p,force_paid
