@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.bantiaoyu.game2048,2048精简版,quick_app,bantiaoyugu,com.bantiaoyu.game2048_AstroBox_Release,9784fbd,icon.png,cover.jpg,2048;益智;数字合并;手环游戏;单机;小米手环;Vela快应用,xiaomi,xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc,
