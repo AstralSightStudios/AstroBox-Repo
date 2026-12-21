@@ -150,6 +150,18 @@
           "resourceId": "com.charlie.hyperbox",
         },
         {
+          "type": "single_resource_blog",
+          "title": "米环相册",
+          "tag": "资源推荐",
+          "textToBlack": true,
+          "introduction": "照片、视频，手机一键传到腕上",
+          "backgroundImg": "mi-album/cover.png",
+          "backgroundColor": "#F5F5F7",
+          "url": "mi-album/index.md",
+          "resourceId": "com.kjsjksjsjaiwjjw.video",
+          "resBackgroundColorGradient": ["#F5F5F7", "#D8D8DE"]
+        },
+        {
           "type": "resource",
           "resourceId": "com.bandbbs.ebook.plus",
           "resBackgroundColorGradient": ["#B5EDFD", "#646C92"]
