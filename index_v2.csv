@@ -869,7 +869,6 @@ com.shatangju.play.snow,雪人兄弟,quick_app,andros92,astrobox-resource-com-sh
 com.pkr.handheld,宝可梦肉鸽,quick_app,play3yy,bkmygv1.2,124cda8,media/61319.png,media/63627.jpg,快应用;宝可梦;宝可梦肉鸽;小米手环9Pro;离线;像素;fixed;小米手环10pro;多人联机;rw6;小米手环10,xiaomi,xmb9p;xmb10p;xmrw5;xmrw6;xmb10;xmb10nfc;xmb11nfc;xmb11,
 com.cxbloxorz.quickapp,滚动方块,quick_app,yamu81663-dot,astrobox-resource-com-cxbloxorz-quickapp,9339e6d,media/无标题15_20261220003438.png,media/无标题14_20261219222048.png,快应用;游戏;伪3D;AI制品;Bloxorz;free,xiaomi,xmb9p;xmb10p;xmb10;xmb11,
 com.infatuation.underkeep,地牢之下,quick_app,infatuation326,astrobox-resource-com-infatuation-underkeep,e54c78b,media/band-icon.png,media/cover.png,肉鸽;Roguelike;地牢;像素;动作,xiaomi,xmb10p;xmb9p,force_paid
-com.bantiaoyu.devilgamble,恶魔赌盘,quick_app,bantiaoyugu,com.bantiaoyu.devilgamble_AstroBox_Release,af5d277,icon.png,cover.jpg,恶魔赌盘;策略;单机;手环游戏;小米手环;Vela快应用,xiaomi,xmb9;xmb10;xmb11,
 com.shatangju.play.ridge,越野机车,quick_app,andros92,astrobox-resource-com-shatangju-play-ridge,5da50f8,media/icon.png,media/cover.png,摩托;竞速;越野,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
 com.shatangju.play.pond,池塘钓手,quick_app,andros92,astrobox-resource-com-shatangju-play-pond,184f022,media/icon.png,media/cover.png,钓鱼;图鉴;休闲,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
 com.linote.mu300band.lite,网络面板,quick_app,linote99,astrobox-resource-com-linote-mu300band-lite,56ef5a7,media/1000037337.png,media/1000037674.png,网络;流量;信号;openwrt;看板;f50,xiaomi,xmb9;xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,paid
@@ -889,3 +888,4 @@ com.kozin.lyrics,腕上歌词本,quick_app,laomandakkkk,astrobox-resource-com-ko
 979802740254,LUMEN 天色,watchface,HavenMark,astrobox-resource-979802740254,e7cbabc,media/00_图标_1x1.webp,media/01_主图_天色_AstroBox_深蓝黑框_实装表盘_3x2.webp,极简;动态;天气,xiaomi,xmrw6;xmb10;xmb10p;xmb11;xmb9;xmb9p;xmb10nfc;xmb11nfc,force_paid
 com.wristelem.band,腕素,quick_app,Wildchiken,WristElem_AstroBox_Release,2b0dfdd,media/icon.png,media/cover.png,离线;免费;化学;物理;学习;元素周期表,xiaomi,xmb9;xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmrw5;xmrw6,
 io.github.infatuation326.kingsimulator,国王模拟器,quick_app,infatuation326,astrobox-resource-com-crownvale-kingdom,29dcf39,media/国王模拟器-128.png,media/国王模拟器-封面-1800x1200.png,模拟经营;剧情决策;模拟;休闲,xiaomi,xmb10p;xmb9p,force_paid
+com.bantiaoyu.devilgamble,恶魔赌盘,quick_app,bantiaoyugu,com.bantiaoyu.devilgamble_AstroBox_Release,abcbb82,icon.png,cover.jpg,恶魔赌盘;策略;单机;手环游戏;小米手环;Vela快应用,xiaomi,xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc,
