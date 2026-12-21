@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.sxm.arknights.storyview",
+  "base_entry_digest": "469620c60a6ebe7a8f943be1ffae4669c31b9847ce0d3a179f0f754c6f0091ff",
+  "base_catalog_commit": "af4ccafda4c354538b7e05e38b95e82e3073192e",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:16:45.653015+08:00",
+    "build_user": "runneradmin"
+  }
+}
