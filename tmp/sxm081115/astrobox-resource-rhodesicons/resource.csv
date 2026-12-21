@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-rhodesicons,罗德岛终端,res_pack,SXM081115,astrobox-resource-rhodesicons,a79583d,media/icon.png,media/00-cover.jpg,明日方舟;图标包;罗德岛;终端;工业风,xiaomi,xmb10p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p,force_paid
+rhodesicons,罗德岛终端,res_pack,SXM081115,astrobox-resource-rhodesicons,1ced35e,media/icon.png,media/00-cover.jpg,明日方舟;图标包;罗德岛;终端;工业风,xiaomi,xmb10p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p,force_paid
