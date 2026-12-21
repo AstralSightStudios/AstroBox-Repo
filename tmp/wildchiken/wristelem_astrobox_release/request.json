@@ -3,5 +3,11 @@
   "mode": "edit",
   "original_id": "com.wristelem.band",
   "base_entry_digest": "c8bd26f709e833ead4cf7ba9863bf6f561ac6bbf9e37b28640d2962e04d32169",
-  "base_catalog_commit": "11e9ae684c862412e74d1007c54b53305dc57750"
+  "base_catalog_commit": "11e9ae684c862412e74d1007c54b53305dc57750",
+  "client": {
+    "version": "0.5.1",
+    "git_commit_hash": "1edf221",
+    "build_time": "2026-11-12T23:10:43.859687+08:00",
+    "build_user": "runner"
+  }
 }
