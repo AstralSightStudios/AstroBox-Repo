@@ -3,5 +3,11 @@
   "mode": "edit",
   "original_id": "com.wristnote.band",
   "base_entry_digest": "92891d95d17a36a2d23287d150154df75e75734e8f82fd80d9a98009856f21fd",
-  "base_catalog_commit": "ce7ebaba150f762476a184a377c516dac990bcda"
+  "base_catalog_commit": "ce7ebaba150f762476a184a377c516dac990bcda",
+  "client": {
+    "version": "0.5.1",
+    "git_commit_hash": "1edf221",
+    "build_time": "2026-11-12T23:10:43.859687+08:00",
+    "build_user": "runner"
+  }
 }
