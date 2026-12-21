@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.wristarcade.band10,腕上游戏厅,quick_app,liu58760-afk,astrobox-resource-com-wristarcade-band10,b0e52a1,media/43884.webp,media/43885.png,小游戏;复古;摸鱼,xiaomi,xmb10;xmb11,force_paid
