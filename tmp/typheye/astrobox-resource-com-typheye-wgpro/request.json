@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.typheye.wgpro",
+  "base_entry_digest": "8f7cd525c2c624d26309fa94170dd4103249b3fe2c91171f2161010f913bbc11",
+  "base_catalog_commit": "aab179fb828260f5e1fe83c7289208a8cb463d7f",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:17:07.568030628+08:00",
+    "build_user": "runner"
+  }
+}
