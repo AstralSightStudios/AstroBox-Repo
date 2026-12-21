@@ -1,4 +1,4 @@
- ��8ǹ@����W����zţ��>�(���
+ fKƧ��5��Q�Ğv������H",����
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4054,8 +4054,7 @@ force_paidp�
 com.whitebearovo.mario馬力歐兄弟	quick_app"whitebearovo*(astrobox-resource-com-whitebearovo-mario2c92237e:media/icon.pngBmedia/cover.pngJ遊戲J橫版J卷軸RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
-force_paidp�
-com.meowl.watersort汽水工坊	quick_app"Sodaol*%astrobox-resource-com-meowl-watersort2834aa77:media/1000083930.webpBmedia/1000083888.webpJ分类J益智J倒水J解密J汽水RxiaomiZxmb10pZxmb9pp�
+force_paidp�
 979898020220今日当值	watchface"ChiHuan0807*astrobox-resource-9798980202202b33198a:3media/ChatGPT 图像 2026年12月20日 21_23_26.pngB'media/今日当值-管理员头图.webpJ	终末地J明日方舟J池焕J迟缓J	帝江号J简洁RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pp�
 com.honghu.scale腕上量表	quick_app"pcai7296*!astrobox-resource-com-watch-scale270daedc:media/icon.pngBmedia/Cover.pngJ量表J问卷J调查J娱乐RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 com.migulu.shinaiyuri真爱百合	quick_app"hdhdhdhdh1551*'astrobox-resource-com-migulu-shinaiyuri213b2a3c:media/39995.pngBmedia/40011.jpgJgalgameJ	快应用JgalJ恋爱J
@@ -4093,4 +4092,6 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 com.linote.mu300band.lite网络面板	quick_app"linote99*+astrobox-resource-com-linote-mu300band-lite256ef5a7:media/1000037337.pngBmedia/1000037674.pngJ网络J流量J信号JopenwrtJ看板Jf50RxiaomiZxmb9Zxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5bpaidp�
-io.github.moltor_7z50.sertSert	quick_app"MolTor-7z50*#astrobox-resource-com-setcount-band2ae4a663:media/icon-192.pngBmedia/封面.pngJ健身记录J组数记录J组间休息J力量训练J	健身房J训练打卡RxiaomiZxmb9p
+io.github.moltor_7z50.sertSert	quick_app"MolTor-7z50*#astrobox-resource-com-setcount-band2ae4a663:media/icon-192.pngBmedia/封面.pngJ健身记录J组数记录J组间休息J力量训练J	健身房J训练打卡RxiaomiZxmb9p�
+com.meowl.watersort汽水工坊	quick_app"Sodaol*%astrobox-resource-com-meowl-watersort2e803afc:media/1000083930.webpBmedia/1000084004.webpJ分类J益智J倒水J解密J汽水RxiaomiZxmb10pZxmb9pZxmrw5Z
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9p
