@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.wrist.tarotdraw.pro,塔罗牌抽卡Pro,quick_app,corlanri,astrobox-resource-com-wrist-tarotdraw-pro,f45e1df,media/香槟金像素星与塔罗牌-2.webp,media/奢华金色星芒塔罗牌-1.webp,塔罗牌;抽卡;趣味;娱乐,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
