@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.xunripic.watch",
+  "base_entry_digest": "1557c0a462e0089ee5a972bc3f4cee036016c6116d3e1c7681fdaec2bbd663e6",
+  "base_catalog_commit": "ac01b3807b74e21c2395e514ddb308225b4441d4",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:16:45.653015+08:00",
+    "build_user": "runneradmin"
+  }
+}
