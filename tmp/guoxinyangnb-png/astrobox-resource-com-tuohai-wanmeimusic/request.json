@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.tuohai.wanmeimusic",
+  "base_entry_digest": "f46331ab8955e68d37fba440ed01efb39b858a151288b824a32d5115a13002cb",
+  "base_catalog_commit": "bac17445354091a87c578952bc76feccc6d2114b",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:17:07.568030628+08:00",
+    "build_user": "runner"
+  }
+}
