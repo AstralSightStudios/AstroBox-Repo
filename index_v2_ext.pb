@@ -1,4 +1,4 @@
- �c����+�W���O�w4K/�����:b�����
+ �q��j�/ف�K�k���*�kK�U�>�@��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1604,9 +1604,7 @@ com.h.mrck名人重开	quick_app"henrrybyhao*astrobox-resource-com-h-mrck2
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
 force_paidp�
  io.github.cookiezalea.velasearch可搜网易云	quick_app"Cookie-Zalea*NetEase-Cloud-Music-Search2743cc43:&media/网易云音乐-应用图标.pngB.media/ae2b496c-dd39-4440-b835-8502c06769c2.pngJ音乐J搜索J娱乐RxiaomiZ
-xmrw5xringZxmrw5Zxmrw6Zxmws5Zxmws4p�
-com.qqrt.bandQQRT	quick_app"nanzhi8*astrobox-resource-com-qqrt-band299cf061:media/icon-6-neon.pngB/media/269f19c7-1585-4f5d-8b32-f81c95bd0854.jpegJQQJ社交J免费RxiaomiZxmb9pZxmb10pZxmws5Zxmws4Zxmrw5Z
-xmrw5xringZxmrw6p�
+xmrw5xringZxmrw5Zxmrw6Zxmws5Zxmws4p�
 com.uzens.calculator矩阵计算器	quick_app"jes-benjamin*com.uzens.calculator2770e125:media/29793.pngBmedia/29908.pngJ实用工具J	计算机J工具RxiaomiZxmws4Z
 xmws4xringZxmws3Zxmws441Zxmws5Zxmrw5Z
 xmrw5xringZxmrw6Zxmb10nfcZxmb10Zxmb10pZxmb9pZxmb9Zxmb11Zxmws541Zxmb11nfcp�
@@ -4156,4 +4154,6 @@ xmrw5xringZxmrw6Zxmb10Zxmb10pZxmb10nfcZxmb11Zxmb9Zxmb11nfcZxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5bpaidp�
 com.andred.butcher屠夫躲猫猫	quick_app"andred-1*$astrobox-resource-com-andred-butcher29861de0:media/1000041747.jpgBmedia/1000041748.jpgJ屠夫躲猫猫J屠夫J	躲猫猫RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
-force_paidp
+force_paidp�
+com.qqrt.bandQQRT	quick_app"nanzhi8*astrobox-resource-com-qqrt-band2ba6b8e8:media/icon-6-neon.pngBmedia/563718.jpgJQQJ社交J免费RxiaomiZxmb9pZxmb10pZxmws5Zxmws4Zxmrw5Z
+xmrw5xringZxmrw6Zxmws3p
