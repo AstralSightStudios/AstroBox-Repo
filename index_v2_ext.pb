@@ -1,4 +1,4 @@
- ��0�֯�c�}V���Q���`�xk\�L�
+ U�y�C�6��ՍktZ��.J#�i3��C��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3681,9 +3681,7 @@ CONTOUR DRIFT — 黒とグレーの地形図
 
 画面いっぱいに曲がりくねった等高線、真ん中の太いピクセル数字で時刻を表示します。常時表示(AOD)では暗いグレーの時刻だけが残ります
 
-小紅書（RedNote）で @叫我Brin就好 をフォローしてください。文字盤は主に AstroBox で公開していますp�
-979849812164Zip Type	watchface"yepan2695-web*zip-type-watchface2c7b41ed:media/icon.pngBmedia/cover.pngJ拉链J数字表盘J动态秒针J三色J息屏显示J12小时制J24小时制RxiaomiZxmb11Zxmb11nfcZxmb10Zxmb10nfcb
-force_paidp�
+小紅書（RedNote）で @叫我Brin就好 をフォローしてください。文字盤は主に AstroBox で公開していますp�
 979837889892小恶魔压力表盘	watchface"	HavenMark*astrobox-resource-9798378898922df0e1fa:media/devil-icon.webpB$media/2026年12月9日 00_17_33.webpJ压力检测JGTA6J数字时钟RxiaomiZxmrw6Zxmrw5Zxmb11Zxmb10pZxmb9pZxmb9Zxmb10Zxmws4p�
 com.tntawa666.huanjian_calc环间计算器	quick_app"	tntawa666*astrobox-resource-pub-275-www24639905:media/icon-1024.webpBmedia/cover-1200x800.webpJ	计算器J环间J科学计算RxiaomiZxmb10pZxmb9pZxmb11Zxmb11nfcZxmb10Zxmb10nfcZxmrw5Z
 xmrw5xringZxmrw6Zxmb9p�
@@ -4150,4 +4148,6 @@ xmrw5xringZxmb9pZxmb10pZxmb10Zxmws5Zxmws541Zxmb10nfcZxmb11Zxmb11nfcp�
 979879861091RETRO DIGITAL SOLO	watchface"	DevonStee*astrobox-resource-9798798610912af719ab:media/01-图标-1比1.pngBmedia/02-封面-v2.webpJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J小米JXiaomiJ小米表盘J表盘J	watchfaceJ卡西欧风格J复古J	电子表J液晶J数字J	大数字J	多样式JAODJ小米手环表盘J蓝色J	薄荷绿J步数J快捷按键J小米手环J小米手环9ProJ小米手环10ProJ红米J红米手表5J红米手表6JMi Band 9 ProJMi Band 10 ProJREDMI Watch 5JREDMI Watch 6JretroJdigitalJLCDJXiaomi Smart Band 9 ProJXiaomi Smart Band 10 ProRxiaomiZxmb9pZxmb10pZxmrw6Zxmrw5b
 force_paidp�
 nexio_alertNexio_Alertcanopus"Alittlejelly*Nexio_Alert2527e734:media/画板 2.pngBmedia/画板 1.pngJNexioJ课表J通知JCanopusRxiaomiZxmb10pZxmb11Zxmb11nfcZxmb10nfcZxmb10Zxmb9pb
+force_paidp�
+979849812164Zip Type	watchface"yepan2695-web*zip-type-watchface2986836b:media/icon.pngBmedia/ZipType-Denim.webpJ拉链J数字表盘J动态秒针J三色J息屏显示J12小时制J24小时制RxiaomiZxmb11Zxmb11nfcZxmb10Zxmb10nfcZxmrw6Zxmb10pb
 force_paidp
