@@ -847,7 +847,6 @@ tilt_cursor,手势控制,canopus,Eternalovenn,astrobox-resource-tilt_cursor,641e
 com.xufrancisco.mail,腕上邮箱,quick_app,33520276q-dotcom,astrobox-resource-com-kjsjksjsjaiwjjw-mail,b88b9bb,media/icon_1797256781636.png,media/1000015867.png,电子邮件;电子邮箱;手表;手环;手表发邮件,xiaomi,xmrw5;xmrw5xring;xmrw6;xmws4;xmws441;xmws3;xmws4xring;xmb9p;xmws5;xmws541,force_paid
 979829955896,精准,watchface,Sakurakilove,astrobox-resource-979829955896,5b7df05,media/30151.png,media/30154.jpg,表盘;动态;apple;苹果;watchOS,xiaomi,xmrw6;xmb10;xmb11;xmb9;xmb9p,
 com.dixian.bandlink,锦书,quick_app,dixiannb,jinshu,a894bff,media/1000026645.png,media/1000026699.png,手环互联;手环互聊;社交;点对点;蓝牙直连,xiaomi,xmb10p;xmb9p,
-com.application.watch.offlinegames,离线小游戏,quick_app,txcn727-coder,astrobox-resource-com-application-watch-offlinegames,506e172,media/1000005930.png,media/1000007772.png,游戏;快应用;离线,xiaomi,xmb10p;xmrw5;xmrw6;xmrw5xring;xmb9p,force_paid
 979843014621,滚动的天空,watchface,OctopusCat101,astrobox-resource-979843014621,6b5a044,media/rolling-sky.png,media/RollingSky-AstroBox.jpg,游戏;3d;原生;native;模块;滚动的天空,xiaomi,xmb9;xmb9p;xmb10p;xmb10nfc;xmb10,force_paid
 com.whitebearovo.mario,馬力歐兄弟,quick_app,whitebearovo,astrobox-resource-com-whitebearovo-mario,c92237e,media/icon.png,media/cover.png,遊戲;橫版;卷軸,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
 979898020220,今日当值,watchface,ChiHuan0807,astrobox-resource-979898020220,b33198a,media/ChatGPT 图像 2026年12月20日 21_23_26.png,media/今日当值-管理员头图.webp,终末地;明日方舟;池焕;迟缓;帝江号;简洁,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,
@@ -907,3 +906,4 @@ com.keal.wristfishing,腕上钓鱼,quick_app,Weal445,astrobox-resource-com-keal-
 com.aerostudio.exit8,8号出口,quick_app,infatuation326,astrobox-resource-com-application-watch-exit8,9170ddb,media/icon_1x1 (1).webp,media/cover_3x2_compressed.webp,8号出口;伪3D;心理悬疑;探索解谜,xiaomi,xmb10p;xmb9p;xmrw5;xmrw5xring;xmrw6,force_paid
 com.shatangju.play.spacecab,太空出租车,quick_app,andros92,astrobox-resource-com-shatangju-play-spacecab,d8b60c4,media/icon.png,media/cover.png,飞行;街机;驾驶,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
 com.lsmw.roulette,恶魔轮盘赌,quick_app,leshimeiwei,astrobox-resource-com-lsmw-roulette,32dd5cd,media/icon.png,media/cover.jpg,单机;策略;回合制;惊悚;<__NSFW__>,xiaomi,xmrw6,force_paid
+com.application.watch.offlinegames,离线小游戏,quick_app,txcn727-coder,astrobox-resource-com-application-watch-offlinegames,dcfb801,media/1000005930.png,media/1000007772.png,游戏;快应用;离线,xiaomi,xmb10p;xmrw5;xmrw6;xmrw5xring;xmb9p,force_paid
