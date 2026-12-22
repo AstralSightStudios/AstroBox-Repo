@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-979849812164,Zip Type,watchface,yepan2695-web,zip-type-watchface,c057d93,media/icon.png,media/Zip-Type-3models.png,拉链;数字表盘;动态秒针;三色;息屏显示;12小时制;24小时制,xiaomi,xmb11;xmb11nfc;xmb10;xmb10nfc;xmrw6;xmb10p,force_paid
+979849812164,Zip Type,watchface,yepan2695-web,zip-type-watchface,986836b,media/icon.png,media/ZipType-Denim.webp,拉链;数字表盘;动态秒针;三色;息屏显示;12小时制;24小时制,xiaomi,xmb11;xmb11nfc;xmb10;xmb10nfc;xmrw6;xmb10p,force_paid
