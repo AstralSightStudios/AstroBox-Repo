@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "rhodesicons",
+  "base_entry_digest": "47ad479f53bd736cab89b5d8d6f857b00d9a7d510d1127ca1e17ec9ac2849701",
+  "base_catalog_commit": "20b69fc1bd5fdd2802210ba120088aad3bc5cc19",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "a8850f6",
+    "build_time": "2026-12-22T23:48:24.790925400+08:00",
+    "build_user": "34979"
+  }
+}
