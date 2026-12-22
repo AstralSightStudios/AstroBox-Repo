@@ -1,4 +1,5 @@
- sL����ϰ��S�KM?~��Bh��d΀=�
+ ��^��ax�df��BM�
+��G&�F67̀�@�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3830,7 +3831,7 @@ force_paidp�
 xmrw5xringZxmrw6Zxmws441Z
 xmws4xringZxmws4Zxmws541Zxmws5Zxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
-com.arknights.spoor.gacha环上方舟	quick_app"	SXM081115*+astrobox-resource-com-arknights-spoor-gacha21e585e6:media/icon.pngB/media/bbf11867-95ea-48e2-924b-22e90da46442.webpJ明日方舟J抽卡模拟J环上方舟J基建系统J理智J望J方舟JArknightJ	ArknightsJ	蜃晞芒RxiaomiZxmb10pZxmb9pZxmrw5Z
+com.arknights.spoor.gacha环上方舟	quick_app"	SXM081115*+astrobox-resource-com-arknights-spoor-gacha22065dbc:media/icon.pngB/media/bbf11867-95ea-48e2-924b-22e90da46442.webpJ明日方舟J抽卡模拟J环上方舟J基建系统J理智J望J方舟JArknightJ	ArknightsJ	蜃晞芒RxiaomiZxmb10pZxmb9pZxmrw5Z
 xmrw5xringZxmrw6Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5Zxmb11Zxmb9Zxmb10Zxmb11nfcZxmb10nfcb
 force_paidp�
@@ -4033,7 +4034,7 @@ xmrw5xringZxmrw6b
 force_paidp�
 appswitcherAppSwitcher侧边栏canopus"play3yy*astrobox-resource-appswitcher2320e2ff:media/65078.pngBmedia/64827.jpgJ模块J	侧边栏JfixedJ9proRxiaomiZxmb9pZxmb11Zxmb11nfcb
 force_paidp�
-com.sxm.arknights.storyview方舟剧情	quick_app"	SXM081115*-astrobox-resource-com-sxm-arknights-storyview2e2526e9:media/icon.pngB4media/exec-f18fcf27-5e9b-4943-95ab-836139264f0a.webpJ明日方舟J	蜃晞芒JgalgameRxiaomiZxmrw5Z
+com.sxm.arknights.storyview方舟剧情	quick_app"	SXM081115*-astrobox-resource-com-sxm-arknights-storyview2ae2f9ba:media/icon.pngB4media/exec-f18fcf27-5e9b-4943-95ab-836139264f0a.webpJ明日方舟J	蜃晞芒JgalgameRxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZ
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 icu.ccicc.jslabJSLab社区版	quick_app"cciccicu*JSLab_AstroBox_Release276b0595:logo.pngBmedia/jslab-cover.jpgJJSJ工具J游戏J脚本J引擎RxiaomiZxmb9pZxmb10pZxmrw5Z
@@ -4066,7 +4067,7 @@ force_paidp�
 lkjhg10576*astrobox-resource-979809540900220bc35c:media/icon-02.pngBmedia/cover-02.jpgJ鸣潮J小米手环10J小米手环11J表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
 com.meihualu.lianyu恋狱～月狂病～	quick_app"	YHY110926*111162caee3de:+media/恋狱-快应用图标-chibi-512.webpB5media/恋狱-3比2封面-1800x1200-简洁版 (1).webpJ移植JgalJ	美少女RxiaomiZxmb9pZxmb10pZxmrw5Zxmrw6b
 force_paidp�
-rhodesicons罗德岛终端res_pack"	SXM081115*astrobox-resource-rhodesicons21ced35e:media/icon.pngBmedia/00-cover.jpgJ明日方舟J	图标包J	罗德岛J终端J	工业风RxiaomiZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pb
+rhodesicons罗德岛终端res_pack"	SXM081115*astrobox-resource-rhodesicons26a94623:media/icon.pngBmedia/00-cover.jpgJ明日方舟J	图标包J	罗德岛J终端J	工业风RxiaomiZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pb
 force_paidp�
 com.hz12863.poemhigh高中古诗词	quick_app"hz12863*&astrobox-resource-com-hz12863-poemhigh237eb3e0:media/icon.pngBmedia/cover.jpgJ	古诗词J高中J语文J学习J离线RxiaomiZxmb10pp�
 com.hz12863.krdict韩语词典	quick_app"hz12863*$astrobox-resource-com-hz12863-krdict27f74759:media/icon.pngBmedia/cover.jpgJ韩语J韩语词典J韩汉词典J词典J学习J离线RxiaomiZxmb9pZxmb10pp�
