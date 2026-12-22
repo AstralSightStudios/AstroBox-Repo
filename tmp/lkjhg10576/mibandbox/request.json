@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.lkjhg.bandbox",
+  "base_entry_digest": "7a0dc5e2393eaed6dc2b4ee172693ccfc768136d68c53d0d1a27b5e3153e2387",
+  "base_catalog_commit": "a2156dbc094dc77795bc6a2dc8370bc8fd6e7451",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:14:55.355502322+08:00",
+    "build_user": "runner"
+  }
+}
