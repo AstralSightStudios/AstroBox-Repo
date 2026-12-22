@@ -36,6 +36,7 @@ from typing import Any
 
 
 CATALOG_PATH = "index_v2.csv"
+SERIES_PATH = Path("series_members.json")
 SUBMISSION_ROOT = "tmp"
 SUBMISSION_CSV_FILE = "resource.csv"
 SUBMISSION_REQUEST_FILE = "request.json"
@@ -379,6 +380,22 @@ def missing_dependency_ids(entries: list[Entry], request: Request) -> list[str]:
     return [dep for dep in request.depends_on_resources if dep.lower() not in present]
 
 
+def validate_series_members(entries: list[Entry], entry: Entry, request: Request) -> None:
+    if entry.get("restype") != "series":
+        if request.depends_on_resources:
+            raise SubmissionError("只有系列资源可以声明型号依赖。")
+        return
+    deps = request.depends_on_resources
+    if not 2 <= len(deps) <= 24:
+        raise SubmissionError("系列必须绑定 2 至 24 个不同的型号。")
+    for resource_id in deps:
+        if resource_id.lower() in {entry.get("id").lower(), (request.original_id or "").lower()}:
+            raise SubmissionError("系列不能绑定自身。")
+        child = find_entry(entries, resource_id)
+        if child and (child.get("restype") == "series" or child.get("id") != resource_id):
+            raise SubmissionError(f"子型号 {resource_id} 是系列或 ID 大小写不匹配。")
+
+
 def enrich_series_entry_devices(
     entries: list[Entry],
     entry: Entry,
@@ -390,10 +407,12 @@ def enrich_series_entry_devices(
     devices: list[str] = []
     seen_vendors: set[str] = set()
     seen_devices: set[str] = set()
+    prices: list[str] = []
     for dep_id in request.depends_on_resources:
         dep_entry = find_entry(entries, dep_id)
         if not dep_entry:
             continue
+        prices.append(dep_entry.get("paid_type"))
         for v in dep_entry.get("device_vendors").split(";"):
             v = v.strip()
             if v and v not in seen_vendors:
@@ -404,9 +423,33 @@ def enrich_series_entry_devices(
             if d and d not in seen_devices:
                 seen_devices.add(d)
                 devices.append(d)
-    if vendors or devices:
-        entry.values["device_vendors"] = ";".join(vendors)
-        entry.values["devices"] = ";".join(devices)
+    entry.values["device_vendors"] = ";".join(vendors)
+    entry.values["devices"] = ";".join(devices)
+    all_paid = len(prices) == len(request.depends_on_resources) and all(p == "force_paid" for p in prices)
+    any_paid = any(p in {"paid", "force_paid"} for p in prices)
+    entry.values["paid_type"] = "force_paid" if all_paid else "paid" if any_paid else ""
+
+
+def refresh_series(entries: list[Entry], entry: Entry, request: Request) -> None:
+    # tmp 在合入后会被清理，保留成员关系，后续子型号改价、换 ID 或调整设备时同步重算。
+    groups = json.loads(SERIES_PATH.read_text(encoding="utf-8")) if SERIES_PATH.exists() else {}
+    previous = dict(groups)
+    new_id = entry.get("id")
+    old_id = request.original_id or new_id
+    groups.pop(old_id, None)
+    if request.mode == "edit" and old_id != new_id:
+        groups = {
+            host: [new_id if member == old_id else member for member in ids]
+            for host, ids in groups.items()
+        }
+    if entry.get("restype") == "series" and request.mode != "delete":
+        groups[new_id] = list(request.depends_on_resources)
+    for host, ids in groups.items():
+        parent = find_entry(entries, host)
+        if parent and parent.get("restype") == "series":
+            enrich_series_entry_devices(entries, parent, Request("edit", host, None, None, tuple(ids)))
+    if previous != groups:
+        SERIES_PATH.write_text(json.dumps(groups, ensure_ascii=False, sort_keys=True, indent=2) + "\n", encoding="utf-8")
 
 
 def submission_dir_from_file(filename: str) -> str | None:
@@ -461,6 +504,7 @@ def validate_edit_or_create(
     if not new_id:
         raise SubmissionError("资源 ID 不能为空。")
     validate_devices_format(entry)
+    validate_series_members(entries, entry, request)
     if request.mode == "create":
         duplicate = find_entry(entries, new_id)
         if duplicate:
@@ -1413,6 +1457,7 @@ def command_apply_pending() -> int:
         try:
             entry, request = read_submission(directory)
             if request.mode != "delete":
+                validate_series_members(current_entries, entry, request)
                 missing = missing_dependency_ids(current_entries, request)
                 if missing:
                     deferred += 1
@@ -1468,6 +1513,7 @@ def command_apply_pending() -> int:
                 else:
                     current_entries[original_index] = entry
 
+            refresh_series(current_entries, entry, request)
             write_index(current_entries)
             # Re-parse the serialized catalog so malformed rows (for example
             # unquoted commas) are caught before anything is pushed to main.
