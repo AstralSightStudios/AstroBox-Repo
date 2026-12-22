@@ -1,5 +1,4 @@
- _#�4�zGk�[4��P�
-����'G�٤G$2�
+ <c�0TqgX���/Ą@<���%�m&����ϵ�;�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4046,9 +4045,7 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9p�
 <__NSFW__>RxiaomiZxmb9pZxmb10pZxmws3Zxmws4Z
 xmws4xringZxmws441Zxmws5Zxmws541Zxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmrw5Z
 xmrw5xringZxmrw6b
-force_paidp�
-com.leshi.fumiao.watch6欢乐斗地主	quick_app"leshimeiwei*)astrobox-resource-com-leshi-fumiao-watch62cbdb641:media/icon.pngBmedia/cover.jpgJ	斗地主J单机J棋牌J	扑克牌J休闲RxiaomiZxmrw6Zxmrw5Z
-xmrw5xringZxmb9pZxmb10pZxmb10Zxmws5Zxmws541Zxmb10nfcZxmb11Zxmb11nfcp�
+force_paidp�
 appswitcherAppSwitcher侧边栏canopus"play3yy*astrobox-resource-appswitcher2320e2ff:media/65078.pngBmedia/64827.jpgJ模块J	侧边栏JfixedJ9proRxiaomiZxmb9pZxmb11Zxmb11nfcb
 force_paidp�
 com.sxm.arknights.storyview方舟剧情	quick_app"	SXM081115*-astrobox-resource-com-sxm-arknights-storyview2e2526e9:media/icon.pngB4media/exec-f18fcf27-5e9b-4943-95ab-836139264f0a.webpJ明日方舟J	蜃晞芒JgalgameRxiaomiZxmrw5Z
@@ -4151,4 +4148,6 @@ force_paidp�
 force_paidp�
 com.tuohai.wanmeimusic完美网易云	quick_app"guoxinyangnb-png*(astrobox-resource-com-tuohai-wanmeimusic22d4916a:media/10739.pngBmedia/10738.pngJ	网易云J免费J听歌RxiaomiZ
 xmrw5xringZxmrw5Zxmrw6Zxmws5Zxmws4Z
-xmws4xringp
+xmws4xringp�
+com.leshi.fumiao.watch6欢乐斗地主	quick_app"leshimeiwei*)astrobox-resource-com-leshi-fumiao-watch62745e267:media/icon.pngBmedia/cover.jpgJ	斗地主J单机J棋牌J	扑克牌J休闲RxiaomiZxmrw6Zxmrw5Z
+xmrw5xringZxmb9pZxmb10pZxmb10Zxmws5Zxmws541Zxmb10nfcZxmb11Zxmb11nfcp
