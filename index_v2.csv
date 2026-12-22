@@ -595,7 +595,6 @@ astrolink,AstroLink,canopus,leset0ng,astrolink-release,fc124b6,media/0A02A05BCA1
 979880647998,数字跑步机,watchface,mechanic42d-alt,astrobox-resource-979880647998,e7d891c,media/treadmill-icon.webp,media/treadmill-cover.jpg,数字跑步机;互动表盘;跑步机,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979857714113,米拉奇战记,watchface,liuhua5201314,astrobox-resource-979857714113,f4aa9f0,media/65686.jpg,media/65847.png,游戏;原生应用;对抗;百人大战;流畅运行;米拉奇战记;超级米拉奇战记;好玩;性价比,xiaomi,xmb9;xmb11;xmb11nfc;xmb10p;xmb10nfc;xmb10;xmb9p,force_paid
 game.alex.doomhangar,Ангар,quick_app,Alex-De-Vep,astrobox-resource-game.alex.doomhangar,e852bac,icon.png,cover.png,игры;шутер;аркада,xiaomi,xmb10,
-979842547891,那面墙,watchface,yepan2695-web,that-wall-watchface,d3ebb5f,media/那面墙.png,media/That-Wall-AOD-Smooth-Edge.webp,瓷砖;手写便签;撞色,xiaomi,xmb11nfc;xmb11;xmb10nfc;xmb10,
 979815654766,字长了,watchface,yepan2695-web,allo-bauhaus-watchface,720490a,media/字长了.png,media/Hourform-AstroBox-Three-Colours-AOD.png,字体设计;极简;多配色,xiaomi,xmb11nfc;xmb11;xmb10;xmb10nfc,
 979813281219,Deck 01,watchface,yepan2695-web,deck-01-watchface,f95ccd2,media/Deck-01-Skate-Icon.webp,media/Deck-01-Skate-Cover.webp,复古;滑板;机械,xiaomi,xmb11nfc;xmb11;xmb10;xmb10nfc,force_paid
 com.ydnac.watch.run,熊大快跑,quick_app,sharpice6,astrobox-resource-com-ydnac-watch-run,452f0c5,media/logo.png,media/xd.png,熊大快跑;熊出没;跑酷,xiaomi,xmrw5;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
@@ -911,3 +910,4 @@ com.qqrt.band,QQRT,quick_app,nanzhi8,astrobox-resource-com-qqrt-band,ba6b8e8,med
 com.kjsjksjsjaiwjjw.video,米环相册,quick_app,33520276q-dotcom,astrobox-resource-com-kjsjksjsjaiwjjw-video,bd6212a,media/icon_1794060854995.png,media/mi-album-cover_v7_1200x800 (1).png,视频;相册;手表;手环;图片,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb9p;xmb10p;xmws3;xmws441;xmws4xring;xmws4;xmws541;xmws5,force_paid
 com.pkr.handheld,宝可梦肉鸽,quick_app,play3yy,bkmygv1.2,71786f8,media/61319.png,media/63627.jpg,快应用;宝可梦;宝可梦肉鸽;小米手环9Pro;离线;像素;fixed;小米手环10pro;多人联机;rw6;小米手环10,xiaomi,xmb9p;xmb10p;xmrw5;xmrw6;xmb10;xmb10nfc;xmb11nfc;xmb11,
 com.hsf.lrusso.angrybirds,愤怒的小鸟,quick_app,0233-wu,astrobox-resource-com-hsf-lrusso-angrybirds,c740e7a,media/logo.png,media/页面 1 (1).png,游戏;免费;益智,xiaomi,xmb10p;xmb9p;xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,
+979842547891,那面墙,watchface,yepan2695-web,that-wall-watchface,7e33741,media/那面墙.png,media/That-Wall-Red.webp,瓷砖;手写便签;撞色,xiaomi,xmb11nfc;xmb11;xmb10nfc;xmb10;xmb9p;xmb10p;xmrw6,
