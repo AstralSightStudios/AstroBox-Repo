@@ -871,7 +871,6 @@ top.wdtngzs.watchcalc,WatchCalc,quick_app,MrJiaGe,astrobox-resource-top-wdtngzs-
 979809540900,鸣潮表盘 第二弹,watchface,lkjhg10576,astrobox-resource-979809540900,20bc35c,media/icon-02.png,media/cover-02.jpg,鸣潮;小米手环10;小米手环11;表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,
 com.meihualu.lianyu,恋狱～月狂病～,quick_app,YHY110926,11116,caee3de,media/恋狱-快应用图标-chibi-512.webp,media/恋狱-3比2封面-1800x1200-简洁版 (1).webp,移植;gal;美少女,xiaomi,xmb9p;xmb10p;xmrw5;xmrw6,force_paid
 rhodesicons,罗德岛终端,res_pack,SXM081115,astrobox-resource-rhodesicons,6a94623,media/icon.png,media/00-cover.jpg,明日方舟;图标包;罗德岛;终端;工业风,xiaomi,xmb10p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p,force_paid
-com.hz12863.krdict,韩语词典,quick_app,hz12863,astrobox-resource-com-hz12863-krdict,7f74759,media/icon.png,media/cover.jpg,韩语;韩语词典;韩汉词典;词典;学习;离线,xiaomi,xmb9p;xmb10p,
 979814441723,鸣潮表盘 第三弹,watchface,lkjhg10576,astrobox-resource-979814441723,e6b9651,media/icon-03.png,media/cover-03.jpg,鸣潮;小米手环10;小米手环11;表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,
 979891128832,鸣潮表盘 第四弹,watchface,lkjhg10576,astrobox-resource-979891128832,b5992a6,media/icon-04.png,media/cover-04.jpg,鸣潮;小米手环10;小米手环11;表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,
 com.shatangju.play.castn,抢水钓线,quick_app,andros92,astrobox-resource-com-shatangju-play-castn,6832c4a,media/icon.png,media/cover.png,钓鱼;休闲;街机,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
@@ -911,3 +910,4 @@ com.hsf.lrusso.angrybirds,愤怒的小鸟,quick_app,0233-wu,astrobox-resource-co
 979842547891,那面墙,watchface,yepan2695-web,that-wall-watchface,7e33741,media/那面墙.png,media/That-Wall-Red.webp,瓷砖;手写便签;撞色,xiaomi,xmb11nfc;xmb11;xmb10nfc;xmb10;xmb9p;xmb10p;xmrw6,
 979874172183,原生MC,watchface,cahkcs,yuashengmc,1e4416f,media/mc_icon_circle_128.png,media/promo_3x2_pixel_v203.png,沙盒;像素;联机;创造;生存;开放世界,xiaomi,xmb10;xmb11;xmb10nfc;xmb10p;xmb11nfc;xmb9;xmb9p;xmrw6;xmws4,force_paid
 com.hz12863.poemhigh,高中古诗词,quick_app,hz12863,astrobox-resource-com-hz12863-poemhigh,8018068,media/icon.png,media/cover.jpg,古诗词;高中;语文;学习;离线,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,
+com.hz12863.krdict,韩语词典,quick_app,hz12863,astrobox-resource-com-hz12863-krdict,22855f5,media/icon.png,media/cover.jpg,韩语;韩语词典;韩汉词典;词典;学习;离线,xiaomi,xmb10;xmb10nfc;xmb9p;xmb10p;xmb11;xmb11nfc,
