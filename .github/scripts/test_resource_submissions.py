@@ -730,6 +730,30 @@ class SeriesDependencyGatingTests(unittest.TestCase):
         self.assertEqual(series_entry.get("device_vendors"), "xiaomi;vivo")
         self.assertEqual(series_entry.get("devices"), "o66;n66;w2410")
 
+    def test_series_recomputes_prices_and_devices_after_edits(self) -> None:
+        parent = make_delete_entry(id="host", restype="series")
+        a = make_delete_entry(id="a", paid_type="force_paid", devices="dev1")
+        b = make_delete_entry(id="b", paid_type="force_paid", devices="dev2")
+        create = rs.Request("create", None, None, None, ("a", "b"))
+        with tempfile.TemporaryDirectory() as folder, mock.patch.object(rs, "SERIES_PATH", Path(folder) / "members.json"):
+            rs.refresh_series([parent, a, b], parent, create)
+            self.assertEqual(parent.get("paid_type"), "force_paid")
+            b.values.update(id="renamed", paid_type="", devices="new")
+            rs.refresh_series([parent, a, b], b, rs.Request("edit", "b", None, None))
+            self.assertEqual(parent.get("paid_type"), "paid")
+            self.assertEqual(parent.get("devices"), "dev1;new")
+            a.values["paid_type"] = ""
+            rs.refresh_series([parent, a, b], a, rs.Request("edit", "a", None, None))
+            self.assertEqual(parent.get("paid_type"), "")
+            self.assertEqual(json.loads(rs.SERIES_PATH.read_text()), {"host": ["a", "renamed"]})
+
+    def test_series_rejects_invalid_members(self) -> None:
+        parent = make_delete_entry(id="host", restype="series")
+        nested = make_delete_entry(id="nested", restype="series")
+        for ids in [(), ("a",), ("a", "HOST"), ("a", "nested"), tuple(map(str, range(25)))]:
+            with self.assertRaises(rs.SubmissionError):
+                rs.validate_series_members([nested], parent, rs.Request("create", None, None, None, ids))
+
     def test_aged_deferred_series_beyond_100_pr_window_resolves_via_path_commits(self) -> None:
         old_dir = "tmp/alice/old-series"
         fake_pr = {
