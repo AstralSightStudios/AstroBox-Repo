@@ -1,4 +1,4 @@
- ����.S*�o�d	�tQ���	����%�,1��
+ sL����ϰ��S�KM?~��Bh��d΀=�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3942,8 +3942,7 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9p�
 979878760101Rivage 海岸	watchface"Norulab*astrobox-resource-9798787601012970d54c:media/icon.pngBmedia/cover.pngJ表盘J数字J时间J息屏RxiaomiZxmb10j�
 enRivage�Hours and minutes are stacked between ceramic-inspired shapes, with the day and month below. Ambient mode shows the time on black. Beta for the standard Xiaomi Smart Band 10. Norulab checked the rendered design and decoded the compiled file. Testing on a physical band is pending.j�
 esRivage�Las horas y los minutos aparecen en dos líneas entre formas inspiradas en la cerámica. Debajo se muestran el día y el mes. La pantalla en reposo conserva la hora sobre fondo negro. Beta para la Xiaomi Smart Band 10 estándar. El estudio ha comprobado el diseño y el archivo compilado. Queda pendiente la prueba en una pulsera física.j�
-frRivage�L’heure et les minutes se superposent entre des aplats de couleur inspirés de la céramique. Le jour et le mois figurent sous l’heure. En veille, les chiffres se détachent sur fond noir. Bêta pour Xiaomi Smart Band 10 standard. Rendu et fichier compilé vérifiés. Essai sur bracelet à venir.p�
-com.hsf.lrusso.angrybirds愤怒的小鸟	quick_app"0233-wu*+astrobox-resource-com-hsf-lrusso-angrybirds2678878a:media/logo.pngBmedia/页面 1 (1).pngJ游戏J免费J益智RxiaomiZxmb10pZxmb9pp�
+frRivage�L’heure et les minutes se superposent entre des aplats de couleur inspirés de la céramique. Le jour et le mois figurent sous l’heure. En veille, les chiffres se détachent sur fond noir. Bêta pour Xiaomi Smart Band 10 standard. Rendu et fichier compilé vérifiés. Essai sur bracelet à venir.p�
 com.openblack.map腕上地图	quick_app"	dm1366631*$astrobox-resource-com-openblack-maps2b09b7f8:media/logo.pngB,media/header_wanshang_ditu_1200x800_paid.pngJ地图J离线地图J导航J骑行J徒步J工具RxiaomiZxmb10pb
 force_paidp�
 com.sxm.endfield.cards妙趣游乐	quick_app"	SXM081115*(astrobox-resource-com-sxm-endfield-cards294c3db5:media/logo.pngBmedia/cover.pngJ妙趣游乐J	终末地J	蜃晞芒JsxmJ卡牌游戏J	斗地主J	比大小RxiaomiZxmrw5Z
@@ -4014,8 +4013,7 @@ xmrw5xringZxmrw6b
 force_paidp�
 online.soodok.guwen古汉语词典	quick_app"Soodok*&astrobox-resource-online-soodok-guwen12d5b2784:media/图标-192.pngBmedia/app-a-1200x800.pngJ学生J手环J搜索J古诗J语文J	古汉语J字典J学习J考试J学校J神器RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcbpaidp�
 com.shatangju.play.snow雪人兄弟	quick_app"andros92*)astrobox-resource-com-shatangju-play-snow213339d5:media/icon.pngBmedia/cover.pngJ雪球J动作J闯关RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
-com.pkr.handheld宝可梦肉鸽	quick_app"play3yy*	bkmygv1.22124cda8:media/61319.pngBmedia/63627.jpgJ	快应用J	宝可梦J宝可梦肉鸽J小米手环9ProJ离线J像素JfixedJ小米手环10proJ多人联机Jrw6J小米手环10RxiaomiZxmb9pZxmb10pZxmrw5Zxmrw6Zxmb10Zxmb10nfcZxmb11nfcZxmb11p�
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 com.infatuation.underkeep地牢之下	quick_app"infatuation326*+astrobox-resource-com-infatuation-underkeep2e54c78b:media/band-icon.pngBmedia/cover.pngJ肉鸽J	RoguelikeJ地牢J像素J动作RxiaomiZxmb10pZxmb9pb
 force_paidp�
 com.shatangju.play.ridge越野机车	quick_app"andros92**astrobox-resource-com-shatangju-play-ridge25da50f8:media/icon.pngBmedia/cover.pngJ摩托J竞速J越野RxiaomiZxmrw5Z
@@ -4156,4 +4154,7 @@ xmrw5xringZxmrw6Zxmws3p�
 com.kjsjksjsjaiwjjw.video米环相册	quick_app"33520276q-dotcom*+astrobox-resource-com-kjsjksjsjaiwjjw-video2bd6212a:media/icon_1794060854995.pngB(media/mi-album-cover_v7_1200x800 (1).pngJ视频J相册J手表J手环J图片RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb9pZxmb10pZxmws3Zxmws441Z
 xmws4xringZxmws4Zxmws541Zxmws5b
-force_paidp
+force_paidp�
+com.pkr.handheld宝可梦肉鸽	quick_app"play3yy*	bkmygv1.2271786f8:media/61319.pngBmedia/63627.jpgJ	快应用J	宝可梦J宝可梦肉鸽J小米手环9ProJ离线J像素JfixedJ小米手环10proJ多人联机Jrw6J小米手环10RxiaomiZxmb9pZxmb10pZxmrw5Zxmrw6Zxmb10Zxmb10nfcZxmb11nfcZxmb11p�
+com.hsf.lrusso.angrybirds愤怒的小鸟	quick_app"0233-wu*+astrobox-resource-com-hsf-lrusso-angrybirds2c740e7a:media/logo.pngBmedia/页面 1 (1).pngJ游戏J免费J益智RxiaomiZxmb10pZxmb9pZxmrw5Z
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9p
