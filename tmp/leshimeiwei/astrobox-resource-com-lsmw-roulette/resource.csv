@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.lsmw.roulette,恶魔轮盘赌,quick_app,leshimeiwei,astrobox-resource-com-lsmw-roulette,32dd5cd,media/icon.png,media/cover.jpg,单机;策略;回合制;惊悚;<__NSFW__>,xiaomi,xmrw6,force_paid
