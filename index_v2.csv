@@ -595,7 +595,6 @@ astrolink,AstroLink,canopus,leset0ng,astrolink-release,fc124b6,media/0A02A05BCA1
 979880647998,数字跑步机,watchface,mechanic42d-alt,astrobox-resource-979880647998,e7d891c,media/treadmill-icon.webp,media/treadmill-cover.jpg,数字跑步机;互动表盘;跑步机,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979857714113,米拉奇战记,watchface,liuhua5201314,astrobox-resource-979857714113,f4aa9f0,media/65686.jpg,media/65847.png,游戏;原生应用;对抗;百人大战;流畅运行;米拉奇战记;超级米拉奇战记;好玩;性价比,xiaomi,xmb9;xmb11;xmb11nfc;xmb10p;xmb10nfc;xmb10;xmb9p,force_paid
 game.alex.doomhangar,Ангар,quick_app,Alex-De-Vep,astrobox-resource-game.alex.doomhangar,e852bac,icon.png,cover.png,игры;шутер;аркада,xiaomi,xmb10,
-979842547891,那面墙,watchface,yepan2695-web,that-wall-watchface,d3ebb5f,media/那面墙.png,media/That-Wall-AOD-Smooth-Edge.webp,瓷砖;手写便签;撞色,xiaomi,xmb11nfc;xmb11;xmb10nfc;xmb10,
 979815654766,字长了,watchface,yepan2695-web,allo-bauhaus-watchface,720490a,media/字长了.png,media/Hourform-AstroBox-Three-Colours-AOD.png,字体设计;极简;多配色,xiaomi,xmb11nfc;xmb11;xmb10;xmb10nfc,
 979813281219,Deck 01,watchface,yepan2695-web,deck-01-watchface,f95ccd2,media/Deck-01-Skate-Icon.webp,media/Deck-01-Skate-Cover.webp,复古;滑板;机械,xiaomi,xmb11nfc;xmb11;xmb10;xmb10nfc,force_paid
 com.ydnac.watch.run,熊大快跑,quick_app,sharpice6,astrobox-resource-com-ydnac-watch-run,452f0c5,media/logo.png,media/xd.png,熊大快跑;熊出没;跑酷,xiaomi,xmrw5;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
@@ -775,7 +774,7 @@ com.naoh.paint,腕上画板,quick_app,CHEN-EXE,velapaint,85e04a5,media/paimticon
 com.Dreamqiu.disease,瘟疫公司,quick_app,Dreamqiucn,astrobox-resource-com-dreamqiu-disease,960c942,media/logo.png,media/瘟疫公司 (2) 2.png,游戏;瘟疫公司;小程序,xiaomi;vivo,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb11;xmb10p;xmb11nfc;xmb9;xmb9p;vivowgt2,force_paid
 979872709126,随心超频器,watchface,Kocoe,astrobox-resource-979872709126,51f6aa9,media/1000050797.webp,media/1000050886.jpg,系统;性能优化;超频;系统优化;系统修改;流畅度优化,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb10p;xmb9p,force_paid
 icu.sxm2027.endfield,环上终末地,quick_app,SXM081115,astrobox-resource-icu-sxm2027-endfield,3a31d69,media/logo.png,media/封面.jpg,终末地;陈千语;诀;小刻;蜃晞芒;sxm,xiaomi,xmb10p;xmb9p;xmrw5;xmrw5xring;xmrw6;xmws441;xmws4xring;xmws4;xmws541;xmws5;xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
-com.arknights.spoor.gacha,环上方舟,quick_app,SXM081115,astrobox-resource-com-arknights-spoor-gacha,2065dbc,media/icon.png,media/bbf11867-95ea-48e2-924b-22e90da46442.webp,明日方舟;抽卡模拟;环上方舟;基建系统;理智;望;方舟;Arknight;Arknights;蜃晞芒,xiaomi,xmb10p;xmb9p;xmrw5;xmrw5xring;xmrw6;xmws4xring;xmws441;xmws4;xmws541;xmws5;xmb11;xmb9;xmb10;xmb11nfc;xmb10nfc,force_paid
+com.arknights.spoor.gacha,环上方舟,quick_app,SXM081115,astrobox-resource-com-arknights-spoor-gacha,f6dcaa1,media/icon.png,media/bbf11867-95ea-48e2-924b-22e90da46442.webp,明日方舟;抽卡模拟;环上方舟;基建系统;理智;望;方舟;Arknight;Arknights;蜃晞芒,xiaomi,xmb10p;xmb9p;xmrw5;xmrw5xring;xmrw6;xmws4xring;xmws441;xmws4;xmws541;xmws5;xmb11;xmb9;xmb10;xmb11nfc;xmb10nfc,force_paid
 com.yg.gecko,Gecko,quick_app,sinmyz,astrobox-resource-com-yg-gecko,70cc757,media/6409.png,media/6423.png,游戏;快应用;跑酷;攀爬;热门;动作,xiaomi,xmb9;xmb10;xmrw5;xmws5;xmws4;xmrw5xring;xmrw6;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmws3;xmws4xring;xmws541;xmws441,force_paid
 com.bandbbs.ebook.plus,弦电子书,quick_app,youshen2,astrobox-resource-com-bandbbs-ebook-plus,f8ec58f,media/icon.png,media/Frame 22_small.png,电子书;阅读;阅读器;小说;书籍,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws5;xmb11;xmb11nfc;xmws541,
 com.xiaochong.campus,小宠校园,quick_app,myyouhh,astrobox-resource-com-xiaochong-campus,c34649c,media/logo.png,media/bu.png,养成;宠物;小游戏;史莱姆;动画;像素;Q版;萌宠;萌;可爱;街机;抽卡;回合制;战斗;种田;种植;农场;模拟经营;单机;休闲;治愈;互动;装备;装扮;养殖;小鸡;饲养;家禽,xiaomi,xmb9p;xmb10p,force_paid
@@ -833,7 +832,6 @@ com.skillman.chinesepoetry,中文诗歌,quick_app,QiYongWu,astrobox-resource-com
 nespro,nespro,canopus,oraserz,astrobox-resource-nespro,da41f73,media/icon-512.png,media/nespro · Cover 1200×800.png,nes;模拟器;模块;游戏;canopus,xiaomi,xmb10p,
 com.hz12863.jpdict,日语词典,quick_app,hz12863,astrobox-resource-com-hz12863-jpdict,0fd248b,media/icon.png,media/cover.jpg,日语;词典;学习;离线,xiaomi,xmb9;xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmws4;xmws4xring,
 cc.febthreth.nightescape,《腕上密室：3D夜逃》,quick_app,febthreth,astrobox-resource-cc-febthreth-nightescape,08f4c2c,media/腕上密室-应用图标.png,media/腕上密室-宣传图-3比2-大字版.png,恐怖;解密;烧脑,xiaomi,xmb9p;xmb10p,
-979874172183,原生MC,watchface,cahkcs,yuashengmc,71a51b8,media/mc_icon_circle_128.png,media/promo_3x2_pixel_v203.png,沙盒;像素;联机;创造;生存;开放世界,xiaomi,xmb10;xmb11;xmb10nfc;xmb10p;xmb11nfc;xmb9;xmb9p;xmrw6;xmws4,force_paid
 com.linote.pinrescue,熔金拔针,quick_app,linote99,astrobox-resource-com-linote-pinrescue,f7af81a,media/1000037756.png,media/1000037757.png,游戏;益智;救援;复古,xiaomi,xmb9p;xmb10p,
 com.typheye.wgpro,腕管Pro,quick_app,typheye,astrobox-resource-com-typheye-wgpro,9fbb583,media/icon.webp,media/cover.webp,腕管Pro;工具箱;Typheye,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
 com.shatangju.play.frostball,企鹅大战,quick_app,andros92,astrobox-resource-com-shatangju-play-frostball,ab1ab6b,media/icon.png,media/cover.png,体育;街机;对战,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
@@ -873,8 +871,6 @@ top.wdtngzs.watchcalc,WatchCalc,quick_app,MrJiaGe,astrobox-resource-top-wdtngzs-
 979809540900,鸣潮表盘 第二弹,watchface,lkjhg10576,astrobox-resource-979809540900,20bc35c,media/icon-02.png,media/cover-02.jpg,鸣潮;小米手环10;小米手环11;表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,
 com.meihualu.lianyu,恋狱～月狂病～,quick_app,YHY110926,11116,caee3de,media/恋狱-快应用图标-chibi-512.webp,media/恋狱-3比2封面-1800x1200-简洁版 (1).webp,移植;gal;美少女,xiaomi,xmb9p;xmb10p;xmrw5;xmrw6,force_paid
 rhodesicons,罗德岛终端,res_pack,SXM081115,astrobox-resource-rhodesicons,6a94623,media/icon.png,media/00-cover.jpg,明日方舟;图标包;罗德岛;终端;工业风,xiaomi,xmb10p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p,force_paid
-com.hz12863.poemhigh,高中古诗词,quick_app,hz12863,astrobox-resource-com-hz12863-poemhigh,37eb3e0,media/icon.png,media/cover.jpg,古诗词;高中;语文;学习;离线,xiaomi,xmb10p,
-com.hz12863.krdict,韩语词典,quick_app,hz12863,astrobox-resource-com-hz12863-krdict,7f74759,media/icon.png,media/cover.jpg,韩语;韩语词典;韩汉词典;词典;学习;离线,xiaomi,xmb9p;xmb10p,
 979814441723,鸣潮表盘 第三弹,watchface,lkjhg10576,astrobox-resource-979814441723,e6b9651,media/icon-03.png,media/cover-03.jpg,鸣潮;小米手环10;小米手环11;表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,
 979891128832,鸣潮表盘 第四弹,watchface,lkjhg10576,astrobox-resource-979891128832,b5992a6,media/icon-04.png,media/cover-04.jpg,鸣潮;小米手环10;小米手环11;表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,
 com.shatangju.play.castn,抢水钓线,quick_app,andros92,astrobox-resource-com-shatangju-play-castn,6832c4a,media/icon.png,media/cover.png,钓鱼;休闲;街机,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
@@ -911,3 +907,7 @@ com.qqrt.band,QQRT,quick_app,nanzhi8,astrobox-resource-com-qqrt-band,ba6b8e8,med
 com.kjsjksjsjaiwjjw.video,米环相册,quick_app,33520276q-dotcom,astrobox-resource-com-kjsjksjsjaiwjjw-video,bd6212a,media/icon_1794060854995.png,media/mi-album-cover_v7_1200x800 (1).png,视频;相册;手表;手环;图片,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb9p;xmb10p;xmws3;xmws441;xmws4xring;xmws4;xmws541;xmws5,force_paid
 com.pkr.handheld,宝可梦肉鸽,quick_app,play3yy,bkmygv1.2,71786f8,media/61319.png,media/63627.jpg,快应用;宝可梦;宝可梦肉鸽;小米手环9Pro;离线;像素;fixed;小米手环10pro;多人联机;rw6;小米手环10,xiaomi,xmb9p;xmb10p;xmrw5;xmrw6;xmb10;xmb10nfc;xmb11nfc;xmb11,
 com.hsf.lrusso.angrybirds,愤怒的小鸟,quick_app,0233-wu,astrobox-resource-com-hsf-lrusso-angrybirds,c740e7a,media/logo.png,media/页面 1 (1).png,游戏;免费;益智,xiaomi,xmb10p;xmb9p;xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,
+979842547891,那面墙,watchface,yepan2695-web,that-wall-watchface,7e33741,media/那面墙.png,media/That-Wall-Red.webp,瓷砖;手写便签;撞色,xiaomi,xmb11nfc;xmb11;xmb10nfc;xmb10;xmb9p;xmb10p;xmrw6,
+979874172183,原生MC,watchface,cahkcs,yuashengmc,1e4416f,media/mc_icon_circle_128.png,media/promo_3x2_pixel_v203.png,沙盒;像素;联机;创造;生存;开放世界,xiaomi,xmb10;xmb11;xmb10nfc;xmb10p;xmb11nfc;xmb9;xmb9p;xmrw6;xmws4,force_paid
+com.hz12863.poemhigh,高中古诗词,quick_app,hz12863,astrobox-resource-com-hz12863-poemhigh,8018068,media/icon.png,media/cover.jpg,古诗词;高中;语文;学习;离线,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,
+com.hz12863.krdict,韩语词典,quick_app,hz12863,astrobox-resource-com-hz12863-krdict,22855f5,media/icon.png,media/cover.jpg,韩语;韩语词典;韩汉词典;词典;学习;离线,xiaomi,xmb10;xmb10nfc;xmb9p;xmb10p;xmb11;xmb11nfc,
