@@ -656,7 +656,6 @@ com.18sxb.donare,DONARE,quick_app,18shixianbei,astrobox-resource-com-dsh-donare,
 979882565576,指尖射爆,watchface,play3yy,astrobox-resource-979882565576,4332a7f,media/62937.png,media/62941.jpg,射击;9pro;10pro;fixed,xiaomi,xmb9p,
 979892146055,贪吃蛇大作战,watchface,sharpice6,astrobox-resource-979892146055,fea3127,media/logo.png,media/tcs.png,贪吃蛇;竞技;原生,xiaomi,xmrw6;xmb10;xmb10p;xmb11;xmb9;xmb9p,force_paid
 com.jpf.wrist.schoolcrossing,放学过街,quick_app,jip79078-hash,school-crossing-astrobox,8b58cca,media/icon.png,media/cover.jpg,游戏;休闲;街机;无尽,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
-com.aerostudio.exit8,8号出口,quick_app,infatuation326,astrobox-resource-com-application-watch-exit8,f7c09b2,media/icon_1x1 (1).webp,media/cover_3x2_compressed.webp,8号出口;伪3D;心理悬疑;探索解谜,xiaomi,xmb10p;xmb9p;xmrw5;xmrw5xring;xmrw6,force_paid
 com.keal.fruitmatch,水果消消乐,quick_app,Weal445,shuiguo,f73f660,media/14668.png,media/14614.jpg,消消乐;休闲小游戏;闯关,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb9p;xmb10p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
 com.wristfeed.band,腕读,quick_app,Wildchiken,WristFeed_AstroBox_Release,bab8fb8,media/icon.png,media/cover.png,阅读;RSS;订阅;新闻;离线;免费,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmrw5;xmrw6,
 com.hazenotea.cardbox.watch,天空牌盒,quick_app,HazeNoTea,HNT_CardBox_vela,b502ba8,media/logo256.png,media/大图.png,卡牌;策略;对战;斗地主;蜘蛛纸牌;UNO;骗子酒馆;三国杀;联机,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws4xring;xmws441;xmws4,
@@ -905,3 +904,4 @@ com.shatangju.play.scorched,风向炮战,quick_app,andros92,astrobox-resource-co
 com.shatangju.play.jewelduel,宝石斗士,quick_app,andros92,astrobox-resource-com-shatangju-play-jewelduel,e160ca0,media/icon.png,media/cover.png,消除;对战;策略,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
 979880763654,太空狼人杀,watchface,Solan-486,astrobox-resource-979880763654,8e01d3f,media/太空狼人杀-圆形透明图标-512.png,media/01-封面.jpg,太空狼人杀;原生应用;狼人杀;原生游戏;游戏;推理;悬疑;蓝牙联机;离线,xiaomi,xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
 com.keal.wristfishing,腕上钓鱼,quick_app,Weal445,astrobox-resource-com-keal-wristfishing,7255d1e,media/15303.png,media/15310.png,钓鱼;像素游戏;钓鱼佬;娱乐休闲,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb9p;xmb10p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
+com.aerostudio.exit8,8号出口,quick_app,infatuation326,astrobox-resource-com-application-watch-exit8,9170ddb,media/icon_1x1 (1).webp,media/cover_3x2_compressed.webp,8号出口;伪3D;心理悬疑;探索解谜,xiaomi,xmb10p;xmb9p;xmrw5;xmrw5xring;xmrw6,force_paid
