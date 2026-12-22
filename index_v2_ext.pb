@@ -1,4 +1,4 @@
- u�����9�������([=�~ճ�ۈJ����
+ �T%�*���1h@"߷�G��6L�J���d��@�:�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4132,4 +4132,8 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 com.shatangju.play.microtd微型塔防	quick_app"andros92*,astrobox-resource-com-shatangju-play-microtd20f94b0b:media/icon.pngBmedia/cover.pngJ塔防J策略J休闲RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 com.shatangju.play.trickbowl怪招保龄球	quick_app"andros92*.astrobox-resource-com-shatangju-play-trickbowl2c6f5966:media/icon.pngBmedia/cover.pngJ	保龄球J街机J休闲RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
+com.leshimeiwei.piano真实钢琴	quick_app"leshimeiwei*'astrobox-resource-com-leshimeiwei-piano242eb818:media/icon.pngBmedia/cover.jpgJ钢琴J音乐J乐器J演奏J简谱RxiaomiZxmrw6b
+force_paidp�
+com.shatangju.play.hollow合洞求生	quick_app"andros92*+astrobox-resource-com-shatangju-play-hollow2e9ca20f:media/icon.pngBmedia/cover.pngJ生存J反应J单指RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp
