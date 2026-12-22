@@ -1,4 +1,4 @@
- O��"��;\�oj�0��;,T��F��9��=�
+ ���ir���޼rH�H���YhHe�V;�x54�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4138,4 +4138,6 @@ force_paidp�
 com.shatangju.play.hollow合洞求生	quick_app"andros92*+astrobox-resource-com-shatangju-play-hollow2e9ca20f:media/icon.pngBmedia/cover.pngJ生存J反应J单指RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 com.shatangju.play.scorched风向炮战	quick_app"andros92*-astrobox-resource-com-shatangju-play-scorched20553c2e:media/icon.pngBmedia/cover.pngJ坦克J策略J	回合制RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
+com.shatangju.play.jewelduel宝石斗士	quick_app"andros92*.astrobox-resource-com-shatangju-play-jewelduel2e160ca0:media/icon.pngBmedia/cover.pngJ消除J对战J策略RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp
