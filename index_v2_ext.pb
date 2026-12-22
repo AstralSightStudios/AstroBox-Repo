@@ -1,4 +1,4 @@
- =3�}�����K��'�ѱo15���	G���
+ ��_j)�}�EN�x�C�>v���N!QEj��yJ��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3877,11 +3877,7 @@ force_paidp�
 com.linote.games游戏合集	quick_app"linote99*"astrobox-resource-com-linote-games2dbb0e3f:media/1000037555.pngBmedia/1000037583.pngJ游戏J2048J	贪吃蛇J	井字棋J记忆翻牌RxiaomiZxmb10pZxmb9pp�
 cc.kealnb.turtlesoup恐怖海龟汤	quick_app"Weal445*hgt2901b81a:media/15117.pngBmedia/15100.pngJ	海龟汤J桌游J多人J恐怖悬疑J解谜RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
-force_paidp�
-com.lkjhg.bandboxBandBox	quick_app"
-lkjhg10576*	MiBandBox26204421:media/icon_astrobox.pngB!media/BandBox 头图 1200x800.pngJ	工具箱J小米手环10J免费J小米手环10 ProJ小米手环9 ProRxiaomiZxmb10Zxmb10nfcZxmb10pZxmb9pZxmb11Zxmb11nfcZxmb9Zxmrw5Zxmrw6Z
-xmrw5xringZxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
+force_paidp�
 
 dual_filesMF管理器canopus"xhxvjdg*astrobox-resource-dual_files215f9785:media/logo.pngB.media/871e791c-6f1e-452a-bb13-1c4ad4c38e4e.pngJ文件管理器J文件J模块RxiaomiZxmb10pZxmb9pb
 force_paidp�
@@ -4124,4 +4120,8 @@ xmrw5xringZxmrw6Zxmb10nfcZxmb11nfcZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 madan_alert环间本地日程-通知模块canopus"Sha-ma*astrobox-resource-madan_alert2d7a31fa:media/icon-512.webpBmedia/cover-1200x800.pngJ日程J提醒J效率J工具J离线J本地提醒J时间管理JCanopusJ小米手环10ProRxiaomiZxmb9pZxmb10pb
 force_paidp�
-979823991150FORMA 刻度	watchface"	HavenMark*astrobox-resource-9798239911502393cfd2:media/00_图标_1x1.webpB(media/01_主图_封面_暗绿版_v7.webpJ极简J高级J动态J暗色RxiaomiZxmrw6Zxmb10Zxmb11Zxmb9Zxmb9pZxmb10pp
+979823991150FORMA 刻度	watchface"	HavenMark*astrobox-resource-9798239911502393cfd2:media/00_图标_1x1.webpB(media/01_主图_封面_暗绿版_v7.webpJ极简J高级J动态J暗色RxiaomiZxmrw6Zxmb10Zxmb11Zxmb9Zxmb9pZxmb10pp�
+com.lkjhg.bandboxBandBox	quick_app"
+lkjhg10576*	MiBandBox23bcc133:media/icon_astrobox.pngB!media/BandBox 头图 1200x800.pngJ	工具箱J小米手环10J免费J小米手环10 ProJ小米手环9 ProRxiaomiZxmb10Zxmb10nfcZxmb10pZxmb9pZxmb11Zxmb11nfcZxmb9Zxmrw5Zxmrw6Z
+xmrw5xringZxmws3Z
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p
