@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.hz12863.krdict,韩语词典,quick_app,hz12863,astrobox-resource-com-hz12863-krdict,22855f5,media/icon.png,media/cover.jpg,韩语;韩语词典;韩汉词典;词典;学习;离线,xiaomi,xmb10;xmb10nfc;xmb9p;xmb10p;xmb11;xmb11nfc,
