@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.wrist.tarotdraw.pro,超级塔罗牌,quick_app,corlanri,astrobox-resource-com-wrist-tarotdraw-pro,84e103c,media/香槟金像素星与塔罗牌-2.webp,media/ChatGPT Image 2026年12月22日 22_11_04.webp,塔罗牌;抽卡;趣味;娱乐;占卜;小游戏,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
