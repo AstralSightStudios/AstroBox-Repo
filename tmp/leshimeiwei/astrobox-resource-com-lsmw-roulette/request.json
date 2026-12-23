@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.lsmw.roulette",
+  "base_entry_digest": "37844608a106df8fc475a905d33811731457c6d33ce8d3319e1a836d1f93112d",
+  "base_catalog_commit": "3ffd0eccb66546608c84d18a9464c7a1c1ceb489",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:16:45.653015+08:00",
+    "build_user": "runneradmin"
+  }
+}
