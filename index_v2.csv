@@ -680,7 +680,6 @@ com.komoridev.breakout,打砖块,quick_app,KomoriDev,kovela-breakout,6d8169e,med
 com.komoridev.angrybirds,愤怒的小鸟,quick_app,KomoriDev,kovela-angrybirds,c7cb815,media/logo.png,media/cover.png,游戏;休闲;趣味;童年,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,paid
 com.komoridev.minicraft,Minicraft,quick_app,KomoriDev,kovela-minicraft,e4bc97c,media/logo.png,media/cover.png,像素;生存;沙盒;冒险;建造,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
 bandauth,BandAuth,canopus,qihe114514,astrobox-resource-bandauth,fe16ecd,media/9025.png,media/9023.webp,验证码;验证器;TOTP;模块;原生;canopus;bandauth;auth;2fa,xiaomi,xmb11nfc;xmb11;xmb10p,
-org.keal.betteruno,更好的UNO,quick_app,Weal445,uno,e01b6e2,media/14793.png,media/14792.png,UNO;卡牌;益智;双人,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmb9;xmb11nfc;xmb11;xmb10nfc;xmb10,force_paid
 cn.amakanotwo.qihe,甜蜜女友 2,quick_app,qihe114514,astrobox-resource-cn-amakanotwo-qihe,615939a,media/icon.png,media/头头图.jpg,gal;游戏;galgame;<__NSFW__>,xiaomi,xmrw5;xmrw5xring;xmrw6;xmws5;xmws4;xmws4xring;xmws441;xmws3;xmb9;xmb9p;xmb10p;xmb10nfc;xmb10;xmb11nfc;xmb11;xmws541,force_paid
 com.monobeat.silent,节奏大师,quick_app,huangchengkeqi-spec,astrobox-resource-com-monobeat-silent,ce581cb,media/icon.png,media/e30d58b5-c976-40ba-9ef4-6c418a870c04.png,音游;手速;闯关;反应;小游戏;挑战,xiaomi,xmb10p;xmb9p,
 com.hazenotea.bandlink.watch,环讯,quick_app,HazeNoTea,HNT_BandLink_vela,8e9cd6e,media/方logo.png,media/宣传图.png,通信;工具;蓝牙通信;文字通信,xiaomi,xmb11;xmb11nfc;xmb10p;xmb10;xmb10nfc;xmb9p,
@@ -912,3 +911,4 @@ com.hz12863.krdict,韩语词典,quick_app,hz12863,astrobox-resource-com-hz12863-
 cc.kealnb.memobox,腕上备忘录,quick_app,Weal445,astrobox-resource-cc-kealnb-memobox,f7665d2,media/15465.jpg,media/15463.png,备忘录;笔记本;蓝牙传输;小说本,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb9p;xmb10p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
 appswitcher,AppSwitcher组件,canopus,play3yy,astrobox-resource-appswitcher,badd5af,media/65078.png,media/64827.jpg,模块;侧边栏;fixed;9pro,xiaomi,xmb9p;xmb11;xmb11nfc,force_paid
 top.wdtngzs.watchcalc,WatchCalc,quick_app,MrJiaGe,astrobox-resource-top-wdtngzs-watchcalc,b082c93,media/logo.png,media/WatchCalc-advice.webp,实用工具;高等数学;计算器;方程;矩阵;函数;数学;CAS,xiaomi,xmrw6,force_paid
+org.keal.betteruno,更好的UNO,quick_app,Weal445,uno,6b78003,media/14793.png,media/14792.png,UNO;卡牌;益智;双人,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
