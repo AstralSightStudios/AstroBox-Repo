@@ -778,7 +778,6 @@ com.yeyu.reader,页屿电子书,quick_app,hrk666666,astrobox-resource-com-yeyu-r
 979801230201,喵伴表盘,watchface,jianding24,miaoban-watchface-astrobox-release,2f6a775,media/icon.png,media/cover.jpg,喵伴;免费;小猫;互动;天气;压力;专注;任务;应用联动,xiaomi,xmb9;xmb9p;xmb10;xmb10nfc;xmb10p;xmrw5;xmrw5xring;xmrw6;xmb11;xmb11nfc,
 979808744800,相册表盘 Cupertino,watchface,hrsthrt74,cupertino-wf-for-astrobox,276477d,media/icon.png,media/cover.png,相册表盘;自定义;跳转;表盘;苹果;iOS;拟物;复刻;还原;蓝牙;经典;74,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb10p;xmb9p;xmrw5;xmrw5xring;xmrw6,force_paid
 com.meihualu.xujing,墟境,quick_app,YHY110926,11113,cadbf4a,media/8bb5a958ea1b449a2b4a4b397999f2b9.jpg,media/墟境-封面-3x2.webp,游戏;10p;挂机;修仙,xiaomi,xmb10p;xmb9p,force_paid
-com.meihualu.kimi,君与彼女与彼女之恋,quick_app,YHY110926,11115,6a21763,media/君与彼女-应用图标-512.webp,media/君与彼女-官方加载画面-3x2-1800x1200 (1).webp,gal;美少女;移植,xiaomi,xmb10p;xmb9p,force_paid
 cc.kealnb.worldhistory,世界历史册,quick_app,Weal445,astrobox-resource-cc-kealnb-worldhistory,48de5e9,media/15116.png,media/15113.png,历史;历史事件查询;全球事件,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
 com.linote.games,游戏合集,quick_app,linote99,astrobox-resource-com-linote-games,dbb0e3f,media/1000037555.png,media/1000037583.png,游戏;2048;贪吃蛇;井字棋;记忆翻牌,xiaomi,xmb10p;xmb9p,
 cc.kealnb.turtlesoup,恐怖海龟汤,quick_app,Weal445,hgt,901b81a,media/15117.png,media/15100.png,海龟汤;桌游;多人;恐怖悬疑;解谜,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb9p;xmb10p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
@@ -916,3 +915,4 @@ com.lrc.sparkbox,SparkBox,quick_app,LR-C11,SparkBox,301a742,media/logo.png,media
 com.bantiaoyu.devilgamble,恶魔赌盘,quick_app,bantiaoyugu,com.bantiaoyu.devilgamble_AstroBox_Release,f086a8d,icon.png,cover.jpg,恶魔赌盘;策略;单机;手环游戏;小米手环;Vela快应用,xiaomi,xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p;xmb10p,
 979867148893,LUMEN 心跳,watchface,HavenMark,astrobox-resource-979867148893,e94e4b0,media/00_图标_1x1.webp,media/01_主图_封面.png,极简;心率;动态,xiaomi,xmb9p;xmb10p;xmrw6;xmrw5,
 979885586881,FORMA 折扇,watchface,HavenMark,astrobox-resource-979885586881,4bb8c27,media/00_图标_1x1.webp,media/01_主图_封面.webp,动态;国风;指针;折扇;高定,xiaomi,xmrw6;xmb10p;xmb9p;xmws441;xmws4;xmws541;xmws5,force_paid
+com.migulu.kimikanojo,君与彼女与彼女之恋,quick_app,YHY110926,11115,84f576a,media/圆形封面-新字-书法.webp,media/君与彼女-标题背景-3x2-带标题-书法字体-大字.webp,gal;美少女;移植,xiaomi,xmb10p;xmrw5;xmrw6;xmb9p,force_paid
