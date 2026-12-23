@@ -741,7 +741,6 @@ com.tfdc.aircraft,飞机大战,quick_app,0233-wu,astrobox-resource-com-aircraft-
 com.couriergrid.rider,极速外卖员,quick_app,guoxinyangnb-png,astrobox-resource-com-couriergrid-rider,3e9b1ef,media/10033.png,media/10034.png,跑酷;竞速;休闲,xiaomi,xmrw5xring;xmrw5;xmrw6;xmb10p;xmb9p;xmws5;xmws4,force_paid
 bc_notify,bc_notify,canopus,CHEN-EXE,astrobox-resource-bc_notify,6324e9a,media/logo (2).png,media/bcnor0.png,通知提醒;课程表;小米手环9Pro;小米手环10Pro,xiaomi,xmb9p;xmb10p,
 979849574218,赤刻,watchface,HelloAttachment,Xiaomi_Chike,fa734ed,media/02_icon_192x192.png,media/01_cover_2400x1600.webp,简约;黑红;大数字,xiaomi,xmb10;xmb11,
-io.github.guoxinyang.cike,词课,quick_app,guoxinyangnb-png,astrobox-resource-io-github-guoxinyang-cike,2f95a55,media/10495.png,media/10498.png,单词;学习;免费,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmws5;xmws4,
 com.xufrancisco.wristdisk,腕上云盘,quick_app,33520276q-dotcom,astrobox-resource-com-kjsjksjsjaiwjjw-wristdisk,2cf1701,media/icon.png,media/wristdisk-cover-v3.png,云盘;在线;手表;手环;网盘,xiaomi,xmrw5;xmrw5xring;xmrw6;xmws4;xmws441;xmws4xring;xmws3;xmb9p;xmws541;xmws5,
 com.hazenotea.sheepmatch.watch,羊了个羊,quick_app,HazeNoTea,HNT_SheepMatch_vela,d17b0e3,media/方logo.png,media/封面.webp,消除;解压;闯关,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws4xring;xmws441;xmws4,
 com.leshimeiwei.catfishing,小猫钓鱼,quick_app,leshimeiwei,astrobox-resource-com-leshimeiwei-catfishing,ceee283,media/icon.png,media/cover.jpg,休闲游戏;钓鱼;收集;单机;离线,xiaomi,xmb9p;xmb10p;xmrw5;xmrw6,
@@ -913,3 +912,4 @@ org.keal.betteruno,更好的UNO,quick_app,Weal445,uno,6b78003,media/14793.png,me
 com.infatuation.underkeep,地牢之下,quick_app,infatuation326,astrobox-resource-com-infatuation-underkeep,f18698f,media/band-icon.png,media/cover.png,肉鸽;Roguelike;地牢;像素;动作,xiaomi,xmb10p;xmb9p,force_paid
 com.lrc.sparkbox,SparkBox,quick_app,LR-C11,SparkBox,7da0fbd,media/logo.png,media/1000085586.webp,工具箱;工具;手环工具箱;手表工具箱,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
 979877290111,图文模块Pro,watchface,Qiqi29,astrobox-resource-979877290111,0532900,media/图标 300w.png,media/封面图 900x600.png,简洁;自定义;Watch;模块;高级;Apple,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
+io.github.guoxinyang.cike,词课,quick_app,guoxinyangnb-png,astrobox-resource-io-github-guoxinyang-cike,13b5948,media/10495.png,media/10498.png,单词;学习;免费,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmws5;xmws4;xmb10;xmb11;xmb10nfc;xmb11nfc,
