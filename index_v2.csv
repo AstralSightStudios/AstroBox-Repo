@@ -735,7 +735,6 @@ io.github.guoxinyang.yiyan,片语,quick_app,guoxinyangnb-png,astrobox-resource-i
 com.lsmw.snowride.lite,阿尔托的冒险,quick_app,leshimeiwei,astrobox-resource-com-lsmw-snowride-lite,efc1176,media/icon.png,media/cover.jpg,滑雪;跑酷;单机;休闲;体育,xiaomi,xmrw6,
 com.leshimeiwei.mahjong,腕上麻将,quick_app,leshimeiwei,AstroBox-Repo,3450e5c,media/icon.png,media/cover.jpg,麻将;棋牌;单机;休闲;四川麻将,xiaomi,xmrw6,
 com.ncb.sudoku.astro,环间数独,quick_app,2167351437,astrobox-resource-com-ncb-sudoku-astro,4d01f7d,media/1000184408.webp,media/1000184409.webp,小游戏;数独;蓝牙联机;益智;休闲;数学,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmb9p;xmrw5;xmrw5xring,
-979810558294,像素火影,watchface,xbtnb,astrobox-resource-979810558294,9afb671,media/77230.png,media/77229.jpg,像素;格斗;火影;蓝牙联机;原生,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmrw6;xmb9,force_paid
 979855813564,小懒猫 | Lazy cat,watchface,HelloAttachment,Xiaomi_LazyCat,0f8f106,media/02_icon_192.png,media/01_cover_1200x800_v4.png,猫咪;动物;可爱;动画;简约,xiaomi,xmb10;xmb11,force_paid
 com.sxm.sxgames.daoguan,一起来倒管,quick_app,SXM081115,astrobox-resource-com-sxm-sxgames-daoguan,8ea6598,media/icon.png,media/cb3c3241faeaf2ef615a4341d9edb106.jpg,倒管;休闲益智;液体分类;排行榜;一起来倒管;小米手环10;小米手环9;小米手环10 pro;小米手环11;小米手环9 nfc;小米手环10 nfc;小米手环11 nfc;Redmi Watch;Xiaomi Watch;SX游戏世界,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
 com.sxm.sxgames.humanfollow,人从众,quick_app,SXM081115,astrobox-resource-com-sxm-sxgames-humanfollow,688e25f,media/icon.png,media/人从众-封面.jpg,益智游戏;人从众;小米手环10;rw;精品游戏;SX游戏世界,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
@@ -911,3 +910,4 @@ com.hsf.lrusso.angrybirds,愤怒的小鸟,quick_app,0233-wu,astrobox-resource-co
 979874172183,原生MC,watchface,cahkcs,yuashengmc,1e4416f,media/mc_icon_circle_128.png,media/promo_3x2_pixel_v203.png,沙盒;像素;联机;创造;生存;开放世界,xiaomi,xmb10;xmb11;xmb10nfc;xmb10p;xmb11nfc;xmb9;xmb9p;xmrw6;xmws4,force_paid
 com.hz12863.poemhigh,高中古诗词,quick_app,hz12863,astrobox-resource-com-hz12863-poemhigh,8018068,media/icon.png,media/cover.jpg,古诗词;高中;语文;学习;离线,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,
 com.hz12863.krdict,韩语词典,quick_app,hz12863,astrobox-resource-com-hz12863-krdict,22855f5,media/icon.png,media/cover.jpg,韩语;韩语词典;韩汉词典;词典;学习;离线,xiaomi,xmb10;xmb10nfc;xmb9p;xmb10p;xmb11;xmb11nfc,
+979810558294,像素火影,watchface,xbtnb,astrobox-resource-979810558294,d34daa9,media/77230.png,media/77229.jpg,像素;格斗;火影;蓝牙联机;原生,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmrw6;xmb9,force_paid
