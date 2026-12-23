@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.bantiaoyu.devilgamble",
+  "base_entry_digest": "720a06244e9bd294b242a80c972eac7c98f7c3b76a28207d61a608bd6f5db5f2",
+  "base_catalog_commit": "f84227037ed06aca0c083048f892f12de15fdf99",
+  "client": {
+    "version": "0.5.3",
+    "git_commit_hash": "31faf2b"
+  }
+}
