@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.lrc.sparkbox",
+  "base_entry_digest": "19ad73da73d3fc77af08023824c0ff24fb8252d78888f1fef8560169b3f3ca51",
+  "base_catalog_commit": "ca6ccb46023b774b55a6f741ee093d7e6513c700",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:17:07.568030628+08:00",
+    "build_user": "runner"
+  }
+}
