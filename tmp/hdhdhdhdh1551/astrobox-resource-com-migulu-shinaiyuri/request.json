@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.migulu.shinaiyuri",
+  "base_entry_digest": "1c7f15fd9f1f5114ad11bf70b4201479c3955d7ac124fdfb992b49e7ef7d0dac",
+  "base_catalog_commit": "3ffd0eccb66546608c84d18a9464c7a1c1ceb489",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:17:07.568030628+08:00",
+    "build_user": "runner"
+  }
+}
