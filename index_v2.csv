@@ -865,7 +865,6 @@ com.wristelem.band,腕素,quick_app,Wildchiken,WristElem_AstroBox_Release,2b0dfd
 io.github.infatuation326.kingsimulator,国王模拟器,quick_app,infatuation326,astrobox-resource-com-crownvale-kingdom,29dcf39,media/国王模拟器-128.png,media/国王模拟器-封面-1800x1200.png,模拟经营;剧情决策;模拟;休闲,xiaomi,xmb10p;xmb9p,force_paid
 com.bantiaoyu.devilgamble,恶魔赌盘,quick_app,bantiaoyugu,com.bantiaoyu.devilgamble_AstroBox_Release,91e0ce5,icon.png,cover.jpg,恶魔赌盘;策略;单机;手环游戏;小米手环;Vela快应用,xiaomi,xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc,
 com.xunripic.watch,Xr图库,quick_app,YcFeller,XunriPhoto,80a3c5e,icon.png,cover.png,实用工具;图库;快应用;漫画,xiaomi,xmb9p;xmb10;xmb10nfc;xmrw5;xmrw5xring;xmrw6;xmws4;xmb10p;xmws5,force_paid
-top.wdtngzs.watchcalc,WatchCalc,quick_app,MrJiaGe,astrobox-resource-top-wdtngzs-watchcalc,25242c4,media/logo.png,media/WatchCalc-advice.webp,实用工具;高等数学;计算器,xiaomi,xmrw6,force_paid
 979809540900,鸣潮表盘 第二弹,watchface,lkjhg10576,astrobox-resource-979809540900,20bc35c,media/icon-02.png,media/cover-02.jpg,鸣潮;小米手环10;小米手环11;表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,
 com.meihualu.lianyu,恋狱～月狂病～,quick_app,YHY110926,11116,caee3de,media/恋狱-快应用图标-chibi-512.webp,media/恋狱-3比2封面-1800x1200-简洁版 (1).webp,移植;gal;美少女,xiaomi,xmb9p;xmb10p;xmrw5;xmrw6,force_paid
 rhodesicons,罗德岛终端,res_pack,SXM081115,astrobox-resource-rhodesicons,6a94623,media/icon.png,media/00-cover.jpg,明日方舟;图标包;罗德岛;终端;工业风,xiaomi,xmb10p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p,force_paid
@@ -912,3 +911,4 @@ com.hz12863.krdict,韩语词典,quick_app,hz12863,astrobox-resource-com-hz12863-
 979810558294,像素火影,watchface,xbtnb,astrobox-resource-979810558294,d34daa9,media/77230.png,media/77229.jpg,像素;格斗;火影;蓝牙联机;原生,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmrw6;xmb9,force_paid
 cc.kealnb.memobox,腕上备忘录,quick_app,Weal445,astrobox-resource-cc-kealnb-memobox,f7665d2,media/15465.jpg,media/15463.png,备忘录;笔记本;蓝牙传输;小说本,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb9p;xmb10p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
 appswitcher,AppSwitcher组件,canopus,play3yy,astrobox-resource-appswitcher,badd5af,media/65078.png,media/64827.jpg,模块;侧边栏;fixed;9pro,xiaomi,xmb9p;xmb11;xmb11nfc,force_paid
+top.wdtngzs.watchcalc,WatchCalc,quick_app,MrJiaGe,astrobox-resource-top-wdtngzs-watchcalc,b082c93,media/logo.png,media/WatchCalc-advice.webp,实用工具;高等数学;计算器;方程;矩阵;函数;数学;CAS,xiaomi,xmrw6,force_paid
