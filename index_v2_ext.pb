@@ -1,4 +1,4 @@
- 2Ǯ6*��0�]ʥ�ӕD�a���{�˪�^��
+ �P�Ҕ���I��簒��8���Ϯ�4��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3594,10 +3594,7 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
 force_paidp�
 bandauthBandAuthcanopus"
-qihe114514*astrobox-resource-bandauth2fe16ecd:media/9025.pngBmedia/9023.webpJ	验证码J	验证器JTOTPJ模块J原生JcanopusJbandauthJauthJ2faRxiaomiZxmb11nfcZxmb11Zxmb10pp�
-org.keal.betteruno更好的UNO	quick_app"Weal445*uno2e01b6e2:media/14793.pngBmedia/14792.pngJUNOJ卡牌J益智J双人RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10pZxmb9pZxmb9Zxmb11nfcZxmb11Zxmb10nfcZxmb10b
-force_paidp�
+qihe114514*astrobox-resource-bandauth2fe16ecd:media/9025.pngBmedia/9023.webpJ	验证码J	验证器JTOTPJ模块J原生JcanopusJbandauthJauthJ2faRxiaomiZxmb11nfcZxmb11Zxmb10pp�
 cn.amakanotwo.qihe甜蜜女友 2	quick_app"
 qihe114514*$astrobox-resource-cn-amakanotwo-qihe2615939a:media/icon.pngBmedia/头头图.jpgJgalJ游戏JgalgameJ
 <__NSFW__>RxiaomiZxmrw5Z
@@ -4051,8 +4048,6 @@ force_paidp�
 com.xunripic.watchXr图库	quick_app"YcFeller*
 XunriPhoto280a3c5e:icon.pngB	cover.pngJ实用工具J图库J	快应用J漫画RxiaomiZxmb9pZxmb10Zxmb10nfcZxmrw5Z
 xmrw5xringZxmrw6Zxmws4Zxmb10pZxmws5b
-force_paidp�
-top.wdtngzs.watchcalc	WatchCalc	quick_app"MrJiaGe*'astrobox-resource-top-wdtngzs-watchcalc225242c4:media/logo.pngBmedia/WatchCalc-advice.webpJ实用工具J高等数学J	计算器RxiaomiZxmrw6b
 force_paidp�
 979809540900鸣潮表盘 第二弹	watchface"
 lkjhg10576*astrobox-resource-979809540900220bc35c:media/icon-02.pngBmedia/cover-02.jpgJ鸣潮J小米手环10J小米手环11J表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
@@ -4160,4 +4155,9 @@ force_paidp�
 xmrw5xringZxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
 force_paidp�
 appswitcherAppSwitcher组件canopus"play3yy*astrobox-resource-appswitcher2badd5af:media/65078.pngBmedia/64827.jpgJ模块J	侧边栏JfixedJ9proRxiaomiZxmb9pZxmb11Zxmb11nfcb
+force_paidp�
+top.wdtngzs.watchcalc	WatchCalc	quick_app"MrJiaGe*'astrobox-resource-top-wdtngzs-watchcalc2b082c93:media/logo.pngBmedia/WatchCalc-advice.webpJ实用工具J高等数学J	计算器J方程J矩阵J函数J数学JCASRxiaomiZxmrw6b
+force_paidp�
+org.keal.betteruno更好的UNO	quick_app"Weal445*uno26b78003:media/14793.pngBmedia/14792.pngJUNOJ卡牌J益智J双人RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
 force_paidp
