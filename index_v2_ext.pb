@@ -1,4 +1,4 @@
- ���G]���ńoo�溷L�|��&���h565��
+ �v�3�xx��,�79�3X��j���U�Y[�*���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -989,8 +989,6 @@ force_paidp�
 force_paidp�
 979826103001	大薯条	watchface"imwjh*astrobox-resource-97982610300123b5435b:media/图标.pngBmedia/01_头图_3x2_结果.pngJ薯条J创意JseegoodJ	大数字JAODJ付费J	设计感RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10pZxmb9pb
-force_paidp�
-979877290111图文模块Pro	watchface"Qiqi29*astrobox-resource-97987729011128a9ba8e:media/图标 300w.pngBmedia/封面图 900x600.pngJ简洁J	自定义JWatchJ模块J高级JAppleRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
 979849910571SPLIT SCRIPT	watchface"	DevonStee*astrobox-resource-9798499105712d26fe9e:media/01-icon.pngBmedia/02-cover-v2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J数字J中文数字J彩色J排版JAODJ小米手环表盘J
 Mi Band 10JXiaomi Smart Band 10J小米手环10J
@@ -4163,4 +4161,6 @@ force_paidp�
 force_paidp�
 com.lrc.sparkboxSparkBox	quick_app"LR-C11*SparkBox27da0fbd:media/logo.pngBmedia/1000085586.webpJ	工具箱J工具J手环工具箱J手表工具箱RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
+979877290111图文模块Pro	watchface"Qiqi29*astrobox-resource-97987729011120532900:media/图标 300w.pngBmedia/封面图 900x600.pngJ简洁J	自定义JWatchJ模块J高级JAppleRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
+force_paidp
