@@ -1,4 +1,4 @@
- �v�3�xx��,�79�3X��j���U�Y[�*���
+ �k�Y�N�N�C�n�#zA�q d������
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3749,9 +3749,7 @@ xmrw5xringZxmrw6Zxmb11Zxmb11nfcZxmb9Zxmb9pZxmb10pp�
 xmrw5xringZxmrw5Zxmrw6Zxmb10pZxmb9pZxmws5Zxmws4b
 force_paidp�
 	bc_notify	bc_notifycanopus"CHEN-EXE*astrobox-resource-bc_notify26324e9a:media/logo (2).pngBmedia/bcnor0.pngJ通知提醒J	课程表J小米手环9ProJ小米手环10ProRxiaomiZxmb9pZxmb10pp�
-979849574218赤刻	watchface"HelloAttachment*Xiaomi_Chike2fa734ed:media/02_icon_192x192.pngBmedia/01_cover_2400x1600.webpJ简约J黑红J	大数字RxiaomiZxmb10Zxmb11p�
-io.github.guoxinyang.cike词课	quick_app"guoxinyangnb-png*+astrobox-resource-io-github-guoxinyang-cike22f95a55:media/10495.pngBmedia/10498.pngJ单词J学习J免费RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10pZxmb9pZxmws5Zxmws4p�
+979849574218赤刻	watchface"HelloAttachment*Xiaomi_Chike2fa734ed:media/02_icon_192x192.pngBmedia/01_cover_2400x1600.webpJ简约J黑红J	大数字RxiaomiZxmb10Zxmb11p�
 com.xufrancisco.wristdisk腕上云盘	quick_app"33520276q-dotcom*/astrobox-resource-com-kjsjksjsjaiwjjw-wristdisk22cf1701:media/icon.pngBmedia/wristdisk-cover-v3.pngJ云盘J在线J手表J手环J网盘RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmws4Zxmws441Z
 xmws4xringZxmws3Zxmb9pZxmws541Zxmws5p�
@@ -4163,4 +4161,6 @@ force_paidp�
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 979877290111图文模块Pro	watchface"Qiqi29*astrobox-resource-97987729011120532900:media/图标 300w.pngBmedia/封面图 900x600.pngJ简洁J	自定义JWatchJ模块J高级JAppleRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
-force_paidp
+force_paidp�
+io.github.guoxinyang.cike词课	quick_app"guoxinyangnb-png*+astrobox-resource-io-github-guoxinyang-cike213b5948:media/10495.pngBmedia/10498.pngJ单词J学习J免费RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10pZxmb9pZxmws5Zxmws4Zxmb10Zxmb11Zxmb10nfcZxmb11nfcp
