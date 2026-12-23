@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "cc.kealnb.memobox",
+  "base_entry_digest": "54b49caee255fb215bd9668848f39d3c142637c06f6803ca4d9403b9c2228e67",
+  "base_catalog_commit": "3ffd0eccb66546608c84d18a9464c7a1c1ceb489",
+  "client": {
+    "version": "0.5.1",
+    "git_commit_hash": "1edf221",
+    "build_time": "2026-11-12T23:14:02.109788129+08:00",
+    "build_user": "runner"
+  }
+}
