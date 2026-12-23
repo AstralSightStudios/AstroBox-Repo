@@ -710,7 +710,6 @@ com.jump.tfdc,跳一跳,quick_app,0233-wu,astrobox-resource-com-jump-tfdc,7bf17f
 com.wrist.tarotdraw,塔罗牌抽卡,quick_app,corlanri,astrobox-resource-com-wrist-tarotdraw,e5eccb6,media/图标.png,media/极简塔罗抽牌横幅.webp,塔罗牌;抽卡;小游戏;抽牌;趣味,xiaomi,xmb10;xmb9;xmb11;xmb10nfc;xmb11nfc,
 com.skdkzzx.lzqt,笼中囚徒,quick_app,skdkzzx,lzqt-band,debcdc0,media/icon_512x512.webp,media/lzqt-cover.jpg,原创;密室逃脱;策略;小游戏;单双人;回合制,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
 com.shatangju.puddingpop,布丁弹球,quick_app,andros92,astrobox-resource-com-shatangju-puddingpop,ee8f126,media/icon.png,media/封面.png,弹球;街机;双挡板,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
-979867148893,LUMEN 心跳,watchface,HavenMark,astrobox-resource-979867148893,686429b,media/00_图标_1x1.webp,media/01_主图_封面.png,极简;心率;动态,xiaomi,xmb9p;xmb10p;xmrw6,
 com.shatangju.curvekick,弧线破门,quick_app,andros92,astrobox-resource-com-shatangju-curvekick,a052bc1,media/icon.png,media/封面.png,任意球;双人对战;足球,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
 com.shatangju.catcanteen,猫巷食堂,quick_app,andros92,astrobox-resource-com-shatangju-catcanteen,a961a23,media/icon.png,media/封面.png,经营;烹饪;剧情,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
 com.shatangju.bellnight,月下狸行,quick_app,andros92,astrobox-resource-com-shatangju-bellnight,a9d9c5b,media/icon.png,media/封面.png,潜行;变身;跑酷,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
@@ -916,3 +915,4 @@ com.migulu.hamidashi,常轨脱离,quick_app,hdhdhdhdh1551,astrobox-resource-com-
 com.lsmw.roulette,恶魔轮盘赌,quick_app,leshimeiwei,astrobox-resource-com-lsmw-roulette,ccea95a,media/icon.png,media/cover.jpg,单机;策略;回合制;惊悚;<__NSFW__>;<__NSFW_NO_BLUR__>,xiaomi,xmrw6;xmrw5;xmrw5xring;xmb10p;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
 com.lrc.sparkbox,SparkBox,quick_app,LR-C11,SparkBox,301a742,media/logo.png,media/1000085586.webp,工具箱;工具;手环工具箱;手表工具箱,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
 com.bantiaoyu.devilgamble,恶魔赌盘,quick_app,bantiaoyugu,com.bantiaoyu.devilgamble_AstroBox_Release,f086a8d,icon.png,cover.jpg,恶魔赌盘;策略;单机;手环游戏;小米手环;Vela快应用,xiaomi,xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p;xmb10p,
+979867148893,LUMEN 心跳,watchface,HavenMark,astrobox-resource-979867148893,e94e4b0,media/00_图标_1x1.webp,media/01_主图_封面.png,极简;心率;动态,xiaomi,xmb9p;xmb10p;xmrw6;xmrw5,
