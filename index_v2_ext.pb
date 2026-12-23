@@ -1,6 +1,4 @@
- ;�M�
-�Ʃ5�
-��X�u�H��"W�/J�TƵ��
+ �r�b�ƭe�|�Y��L$�Ю�/i�����
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4017,9 +4015,7 @@ xmws4xringp�
 com.bantiaoyu.liarstavern骗子酒馆	quick_app"bantiaoyugu**com.bantiaoyu.liarstavern_AstroBox_Release284a2270:icon.pngB	cover.pngJ骗子酒馆J推理J手环游戏J小米手环J红米手表J小米手表JVela快应用RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmrw5Zxmrw6Zxmws3Zxmws4Z
 xmws4xringZxmws441Zxmws5Zxmws541p�
 com.kozin.lyrics腕上歌词本	quick_app"laomandakkkk*"astrobox-resource-com-kozin-lyrics2a20b4df:media/icon.pngB:media/腕上歌词本_头图_v21_2400x1600高分辨率.pngJ歌词J工具J	歌词本J音乐J免费RxiaomiZxmrw5Zxmb9pZxmws3Zxmws4Z
-xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9p�
-979885586881FORMA 折扇	watchface"	HavenMark*astrobox-resource-97988558688122afd9c9:media/00_图标_1x1.webpBmedia/01_主图_封面.webpJ动态J国风J指针J折扇J高定RxiaomiZxmrw6Zxmb10pZxmb9pZxmws441Zxmws4Zxmws541Zxmws5b
-force_paidp�
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9p�
 979802740254LUMEN 天色	watchface"	HavenMark*astrobox-resource-9798027402542e7cbabc:media/00_图标_1x1.webpBBmedia/01_主图_天色_AstroBox_深蓝黑框_实装表盘_3x2.webpJ极简J动态J天气RxiaomiZxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pZxmb10nfcZxmb11nfcb
 force_paidp�
 com.wristelem.band腕素	quick_app"
@@ -4175,4 +4171,6 @@ force_paidp�
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 com.bantiaoyu.devilgamble恶魔赌盘	quick_app"bantiaoyugu**com.bantiaoyu.devilgamble_AstroBox_Release2f086a8d:icon.pngB	cover.jpgJ恶魔赌盘J策略J单机J手环游戏J小米手环JVela快应用RxiaomiZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pp�
-979867148893LUMEN 心跳	watchface"	HavenMark*astrobox-resource-9798671488932e94e4b0:media/00_图标_1x1.webpBmedia/01_主图_封面.pngJ极简J心率J动态RxiaomiZxmb9pZxmb10pZxmrw6Zxmrw5p
+979867148893LUMEN 心跳	watchface"	HavenMark*astrobox-resource-9798671488932e94e4b0:media/00_图标_1x1.webpBmedia/01_主图_封面.pngJ极简J心率J动态RxiaomiZxmb9pZxmb10pZxmrw6Zxmrw5p�
+979885586881FORMA 折扇	watchface"	HavenMark*astrobox-resource-97988558688124bb8c27:media/00_图标_1x1.webpBmedia/01_主图_封面.webpJ动态J国风J指针J折扇J高定RxiaomiZxmrw6Zxmb10pZxmb9pZxmws441Zxmws4Zxmws541Zxmws5b
+force_paidp
