@@ -1,4 +1,4 @@
- �r�b�ƭe�|�Y��L$�Ю�/i�����
+ �I���U��BD{(t��0�	�\k��k�닉�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3843,8 +3843,6 @@ xmrw5xringZxmrw6Zxmb11Zxmb11nfcp�
 xmrw5xringZxmrw6b
 force_paidp�
 com.meihualu.xujing墟境	quick_app"	YHY110926*111132cadbf4a:*media/8bb5a958ea1b449a2b4a4b397999f2b9.jpgBmedia/墟境-封面-3x2.webpJ游戏J10pJ挂机J修仙RxiaomiZxmb10pZxmb9pb
-force_paidp�
-com.meihualu.kimi君与彼女与彼女之恋	quick_app"	YHY110926*1111526a21763:(media/君与彼女-应用图标-512.webpB<media/君与彼女-官方加载画面-3x2-1800x1200 (1).webpJgalJ	美少女J移植RxiaomiZxmb10pZxmb9pb
 force_paidp�
 cc.kealnb.worldhistory世界历史册	quick_app"Weal445*(astrobox-resource-cc-kealnb-worldhistory248de5e9:media/15116.pngBmedia/15113.pngJ历史J历史事件查询J全球事件RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
@@ -4173,4 +4171,6 @@ xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 com.bantiaoyu.devilgamble恶魔赌盘	quick_app"bantiaoyugu**com.bantiaoyu.devilgamble_AstroBox_Release2f086a8d:icon.pngB	cover.jpgJ恶魔赌盘J策略J单机J手环游戏J小米手环JVela快应用RxiaomiZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pp�
 979867148893LUMEN 心跳	watchface"	HavenMark*astrobox-resource-9798671488932e94e4b0:media/00_图标_1x1.webpBmedia/01_主图_封面.pngJ极简J心率J动态RxiaomiZxmb9pZxmb10pZxmrw6Zxmrw5p�
 979885586881FORMA 折扇	watchface"	HavenMark*astrobox-resource-97988558688124bb8c27:media/00_图标_1x1.webpBmedia/01_主图_封面.webpJ动态J国风J指针J折扇J高定RxiaomiZxmrw6Zxmb10pZxmb9pZxmws441Zxmws4Zxmws541Zxmws5b
+force_paidp�
+com.migulu.kimikanojo君与彼女与彼女之恋	quick_app"	YHY110926*11115284f576a:%media/圆形封面-新字-书法.webpBFmedia/君与彼女-标题背景-3x2-带标题-书法字体-大字.webpJgalJ	美少女J移植RxiaomiZxmb10pZxmrw5Zxmrw6Zxmb9pb
 force_paidp
