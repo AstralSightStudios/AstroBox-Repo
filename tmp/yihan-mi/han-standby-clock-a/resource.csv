@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+979828753818,HAN待机时钟动态版,watchface,Yihan-MI,han-standby-clock-a,0150f83,media/7746.webp,media/7756.png,表盘;动态表盘;RedmiWatch6,xiaomi,xmrw6,force_paid
