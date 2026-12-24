@@ -1,4 +1,6 @@
- ��H����)\4m����#w�e?����a2g��
+ ;
+�$G�������KD�����
+Kzg�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1713,7 +1715,7 @@ force_paidp�
 979830970243Mirror Flow	watchface"auberdominique23-hash*
 Mirrorflow2406379e:media/1000020500.pngBmedia/1000019566.pngJ液态玻璃J桌面J	大数字J时间感知RxiaomiZxmb9pZxmb10pb
 force_paidp�
-com.k1al.phrasetrans环间短语	quick_app"Weal445*duanyu259732d2:media/13615.jpgBmedia/13720.jpgJ英语J短语J翻译J词典RxiaomiZxmrw5Z
+com.k1al.phrasetrans环间短语	quick_app"Weal445*duanyu2b63b20b:media/13615.jpgBmedia/13720.jpgJ英语J短语J翻译J词典RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
 force_paidp�
 com.migulu.katawa片轮少女	quick_app"hdhdhdhdh1551*#astrobox-resource-com-migulu-katawa24b27539:media/25413.pngBmedia/25437.jpgJgalJ	快应用J游戏RxiaomiZxmb9pZxmb10pZxmws3Zxmws4Zxmws5Zxmb9Zxmb11Zxmb10Zxmb10nfcZxmb11nfcp�
@@ -4033,10 +4035,7 @@ lkjhg10576*astrobox-resource-9798144417232e6b9651:media/icon-03.pngBmedia/co
 979891128832鸣潮表盘 第四弹	watchface"
 lkjhg10576*astrobox-resource-9798911288322b5992a6:media/icon-04.pngBmedia/cover-04.jpgJ鸣潮J小米手环10J小米手环11J表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
 com.shatangju.play.castn抢水钓线	quick_app"andros92**astrobox-resource-com-shatangju-play-castn26832c4a:media/icon.pngBmedia/cover.pngJ钓鱼J休闲J街机RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
-com.cxbloxorz.quickapp滚动方块	quick_app"yamu81663-dot*(astrobox-resource-com-cxbloxorz-quickapp2e2b164b:$media/无标题15_20261220003438.pngB$media/无标题14_20261219222048.pngJ	快应用J游戏J伪3DJAI制品JBloxorzJfreeRxiaomiZxmb9pZxmb10pZxmb10Zxmb11Zxmrw5Z
-xmrw5xringZxmrw6Zxmb10nfcZxmb11nfcZxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 madan_alert环间本地日程-通知模块canopus"Sha-ma*astrobox-resource-madan_alert2d7a31fa:media/icon-512.webpBmedia/cover-1200x800.pngJ日程J提醒J效率J工具J离线J本地提醒J时间管理JCanopusJ小米手环10ProRxiaomiZxmb9pZxmb10pb
 force_paidp�
 979823991150FORMA 刻度	watchface"	HavenMark*astrobox-resource-9798239911502393cfd2:media/00_图标_1x1.webpB(media/01_主图_封面_暗绿版_v7.webpJ极简J高级J动态J暗色RxiaomiZxmrw6Zxmb10Zxmb11Zxmb9Zxmb9pZxmb10pp�
@@ -4180,4 +4179,7 @@ xmws4xringZxmws4Zxmws541Zxmws5b
 force_paidp�
 cc.kealnb.memobox腕上备忘录	quick_app"Weal445*#astrobox-resource-cc-kealnb-memobox2cf0a2d4:media/15465.jpgBmedia/15463.pngJ	备忘录J	笔记本J蓝牙传输J	小说本RxiaomiZ
 xmrw5xringZxmrw6Zxmrw5Zxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
-force_paidp
+force_paidp�
+com.cxbloxorz.quickapp滚动方块	quick_app"yamu81663-dot*(astrobox-resource-com-cxbloxorz-quickapp2e3a8885:$media/无标题15_20261220003438.pngB$media/无标题14_20261219222048.pngJ	快应用J游戏J伪3DJAI制品JBloxorzJfreeRxiaomiZxmb9pZxmb10pZxmb10Zxmb11Zxmrw5Z
+xmrw5xringZxmrw6Zxmb10nfcZxmb11nfcZxmws3Z
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p
