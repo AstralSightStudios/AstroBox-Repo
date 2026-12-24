@@ -1,5 +1,4 @@
- uKV&�71��B�*j"ķ��
-N5��ג�1LU�
+ ]�O'�j��zO5b��_�먫@>�e��2�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4169,10 +4168,7 @@ xmws4xringZxmws4Zxmws541Zxmws5b
 force_paidp�
 cc.kealnb.memobox腕上备忘录	quick_app"Weal445*#astrobox-resource-cc-kealnb-memobox2cf0a2d4:media/15465.jpgBmedia/15463.pngJ	备忘录J	笔记本J蓝牙传输J	小说本RxiaomiZ
 xmrw5xringZxmrw6Zxmrw5Zxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
-force_paidp�
-com.cxbloxorz.quickapp滚动方块	quick_app"yamu81663-dot*(astrobox-resource-com-cxbloxorz-quickapp2e3a8885:$media/无标题15_20261220003438.pngB$media/无标题14_20261219222048.pngJ	快应用J游戏J伪3DJAI制品JBloxorzJfreeRxiaomiZxmb9pZxmb10pZxmb10Zxmb11Zxmrw5Z
-xmrw5xringZxmrw6Zxmb10nfcZxmb11nfcZxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
+force_paidp�
 979856279895	泡泡龙	watchface"myyouhh*astrobox-resource-9798562798952cd9fb9b:media/333.jpgBmedia/021.webpJ	泡泡龙J	打泡泡J原生应用J原生J泡泡RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb9Zxmb9pb
 force_paidp�
 979821471859超级橘喵播放器	watchface"wyq94nb-code*super-orange-cat-player-release297a5dbb:'media/nikugirl_mint_player_icon_100.pngBmedia/切图 3 (3).pngJ音乐J视频J	播放器J播放J短剧J休闲JMP4JMP3J橘喵J超级橘喵播放器J喵喵RxiaomiZxmb10pZxmb11Zxmb11nfcZxmb10Zxmb10nfcZxmb9pb
@@ -4181,4 +4177,7 @@ force_paidp�
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 979880763654太空狼人杀	watchface"	Solan-486*astrobox-resource-97988076365427aef401:0media/太空狼人杀-圆形透明图标-512.pngBmedia/Frame 327 (2).jpgJ太空狼人杀J原生应用J	狼人杀J原生游戏J游戏J推理J悬疑J蓝牙联机J离线RxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
-force_paidp
+force_paidp�
+com.cxbloxorz.quickapp滚动方块	quick_app"yamu81663-dot*(astrobox-resource-com-cxbloxorz-quickapp2dacf871:$media/无标题15_20261220003438.pngB$media/无标题14_20261219222048.pngJ	快应用J游戏J伪3DJAI制品JBloxorzJfreeRxiaomiZxmb9pZxmb10pZxmb10Zxmb11Zxmrw5Z
+xmrw5xringZxmrw6Zxmb10nfcZxmb11nfcZxmws3Z
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5Zxmb9p
