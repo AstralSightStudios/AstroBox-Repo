@@ -1,4 +1,4 @@
- ���jJ���/��~l\�G�<t�q^�@�
+ ��H����)\4m����#w�e?����a2g��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4132,10 +4132,7 @@ force_paidp�
 xmrw5xringZxmrw6Zxmb10pZxmb9pZxmws5Zxmws4Zxmb10Zxmb11Zxmb10nfcZxmb11nfcp�
 com.typheye.wgpro	腕管Pro	quick_app"typheye*#astrobox-resource-com-typheye-wgpro203a20d8:media/icon.webpBmedia/cover.webpJ	腕管ProJ	工具箱JTypheyeRxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
-cc.kealnb.memobox腕上备忘录	quick_app"Weal445*#astrobox-resource-cc-kealnb-memobox231eaa11:media/15465.jpgBmedia/15463.pngJ	备忘录J	笔记本J蓝牙传输J	小说本RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
-force_paidp�
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 com.whitebearovo.dolingo多鄰單詞	quick_app"whitebearovo**astrobox-resource-com-whitebearovo-dolingo2efe890c:media/app-logo.pngBmedia/cover-3x2.webpJ學習J英語J實用RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
@@ -4180,4 +4177,7 @@ force_paidp�
 com.kjsjksjsjaiwjjw.video米环相册	quick_app"33520276q-dotcom*+astrobox-resource-com-kjsjksjsjaiwjjw-video2185d66d:media/icon_1794060854995.pngB(media/mi-album-cover_v7_1200x800 (1).pngJ视频J相册J手表J手环J图片RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb9pZxmb10pZxmws3Zxmws441Z
 xmws4xringZxmws4Zxmws541Zxmws5b
+force_paidp�
+cc.kealnb.memobox腕上备忘录	quick_app"Weal445*#astrobox-resource-cc-kealnb-memobox2cf0a2d4:media/15465.jpgBmedia/15463.pngJ	备忘录J	笔记本J蓝牙传输J	小说本RxiaomiZ
+xmrw5xringZxmrw6Zxmrw5Zxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
 force_paidp
