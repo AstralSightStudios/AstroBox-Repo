@@ -1,4 +1,4 @@
- j�1A9q��6�o�핌 B�b?���c%�c�
+ "�����jGz��%@.�8��9��YNwyiy�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4013,9 +4013,7 @@ xmws4xringp�
 com.bantiaoyu.liarstavern骗子酒馆	quick_app"bantiaoyugu**com.bantiaoyu.liarstavern_AstroBox_Release284a2270:icon.pngB	cover.pngJ骗子酒馆J推理J手环游戏J小米手环J红米手表J小米手表JVela快应用RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmrw5Zxmrw6Zxmws3Zxmws4Z
 xmws4xringZxmws441Zxmws5Zxmws541p�
 com.kozin.lyrics腕上歌词本	quick_app"laomandakkkk*"astrobox-resource-com-kozin-lyrics2a20b4df:media/icon.pngB:media/腕上歌词本_头图_v21_2400x1600高分辨率.pngJ歌词J工具J	歌词本J音乐J免费RxiaomiZxmrw5Zxmb9pZxmws3Zxmws4Z
-xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9p�
-979802740254LUMEN 天色	watchface"	HavenMark*astrobox-resource-9798027402542e7cbabc:media/00_图标_1x1.webpBBmedia/01_主图_天色_AstroBox_深蓝黑框_实装表盘_3x2.webpJ极简J动态J天气RxiaomiZxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pZxmb10nfcZxmb11nfcb
-force_paidp�
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9p�
 com.wristelem.band腕素	quick_app"
 Wildchiken*WristElem_AstroBox_Release22b0dfdd:media/icon.pngBmedia/cover.pngJ离线J免费J化学J物理J学习J元素周期表RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmrw5Zxmrw6p�
 &io.github.infatuation326.kingsimulator国王模拟器	quick_app"infatuation326*'astrobox-resource-com-crownvale-kingdom229dcf39:media/国王模拟器-128.pngB*media/国王模拟器-封面-1800x1200.pngJ模拟经营J剧情决策J模拟J休闲RxiaomiZxmb10pZxmb9pb
@@ -4180,4 +4178,6 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
 force_paidp�
 com.leshimeiwei.pool真实桌球	quick_app"leshimeiwei*'astrobox-resource-com-leshi-pool-watch6267e8f1c:icon.pngB	cover.jpgJ桌球J台球J	斯诺克J体育J单机游戏RxiaomiZxmrw6Zxmrw5Z
-xmrw5xringZxmws5Zxmws541Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9p
+xmrw5xringZxmws5Zxmws541Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9p�
+979802740254LUMEN 天色	watchface"	HavenMark*astrobox-resource-97980274025429a7d87c:media/00_图标_1x1.webpBBmedia/01_主图_天色_AstroBox_深蓝黑框_实装表盘_3x2.webpJ极简J动态J天气RxiaomiZxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pZxmb10nfcZxmb11nfcb
+force_paidp
