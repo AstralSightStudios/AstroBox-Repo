@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "appswitcher",
+  "base_entry_digest": "a07060950360fc56d7d54d42eb6ea6222ba374eaec7c9d94cd428d0dc7027201",
+  "base_catalog_commit": "4ee017af751e8e129dc3beece80b3b006de982ad",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:17:07.568030628+08:00",
+    "build_user": "runner"
+  }
+}
