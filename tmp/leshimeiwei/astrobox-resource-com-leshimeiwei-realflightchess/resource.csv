@@ -1,2 +1,0 @@
-id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-com.leshimeiwei.realflightchess,真实飞行棋,quick_app,leshimeiwei,astrobox-resource-com-leshimeiwei-realflightchess,5ce8eba,media/icon.png,media/cover.webp,回合制;飞行棋;桌游;同屏多人;休闲,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmws541;xmws5,force_paid
