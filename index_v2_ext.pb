@@ -1,4 +1,4 @@
- o���-�	�C-D�K2����ۇE�3��B��b��
+ V���	�<_90�ߓz=���uD�.:u�����
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4114,7 +4114,7 @@ force_paidp�
 force_paidp�
 appswitcherAppSwitcher组件canopus"play3yy*astrobox-resource-appswitcher2badd5af:media/65078.pngBmedia/64827.jpgJ模块J	侧边栏JfixedJ9proRxiaomiZxmb9pZxmb11Zxmb11nfcb
 force_paidp�
-top.wdtngzs.watchcalc	WatchCalc	quick_app"MrJiaGe*'astrobox-resource-top-wdtngzs-watchcalc2b082c93:media/logo.pngBmedia/WatchCalc-advice.webpJ实用工具J高等数学J	计算器J方程J矩阵J函数J数学JCASRxiaomiZxmrw6b
+top.wdtngzs.watchcalc	WatchCalc	quick_app"MrJiaGe*'astrobox-resource-top-wdtngzs-watchcalc245c5ef7:media/logo.pngBmedia/WatchCalc-advice.webpJ实用工具J高等数学J	计算器J方程J矩阵J函数J数学JCASRxiaomiZxmrw6b
 force_paidp�
 org.keal.betteruno更好的UNO	quick_app"Weal445*uno26b78003:media/14793.pngBmedia/14792.pngJUNOJ卡牌J益智J双人RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
