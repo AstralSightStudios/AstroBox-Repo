@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-979828369083,星光下的球场,watchface,HelloAttachment,Xiaomi_SC,89c1228,media/icon_v1_192x192.png,media/cover_v4_night_court_1200x800.webp,篮球;星空;运动;动态表盘;数码管;计分板;简笔画;火柴人,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
+979828369083,星光球场,watchface,HelloAttachment,Xiaomi_SC,ad830c6,media/icon_v4_192x192.png,media/cover_v26_1200x800.webp,篮球;星空;运动;动态表盘;数码管;计分板;简笔画;火柴人,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
