@@ -1,4 +1,4 @@
- )+l�ȳ��iT�Y>U�b�¶(R~�������
+ �j��+2�ɇ��Ӄ�UX,���ҳZ���>��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4190,4 +4190,6 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
 force_paidp�
 com.leshimeiwei.realflightchess真实飞行棋	quick_app"leshimeiwei*1astrobox-resource-com-leshimeiwei-realflightchess25ce8eba:media/icon.pngBmedia/cover.webpJ	回合制J	飞行棋J桌游J同屏多人J休闲RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10pZxmws541Zxmws5b
+force_paidp�
+979880488713	微互传	watchface"DDlhy*astrobox-resource-9798804887132baf6080:*media/0456c33633a7fd7e01c1368354bd9ed0.pngBmedia/下载 (2).webpJ传输J	传文件J文件J蓝牙J原生RxiaomiZxmb10pb
 force_paidp
