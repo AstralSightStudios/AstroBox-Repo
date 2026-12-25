@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.naoh.paint",
+  "base_entry_digest": "3eec2bcccb2062da5cc9eea785df2bbe1cb6d1325f3abd48e2ff032d7f788206",
+  "base_catalog_commit": "f4c9723cc561d7fd2467df90a412ecafa3d4fc97",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "e6b30e3",
+    "build_time": "2026-12-23T17:06:40.208263016+08:00",
+    "build_user": "runner"
+  }
+}
