@@ -454,7 +454,6 @@ com.xbmn.midnightwatch,熊出没午夜后宫,quick_app,xbtnb,astrobox-resource-c
 979820627644,SnapUI-照片表盘,watchface,Hobjl-lian,astrobox-resource-979820627644,fb4f0ba,media/icons.png,media/Ab头图1.jpg,Hobjl;表盘;照片表盘;相册表盘;多样式,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb9;xmb9p;xmb11;xmb11nfc,force_paid
 979810071001,萌宠营地,watchface,jianding24,pet-squad-companion-astrobox-release,dd9091a,media/icon.png,media/cover.jpg,萌宠;免费;营地;日夜;息屏;应用联动,xiaomi,xmb9;xmb9p;xmb10;xmb10nfc;xmb10p;xmrw6;xmb11;xmb11nfc,
 979837545041,DOOM LAUNCHER,watchface,IRKBI,doom-launcher,c6ed5dc,media/icon.png,media/IMG_20261120_190504.png,doom;游戏;原生;付费,xiaomi,xmb10p,force_paid
-979830970243,Mirror Flow,watchface,auberdominique23-hash,Mirrorflow,406379e,media/1000020500.png,media/1000019566.png,液态玻璃;桌面;大数字;时间感知,xiaomi,xmb9p;xmb10p,force_paid
 com.k1al.phrasetrans,环间短语,quick_app,Weal445,duanyu,b63b20b,media/13615.jpg,media/13720.jpg,英语;短语;翻译;词典,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
 com.migulu.katawa,片轮少女,quick_app,hdhdhdhdh1551,astrobox-resource-com-migulu-katawa,4b27539,media/25413.png,media/25437.jpg,gal;快应用;游戏,xiaomi,xmb9p;xmb10p;xmws3;xmws4;xmws5;xmb9;xmb11;xmb10;xmb10nfc;xmb11nfc,
 com.zzh.glassnotes,流沙记事本,quick_app,Augus-robot,astrobox-resource-com-zzh-glassclock,3eed9d8,media/上架图标_1x1_1024.png,media/上架封面_3x2_1536x1024.png,工具;计时器;美化;校园,xiaomi,xmb10p;xmb9p,
@@ -938,3 +937,4 @@ com.komoridev.watermelon,合成大西瓜,quick_app,KomoriDev,kovela-watermelon,c
 cc.kealnb.yanggrass,羊了个羊,quick_app,Weal445,astrobox-resource-cc-kealnb-yanggrass,985e0c2,media/羊了个羊-主图标.png,media/羊了个羊-宣传图.png,羊了个羊;三消;卡通;卡牌;策略解谜,xiaomi,xmrw5xring;xmrw6;xmrw5;xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
 com.meihualu.lianyu,恋狱～月狂病～,quick_app,YHY110926,11116,38d2a86,media/恋狱-快应用图标-chibi-512.webp,media/恋狱-3比2封面-1800x1200-简洁版 (1).webp,移植;gal;美少女,xiaomi,xmb9p;xmb10p;xmrw5;xmrw6,force_paid
 com.cxbloxorz.quickapp,滚动方块,quick_app,yamu81663-dot,astrobox-resource-com-cxbloxorz-quickapp,658874f,media/无标题15_20261225222949.png,media/无标题26_20261225231847.png,快应用;游戏;伪3D;AI制品;Bloxorz;free,xiaomi,xmb9p;xmb10p;xmb10;xmb11;xmrw5;xmrw5xring;xmrw6;xmb10nfc;xmb11nfc;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5;xmb9,
+979830970243,Mirror Flow,watchface,auberdominique23-hash,Mirrorflow,24a08bd,media/1000020500.png,media/1000019566.png,液态玻璃;桌面;大数字;时间感知,xiaomi,xmb9p;xmb10p,force_paid
