@@ -1,4 +1,4 @@
- R��u����_�������$������w���
+ :p<��}�����������,��B��J��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4230,4 +4230,6 @@ force_paidp�
 com.tuohai.fruitcatchMC接接乐	quick_app"guoxinyangnb-png*'astrobox-resource-com-tuohai-fruitcatch26c6880c:media/11818.pngBmedia/11905.jpgJmcJ我的世界J休闲RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10pZxmb9pZxmws4Zxmws5b
 force_paidp�
-com.dixian.bandlink锦书	quick_app"dixiannb*jinshu289ba3ef:media/1000026645.pngBmedia/1000026903.webpJ手环互联J手环互聊J社交J	点对点J蓝牙直连RxiaomiZxmb10pZxmb9pZxmb11Zxmb10Zxmb10nfcZxmb11nfcp
+com.dixian.bandlink锦书	quick_app"dixiannb*jinshu289ba3ef:media/1000026645.pngBmedia/1000026903.webpJ手环互联J手环互聊J社交J	点对点J蓝牙直连RxiaomiZxmb10pZxmb9pZxmb11Zxmb10Zxmb10nfcZxmb11nfcp�
+979804187100精确时图	watchface"onetwotheregogo-dot*astrobox-resource-9798041871002461dfcb:4media/ChatGPT 图像 2026年12月25日 23_01_49.webpB)media/精准时图-钛银屏幕特写.pngJ
+AppleWatchJ小米手环J移植RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcp
