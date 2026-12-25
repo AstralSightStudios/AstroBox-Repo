@@ -27,7 +27,7 @@ AstroBox的官方软件源仓库
 可参见[《AstroBox 官方社区源资源审核标准》](assets/docs/review_standards.docx)
 
 ## 资源创作者社区
-可加入此[QQ群](https://qm.qq.com/q/XVnT5deGiW)
+可加入此QQ群
 
 ## 徽标链接
 我们提供了多种"Get it on AstroBox"徽标以便您放置在您的资源发布页、帖子中，用户点击该徽标后能快速跳转至AstroBox应用内下载资源：
