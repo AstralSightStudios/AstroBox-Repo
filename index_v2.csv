@@ -118,7 +118,6 @@ com.lst.bandtotp,BandTOTP,quick_app,leset0ng,astrobox-res-bandtotp,6887109,media
 com.yxin.mijia5,米家遥控器,quick_app,yxinstu,mijia-Astrobox,a6e1452,media/1000012179.png,media/1000012178.png,实用工具;智能家居;遥控;米家,xiaomi,xmb9p;xmws3;xmws4;xmws4xring;xmrw5;xmrw5xring;xmrw6,
 979811451483,「忆」UI焕新版-相册表盘,watchface,AL-1S-hash,astrobox-resource-979811451483,65e84eb,media/1000034131.png,media/1000034113.png,表盘;忆;相册表盘,xiaomi,xmb10p;xmrw6;xmb9;xmb10nfc;xmb10;xmb9p,force_paid
 9798200001981,「迷幻」,watchface,AL-1S-hash,astrobox-resource-9798200001981,9766b5c,media/1000034208.png,media/1000034207.png,EVOA;孤星计划;极简;长虹玻璃;弥散;艺术,xiaomi,xmb9;xmrw6;xmb10p;xmb9p;xmb10nfc;xmb10,force_paid
-979808743900,COMPASS,watchface,hrsthrt74,compass-for-astrobox,1fe82c6,icon.png,cover.png,compass;mc;我的世界;minecraft;动态,xiaomi,xmws5;xmb10p;xmrw6,
 com.kevin.en,腕上单词,quick_app,AzumaChiaki,BandEnglish_ab,cd1f6de,media/logo.png,media/1F875E8E852367FCD000EF12817375C6.jpg,英语;单词;学习;工具,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb9;xmb10p;xmb9p;xmb11;xmb11nfc,force_paid
 979811130359,天归 - 天容万象 星途终归,watchface,auberdominique23-hash,979811130359_AstroBox_Release,4875f37,矩形 1.png,MasterGo 封面 16_9 - 2.png,二次元表盘;课程表;lua表盘,xiaomi,xmb9p;xmb10p,force_paid
 con.Dreamqiu.AngryBalls,愤怒的小球,quick_app,Dreamqiucn,angryballs-Astrobox,45cdde2,logo.png,preview1.png,游戏;2d;休闲,xiaomi,xmb9p;xmb9;xmb10;xmb10nfc,force_paid
@@ -937,3 +936,4 @@ top.zhsdev.ringchat,环上交流,quick_app,ZIserver,ringchat,2f584db,media/icon-
 979834909917,Turbo 3 Cockpit,watchface,JamClancy,astrobox-resource-979834909917,999a005,media/icon.png,media/cover.jpg,数字表盘;赛车仪表;大数字;心率;步数;电量;息屏显示,xiaomi,xmb10p,
 979881190057,Luce,watchface,JamClancy,astrobox-resource-979881190057,96bf686,media/icon.png,media/cover.jpg,指针表盘;双副盘;橙色;星期;步数;三针,xiaomi,xmb10p,
 com.ydnac.watch.run,熊大快跑,quick_app,sharpice6,astrobox-resource-com-ydnac-watch-run,cdcb71d,media/logo.png,media/xd.png,熊大快跑;熊出没;跑酷,xiaomi,xmrw5;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
+979808743900,COMPASS,watchface,hrsthrt74,compass-for-astrobox,47b0859,icon.png,cover.png,compass;mc;我的世界;minecraft;动态,xiaomi,xmws5;xmb10p;xmrw6;xmb11;xmb11nfc,
