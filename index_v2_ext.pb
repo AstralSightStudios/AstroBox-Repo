@@ -1,5 +1,4 @@
- �c�)�u���n���/(@���
-[��<��;�M��
+ ~��4��6*�����{���Sn�x<\����j�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1631,8 +1630,7 @@ For more animations and AOD effects, see Xiaohongshu (RedNote) @叫我Brin就好
 ja光の錦鯉 KOI HALO�KOI HALO — 砕けた光の錦鯉、粒子の光暈、ドットマトリクスの数字
 錦鯉をタップすると砕けた光の粒子に変わります。「酔うて後 知らず 天の水に在るを、満船の清夢 星河を圧す」
 現在 Xiaomi Smart Band 10 / 11（NFC版含む）/ 9 Pro / 10 Pro に対応しています
-その他の動きや常時表示(AOD)の効果は、小紅書（RedNote）の @叫我Brin就好 でご覧いただけます。p�
-com.ysnb.sgs	三国杀	quick_app"sbsb1008*sgs208cce17:!media/Image_1794650726798_863.jpgB$media/宣传图-浅色版-大图.jpgJ	三国杀J免费J游戏RxiaomiZxmb10pZxmb11Zxmb11nfcZxmb10Zxmb10nfcZxmb9pp�
+その他の動きや常時表示(AOD)の効果は、小紅書（RedNote）の @叫我Brin就好 でご覧いただけます。p�
 979832242055白色机器人 TRICOLOR FRAME	watchface"	DevonStee*astrobox-resource-9798322420552bdccf57:media/01-icon.pngBmedia/02-cover.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J	机器人J机甲J白色J	红蓝黄J	驾驶舱J	大数字J心率J电量JAODJ小米手环表盘JMi Band 9 ProJ小米手环9ProJMi Band 10 ProJ小米手环10ProJ
 Mi Band 10JXiaomi Smart Band 10J小米手环10J
 Mi Band 11JXiaomi Smart Band 11J小米手环11J
@@ -4218,4 +4216,5 @@ xmws4xringZxmws441Zxmws4Zxmws541Zxmws5bpaidp�
 <__NSFW__>J<__NSFW_NO_BLUR__>RxiaomiZxmb9Zxmb10Zxmb9pZxmb10pZxmb10nfcZxmb11nfcZxmb11b
 force_paidp�
 979898801540ABeta	watchface"txcn727-coder*astrobox-resource-97989880154021e60980:media/1000008096.webpBmedia/1000008109.pngJ表盘J	黑灰风J	双主题RxiaomiZxmb10pZxmb9pbpaidp�
-com.bantiaoyu.devilgamble恶魔赌盘	quick_app"bantiaoyugu**com.bantiaoyu.devilgamble_AstroBox_Release212d4896:icon.pngB	cover.jpgJ恶魔赌盘J策略J单机J手环游戏J小米手环JVela快应用RxiaomiZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pp
+com.bantiaoyu.devilgamble恶魔赌盘	quick_app"bantiaoyugu**com.bantiaoyu.devilgamble_AstroBox_Release212d4896:icon.pngB	cover.jpgJ恶魔赌盘J策略J单机J手环游戏J小米手环JVela快应用RxiaomiZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pp�
+com.ysnb.sgs	三国杀	quick_app"sbsb1008*sgs20131f43:!media/Image_1794650726798_863.jpgB$media/宣传图-浅色版-大图.jpgJ	三国杀J免费J游戏RxiaomiZxmb10pZxmb11Zxmb11nfcZxmb10Zxmb10nfcZxmb9pp
