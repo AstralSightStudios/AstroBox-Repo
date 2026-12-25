@@ -1,4 +1,4 @@
- w��#[&�r����ib�zq��/�{#`�\�
+ Ac�tHG2i�Kh�g@���q��dޅǜ@EByf��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3557,10 +3557,7 @@ force_paidp�
  com.xiaozhukeqi.basketballmaster篮球高手	quick_app"huangchengkeqi-spec*+astrobox-resource-com-vela-basketballmaster27e4085a:media/logo_icon_round_192.pngBmedia/9881.webpJ游戏J竞技J热血J即时J篮球J运动RxiaomiZxmb10pZxmb9pp�
 	naiwapack奶娃图标包res_pack"leset0ng*naiwa-icon-pack-rel2f2d71a6:media/canopus-character.pngB#media/character-icon-pack-promo.pngJ图标J	资源包J主题J搞笑J奶龙J卡通RxiaomiZxmb10pZxmb11Zxmb11nfcZxmb10Zxmb10nfcb
 force_paidp�
-coronaCorona模块canopus"leset0ng*Corona-Relese26a2a6b9:media/logo.pngBmedia/Frame 29.pngJ模块JcanopusJ	资源包J图标J主题J字体RxiaomiZxmb10pZxmb9pZxmb11Zxmb11nfcZxmb10Zxmb10nfcp�
-com.komoridev.watermelon合成大西瓜	quick_app"	KomoriDev*kovela-watermelon286456fb:media/logo.pngBmedia/cover.pngJ趣味J游戏J休闲RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmrw6Zxmrw5Z
-xmrw5xringZxmws5Zxmws541Zxmws4Zxmws441Z
-xmws4xringZxmws3bpaidp�
+coronaCorona模块canopus"leset0ng*Corona-Relese26a2a6b9:media/logo.pngBmedia/Frame 29.pngJ模块JcanopusJ	资源包J图标J主题J字体RxiaomiZxmb10pZxmb9pZxmb11Zxmb11nfcZxmb10Zxmb10nfcp�
 com.komoridev.billiard口袋台球	quick_app"	KomoriDev*kovela-billiard21d9d772:media/billiard-logo.pngBmedia/billiard-cover.pngJ娱乐J游戏J台球J联机J双人RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5Zxmrw5Z
 xmrw5xringZxmrw6b
@@ -4135,12 +4132,7 @@ force_paidp�
  com.naoh.bandclass.classschedule	BandClass	quick_app"CHEN-EXE*BandClass_Astrobox2357d97e:media/容器 14 (2).pngBmedia/幻灯片 4_3 - 2.pngJ小米手环9ProJ	课程表J	BandClassJ	倒计时J小米手环10ProJ红米手表5J红米手表6RxiaomiZxmrw5Zxmrw6Zxmb10nfcZxmb10Zxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Zxmws4Zxmws5p�
 com.linote.authenticator腕上保险箱	quick_app"linote99**astrobox-resource-com-linote-authenticator26d068d2:media/1000037894.pngBmedia/1000038238.pngJ验证J工具J2faJ加密J	验证码J密码J	备忘录J小说J备份RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10pZxmb10nfcZxmb11Zxmb9Zxmb11nfcZxmb9pZxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5bpaidp�
-com.migulu.subahibi	素晴日	quick_app"hdhdhdhdh1551*%astrobox-resource-com-migulu-subahibi2caf2d9b:media/icon.pngBmedia/40594.jpgJgalgameJ视觉小说J	素晴日J剧情J
-<__NSFW__>J<__NSFW_NO_BLUR__>RxiaomiZxmb9pZxmb10pZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmws3Zxmws4Zxmws441Z
-xmws4xringZxmws5Zxmws541Zxmrw5Z
-xmrw5xringZxmrw6b
-force_paidp�
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5bpaidp�
 com.bantiaoyu.game20482048精简版	quick_app"bantiaoyugu*'com.bantiaoyu.game2048_AstroBox_Release2b6d5797:icon.pngB	cover.jpgJ2048J益智J数字合并J手环游戏J单机J小米手环JVela快应用RxiaomiZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
 com.jpf.wrist.swordforge铸剑大师	quick_app"jip79078-hash*sword-master2896d7ec:media/icon.pngBmedia/cover-v16.jpgJ游戏J锻造J策略RxiaomiZxmrw5Zxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmws3Zxmws4Zxmws441Zxmws541Zxmws5Z
 xmws4xringZ
@@ -4227,4 +4219,12 @@ force_paidp�
 979808744000幻彩流光	watchface"	hrsthrt74*huancailiuguang-for-astrobox2144d6f2:media/icon.pngBmedia/coverA.pngJ	hrsthrt74JappleJ苹果J	多样式J多彩JiosJ	大数字RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb9pZxmws5Z
 xmws4xringZxmws441Zxmws4Zxmb11Zxmb11nfcZxmws541b
-force_paidp
+force_paidp�
+com.migulu.subahibi	素晴日	quick_app"hdhdhdhdh1551*%astrobox-resource-com-migulu-subahibi23088289:media/icon.pngBmedia/40594.jpgJgalgameJ视觉小说J	素晴日J剧情J
+<__NSFW__>J<__NSFW_NO_BLUR__>RxiaomiZxmb9pZxmb10pZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmws3Zxmws4Zxmws441Z
+xmws4xringZxmws5Zxmws541Zxmrw5Z
+xmrw5xringZxmrw6b
+force_paidp�
+com.komoridev.watermelon合成大西瓜	quick_app"	KomoriDev*kovela-watermelon2c61b60c:media/logo.pngBmedia/cover.pngJ趣味J游戏J休闲RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmrw6Zxmrw5Z
+xmrw5xringZxmws5Zxmws541Zxmws4Zxmws441Z
+xmws4xringZxmws3bpaid
