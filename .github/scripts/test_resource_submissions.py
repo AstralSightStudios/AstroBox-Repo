@@ -685,5 +685,113 @@ class DeleteSubmissionTests(unittest.TestCase):
             rs.validate_delete_submission_files(files, directory)
 
 
+class SeriesDependencyGatingTests(unittest.TestCase):
+    def test_parses_depends_on_resources_and_deduplicates(self) -> None:
+        raw = json.dumps(
+            {
+                "schema_version": 1,
+                "mode": "create",
+                "depends_on_resources": ["child.a", "child.b", "CHILD.A"],
+            }
+        )
+        req = rs.parse_request_json(raw, "tmp/alice/s1/request.json")
+        self.assertEqual(req.depends_on_resources, ("child.a", "child.b"))
+
+    def test_missing_dependency_ids_and_series_device_aggregation(self) -> None:
+        req = rs.Request(
+            mode="create",
+            original_id=None,
+            base_entry_digest=None,
+            base_catalog_commit=None,
+            depends_on_resources=("child.a", "child.b"),
+        )
+        child_a = make_delete_entry(
+            id="child.a",
+            restype="watchface",
+            device_vendors="xiaomi",
+            devices="o66;n66",
+        )
+        child_b = make_delete_entry(
+            id="child.b",
+            restype="quick_app",
+            device_vendors="vivo",
+            devices="w2410",
+        )
+        self.assertEqual(rs.missing_dependency_ids([child_a], req), ["child.b"])
+        self.assertEqual(rs.missing_dependency_ids([child_a, child_b], req), [])
+
+        series_entry = make_delete_entry(
+            id="com.example.series",
+            restype="series",
+            device_vendors="stale_vendor",
+            devices="stale_device",
+        )
+        rs.enrich_series_entry_devices([child_a, child_b], series_entry, req)
+        self.assertEqual(series_entry.get("device_vendors"), "xiaomi;vivo")
+        self.assertEqual(series_entry.get("devices"), "o66;n66;w2410")
+
+    def test_series_recomputes_prices_and_devices_after_edits(self) -> None:
+        parent = make_delete_entry(id="host", restype="series")
+        a = make_delete_entry(id="a", paid_type="force_paid", devices="dev1")
+        b = make_delete_entry(id="b", paid_type="force_paid", devices="dev2")
+        create = rs.Request("create", None, None, None, ("a", "b"))
+        with tempfile.TemporaryDirectory() as folder, mock.patch.object(rs, "SERIES_PATH", Path(folder) / "members.json"):
+            rs.refresh_series([parent, a, b], parent, create)
+            self.assertEqual(parent.get("paid_type"), "force_paid")
+            b.values.update(id="renamed", paid_type="", devices="new")
+            rs.refresh_series([parent, a, b], b, rs.Request("edit", "b", None, None))
+            self.assertEqual(parent.get("paid_type"), "paid")
+            self.assertEqual(parent.get("devices"), "dev1;new")
+            a.values["paid_type"] = ""
+            rs.refresh_series([parent, a, b], a, rs.Request("edit", "a", None, None))
+            self.assertEqual(parent.get("paid_type"), "")
+            self.assertEqual(json.loads(rs.SERIES_PATH.read_text()), {"host": ["a", "renamed"]})
+
+    def test_series_rejects_invalid_members(self) -> None:
+        parent = make_delete_entry(id="host", restype="series")
+        nested = make_delete_entry(id="nested", restype="series")
+        for ids in [(), ("a",), ("a", "HOST"), ("a", "nested"), tuple(map(str, range(25)))]:
+            with self.assertRaises(rs.SubmissionError):
+                rs.validate_series_members([nested], parent, rs.Request("create", None, None, None, ids))
+
+    def test_aged_deferred_series_beyond_100_pr_window_resolves_via_path_commits(self) -> None:
+        old_dir = "tmp/alice/old-series"
+        fake_pr = {
+            "number": 42,
+            "merged_at": "2026-01-05T12:00:00Z",
+            "updated_at": "2026-01-05T12:00:00Z",
+            "merge_commit_sha": "deadbeef42",
+            "user": {"login": "alice"},
+        }
+
+        def fake_api(method: str, path: str, payload: dict | None = None):
+            if "/commits?path=" in path:
+                self.assertIn("tmp%2Falice%2Fold-series", path)
+                return [{"sha": "commit-sha-42"}]
+            if path.endswith("/commits/commit-sha-42/pulls"):
+                return [
+                    {"number": 41, "merged_at": None},
+                    fake_pr,
+                ]
+            raise AssertionError(f"Unexpected API call: {method} {path}")
+
+        with mock.patch.object(
+            rs, "parse_pr_numbers_from_event", return_value=[]
+        ), mock.patch.object(
+            rs, "github_repo", return_value="owner/repo"
+        ), mock.patch.object(
+            rs,
+            "graphql_request",
+            return_value={"repository": {"pullRequests": {"nodes": []}}},
+        ), mock.patch.object(
+            rs, "api_request", side_effect=fake_api
+        ):
+            path_to_pr, merged_at, infos = rs.map_submission_paths_to_prs({old_dir})
+
+        self.assertEqual(path_to_pr, {old_dir: 42})
+        self.assertEqual(merged_at[42], "2026-01-05T12:00:00Z")
+        self.assertEqual(infos[42]["merge_commit_sha"], "deadbeef42")
+
+
 if __name__ == "__main__":
     unittest.main()
