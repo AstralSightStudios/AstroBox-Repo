@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.linote.authenticator",
+  "base_entry_digest": "e7db5533903e0c093776d9f64bd022cad522216d36948d40cfe59714dfdefab5",
+  "base_catalog_commit": "265cf68c327fad16408a5172f7170f81dc1b94c4",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:17:07.568030628+08:00",
+    "build_user": "runner"
+  }
+}
