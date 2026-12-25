@@ -1,4 +1,4 @@
- �5��F���v����f��3^�in��8.�aC$�
+ O�i�G���pG�~��`I��h���T�E�^��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3701,8 +3701,7 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 com.shatangju.redsand赤砂机团	quick_app"andros92*'astrobox-resource-com-shatangju-redsand2ab5a1ca:media/icon.pngBmedia/封面.pngJ机甲J拳击J闪避RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
-filemanFileMan文件管理器canopus"play3yy*astrobox-resource-fileman237efb66:media/63391.jpgBmedia/63424.jpgJ文件J管理J模块JfixedRxiaomiZxmb10Zxmb11Zxmb10pZxmb9pZxmb9Zxmb11nfcZxmb10nfcp�
-com.naoh.chemistryhelper	化学易	quick_app"CHEN-EXE**astrobox-resource-com-naoh-chemistryhelper2a7e6865:media/icon.pngBmedia/mastergo_vela.pngJ化学J学习工具J小米手环9ProJ小米手环10ProJ红米手表5J红米手表6J	化学易J免费RxiaomiZxmrw5Zxmrw6Zxmb10pZxmb9pp�
+filemanFileMan文件管理器canopus"play3yy*astrobox-resource-fileman237efb66:media/63391.jpgBmedia/63424.jpgJ文件J管理J模块JfixedRxiaomiZxmb10Zxmb11Zxmb10pZxmb9pZxmb9Zxmb11nfcZxmb10nfcp�
 io.github.guoxinyang.yiyan片语	quick_app"guoxinyangnb-png*,astrobox-resource-io-github-guoxinyang-yiyan2a76c71c:media/9820.webpBmedia/9819.pngJ每日一言J一言J语RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10pZxmb9pZ
 xmws4xringZxmws4Zxmws5p�
@@ -4215,4 +4214,5 @@ force_paidp�
 979823122301雪国车站	watchface"
 jianding24*astrobox-resource-97982312230122c65110:media/icon.pngBmedia/astrobox-cover.jpgJ阿呜J表盘J雪景J列车J动态J息屏RxiaomiZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pZxmrw6Zxmws4Z
 xmws4xringZxmws441Zxmws541Zxmws5b
-force_paidp
+force_paidp�
+com.naoh.chemistryhelper	化学易	quick_app"CHEN-EXE**astrobox-resource-com-naoh-chemistryhelper2e313f79:media/icon.pngBmedia/mastergo_vela.pngJ化学J学习工具J小米手环9ProJ小米手环10ProJ红米手表5J红米手表6J	化学易J免费RxiaomiZxmrw5Zxmrw6Zxmb10pZxmb9pp
