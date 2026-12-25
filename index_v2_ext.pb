@@ -1,4 +1,4 @@
- <r��$gy�وE��dG;z��r��/D�p˫�
+ A�lXa´����;@a��e��&�2G�=����
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1545,10 +1545,7 @@ xmws4xringZxmws441Zxmws4Zxmws541Zxmws5bpaidp�
 com.skillman.pixelfishingtown像素渔镇	quick_app"QiYongWu*/astrobox-resource-com-skillman-pixelfishingtown26f2614f:media/logo.pngBmedia/像素渔镇.pngJ钓鱼J	养宠物J养成J游戏J宠物J萌宠J泰拉瑞亚RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
-force_paidp�
-979810222101萌宠泡泡堂表盘	watchface"
-jianding24*%pet-bomber-watchface-astrobox-release2256aa8d:media/icon.pngBmedia/cover.jpgJ萌宠J互动J像素J息屏J组件RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmrw5Z
-xmrw5xringZxmrw6p�
+force_paidp�
 com.zhongshan.offlinemap.color彩色地图	quick_app"liangxiaofengzs*0astrobox-resource-com-zhongshan-offlinemap-color25fbdad2:media/2891.jpgBmedia/2940.pngJ地图J轨迹记录J工具RxiaomiZxmb10pZxmrw5Z
 xmrw5xringZxmrw6b
 force_paidp�
@@ -4215,4 +4212,7 @@ force_paidp�
 xmws4xringZxmws441Zxmws5Zxmws541Zxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmrw5Z
 xmrw5xringZxmrw6b
 force_paidp�
-com.migulu.cafestella星光咖啡馆和死神之蝶	quick_app"hdhdhdhdh1551*'astrobox-resource-com-migulu-cafestella2aa9e186:media/24621.pngBmedia/24697.jpgJgalgameJ游戏J	快应用RxiaomiZxmb9pZxmb10pZxmws5Zxmws3Zxmb10Zxmb9Zxmb10nfcZxmb11Zxmb11nfcZxmws4p
+com.migulu.cafestella星光咖啡馆和死神之蝶	quick_app"hdhdhdhdh1551*'astrobox-resource-com-migulu-cafestella2aa9e186:media/24621.pngBmedia/24697.jpgJgalgameJ游戏J	快应用RxiaomiZxmb9pZxmb10pZxmws5Zxmws3Zxmb10Zxmb9Zxmb10nfcZxmb11Zxmb11nfcZxmws4p�
+979810222101萌宠泡泡堂表盘	watchface"
+jianding24*%pet-bomber-watchface-astrobox-release2173a6d3:media/icon.pngBmedia/cover.jpgJ萌宠J互动J像素J息屏J组件J阿呜RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmrw5Z
+xmrw5xringZxmrw6p
