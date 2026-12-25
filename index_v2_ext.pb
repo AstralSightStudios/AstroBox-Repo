@@ -1,5 +1,4 @@
- FU�C���
-��>(%�I�bd&r��%3�h�e6�
+ t�TѴ���0��Z���_R�����jAIo�%�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -216,8 +215,7 @@ AL-1S-hash*astrobox-resource-979811451483265e84eb:media/1000034131.pngBmedia
 force_paidp�
 9798200001981「迷幻」	watchface"
 AL-1S-hash*astrobox-resource-979820000198129766b5c:media/1000034208.pngBmedia/1000034207.pngJEVOAJ孤星计划J极简J长虹玻璃J弥散J艺术RxiaomiZxmb9Zxmrw6Zxmb10pZxmb9pZxmb10nfcZxmb10b
-force_paidp�
-979808743900COMPASS	watchface"	hrsthrt74*compass-for-astrobox21fe82c6:icon.pngB	cover.pngJcompassJmcJ我的世界J	minecraftJ动态RxiaomiZxmws5Zxmb10pZxmrw6p�
+force_paidp�
 com.kevin.en腕上单词	quick_app"AzumaChiaki*BandEnglish_ab2cd1f6de:media/logo.pngB*media/1F875E8E852367FCD000EF12817375C6.jpgJ英语J单词J学习J工具RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb9Zxmb10pZxmb9pZxmb11Zxmb11nfcb
 force_paidp�
@@ -4228,4 +4226,5 @@ xmrw5xringZxmrw6Zxmws3p�
 979834909917Turbo 3 Cockpit	watchface"	JamClancy*astrobox-resource-9798349099172999a005:media/icon.pngBmedia/cover.jpgJ数字表盘J赛车仪表J	大数字J心率J步数J电量J息屏显示RxiaomiZxmb10pp�
 979881190057Luce	watchface"	JamClancy*astrobox-resource-979881190057296bf686:media/icon.pngBmedia/cover.jpgJ指针表盘J	双副盘J橙色J星期J步数J三针RxiaomiZxmb10pp�
 com.ydnac.watch.run熊大快跑	quick_app"	sharpice6*%astrobox-resource-com-ydnac-watch-run2cdcb71d:media/logo.pngBmedia/xd.pngJ熊大快跑J	熊出没J跑酷RxiaomiZxmrw5Zxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
-force_paidp
+force_paidp�
+979808743900COMPASS	watchface"	hrsthrt74*compass-for-astrobox247b0859:icon.pngB	cover.pngJcompassJmcJ我的世界J	minecraftJ动态RxiaomiZxmws5Zxmb10pZxmrw6Zxmb11Zxmb11nfcp
