@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.vela.mibox.tools,Mibox（预览版）,quick_app,brokenqpli,astrobox-resource-com-vela-mibox-tools,df8550a,media/MiBox-图标-128.png,media/MiBox-封面-3x2.png,工具箱;快捷;实用,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmb10p;xmb9p;xmrw6;xmrw5xring;xmrw5,force_paid
