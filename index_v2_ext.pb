@@ -1,4 +1,5 @@
- 	cA�w]��D�Bd��>k�EZ����5:��q�
+ �c�)�u���n���/(@���
+[��<��;�M��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4096,8 +4097,7 @@ force_paidp�
 <__NSFW__>J<__NSFW_NO_BLUR__>RxiaomiZxmrw6Zxmrw5Z
 xmrw5xringZxmb10pZxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
-force_paidp�
-com.bantiaoyu.devilgamble恶魔赌盘	quick_app"bantiaoyugu**com.bantiaoyu.devilgamble_AstroBox_Release2f086a8d:icon.pngB	cover.jpgJ恶魔赌盘J策略J单机J手环游戏J小米手环JVela快应用RxiaomiZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pp�
+force_paidp�
 979867148893LUMEN 心跳	watchface"	HavenMark*astrobox-resource-9798671488932e94e4b0:media/00_图标_1x1.webpBmedia/01_主图_封面.pngJ极简J心率J动态RxiaomiZxmb9pZxmb10pZxmrw6Zxmrw5p�
 979885586881FORMA 折扇	watchface"	HavenMark*astrobox-resource-97988558688124bb8c27:media/00_图标_1x1.webpBmedia/01_主图_封面.webpJ动态J国风J指针J折扇J高定RxiaomiZxmrw6Zxmb10pZxmb9pZxmws441Zxmws4Zxmws541Zxmws5b
 force_paidp�
@@ -4217,4 +4217,5 @@ xmws4xringZxmws441Zxmws4Zxmws541Zxmws5bpaidp�
 979824917869异常感染	watchface"skdkzzx*	ycgr-band202c3a9b:%media/cover_circle_dual_mion_512.webpB%media/YCGR-cover-D-editorial-dual.jpgJRPGJ恐怖J	大地图J剧情J战斗J	回合制J养成J解密J	多地图J完整J移植J
 <__NSFW__>J<__NSFW_NO_BLUR__>RxiaomiZxmb9Zxmb10Zxmb9pZxmb10pZxmb10nfcZxmb11nfcZxmb11b
 force_paidp�
-979898801540ABeta	watchface"txcn727-coder*astrobox-resource-97989880154021e60980:media/1000008096.webpBmedia/1000008109.pngJ表盘J	黑灰风J	双主题RxiaomiZxmb10pZxmb9pbpaidp
+979898801540ABeta	watchface"txcn727-coder*astrobox-resource-97989880154021e60980:media/1000008096.webpBmedia/1000008109.pngJ表盘J	黑灰风J	双主题RxiaomiZxmb10pZxmb9pbpaidp�
+com.bantiaoyu.devilgamble恶魔赌盘	quick_app"bantiaoyugu**com.bantiaoyu.devilgamble_AstroBox_Release212d4896:icon.pngB	cover.jpgJ恶魔赌盘J策略J单机J手环游戏J小米手环JVela快应用RxiaomiZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pp
