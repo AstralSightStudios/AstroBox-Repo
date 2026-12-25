@@ -1,4 +1,4 @@
- q���<J�0Q�' ^J�Y1�y��4�ɲC��
+ �ޖO�i�����c�Ti<]Fb�L/�X��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4184,9 +4184,6 @@ xmws4xringZxmws441Zxmws5Zxmws541Zxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmr
 xmrw5xringZxmrw6b
 force_paidp�
 979832587903登山赛车	watchface"	sharpice6*astrobox-resource-97983258790325871e30:media/logo.pngBmedia/dssc.pngJ登山赛车J越野J闯关J原生J横屏RxiaomiZxmb9Zxmb10Zxmb10pZxmb11Zxmb9pZxmrw6Zxmb10nfcZxmb11nfcb
-force_paidp�
-com.tuohai.fruitcatchMC接接乐	quick_app"guoxinyangnb-png*'astrobox-resource-com-tuohai-fruitcatch25f1e8f5:media/11818.pngBmedia/11905.jpgJmcJ我的世界J休闲RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10pZxmb9pZxmws4Zxmws5b
 force_paidp�
 com.lrc.sparkboxSparkBox	quick_app"LR-C11*SparkBox2f56f72d:media/logo.pngBmedia/1000085586.webpJ	工具箱J工具J手环工具箱J手表工具箱RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
@@ -4230,4 +4227,7 @@ xmws4xringZxmws441Zxmws4Zxmws5Zxmb11Zxmb11nfcZxmws541p�
 	dsh.ab.lr人生重开模拟器	quick_app"
 xiaowu8848*liferestart-ab23833248:media/icon.pngBmedia/Image_1797174256110.pngJ模拟J经营J重开J人生J人生重开JLiferestartJLifeJRestartRxiaomiZxmrw5Zxmrw6Zxmb10pZxmb9pp�
 com.meihualu.xujing墟境	quick_app"	YHY110926*111132400bae3:*media/8bb5a958ea1b449a2b4a4b397999f2b9.jpgBmedia/墟境-封面-3x2.webpJ游戏J10pJ挂机J修仙RxiaomiZxmb10pZxmb9pb
+force_paidp�
+com.tuohai.fruitcatchMC接接乐	quick_app"guoxinyangnb-png*'astrobox-resource-com-tuohai-fruitcatch26c6880c:media/11818.pngBmedia/11905.jpgJmcJ我的世界J休闲RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10pZxmb9pZxmws4Zxmws5b
 force_paidp
