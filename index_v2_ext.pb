@@ -1,4 +1,4 @@
- t�TѴ���0��Z���_R�����jAIo�%�
+ w��#[&�r����ib�zq��/�{#`�\�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4109,11 +4109,7 @@ force_paidp�
 force_paidp�
 com.cxbloxorz.quickapp滚动方块	quick_app"yamu81663-dot*(astrobox-resource-com-cxbloxorz-quickapp2dacf871:$media/无标题15_20261220003438.pngB$media/无标题14_20261219222048.pngJ	快应用J游戏J伪3DJAI制品JBloxorzJfreeRxiaomiZxmb9pZxmb10pZxmb10Zxmb11Zxmrw5Z
 xmrw5xringZxmrw6Zxmb10nfcZxmb11nfcZxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5Zxmb9p�
-979808744000幻彩流光	watchface"	hrsthrt74*huancailiuguang-for-astrobox2405d780:media/icon.pngBmedia/coverA.pngJ	hrsthrt74JappleJ苹果J	多样式J多彩JiosJ	大数字RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb9pZxmws5Z
-xmws4xringZxmws441Zxmws4Zxmb11Zxmb11nfcZxmws541b
-force_paidp�
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5Zxmb9p�
 979802740254LUMEN 天色	watchface"	HavenMark*astrobox-resource-9798027402542e18c037:media/00_图标_1x1.webpBBmedia/01_主图_天色_AstroBox_深蓝黑框_实装表盘_3x2.webpJ极简J动态J天气RxiaomiZxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pZxmb10nfcZxmb11nfcb
 force_paidp�
 com.bantiaoyu.liarstavern骗子酒馆	quick_app"bantiaoyugu**com.bantiaoyu.liarstavern_AstroBox_Release205cab55:icon.pngB	cover.pngJ骗子酒馆J推理J手环游戏J小米手环J红米手表J小米手表JVela快应用RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmrw5Zxmrw6Zxmws3Zxmws4Z
@@ -4227,4 +4223,8 @@ xmrw5xringZxmrw6Zxmws3p�
 979881190057Luce	watchface"	JamClancy*astrobox-resource-979881190057296bf686:media/icon.pngBmedia/cover.jpgJ指针表盘J	双副盘J橙色J星期J步数J三针RxiaomiZxmb10pp�
 com.ydnac.watch.run熊大快跑	quick_app"	sharpice6*%astrobox-resource-com-ydnac-watch-run2cdcb71d:media/logo.pngBmedia/xd.pngJ熊大快跑J	熊出没J跑酷RxiaomiZxmrw5Zxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
 force_paidp�
-979808743900COMPASS	watchface"	hrsthrt74*compass-for-astrobox247b0859:icon.pngB	cover.pngJcompassJmcJ我的世界J	minecraftJ动态RxiaomiZxmws5Zxmb10pZxmrw6Zxmb11Zxmb11nfcp
+979808743900COMPASS	watchface"	hrsthrt74*compass-for-astrobox247b0859:icon.pngB	cover.pngJcompassJmcJ我的世界J	minecraftJ动态RxiaomiZxmws5Zxmb10pZxmrw6Zxmb11Zxmb11nfcp�
+979808744000幻彩流光	watchface"	hrsthrt74*huancailiuguang-for-astrobox2144d6f2:media/icon.pngBmedia/coverA.pngJ	hrsthrt74JappleJ苹果J	多样式J多彩JiosJ	大数字RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb9pZxmws5Z
+xmws4xringZxmws441Zxmws4Zxmb11Zxmb11nfcZxmws541b
+force_paidp
