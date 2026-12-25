@@ -1,4 +1,4 @@
- ĂS���3�$���\�;������b�u����
+ �t���1�^�C�t�!��̑��l����rv�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4219,4 +4219,6 @@ force_paidp�
 com.bantiaoyu.devilgamble恶魔赌盘	quick_app"bantiaoyugu**com.bantiaoyu.devilgamble_AstroBox_Release26d4528a:icon.pngB	cover.jpgJ恶魔赌盘J策略J单机J手环游戏J小米手环JVela快应用RxiaomiZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pp�
 com.ysnb.sgs	三国杀	quick_app"sbsb1008*sgs20131f43:!media/Image_1794650726798_863.jpgB$media/宣传图-浅色版-大图.jpgJ	三国杀J免费J游戏RxiaomiZxmb10pZxmb11Zxmb11nfcZxmb10Zxmb10nfcZxmb9pp�
 com.skyline.fruitlite今天吃啥果	quick_app"
-Alexhuihui*'astrobox-resource-com-skyline-fruitlite255ed856:media/icon.pngBmedia/cover.jpgJ实用工具J水果J健康J打卡J离线J免费RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmws3Zxmws4p
+Alexhuihui*'astrobox-resource-com-skyline-fruitlite255ed856:media/icon.pngBmedia/cover.jpgJ实用工具J水果J健康J打卡J离线J免费RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmws3Zxmws4p�
+com.skyline.waterlite极简喝水	quick_app"
+Alexhuihui*'astrobox-resource-com-skyline-waterlite2ca5e8fb:media/icon.pngBmedia/cover.jpgJ实用工具J喝水J健康J打卡J离线J免费RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmws3Zxmws4p
