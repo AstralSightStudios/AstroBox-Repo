@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-cc.kealnb.wristdetective,腕上侦探社,quick_app,Weal445,astrobox-resource-cc-kealnb-wristdetective,0c34909,media/15165.png,media/15166.png,解谜;侦探;烧脑,xiaomi,xmrw5;xmrw6;xmrw5xring;xmb9p;xmb10p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
+cc.kealnb.wristdetective,腕上侦探社,quick_app,Weal445,astrobox-resource-cc-kealnb-wristdetective,de42722,media/15165.png,media/15166.png,解谜;侦探;烧脑,xiaomi,xmrw5;xmrw6;xmrw5xring;xmb9p;xmb10p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
