@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.komoridev.angrybirds",
+  "base_entry_digest": "2a78de460963034d1b510b41ab90830870175f40f77022ebcd7cf3da2b6b5afc",
+  "base_catalog_commit": "2c591df802c799778aa5001843bcd1da003d3ad5",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "e6b30e3",
+    "build_time": "2026-12-23T17:10:09.024505400+08:00",
+    "build_user": "runneradmin"
+  }
+}
