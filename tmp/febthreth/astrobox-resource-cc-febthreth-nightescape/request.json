@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "cc.febthreth.nightescape",
+  "base_entry_digest": "06df6a141c0b27d33d14855a3bafb5ecb2345b7b42f5bf49032266b7b72674d1",
+  "base_catalog_commit": "f6fe01b8536f356ba54b695a08ee1c08c7c98c50",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:16:45.653015+08:00",
+    "build_user": "runneradmin"
+  }
+}
