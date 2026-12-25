@@ -1,4 +1,4 @@
- �*���9.�U�O������^匁��(Q�o�
+ %e�k�a���oDo�J������R�Fs�&q]xo�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4106,8 +4106,6 @@ xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 com.whitebearovo.dolingo多鄰單詞	quick_app"whitebearovo**astrobox-resource-com-whitebearovo-dolingo2efe890c:media/app-logo.pngBmedia/cover-3x2.webpJ學習J英語J實用RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
-force_paidp�
-com.leshimeiwei.balatro	小丑牌	quick_app"leshimeiwei*)astrobox-resource-com-leshimeiwei-balatro226ef6bc:media/icon.pngBmedia/cover.jpgJ卡牌J策略J牌组构筑J	像素风J单机RxiaomiZxmrw6b
 force_paidp�
 com.leshimeiwei.realdrums真实架子鼓	quick_app"leshimeiwei*+astrobox-resource-com-leshimeiwei-realdrums28626740:media/icon-round.pngBmedia/cover.jpgJ	架子鼓J音乐J乐器J	节拍器J演奏RxiaomiZxmrw6b
 force_paidp�
@@ -4203,4 +4201,8 @@ force_paidp�
 <__NSFW__>J<__NSFW_NO_BLUR__>RxiaomiZxmb9pZxmb10pZxmws3Zxmws4Z
 xmws4xringZxmws441Zxmws5Zxmws541Zxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmrw5Z
 xmrw5xringZxmrw6b
+force_paidp�
+com.leshimeiwei.balatro	小丑牌	quick_app"leshimeiwei*)astrobox-resource-com-leshimeiwei-balatro2b5999ca:media/icon.pngBmedia/cover.jpgJ卡牌J策略J牌组构筑J	像素风J单机RxiaomiZxmrw6Zxmrw5Z
+xmrw5xringZxmb10pZxmws441Zxmws4Zxmws541Zxmws5Zxmb9pZ
+xmws4xringb
 force_paidp
