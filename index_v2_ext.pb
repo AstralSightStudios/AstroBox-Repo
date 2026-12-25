@@ -1,4 +1,4 @@
- �):|�w�H�?�В'�:N�����f ��*Im�
+ �}j��Ul#�V?�m��{��s����#�|�uN�XP�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4224,4 +4224,5 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 com.qqrt.bandQQRT	quick_app"nanzhi8*astrobox-resource-com-qqrt-band29b0c479:media/icon-6-neon.pngBmedia/563718.jpgJQQJ社交J免费RxiaomiZxmb9pZxmb10pZxmws5Zxmws4Zxmrw5Z
 xmrw5xringZxmrw6Zxmws3p�
-top.zhsdev.ringchat环上交流	quick_app"ZIserver*ringchat22f584db:media/icon-final.pngB3media/c7d85aac-2464-4787-80be-d9987738e6e61212.webpJ交流J	AstroLinkJcanopusJ蓝牙RxiaomiZxmb9Zxmb11nfcZxmb11Zxmb10nfcZxmb10Zxmb10pZxmb9pp
+top.zhsdev.ringchat环上交流	quick_app"ZIserver*ringchat22f584db:media/icon-final.pngB3media/c7d85aac-2464-4787-80be-d9987738e6e61212.webpJ交流J	AstroLinkJcanopusJ蓝牙RxiaomiZxmb9Zxmb11nfcZxmb11Zxmb10nfcZxmb10Zxmb10pZxmb9pp�
+979834909917Turbo 3 Cockpit	watchface"	JamClancy*astrobox-resource-9798349099172999a005:media/icon.pngBmedia/cover.jpgJ数字表盘J赛车仪表J	大数字J心率J步数J电量J息屏显示RxiaomiZxmb10pp
