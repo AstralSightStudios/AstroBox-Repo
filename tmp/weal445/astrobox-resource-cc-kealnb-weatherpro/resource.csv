@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+cc.kealnb.weatherpro,天气pro,quick_app,Weal445,astrobox-resource-cc-kealnb-weatherpro,1cf7579,media/天气pro-主图标.webp,media/天气pro-宣传图.png,天气;实用;离线储存,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb9;xmb11nfc,force_paid
