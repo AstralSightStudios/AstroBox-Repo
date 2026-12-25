@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+979828127969,星光球场,watchface,HelloAttachment,Xiaomi_basketball,6944c67,media/icon_v4_192x192.png,media/cover.webp,篮球;电子管;动态;投篮,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
