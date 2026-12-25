@@ -1,4 +1,4 @@
- ��?v$�o�MO�Y��e���>�%�po��P��
+ 8bu�K�ϣ��bY&�_�k�aL�>bТ}hf�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4223,4 +4223,5 @@ force_paidp�
 circlestrat圆启res_pack"Alittlejelly*astrobox-resource-circlestrat2e6abbb5:media/icon.pngBmedia/画板 53.pngJ圆形图标J多彩图标J渐变色彩RxiaomiZxmb10pZxmb11Zxmb11nfcb
 force_paidp�
 icu.wangchen.fatfish	大肥鱼	quick_app"wangchengzs*&astrobox-resource-icu-wangchen-fatfish2c74a374:>media/图标-方形满幅-人鱼女仆抱饭碗-1024x1024.webpB/media/c412ab48-f0d0-4934-b539-ee322e1df844.webpJ宠物J	大肥鱼J休闲RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmrw6b
-force_paidp
+force_paidp�
+com.bandbbs.ebooktest	quick_app"jfgege*#astrobox-resource-com-bandbbs-ebook27824c91:media/画板 87.pngBmedia/画板 87 (1).pngJ66J67J68J<__UNLISTED_HIDDEN__>RxiaomiZxmb10p
