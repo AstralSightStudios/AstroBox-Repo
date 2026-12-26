@@ -874,7 +874,6 @@ com.naoh.chemistryhelper,化学易,quick_app,CHEN-EXE,astrobox-resource-com-naoh
 979810222101,萌宠泡泡堂表盘,watchface,jianding24,pet-bomber-watchface-astrobox-release,173a6d3,media/icon.png,media/cover.jpg,萌宠;互动;像素;息屏;组件;阿呜,xiaomi,xmb9;xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmrw5;xmrw5xring;xmrw6,
 com.naoh.physicseasy,物理易,quick_app,CHEN-EXE,astrobox-resource-com-naoh-physicseasy,264d470,media/icon.png,media/wulieasy2.png,物理;学习;学科,xiaomi,xmrw5;xmrw6;xmb9p;xmb10p,
 com.naoh.paint,腕上画板,quick_app,CHEN-EXE,velapaint,4277b44,media/paimticon.png,media/3.png,绘画;小米手环9Pro;画图,xiaomi,xmb9p;xmb10p,
-com.linote.mu300band.lite,网络面板,quick_app,linote99,astrobox-resource-com-linote-mu300band-lite,9ab3017,media/1000037337.png,media/1000037674.png,网络;流量;信号;openwrt;看板;f50;短信;UFI,xiaomi,xmb9;xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,paid
 979824917869,异常感染,watchface,skdkzzx,ycgr-band,02c3a9b,media/cover_circle_dual_mion_512.webp,media/YCGR-cover-D-editorial-dual.jpg,RPG;恐怖;大地图;剧情;战斗;回合制;养成;解密;多地图;完整;移植;<__NSFW__>;<__NSFW_NO_BLUR__>,xiaomi,xmb9;xmb10;xmb9p;xmb10p;xmb10nfc;xmb11nfc;xmb11,force_paid
 979898801540,ABeta,watchface,txcn727-coder,astrobox-resource-979898801540,1e60980,media/1000008096.webp,media/1000008109.png,表盘;黑灰风;双主题,xiaomi,xmb10p;xmb9p,paid
 com.bantiaoyu.devilgamble,恶魔赌盘,quick_app,bantiaoyugu,com.bantiaoyu.devilgamble_AstroBox_Release,6d4528a,icon.png,cover.jpg,恶魔赌盘;策略;单机;手环游戏;小米手环;Vela快应用,xiaomi,xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p;xmb10p,
@@ -959,3 +958,4 @@ com.meihualu.xujing,墟境,quick_app,YHY110926,11113,64fe40c,media/8bb5a958ea1b4
 com.migulu.kimikanojo,君与彼女与彼女之恋,quick_app,YHY110926,astrobox-resource-com-migulu-kimikanojo,13e5ce9,media/圆形封面-新字-书法.webp,media/君与彼女-标题背景-3x2-带标题-书法字体-大字.webp,gal;视觉小说;彼女,xiaomi,xmrw5;xmb10p;xmrw6;xmb9p,force_paid
 com.tuohai.fruitcatch,MC接接乐,quick_app,guoxinyangnb-png,astrobox-resource-com-tuohai-fruitcatch,786a4c4,media/11818.png,media/11905.jpg,mc;我的世界;休闲,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmws4;xmws5,force_paid
 979874172183,原生MC,watchface,cahkcs,yuashengmc,1e7b36b,media/mc_icon_circle_128.png,media/promo_3x2_pixel_v203.png,沙盒;像素;联机;创造;生存;开放世界,xiaomi,xmb10;xmb11;xmb10nfc;xmb10p;xmb11nfc;xmb9;xmb9p;xmrw6;xmws4,force_paid
+com.linote.mu300band.lite,网络面板,quick_app,linote99,astrobox-resource-com-linote-mu300band-lite,d01aa67,media/1000037337.png,media/1000037674.png,网络;流量;信号;openwrt;看板;f50;短信;UFI,xiaomi,xmb9;xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,paid
