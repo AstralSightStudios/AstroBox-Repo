@@ -769,7 +769,6 @@ com.linote.periscope,潜望深渊,quick_app,linote99,astrobox-resource-com-linot
 com.linote.qian,摇签筒,quick_app,linote99,astrobox-resource-com-linote-qian,dafaeca,media/1000037654.webp,media/1000037635.png,运势;摇签;运气;游戏;中国风;喜庆,xiaomi,xmb10p;xmb9p,
 979844312934,时阵,watchface,YetYeti,astrobox-resource-979844312934,3dccd30,media/icon.png,media/封面.jpg,数字表盘;复古;多配色;自定义组件;息屏显示,xiaomi,xmb9p;xmb10p,
 com.h.rsck,人生重开模拟器,quick_app,henrrybyhao,astrobox-resource-com-h-rsck,933c650,media/about_icon.png,media/人生重开模拟器头图.png,人生;人生重开;重开;人生重开模拟器;游戏;模拟器,xiaomi,xmrw5;xmrw6;xmrw5xring;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
-979837676214,伪装手表管理器,watchface,henrrybyhao,astrobox-resource-979837676214,17edf77,media/A_极简纯平四格_空框隐藏_192x192.png,media/03_澎湃深蓝_得意黑_错层双屏_1200x800.png,米表;管理;应用;隐藏;清理;伪装,xiaomi,xmb11;xmb11nfc;xmb9;xmb10p;xmb10nfc;xmb10;xmrw6;xmb9p,force_paid
 canopus_manager,Canopus 模块管理器,watchface,Searchstars,Canopus-Manager-AstroBox-Release,b954cd0,icon.png,cover.png,Canopus;管理器;Manager,xiaomi,xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,
 neomusic,NeoMusic 手环版,canopus,OrPudding,NeoMusic-Band-AstroBox-Resource,c11ea16,media/icon.webp,media/cover.webp,音乐;播放器;Canopus;蓝牙;马达,xiaomi,xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,force_paid
 com.jpf.wrist.speedracer,极速飞车,quick_app,jip79078-hash,speed-racer-astrobox,91a8e74,media/icon.png,media/cover-cartoon-long.jpg,游戏;赛车;漂移;重力感应;离线,xiaomi,xmb9p;xmb10p;xmrw6;xmb10;xmb11;xmb9;xmrw5;xmb10nfc;xmb11nfc,
@@ -958,3 +957,4 @@ com.meihualu.qingxi,青溪,quick_app,YHY110926,astrobox-resource-com-meihualu-qi
 979810061636,酸黄瓜·挤挤时间,watchface,mechanic42d-alt,astrobox-resource-979810061636,e3bb992,media/icon.webp,media/cover.webp,互动表盘;捏捏表盘;酸黄瓜,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979882769711,打字时刻,watchface,mechanic42d-alt,astrobox-resource-979882769711,5650b75,media/icon.webp,media/cover.webp,互动表盘;打字机;机械按键,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 vib_player,震动播放器,canopus,xie100056,vib_player,35fbc50,media/appicon-final-preview.webp,media/vib_player-promo-icon.webp,vib;player;haptic_rtp;震动;音乐;vibctr,xiaomi,xmb10p,
+979837676214,伪装手表管理器,watchface,henrrybyhao,astrobox-resource-979837676214,b7c5978,media/A_极简纯平四格_空框隐藏_192x192.png,media/03_澎湃深蓝_得意黑_错层双屏_1200x800.png,米表;管理;应用;隐藏;清理;伪装,xiaomi,xmb11;xmb11nfc;xmb9;xmb10p;xmb10nfc;xmb10;xmrw6;xmb9p,force_paid
