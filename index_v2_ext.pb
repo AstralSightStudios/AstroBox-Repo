@@ -1,4 +1,4 @@
- 坽2ۇ�� XP �.5���$*��R���
+ �OO�b�k����[�w!�B~j�&	�����
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3899,9 +3899,7 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcp�
 lkjhg10576*astrobox-resource-9798901997242aff0485:media/icon-01.pngBmedia/cover-01.jpgJ鸣潮J小米手环10J小米手环11J表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
 com.wristnote.band腕记	quick_app"
 Wildchiken*WristNote_AstroBox_Release2a24ae94:media/icon.pngBmedia/cover.pngJ实用工具J	记事本J	备忘录J笔记J	输入法RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmrw5Zxmrw6Zxmws5Zxmws4Zxmws441Z
-xmws4xringp�
-com.kozin.lyrics腕上歌词本	quick_app"laomandakkkk*"astrobox-resource-com-kozin-lyrics2a20b4df:media/icon.pngB:media/腕上歌词本_头图_v21_2400x1600高分辨率.pngJ歌词J工具J	歌词本J音乐J免费RxiaomiZxmrw5Zxmb9pZxmws3Zxmws4Z
-xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9p�
+xmws4xringp�
 com.wristelem.band腕素	quick_app"
 Wildchiken*WristElem_AstroBox_Release22b0dfdd:media/icon.pngBmedia/cover.pngJ离线J免费J化学J物理J学习J元素周期表RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmrw5Zxmrw6p�
 &io.github.infatuation326.kingsimulator国王模拟器	quick_app"infatuation326*'astrobox-resource-com-crownvale-kingdom229dcf39:media/国王模拟器-128.pngB*media/国王模拟器-封面-1800x1200.pngJ模拟经营J剧情决策J模拟J休闲RxiaomiZxmb10pZxmb9pb
@@ -4264,4 +4262,6 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9p�
 com.leshimeiwei.balatro	小丑牌	quick_app"leshimeiwei*)astrobox-resource-com-leshimeiwei-balatro24cf22b6:media/icon.pngBmedia/cover.jpgJ卡牌J策略J牌组构筑J	像素风J单机RxiaomiZxmrw6Zxmrw5Z
 xmrw5xringZxmb10pZxmws441Zxmws4Zxmws541Zxmws5Zxmb9pZ
 xmws4xringZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
-force_paidp
+force_paidp�
+com.kozin.lyrics腕上歌词本	quick_app"laomandakkkk*"astrobox-resource-com-kozin-lyrics2c67201c:media/icon.pngB1media/腕上歌词本_头图_v22_三源搜索.pngJ歌词J工具J	歌词本J音乐J免费RxiaomiZxmrw5Zxmb9pZxmws3Zxmws4Z
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9p
