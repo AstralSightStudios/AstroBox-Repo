@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.bianjingshu.calculator,源计算器,quick_app,bianjingshu001-maker,astrobox-resource-com-bianjingshu-calculator,00d047d,media/1000013435.webp,media/1000013436.webp,计算器;小米手环9Pro;小米手环8Pro;小米手环10Pro,xiaomi,xmb10p;xmb9p,force_paid
