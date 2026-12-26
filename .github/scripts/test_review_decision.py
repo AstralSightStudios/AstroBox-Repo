@@ -145,3 +145,42 @@ class ReviewDecisionTest(unittest.TestCase):
                 rd.runner_request("execution", {"pr": 1})
         self.assertEqual(opener.open.call_count, 1)
         sleep.assert_not_called()
+
+    def test_merge_retries_on_base_branch_modified(self):
+        self.d["exp"] = time.time() + 900
+        err_405 = rs.SubmissionError(
+            'GitHub API 405 /repos/AstralSightStudios/AstroBox-Repo/pulls/123/merge: '
+            '{"message":"Base branch was modified. Review and try the merge again.","status":"405"}'
+        )
+        with patch.object(rs, "api_request", side_effect=[err_405, err_405, {"merged": True}]) as api, \
+                patch.object(rs, "pull_info", return_value=self.pr), \
+                patch.object(rd.time, "sleep") as sleep:
+            rd.merge_pull(self.d, f"/repos/{rd.REPO}", 123, "审核员：test")
+        self.assertEqual(api.call_count, 3)
+        self.assertEqual([c.args[0] for c in sleep.call_args_list], [3, 6])
+
+    def test_reject_skips_catalog_conflict_validation(self):
+        d = {**self.d, "action": "reject", "level": "leader", "kind": "create", "digest": "d"}
+        files = [
+            {"filename": "tmp/creator/demo/request.json", "status": "added", "sha": "s1"},
+            {"filename": "tmp/creator/demo/resource.csv", "status": "added", "sha": "s2"},
+        ]
+        tree = {
+            "truncated": False,
+            "tree": [
+                {"path": "tmp/creator/demo/request.json", "mode": "100644", "sha": "s1", "size": 100},
+                {"path": "tmp/creator/demo/resource.csv", "mode": "100644", "sha": "s2", "size": 100},
+            ],
+        }
+        req = MagicMock(mode="create")
+        with patch.object(rs, "pull_info", return_value=self.pr), \
+                patch.object(rs, "pull_files", return_value=files), \
+                patch.object(rs, "validate_delete_submission_files"), \
+                patch.object(rs, "api_request", return_value=tree), \
+                patch.object(rs, "read_repo_text", return_value=""), \
+                patch.object(rs, "parse_request_json", return_value=req), \
+                patch.object(rs, "parse_submission_csv", return_value={"id": "dup"}), \
+                patch.object(rs, "canonical_digest", return_value="d"), \
+                patch.object(rs, "validate_edit_or_create") as catalog_check:
+            rd.validate(d)
+        catalog_check.assert_not_called()
