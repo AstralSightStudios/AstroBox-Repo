@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-xyz.bksystem.qjm,取件码Pro,quick_app,BKbkNB666,QUJIANMAPro,bb6505e,media/icon.png,media/取件码Pro-封面-极简大字版.png,快递;取件码;物流;取件;取件码Pro,xiaomi,xmrw5xring;xmws3;xmws4;xmb9p;xmb10p;xmb10;xmb9;xmws5,force_paid
+xyz.bksystem.qjm,取件码Pro,quick_app,BKbkNB666,QUJIANMAPro,6a8c279,media/icon.png,media/85b026938b29a9ff3b11322b063ed7fc.webp,快递;取件码;物流;取件;取件码Pro,xiaomi,xmrw5xring;xmws3;xmws4;xmb9p;xmb10p;xmb10;xmb9;xmws5,force_paid
