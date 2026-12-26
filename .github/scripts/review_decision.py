@@ -82,12 +82,13 @@ def validate(d):
     check(rs.canonical_digest(row) == d["digest"] and
           request.mode == ("create" if d["kind"] == "create" else "edit"), "Submission mismatch")
     owner = pr["user"]["login"].lower()
-    rows, _ = rs.parse_csv_rows(rs.read_remote_text(rs.CATALOG_PATH, "main"), rs.CATALOG_PATH)
-    old = rs.validate_edit_or_create(rows, row, request)
-    if old and d["level"] == "junior":
-        check(old.get("repo_owner").lower() == owner and row.get("repo_owner").lower() == owner, "Original owner mismatch")
-        check(all(old.get(k) == row.get(k) for k in
-                  ("id", "repo_owner", "repo_name", "paid_type", "restype")), "Sensitive edit")
+    if d["action"] == "approve" or d["level"] == "junior":
+        rows, _ = rs.parse_csv_rows(rs.read_remote_text(rs.CATALOG_PATH, "main"), rs.CATALOG_PATH)
+        old = rs.validate_edit_or_create(rows, row, request)
+        if old and d["level"] == "junior":
+            check(old.get("repo_owner").lower() == owner and row.get("repo_owner").lower() == owner, "Original owner mismatch")
+            check(all(old.get(k) == row.get(k) for k in
+                      ("id", "repo_owner", "repo_name", "paid_type", "restype")), "Sensitive edit")
 
 
 class NoRedirect(urllib.request.HTTPRedirectHandler):
@@ -171,6 +172,35 @@ def coauthor_lines(claim):
     return lines
 
 
+MERGE_RETRY_DELAYS = (3, 6, 10, 15)
+
+
+def is_transient_merge_error(exc):
+    text = str(exc)
+    return (
+        ("GitHub API 405 " in text and ("Base branch was modified" in text or "not mergeable" in text.lower()))
+        or "GitHub API 409 " in text
+    )
+
+
+def merge_pull(d, base, number, message):
+    for attempt in range(len(MERGE_RETRY_DELAYS) + 1):
+        try:
+            merged = rs.api_request("PUT", f"{base}/pulls/{number}/merge",
+                                    {"merge_method": "merge", "sha": d["sha"], "commit_message": message})
+            check(merged["merged"], "Merge declined")
+            return
+        except rs.SubmissionError as exc:
+            if not is_transient_merge_error(exc) or attempt >= len(MERGE_RETRY_DELAYS):
+                raise
+            delay = MERGE_RETRY_DELAYS[attempt]
+            print(f"Transient merge error ({exc}), retrying in {delay}s...", flush=True)
+            time.sleep(delay)
+            pr = rs.pull_info(number)
+            check(pr["head"]["sha"] == d["sha"] and pr["base"]["ref"] == "main"
+                  and pr["state"] == "open" and not pr["draft"] and time.time() < d["exp"], "PR changed")
+
+
 def execute(d):
     validate(d)
     claim = callback(d, "claim")
@@ -186,9 +216,7 @@ def execute(d):
             authors = coauthor_lines(claim)
             if authors:
                 message += "\n\n" + "\n".join(authors)
-            merged = rs.api_request("PUT", f"{base}/pulls/{number}/merge",
-                                    {"merge_method": "merge", "sha": d["sha"], "commit_message": message})
-            check(merged["merged"], "Merge declined")
+            merge_pull(d, base, number, message)
             result = "partial"
             rs.api_request("POST", f"{base}/actions/workflows/resource-submissions.yml/dispatches", {"ref": "main"})
             tag = "审核已通过"
