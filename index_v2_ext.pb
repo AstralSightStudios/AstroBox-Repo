@@ -1,4 +1,4 @@
- ��|F���e�^�9"�E	�����i���:v��
+ {|`�?L�#��\�V��W,��k�u�[s���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -436,10 +436,7 @@ Block_time2ad96df2:media/底色 副本 5.pngBmedia/_A036699-2.jpgJ复古J�
 force_paidp�
 online.soodok.poemsearch	万诗阁	quick_app"Soodok*(astrobox-resource-online-soodok-wanshige250ddec9:media/万诗阁-图标-192.pngB.media/万诗阁-头图-实机版-1536x1024.jpgJ诗词J古文J学习J工具J离线J搜索RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pbpaidp�
 materialMaterial 图标包res_pack"zaona*material-astrobox-release28d7b8a4:media/Group 2.pngBmedia/cover.pngJMaterialJmdJ	图标包RxiaomiZxmb10pZxmb11Zxmb11nfcp�
-com.ycc.tz.suishenxue随身学pro	quick_app"lafsyc*suishenxue-promax29f38682:media/图标.pngB5media/封面04-极简大字-主题设置-1200x800.pngJ学习J	快应用RxiaomiZxmb11Zxmb10Zxmb10nfcZxmb11nfcp�
-com.komoridev.projectile抛	quick_app"	KomoriDev*kovela-projectile203f85ce:media/icon.pngBmedia/cover.pngJ游戏J休闲J清新J治愈RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
+com.ycc.tz.suishenxue随身学pro	quick_app"lafsyc*suishenxue-promax29f38682:media/图标.pngB5media/封面04-极简大字-主题设置-1200x800.pngJ学习J	快应用RxiaomiZxmb11Zxmb10Zxmb10nfcZxmb11nfcp�
 com.fengyu.schedule风屿课程表	quick_app"zuanyingabc*%astrobox-resource-com-fengyu-schedule20e11054:&media/cropped_circle_image_resized.pngBmedia/头图_compressed.pngJ	课程表J免费J实用RxiaomiZxmb10pZxmb9pp�
 dawn_by_aurysian途灵破晓图标包res_pack"aurysian-yan*dawn-iconpack2437da7c:media/包管理.pngBmedia/cover-1.pngJ液态玻璃J	图标包J玻璃RxiaomiZxmb10pZxmb11Zxmb11nfcb
 force_paidp�
@@ -4255,4 +4252,7 @@ xmws4xringZxmws441Zxmws5Zxmws541Zxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmr
 xmrw5xringZxmrw6b
 force_paidp�
 appswitcherAppSwitcher组件canopus"play3yy*astrobox-resource-appswitcher251cd7fd:media/65078.pngBmedia/65349.webpJ模块J	侧边栏JfixedJ9proRxiaomiZxmb9pZxmb11Zxmb11nfcZxmb10Zxmb10nfcZxmb10pb
-force_paidp
+force_paidp�
+com.komoridev.projectile抛	quick_app"	KomoriDev*kovela-projectile294914d8:media/icon.pngBmedia/cover.pngJ游戏J休闲J清新J治愈RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p
