@@ -1,4 +1,4 @@
- f��h�@$%�o�W` ��<�ϟNH��[����
+ 坽2ۇ�� XP �.5���$*��R���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4053,10 +4053,6 @@ xmws4xringZxmws441Zxmws4Zxmws541Zxmws5bpaidp�
 com.jpf.wrist.swordforge铸剑大师	quick_app"jip79078-hash*sword-master2896d7ec:media/icon.pngBmedia/cover-v16.jpgJ游戏J锻造J策略RxiaomiZxmrw5Zxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmws3Zxmws4Zxmws441Zxmws541Zxmws5Z
 xmws4xringZ
 xmrw5xringb
-force_paidp�
-com.leshimeiwei.balatro	小丑牌	quick_app"leshimeiwei*)astrobox-resource-com-leshimeiwei-balatro2b5999ca:media/icon.pngBmedia/cover.jpgJ卡牌J策略J牌组构筑J	像素风J单机RxiaomiZxmrw6Zxmrw5Z
-xmrw5xringZxmb10pZxmws441Zxmws4Zxmws541Zxmws5Zxmb9pZ
-xmws4xringb
 force_paidp�
 979850831277赤移	watchface"	HavenMark*astrobox-resource-979850831277222a88ef:media/01_图标_1x1.pngBmedia/02_主图_3x2.jpgJ动态J极简J时间J息屏显示J	红色系RxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 979812150532星野观象志	watchface"
@@ -4264,4 +4260,8 @@ force_paidp�
 cc.feb.xingyu*邻座艾莉养成计划：星语青春纪	quick_app"	febthreth*astrobox-resource-cc-feb-xingyu22139434:!media/星语青春纪-图标.webpB)media/艾莉养成记-清晰版头图.pngJ恋爱养成J青春校园J休闲RxiaomiZxmb9pZxmb10pb
 force_paidp�
 com.hsf.lrusso.angrybirds愤怒的小鸟	quick_app"0233-wu*+astrobox-resource-com-hsf-lrusso-angrybirds2af02bcc:media/logo.pngBmedia/页面 1 (1).pngJ游戏J免费J益智RxiaomiZxmb10pZxmb9pZxmrw5Z
-xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9p
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9p�
+com.leshimeiwei.balatro	小丑牌	quick_app"leshimeiwei*)astrobox-resource-com-leshimeiwei-balatro24cf22b6:media/icon.pngBmedia/cover.jpgJ卡牌J策略J牌组构筑J	像素风J单机RxiaomiZxmrw6Zxmrw5Z
+xmrw5xringZxmb10pZxmws441Zxmws4Zxmws541Zxmws5Zxmb9pZ
+xmws4xringZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
+force_paidp
