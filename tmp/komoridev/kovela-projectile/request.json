@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.komoridev.projectile",
+  "base_entry_digest": "746ce6026ec11eb77225c2f996a6a8cb83de0c2725b789d831bddc45d0c16591",
+  "base_catalog_commit": "d41a98acdb4f005ce13a663d899ba2bbc70471c5",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "e6b30e3",
+    "build_time": "2026-12-23T17:10:09.024505400+08:00",
+    "build_user": "runneradmin"
+  }
+}
