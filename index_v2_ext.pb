@@ -1,4 +1,4 @@
- �W��݇�M�����J��Ηc<z�+�Xn�
+ �>U^yY�=��s��V�N����1c�����]n^��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4261,4 +4261,5 @@ force_paidp�
 "com.gushang.soulknight.foresttrial元气骑士	quick_app"gs0910x*$astrobox-resource-com-gushang-kungfu26f06932:media/图标.pngBmedia/奇幻翡翠森林版.pngJ格斗J竞技J游戏RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11nfcZxmb11Zxmb9Zxmb9pb
 force_paidp�
-top.zhsdev.ringchat环间交流	quick_app"ZIserver*ringchat28bdc8bc:media/icon-final.pngB3media/c7d85aac-2464-4787-80be-d9987738e6e61212.webpJ交流J	AstroLinkJ蓝牙JCanopusJ中继传输J美观J免费RxiaomiZxmb9Zxmb11nfcZxmb11Zxmb10nfcZxmb10Zxmb10pZxmb9pp
+top.zhsdev.ringchat环间交流	quick_app"ZIserver*ringchat28bdc8bc:media/icon-final.pngB3media/c7d85aac-2464-4787-80be-d9987738e6e61212.webpJ交流J	AstroLinkJ蓝牙JCanopusJ中继传输J美观J免费RxiaomiZxmb9Zxmb11nfcZxmb11Zxmb10nfcZxmb10Zxmb10pZxmb9pp�
+io.github.ltnseeu.opengym开炼	quick_app"LTNSeeu*openGym_REDMIWatch2dde6b65:media/brand-icon.pngBmedia/cover-v2-light.pngJ健身J力量训练JopenGymJ九未J训练记录JLTNSJLTNSeeuJ红米手表J红米手表5J运动RxiaomiZxmrw5p
