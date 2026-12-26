@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.lingxi.lightupblocks,点亮方块,quick_app,lingxi-x,xiaomi-band-lightupblocks,2420b54,media/icon-192x192.png,media/cover-1200x800.png,点亮方块;方块;游戏;亮;点;灯,xiaomi,xmb11nfc;xmb11,
