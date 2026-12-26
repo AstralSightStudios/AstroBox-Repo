@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "xyz.bksystem.qjm",
+  "base_entry_digest": "e1fe503124c1e015e8d74b739508e73142b8ed820ea653a3c2cd330e57621e6e",
+  "base_catalog_commit": "075124e2cc00e4f03c28a9fbe0a4b71ff47878a8",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:16:45.653015+08:00",
+    "build_user": "runneradmin"
+  }
+}
