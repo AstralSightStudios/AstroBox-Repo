@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.migulu.kimikanojo",
+  "base_entry_digest": "b2d34136f2fb10b88bfb965fcdca3f446c28b4d8b4c6ed98c587d9a0b1e77d7e",
+  "base_catalog_commit": "8b796b0f95baaf7b9fd66cb01ca4eea9065420e7",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:17:07.568030628+08:00",
+    "build_user": "runner"
+  }
+}
