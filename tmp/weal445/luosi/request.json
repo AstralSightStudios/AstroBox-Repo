@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "cc.kealnb.screwpuzzle",
+  "base_entry_digest": "0a84bc0236707701af79cfce1a0642cb06ca2a54c416e62dede6d83bb65eb0bc",
+  "base_catalog_commit": "8e2698994631ce8bc02a6ea1d0b79d52e0fea563",
+  "client": {
+    "version": "0.5.3",
+    "git_commit_hash": "8f7e70d",
+    "build_time": "2026-11-30T00:52:16.560694100+08:00",
+    "build_user": "runneradmin"
+  }
+}
