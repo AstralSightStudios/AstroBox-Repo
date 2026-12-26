@@ -1,5 +1,4 @@
- ��
-C2㏣�L,�$�n�<��/?��k�=/�
+ ��z�"��.��1A��%T���y?�c�L)I����
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4272,4 +4271,6 @@ force_paidp�
 com.qqrt.bandQQRT	quick_app"nanzhi8*astrobox-resource-com-qqrt-band2929cac3:media/icon-6-neon.pngBmedia/563718.jpgJQQJ社交J免费RxiaomiZxmb9pZxmb10pZxmws5Zxmws4Zxmrw5Z
 xmrw5xringZxmrw6Zxmws3p�
 com.tmcat.timerTtimer	quick_app"TMcatt*Ttimer29f74204:media/icon.pngBmedia/Ttimer封面new3.pngJ魔方J工具J	计时器RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10pZxmb9pp
+xmrw5xringZxmrw6Zxmb10pZxmb9pp�
+979884968368逐风卡丁车	watchface"OctopusCat101*astrobox-resource-9798849683682a775ef7:media/icon.pngBmedia/AstroBox.webpJ游戏J竞速J	卡丁车J逐风卡丁车JnativeJ原生J模块J原生游戏RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
+force_paidp
