@@ -1,4 +1,4 @@
- G�u\#㏅'�2����KP��7�xAcg��
+ Q���Ӎ/��%"51�5��k޾��UBA.\�x�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4212,8 +4212,8 @@ xmrw5xringZxmrw6Zxmb10pZxmb9pZxmws4Zxmws5b
 force_paidp�
 com.dixian.bandlink锦书	quick_app"dixiannb*jinshu289ba3ef:media/1000026645.pngBmedia/1000026903.webpJ手环互联J手环互聊J社交J	点对点J蓝牙直连RxiaomiZxmb10pZxmb9pZxmb11Zxmb10Zxmb10nfcZxmb11nfcp�
 979804187100精确时图	watchface"onetwotheregogo-dot*astrobox-resource-9798041871002461dfcb:4media/ChatGPT 图像 2026年12月25日 23_01_49.webpB)media/精准时图-钛银屏幕特写.pngJ
-AppleWatchJ小米手环J移植RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcp�
-com.keal.countdowndays腕上倒数日	quick_app"Weal445*daoshu2afaa4bb:media/14578.pngB,media/腕上倒数日-节日宣传海报.pngJ	倒数日J时间J	小工具RxiaomiZxmrw5Z
+AppleWatchJ小米手环J移植RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcp�
+com.keal.countdowndays腕上倒数日	quick_app"Weal445*daoshu29c400d2:media/14578.pngB)media/腕上倒数日-原版长卡片.pngJ	倒数日J时间J	小工具RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
 force_paidp�
 com.komoridev.angrybirds愤怒的小鸟	quick_app"	KomoriDev*kovela-angrybirds253b552c:media/logo.pngBmedia/cover-v1.5.0.webpJ游戏J休闲J趣味J童年RxiaomiZxmrw5Z
