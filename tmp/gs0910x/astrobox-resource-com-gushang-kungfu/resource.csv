@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.gushang.soulknight.foresttrial,元气骑士,quick_app,gs0910x,astrobox-resource-com-gushang-kungfu,6f06932,media/图标.png,media/奇幻翡翠森林版.png,格斗;竞技;游戏,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11nfc;xmb11;xmb9;xmb9p,force_paid
