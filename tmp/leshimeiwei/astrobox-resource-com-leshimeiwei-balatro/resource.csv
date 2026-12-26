@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.leshimeiwei.balatro,小丑牌,quick_app,leshimeiwei,astrobox-resource-com-leshimeiwei-balatro,4cf22b6,media/icon.png,media/cover.jpg,卡牌;策略;牌组构筑;像素风;单机,xiaomi,xmrw6;xmrw5;xmrw5xring;xmb10p;xmws441;xmws4;xmws541;xmws5;xmb9p;xmws4xring;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
