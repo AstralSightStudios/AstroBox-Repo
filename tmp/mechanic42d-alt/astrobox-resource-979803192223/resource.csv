@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+979803192223,时来运转,watchface,mechanic42d-alt,astrobox-resource-979803192223,63d18e0,media/icon.png,media/cover.jpg,港风;复古招牌;宋体;纸纹;印章;红蓝撞色;大数字;日期;祝福;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
