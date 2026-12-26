@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+979839478885,鹤鲤福签,watchface,mechanic42d-alt,astrobox-resource-979839478885,ec7898c,media/icon.png,media/cover.jpg,国风;木刻;仙鹤;锦鲤;吉印;祈福;海浪;手绘;双行时间;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
