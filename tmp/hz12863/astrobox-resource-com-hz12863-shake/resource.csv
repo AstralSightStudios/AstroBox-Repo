@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.hz12863.shake,摇一摇,quick_app,hz12863,astrobox-resource-com-hz12863-shake,ba02344,media/icon.png,media/cover.jpg,摇一摇;随机;决策;骰子;签筒;离线,xiaomi,xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,
