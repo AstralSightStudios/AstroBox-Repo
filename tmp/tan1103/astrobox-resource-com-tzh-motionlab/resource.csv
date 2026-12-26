@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-com.tzh.motionlab,运动实验室,quick_app,Tan1103,astrobox-resource-com-tzh-motionlab,1715d30,media/icon.png,media/MotionLab-0.5.2-cover.png,加速度;数据可视化;小米手环,xiaomi,xmb10p,
+com.tzh.motionlab,运动实验室,quick_app,Tan1103,astrobox-resource-com-tzh-motionlab,174edb1,media/icon.png,media/cover.png,加速度;数据可视化;小米手环,xiaomi,xmb10p,
