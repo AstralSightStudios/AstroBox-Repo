@@ -1,5 +1,4 @@
- T�
-a�sd���7Bd�O?���1�w�N���
+ �H�";�;1ˏ���^�:�YX���j�^���>�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3506,30 +3505,7 @@ force_paidp�
 979820261177soahc应用锁	watchface"SYMX514*astrobox-resource-97982026117722fdb5ac:media/1000033482.webpBmedia/1000033586.webpJ	应用锁JsoahcJsoahc应用锁J锁J应用RxiaomiZxmb10pp�
 com.watch.dic腕上词典	quick_app"pcai7296*com.watch.dic_AstroBox_Release29be46b5:media/logo.pngBmedia/cover.pngJ离线J英语J学习J词典J免费RxiaomiZxmb10nfcZxmb9Zxmb9pZxmws4Zxmrw5Z
 xmrw5xringZxmb10pZxmb11Zxmb11nfcZxmws441Zxmrw6Zxmb10Z
-xmws4xringp�
-979849519035腕上生花 pro	watchface"mechanic42d-alt*astrobox-resource-97984951903522fae186: media/04-笔迹录制-黑底.pngB9media/腕上生花3.0-圣诞树双机型-横版头图.jpgJ绘画表盘J笔迹回放J互动表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pb
-force_paidj�
-enWrist in Bloom Pro�Turn every stroke you draw into a little artwork that replays on your watch face.
-
-**Please read before use: this watch face is for entertainment and casual doodling. Band performance is limited. Too many strokes, dense lines or long drawing sessions may cause lag or slower saving. Draw in short sections and lift your finger to allow processing to finish.**
-
-## Record your own artwork
-Double-tap the time to enter the canvas, choose to start a new drawing, then tap the red button at the bottom to begin recording. It records your actual strokes, colours and drawing order. Tap the red square to pause, then choose Save or Cancel in the dialog.
-
-## Automatic replay
-After saving, return to the time screen to watch the pen redraw your artwork in its original colours and stroke order, on a loop. The four styles include a flower, a butterfly, a pixel heart and a Christmas tree. These default artworks also replay stroke by stroke. You can record your own pictures and handwritten words. Re-enter the canvas to view your previous artwork, start a new drawing or exit.
-
-## Colours and drawing tools
-Tap the round button at the top to open the tools. Choose a colour, adjust line width, open the extended palette, use the eraser or clear the canvas. Opening the tools pauses the recording timer; closing them resumes it. Recording capacity is limited. If a recording-full message appears, pause and save your existing drawing.
-
-## Four time styles
-Choose from handwritten, simple, pixel and italic styles. Long-press the watch face to open the system watch face settings and switch styles. Always-on display uses the selected font. Both the active screen and always-on display show hours and minutes.
-
-## Date settings
-Before recording, long-press the round tool button at the top of the canvas to configure the date display, then confirm to return.
-
-## Save and exit
-Pause and save your artwork before leaving. Open the drawing tools, tap the exit icon and confirm to return to the time screen. The previous-artwork screen also has an exit option. To change your system watch face, first leave the canvas, then use the system long-press action on the time screen.p�
+xmws4xringp�
 com.tmcat.formulalib魔方公式库	quick_app"TMcatt*formalaT2463f46a:media/icon.pngBmedia/公式库封面.pngJ魔方J公式J辅助J工具RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
 com.skillman.english	百词斩	quick_app"QiYongWu*&astrobox-resource-com-skillman-english2e71892f:media/logo.pngBmedia/海报 (1).pngJ英语J	背单词J	百词斩J四级J六级J考研J初中英语J高中英语J大学四六级RxiaomiZ
@@ -4256,4 +4232,27 @@ xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 force_paidj�
 enWrist in Bloom�Wrist in Bloom is a watch face for casual doodling. Dense drawings may slow the band or take longer to save. Tap the time four times to record your digits from 0 to 9 for the active display. The always-on display uses its built-in digits. Double-tap the time to open the canvas. Open the circular tools button to change colors or brush size and use the eraser. Hold the circular button to toggle tilt drawing. Double-tap the canvas to undo and triple-tap to redo. Open the tools, tap the exit icon and confirm to return to the time display.
 
-The wide-screen layout provides more room for the drawing canvas, both tool menus and the in-app guide. The digit-writing area is wider, with larger Cancel, Rewrite and Save buttons.p
+The wide-screen layout provides more room for the drawing canvas, both tool menus and the in-app guide. The digit-writing area is wider, with larger Cancel, Rewrite and Save buttons.p�
+979849519035腕上生花 pro	watchface"mechanic42d-alt*astrobox-resource-97984951903529dd9dc3: media/04-笔迹录制-黑底.pngB-media/腕上生花Pro-烟花净版-横版.jpgJ绘画表盘J笔迹回放J互动表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pZxmb9Zxmrw6b
+force_paidj�
+enWrist in Bloom Pro�Turn every stroke you draw into a little artwork that replays on your watch face.
+
+**Please read before use: this watch face is for entertainment and casual doodling. Band performance is limited. Too many strokes, dense lines or long drawing sessions may cause lag or slower saving. Draw in short sections and lift your finger to allow processing to finish.**
+
+## Record your own artwork
+Double-tap the time to enter the canvas, choose to start a new drawing, then tap the red button at the bottom to begin recording. It records your actual strokes, colours and drawing order. Tap the red square to pause, then choose Save or Cancel in the dialog.
+
+## Automatic replay
+After saving, return to the time screen to watch the pen redraw your artwork in its original colours and stroke order, on a loop. The four styles include a golden firework, a heart-shaped burst, twin fireworks and a Christmas tree. Choose Restore default to replay the built-in drawing. You can record your own pictures and handwritten words. Re-enter the canvas to view your previous artwork, start a new drawing or exit.
+
+## Colours and drawing tools
+Tap the round button at the top to open the tools. Choose a colour, adjust line width, open the extended palette, use the eraser or clear the canvas. Opening the tools pauses the recording timer; closing them resumes it. Recording capacity is limited. If a recording-full message appears, pause and save your existing drawing.
+
+## Four time styles
+Choose from handwritten, simple, pixel and italic styles. Long-press the watch face to open the system watch face settings and switch styles. Both the active screen and always-on display show hours and minutes.
+
+## Date settings
+Before recording, long-press the round tool button at the top of the canvas to configure the date display, then confirm to return.
+
+## Save and exit
+Pause and save your artwork before leaving. Open the drawing tools, tap the exit icon and confirm to return to the time screen. The previous-artwork screen also has an exit option. To change your system watch face, first leave the canvas, then use the system long-press action on the time screen.p
