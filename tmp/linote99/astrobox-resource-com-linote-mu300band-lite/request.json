@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.linote.mu300band.lite",
+  "base_entry_digest": "68d0d2f704fcfe6dd94bc26d91469a3df5041280ba37f4df8267341aabde9c36",
+  "base_catalog_commit": "8b796b0f95baaf7b9fd66cb01ca4eea9065420e7",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:17:07.568030628+08:00",
+    "build_user": "runner"
+  }
+}
