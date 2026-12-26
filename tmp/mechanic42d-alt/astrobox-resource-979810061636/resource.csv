@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+979810061636,酸黄瓜·挤挤时间,watchface,mechanic42d-alt,astrobox-resource-979810061636,e3bb992,media/icon.webp,media/cover.webp,互动表盘;捏捏表盘;酸黄瓜,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
