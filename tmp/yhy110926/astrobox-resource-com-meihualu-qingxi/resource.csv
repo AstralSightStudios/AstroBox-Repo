@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.meihualu.qingxi,青溪,quick_app,YHY110926,astrobox-resource-com-meihualu-qingxi,c913dbb,media/qingxi-quickapp-icon-192.png,media/qingxi-cover-3x2.webp,像素;悠闲;RPG,xiaomi,xmb10p;xmb9p,force_paid
