@@ -1,4 +1,4 @@
- \��>R�/��Y�oI�h�W"U�hj|�����
+ ��Ņܘ}tU�(.���̼�}]�]�H��j��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4153,12 +4153,7 @@ AppleWatchJ小米手环J移植RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11n
 xmws4xringZxmws5Zxmws541Zxmrw5Z
 xmrw5xringZxmrw6b
 force_paidp�
-com.migulu.cafestella星光咖啡馆和死神之蝶	quick_app"hdhdhdhdh1551*'astrobox-resource-com-migulu-cafestella28765634:media/24621.pngBmedia/24697.jpgJgalgameJ游戏J	快应用RxiaomiZxmb9pZxmb10pZxmws5Zxmws3Zxmb10Zxmb9Zxmb10nfcZxmb11Zxmb11nfcZxmws4p�
-com.migulu.riddlejoker谜语小丑	quick_app"hdhdhdhdh1551*(astrobox-resource-com-migulu-riddlejoker2fcc126e:media/29945.pngBmedia/cover-v4.jpgJgalgameJ	快应用J恋爱JnsfwJ
-<__NSFW__>J<__NSFW_NO_BLUR__>RxiaomiZxmb9pZxmb10pZxmws3Zxmws4Z
-xmws4xringZxmws441Zxmws5Zxmws541Zxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmrw5Z
-xmrw5xringZxmrw6b
-force_paidp�
+com.migulu.cafestella星光咖啡馆和死神之蝶	quick_app"hdhdhdhdh1551*'astrobox-resource-com-migulu-cafestella28765634:media/24621.pngBmedia/24697.jpgJgalgameJ游戏J	快应用RxiaomiZxmb9pZxmb10pZxmws5Zxmws3Zxmb10Zxmb9Zxmb10nfcZxmb11Zxmb11nfcZxmws4p�
 appswitcherAppSwitcher组件canopus"play3yy*astrobox-resource-appswitcher251cd7fd:media/65078.pngBmedia/65349.webpJ模块J	侧边栏JfixedJ9proRxiaomiZxmb9pZxmb11Zxmb11nfcZxmb10Zxmb10nfcZxmb10pb
 force_paidp�
 com.komoridev.projectile抛	quick_app"	KomoriDev*kovela-projectile294914d8:media/icon.pngBmedia/cover.pngJ游戏J休闲J清新J治愈RxiaomiZxmrw5Z
@@ -4274,4 +4269,9 @@ force_paidp�
 <__NSFW__>J<__NSFW_NO_BLUR__>RxiaomiZ
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5Zxmrw5b
+force_paidp�
+com.migulu.riddlejoker谜语小丑	quick_app"hdhdhdhdh1551*(astrobox-resource-com-migulu-riddlejoker271afa2b:media/29945.pngBmedia/cover-v4.jpgJgalgameJ	快应用J恋爱JnsfwJ
+<__NSFW__>J<__NSFW_NO_BLUR__>RxiaomiZxmb9pZxmb10pZxmws3Zxmws4Z
+xmws4xringZxmws441Zxmws5Zxmws541Zxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmrw5Z
+xmrw5xringZxmrw6b
 force_paidp
