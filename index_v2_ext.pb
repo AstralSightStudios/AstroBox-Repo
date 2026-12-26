@@ -1,4 +1,4 @@
- Z.Vh��ϡf�]p��4����Bo�<9�dO}�
+ ��8՘v�b�ɥ2�Xf�xN4���������
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4188,23 +4188,7 @@ force_paidp�
 force_paidp�
 979888888888环间冲浪	watchface"0233-wu*astrobox-resource-979888888888293b4271:*media/7CAEB5BDA82B983FB103F725C72E8FDA.pngBmedia/页面 1 (2).pngJ游戏J免费J动作RxiaomiZxmb10pZxmb9pp�
 com.wgb.hsf.jaygjj.applesnake贪吃的苹果蛇	quick_app"0233-wu*/astrobox-resource-com-wgb-hsf-jaygjj-applesnake2d774a93:media/logo.pngBmedia/页面 1 (1).pngJ游戏J益智J免费RxiaomiZxmb9pZxmrw5Z
-xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9p�
-979849519035腕上生花 pro	watchface"mechanic42d-alt*astrobox-resource-97984951903520408bf6: media/04-笔迹录制-黑底.pngB-media/腕上生花Pro-烟花净版-横版.jpgJ绘画表盘J笔迹回放J互动表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pZxmb9Zxmrw6b
-force_paidj�
-enWrist in Bloom Pro�Draw a firework on your wrist and watch it bloom again when you raise your arm. Wrist in Bloom Pro records each stroke in the colour and order you drew it. The finished picture fades away, then the watch face draws it again from the first stroke.
-
-## Record a drawing
-Double-tap the time, choose Redraw and tap the red circle at the bottom to start recording. Tap the round button at the top to choose a colour or adjust the stroke width. Tap “…” for more colours and shades. The timer pauses while the tools are open and resumes when you close them. Use the eraser for small corrections or clear the canvas to start over.
-
-## Save and replay
-Tap the red square to pause. To keep drawing, choose Cancel and tap the triangle at the bottom. When you finish, choose Save and return to the clock to see your drawing replay. Double-tap the time again to view your last drawing. To leave the canvas, tap the exit arrow in the middle of the toolbar and confirm.
-
-## Customise your watch face
-Press and hold the watch face while the clock is visible to open the system style editor. Preview a golden firework, a heart-shaped burst, twin fireworks or a Christmas tree. To switch from your drawing back to the built-in artwork, double-tap the time and choose Restore default.
-
-Choose handwritten, simple, pixel or italic digits. Set the date and weekday display, then choose battery level, steps or heart rate for the bottom of the screen. The always-on display shows only the time and data. On supported devices it follows your chosen style.
-
-**Each recording holds up to 2,000 stroke points.** Save your drawing when the recording is full. This watch face is designed for quick sketches. Dense lines and long sessions may slow down drawing or saving. Draw in short sections and let each one finish processing before you continue.p�
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9p�
 com.meihualu.qingxi青溪	quick_app"	YHY110926*%astrobox-resource-com-meihualu-qingxi2c913dbb:"media/qingxi-quickapp-icon-192.pngBmedia/qingxi-cover-3x2.webpJ像素J悠闲JRPGRxiaomiZxmb10pZxmb9pb
 force_paidp�
 979816458985小鸟·挤挤时间	watchface"mechanic42d-alt*astrobox-resource-9798164589852e48c84e:media/icon.webpBmedia/cover.webpJ互动表盘J捏捏表盘J小鸟RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
@@ -4274,4 +4258,20 @@ xmws4xringZxmws5Zxmws541Zxmrw5Z
 xmrw5xringZxmrw6b
 force_paidp�
 979802740254LUMEN 天色	watchface"	HavenMark*astrobox-resource-97980274025422f69239:media/00_图标_1x1.webpBBmedia/01_主图_天色_AstroBox_深蓝黑框_实装表盘_3x2.webpJ极简J动态J天气RxiaomiZxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pZxmb10nfcZxmb11nfcb
-force_paidp
+force_paidp�
+979849519035腕上生花 pro	watchface"mechanic42d-alt*astrobox-resource-9798495190352ee8450f: media/04-笔迹录制-黑底.pngB-media/腕上生花Pro-烟花净版-横版.jpgJ绘画表盘J笔迹回放J互动表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pZxmb9Zxmrw6b
+force_paidj�
+enWrist in Bloom Pro�Draw a firework on your wrist and watch it bloom again when you raise your arm. Wrist in Bloom Pro records each stroke in the colour and order you drew it. The finished picture fades away, then the watch face draws it again from the first stroke.
+
+## Record a drawing
+Double-tap the time, choose Redraw and tap the red circle at the bottom to start recording. Tap the round button at the top to choose a colour or adjust the stroke width. Tap “…” for more colours and shades. The timer pauses while the tools are open and resumes when you close them. Use the eraser for small corrections or clear the canvas to start over.
+
+## Save and replay
+Tap the red square to pause. To keep drawing, choose Cancel and tap the triangle at the bottom. When you finish, choose Save and return to the clock to see your drawing replay. Double-tap the time again to view your last drawing. To leave the canvas, tap the exit arrow in the middle of the toolbar and confirm.
+
+## Customise your watch face
+Press and hold the watch face while the clock is visible to open the system style editor. Preview a golden firework, a heart-shaped burst, twin fireworks or a Christmas tree. To switch from your drawing back to the built-in artwork, double-tap the time and choose Restore default.
+
+Choose handwritten, simple, pixel or italic digits. Set the date and weekday display, then choose battery level, steps or heart rate for the bottom of the screen. The always-on display shows only the time and data. On supported devices it follows your chosen style.
+
+**Each recording holds up to 2,000 stroke points.** Save your drawing when the recording is full. This watch face is designed for quick sketches. Dense lines and long sessions may slow down drawing or saving. Draw in short sections and let each one finish processing before you continue.p
