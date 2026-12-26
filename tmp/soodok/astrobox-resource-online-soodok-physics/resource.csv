@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+online.soodok.physics,物理实验室,quick_app,Soodok,astrobox-resource-online-soodok-physics,1f4abb7,media/物理实验室-圆形图标-96.png,media/物理实验室宣传图.jpg,学生;学习;付费;学科专精;物理;科学;实验;学习神器;学校必备;考试;工具;实验室;离线;不联网;多功能;合集,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
