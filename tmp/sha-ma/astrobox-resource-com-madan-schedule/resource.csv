@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.madan.schedule,环间本地日程,quick_app,Sha-ma,astrobox-resource-com-madan-schedule,af5139b,media/icon-512.webp,media/cover-1200x800.png,日程;提醒;效率;工具;离线;本地提醒;时间管理;Canopus;小米手环10Pro,xiaomi,xmb9p;xmb10p,force_paid
