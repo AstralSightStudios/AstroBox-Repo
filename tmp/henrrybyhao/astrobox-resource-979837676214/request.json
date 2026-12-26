@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "979837676214",
+  "base_entry_digest": "fc25dabca3f3dd201ebcfbb05326bad9b60edcbf45b35fe3e40f622c9bbd6ff4",
+  "base_catalog_commit": "c6c193c53c3c97f282f8c43ae78a92bdc501f1c4",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "e6b30e3",
+    "build_time": "2026-12-23T17:10:09.024505400+08:00",
+    "build_user": "runneradmin"
+  }
+}
