@@ -1,4 +1,4 @@
- I�@������r��ی(��T�|i���i9�
+ G�u\#㏅'�2����KP��7�xAcg��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4243,5 +4243,9 @@ force_paidp�
 979812150531云崖索道志	watchface"
 jianding24*astrobox-resource-9798121505312f1e2db0:media/icon.pngBmedia/astrobox-cover.jpgJ阿呜J表盘J山景J索道J	多主题J息屏RxiaomiZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pZxmrw5Z
 xmrw5xringZxmrw6Zxmws3Zxmws4Z
+xmws4xringZxmws441Zxmws541Zxmws5b
+force_paidp�
+979823122303深海探照灯	watchface"
+jianding24*astrobox-resource-97982312230322ec4bf0:media/icon.pngBmedia/astrobox-cover.jpgJ阿呜J表盘J深海J探索J动态J息屏RxiaomiZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10pZxmrw6Zxmws4Z
 xmws4xringZxmws441Zxmws541Zxmws5b
 force_paidp
