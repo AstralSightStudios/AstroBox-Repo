@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+979832130101,S3 录音导出,watchface,LS3213,s3-recorder-exporter,1dd84df,astrobox/icon.png,astrobox/cover.png,录音;备份;实用工具;中文,xiaomi,xmws3,
