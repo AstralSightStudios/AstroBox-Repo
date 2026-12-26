@@ -843,7 +843,6 @@ nexio_alert,Nexio_Alert,canopus,Alittlejelly,Nexio_Alert,527e734,media/画板 2.
 979849812164,Zip Type,watchface,yepan2695-web,zip-type-watchface,c58a9d4,media/icon.png,media/ZipType-Denim.webp,拉链;数字表盘;动态秒针;三色;息屏显示;12小时制;24小时制,xiaomi,xmb11;xmb11nfc;xmb10;xmb10nfc;xmrw6;xmb10p,force_paid
 com.andred.butcher,屠夫躲猫猫,quick_app,andred-1,astrobox-resource-com-andred-butcher,9861de0,media/1000041747.jpg,media/1000041748.jpg,屠夫躲猫猫;屠夫;躲猫猫,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
 com.pkr.handheld,宝可梦肉鸽,quick_app,play3yy,bkmygv1.2,71786f8,media/61319.png,media/63627.jpg,快应用;宝可梦;宝可梦肉鸽;小米手环9Pro;离线;像素;fixed;小米手环10pro;多人联机;rw6;小米手环10,xiaomi,xmb9p;xmb10p;xmrw5;xmrw6;xmb10;xmb10nfc;xmb11nfc;xmb11,
-com.hsf.lrusso.angrybirds,愤怒的小鸟,quick_app,0233-wu,astrobox-resource-com-hsf-lrusso-angrybirds,c740e7a,media/logo.png,media/页面 1 (1).png,游戏;免费;益智,xiaomi,xmb10p;xmb9p;xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,
 979874172183,原生MC,watchface,cahkcs,yuashengmc,1e4416f,media/mc_icon_circle_128.png,media/promo_3x2_pixel_v203.png,沙盒;像素;联机;创造;生存;开放世界,xiaomi,xmb10;xmb11;xmb10nfc;xmb10p;xmb11nfc;xmb9;xmb9p;xmrw6;xmws4,force_paid
 com.hz12863.poemhigh,高中古诗词,quick_app,hz12863,astrobox-resource-com-hz12863-poemhigh,8018068,media/icon.png,media/cover.jpg,古诗词;高中;语文;学习;离线,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,
 com.hz12863.krdict,韩语词典,quick_app,hz12863,astrobox-resource-com-hz12863-krdict,22855f5,media/icon.png,media/cover.jpg,韩语;韩语词典;韩汉词典;词典;学习;离线,xiaomi,xmb10;xmb10nfc;xmb9p;xmb10p;xmb11;xmb11nfc,
@@ -952,3 +951,4 @@ com.gushang.soulknight.foresttrial,元气骑士,quick_app,gs0910x,astrobox-resou
 top.zhsdev.ringchat,环间交流,quick_app,ZIserver,ringchat,8bdc8bc,media/icon-final.png,media/c7d85aac-2464-4787-80be-d9987738e6e61212.webp,交流;AstroLink;蓝牙;Canopus;中继传输;美观;免费,xiaomi,xmb9;xmb11nfc;xmb11;xmb10nfc;xmb10;xmb10p;xmb9p,
 io.github.ltnseeu.opengym,开炼,quick_app,LTNSeeu,openGym_REDMIWatch,dde6b65,media/brand-icon.png,media/cover-v2-light.png,健身;力量训练;openGym;九未;训练记录;LTNS;LTNSeeu;红米手表;红米手表5;运动,xiaomi,xmrw5,
 cc.feb.xingyu,邻座艾莉养成计划：星语青春纪,quick_app,febthreth,astrobox-resource-cc-feb-xingyu,2139434,media/星语青春纪-图标.webp,media/艾莉养成记-清晰版头图.png,恋爱养成;青春校园;休闲,xiaomi,xmb9p;xmb10p,force_paid
+com.hsf.lrusso.angrybirds,愤怒的小鸟,quick_app,0233-wu,astrobox-resource-com-hsf-lrusso-angrybirds,af02bcc,media/logo.png,media/页面 1 (1).png,游戏;免费;益智,xiaomi,xmb10p;xmb9p;xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,
