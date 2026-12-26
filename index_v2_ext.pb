@@ -1,4 +1,4 @@
- ğPÿ‚PàNø‘P]W EĞb¿…´U;Ö?‹x4ñÃ
+ )ó½ìàBv#”L/^ÊXÏÛz?Ø´˜Öİò@^Ã
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJå¤åˆ»J	StarfieldJæ˜Ÿç©ºJè¡¨ç›˜Jç®€çº¦RxiaomiZxmws3Zxmws4p¸
 LegacyItem8å–µå–µç”µå­ä¹¦	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJå®ç”¨å·¥å…·J	ç”µå­ä¹¦Jé˜…è¯»Jå°è¯´RxiaomiZxmb10Zxmb10nfcZxmb9pp–
 LegacyItem9è·ƒç•Œ	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJæ™¯æ·±Jå£çº¸Jè¡¨ç›˜Jæ•°æ®å±•ç¤ºRxiaomiZxmb9ppÄ
@@ -4263,4 +4263,6 @@ Press and hold the watch face while the clock is visible to open the system styl
 
 Choose handwritten, simple, pixel or italic digits. Set the date and weekday display, then choose battery level, steps or heart rate for the bottom of the screen. The always-on display shows only the time and data. On supported devices it follows your chosen style.
 
-**Each recording holds up to 2,000 stroke points.** Save your drawing when the recording is full. This watch face is designed for quick sketches. Dense lines and long sessions may slow down drawing or saving. Draw in short sections and let each one finish processing before you continue.p
+**Each recording holds up to 2,000 stroke points.** Save your drawing when the recording is full. This watch face is designed for quick sketches. Dense lines and long sessions may slow down drawing or saving. Draw in short sections and let each one finish processing before you continue.pŞ
+com.meihualu.qingxié’æºª	quick_app"	YHY110926*%astrobox-resource-com-meihualu-qingxi2c913dbb:"media/qingxi-quickapp-icon-192.pngBmedia/qingxi-cover-3x2.webpJåƒç´ Jæ‚ é—²JRPGRxiaomiZxmb10pZxmb9pb
+force_paidp
