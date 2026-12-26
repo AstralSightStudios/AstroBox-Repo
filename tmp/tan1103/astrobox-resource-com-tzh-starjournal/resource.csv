@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-com.tzh.starjournal,星绪,quick_app,Tan1103,astrobox-resource-com-tzh-starjournal,5df78c1,media/icon.png,media/StarJournal-0.5.1-cover.webp,心情日记;离线;小米手环,xiaomi,xmb10p,
+com.tzh.starjournal,星绪,quick_app,Tan1103,astrobox-resource-com-tzh-starjournal,07d7973,media/icon.png,media/cover.webp,心情日记;离线;小米手环,xiaomi,xmb10p,
