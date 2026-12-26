@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.migulu.subahibi",
+  "base_entry_digest": "9296bb20d449880dace5b5b562d0ee44026b4452420828411d0375d1eb1ea1e8",
+  "base_catalog_commit": "a0e68c04d6817f68f4ac957499f10cd4e1bf2c66",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:17:07.568030628+08:00",
+    "build_user": "runner"
+  }
+}
