@@ -1,4 +1,4 @@
- �H�";�;1ˏ���^�:�YX���j�^���>�
+ "^�?E�*f�����@�}v��ٓ���=,��JR��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1840,8 +1840,6 @@ xmrw5xringp�
 com.awu.watch.petpal喵伴	quick_app"
 jianding24*miaoban-astrobox-release283a6780:media/icon.pngBmedia/cover.jpgJ喵伴J小猫J宠物J养成J治愈J装饰J	小游戏J表盘联动J付费RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmb10pZxmrw5Z
 xmrw5xringZxmrw6Zxmb11Zxmb11nfcb
-force_paidp�
-!com.pengminglang.bodypoetrycanvas腕上生花	quick_app"mechanic42d-alt*3astrobox-resource-com-pengminglang-bodypoetrycanvas293aa925:#media/腕上生花-内置图标.pngB&media/腕上生花-快应用头图.jpgJ腕上生花J绘画J重力互动RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
 com.liang.xicalc曦计算器	quick_app"LiangMengxi*Xian-Caculator24f2fac0:media/icon.pngBmedia/cover.pngJ	计算器J小米Watch S5J多功能计算器RxiaomiZxmws5Zxmws441Zxmws4Zxmws541p�
 com.ydnac.mgss猛鬼公寓	quick_app"	sharpice6* astrobox-resource-com-ydnac-mgss23daa9ac:media/logo.pngBmedia/mg.pngJ猛鬼宿舍J猛鬼公寓J塔防J恐怖J躺平发育RxiaomiZxmrw5Zxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
@@ -4255,4 +4253,6 @@ Choose from handwritten, simple, pixel and italic styles. Long-press the watch f
 Before recording, long-press the round tool button at the top of the canvas to configure the date display, then confirm to return.
 
 ## Save and exit
-Pause and save your artwork before leaving. Open the drawing tools, tap the exit icon and confirm to return to the time screen. The previous-artwork screen also has an exit option. To change your system watch face, first leave the canvas, then use the system long-press action on the time screen.p
+Pause and save your artwork before leaving. Open the drawing tools, tap the exit icon and confirm to return to the time screen. The previous-artwork screen also has an exit option. To change your system watch face, first leave the canvas, then use the system long-press action on the time screen.p�
+!com.pengminglang.bodypoetrycanvas腕上生花	quick_app"mechanic42d-alt*3astrobox-resource-com-pengminglang-bodypoetrycanvas2706294b:#media/腕上生花-内置图标.pngB&media/腕上生花-快应用头图.jpgJ腕上生花J绘画J重力互动RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
+force_paidp
