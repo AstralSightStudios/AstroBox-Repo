@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.yg.qingxue,心言心语,quick_app,sinmyz,astrobox-resource-com-yg-qingxue,656d91a,media/7017.png,media/7018.jpg,教育;学习;快应用;工具;学习辅助;联网搜索;资料;便捷,xiaomi;vivo,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5;vivowgt2,force_paid
