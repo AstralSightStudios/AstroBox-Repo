@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+979812150531,云崖索道志,watchface,jianding24,astrobox-resource-979812150531,f1e2db0,media/icon.png,media/astrobox-cover.jpg,阿呜;表盘;山景;索道;多主题;息屏,xiaomi,xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p;xmb10p;xmrw5;xmrw5xring;xmrw6;xmws3;xmws4;xmws4xring;xmws441;xmws541;xmws5,force_paid
