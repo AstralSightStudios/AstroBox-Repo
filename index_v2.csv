@@ -643,7 +643,6 @@ com.18sxb.donare,DONARE,quick_app,18shixianbei,astrobox-resource-com-dsh-donare,
 979882565576,指尖射爆,watchface,play3yy,astrobox-resource-979882565576,4332a7f,media/62937.png,media/62941.jpg,射击;9pro;10pro;fixed,xiaomi,xmb9p,
 979892146055,贪吃蛇大作战,watchface,sharpice6,astrobox-resource-979892146055,fea3127,media/logo.png,media/tcs.png,贪吃蛇;竞技;原生,xiaomi,xmrw6;xmb10;xmb10p;xmb11;xmb9;xmb9p,force_paid
 com.jpf.wrist.schoolcrossing,放学过街,quick_app,jip79078-hash,school-crossing-astrobox,8b58cca,media/icon.png,media/cover.jpg,游戏;休闲;街机;无尽,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
-com.keal.fruitmatch,水果消消乐,quick_app,Weal445,shuiguo,f73f660,media/14668.png,media/14614.jpg,消消乐;休闲小游戏;闯关,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb9p;xmb10p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
 com.wristfeed.band,腕读,quick_app,Wildchiken,WristFeed_AstroBox_Release,bab8fb8,media/icon.png,media/cover.png,阅读;RSS;订阅;新闻;离线;免费,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmrw5;xmrw6,
 com.hazenotea.cardbox.watch,天空牌盒,quick_app,HazeNoTea,HNT_CardBox_vela,b502ba8,media/logo256.png,media/大图.png,卡牌;策略;对战;斗地主;蜘蛛纸牌;UNO;骗子酒馆;三国杀;联机,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws4xring;xmws441;xmws4,
 com.wristledger.band,腕账,quick_app,Wildchiken,WristLedger_AstroBox_Release,f21f458,media/icon.png,media/cover.png,记账;工具;离线,xiaomi,xmrw5;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
@@ -944,3 +943,4 @@ com.migulu.shinaiyuri,真爱百合,quick_app,hdhdhdhdh1551,astrobox-resource-com
 979812150531,云崖索道志,watchface,jianding24,astrobox-resource-979812150531,f1e2db0,media/icon.png,media/astrobox-cover.jpg,阿呜;表盘;山景;索道;多主题;息屏,xiaomi,xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p;xmb10p;xmrw5;xmrw5xring;xmrw6;xmws3;xmws4;xmws4xring;xmws441;xmws541;xmws5,force_paid
 979823122303,深海探照灯,watchface,jianding24,astrobox-resource-979823122303,2ec4bf0,media/icon.png,media/astrobox-cover.jpg,阿呜;表盘;深海;探索;动态;息屏,xiaomi,xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p;xmb10p;xmrw6;xmws4;xmws4xring;xmws441;xmws541;xmws5,force_paid
 cc.kealnb.screwpuzzle,打个螺丝,quick_app,Weal445,luosi,7de3144,media/打个螺丝-主图标.png,media/打个螺丝-宣传图.png,打螺丝;益智;闯关;解谜,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmb11;xmb9;xmb11nfc;xmb10nfc;xmb10,force_paid
+com.keal.fruitmatch,水果消消乐,quick_app,Weal445,shuiguo,2afc9e1,media/水果消消乐-主图标-透明.png,media/水果消消乐-薄荷绿果趣增强版.png,消消乐;休闲小游戏;闯关,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmb11;xmb11nfc;xmb9;xmb10nfc;xmb10,force_paid
