@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.komoridev.minicraft",
+  "base_entry_digest": "ac6aa3d17310256c400fcd0eafca7f149c615ca91dda1fcfd4746085ff8ef9d8",
+  "base_catalog_commit": "384859c7e38453bd3f13d84706ce0bb0e65c71d1",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "e6b30e3",
+    "build_time": "2026-12-23T17:10:09.024505400+08:00",
+    "build_user": "runneradmin"
+  }
+}
