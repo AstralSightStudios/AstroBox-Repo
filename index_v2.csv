@@ -811,7 +811,6 @@ com.sxm.arknights.storyview,方舟剧情,quick_app,SXM081115,astrobox-resource-c
 icu.ccicc.jslab,JSLab社区版,quick_app,cciccicu,JSLab_AstroBox_Release,76b0595,logo.png,media/jslab-cover.jpg,JS;工具;游戏;脚本;引擎,xiaomi,xmb9p;xmb10p;xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc,
 979859118621,鸣潮表盘 第一弹,watchface,lkjhg10576,astrobox-resource-979890199724,aff0485,media/icon-01.png,media/cover-01.jpg,鸣潮;小米手环10;小米手环11;表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,
 com.wristnote.band,腕记,quick_app,Wildchiken,WristNote_AstroBox_Release,a24ae94,media/icon.png,media/cover.png,实用工具;记事本;备忘录;笔记;输入法,xiaomi,xmb9;xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmrw5;xmrw6;xmws5;xmws4;xmws441;xmws4xring,
-com.kozin.lyrics,腕上歌词本,quick_app,laomandakkkk,astrobox-resource-com-kozin-lyrics,a20b4df,media/icon.png,media/腕上歌词本_头图_v21_2400x1600高分辨率.png,歌词;工具;歌词本;音乐;免费,xiaomi,xmrw5;xmb9p;xmws3;xmws4;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9,
 com.wristelem.band,腕素,quick_app,Wildchiken,WristElem_AstroBox_Release,2b0dfdd,media/icon.png,media/cover.png,离线;免费;化学;物理;学习;元素周期表,xiaomi,xmb9;xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmrw5;xmrw6,
 io.github.infatuation326.kingsimulator,国王模拟器,quick_app,infatuation326,astrobox-resource-com-crownvale-kingdom,29dcf39,media/国王模拟器-128.png,media/国王模拟器-封面-1800x1200.png,模拟经营;剧情决策;模拟;休闲,xiaomi,xmb10p;xmb9p,force_paid
 com.xunripic.watch,Xr图库,quick_app,YcFeller,XunriPhoto,80a3c5e,icon.png,cover.png,实用工具;图库;快应用;漫画,xiaomi,xmb9p;xmb10;xmb10nfc;xmrw5;xmrw5xring;xmrw6;xmws4;xmb10p;xmws5,force_paid
@@ -952,3 +951,4 @@ io.github.ltnseeu.opengym,开炼,quick_app,LTNSeeu,openGym_REDMIWatch,dde6b65,me
 cc.feb.xingyu,邻座艾莉养成计划：星语青春纪,quick_app,febthreth,astrobox-resource-cc-feb-xingyu,2139434,media/星语青春纪-图标.webp,media/艾莉养成记-清晰版头图.png,恋爱养成;青春校园;休闲,xiaomi,xmb9p;xmb10p,force_paid
 com.hsf.lrusso.angrybirds,愤怒的小鸟,quick_app,0233-wu,astrobox-resource-com-hsf-lrusso-angrybirds,af02bcc,media/logo.png,media/页面 1 (1).png,游戏;免费;益智,xiaomi,xmb10p;xmb9p;xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,
 com.leshimeiwei.balatro,小丑牌,quick_app,leshimeiwei,astrobox-resource-com-leshimeiwei-balatro,4cf22b6,media/icon.png,media/cover.jpg,卡牌;策略;牌组构筑;像素风;单机,xiaomi,xmrw6;xmrw5;xmrw5xring;xmb10p;xmws441;xmws4;xmws541;xmws5;xmb9p;xmws4xring;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
+com.kozin.lyrics,腕上歌词本,quick_app,laomandakkkk,astrobox-resource-com-kozin-lyrics,c67201c,media/icon.png,media/腕上歌词本_头图_v22_三源搜索.png,歌词;工具;歌词本;音乐;免费,xiaomi,xmrw5;xmb9p;xmws3;xmws4;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9,
