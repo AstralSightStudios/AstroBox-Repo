@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "vib_player",
+  "base_entry_digest": "d0fb906a45e99b8029265e5bd6f995a6ec485a4292f56f29e9cdcfc9f5379443",
+  "base_catalog_commit": "2dc5e9abc07515ca0a4b3eed902eed88a4be003b",
+  "client": {
+    "version": "0.5.3",
+    "git_commit_hash": "8f7e70d",
+    "build_time": "2026-11-30T00:52:16.560694100+08:00",
+    "build_user": "runneradmin"
+  }
+}
