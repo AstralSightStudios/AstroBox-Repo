@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.keal.countdowndays",
+  "base_entry_digest": "229f744db4ff91e867d51c1e0de17fba2ad606636634a4bb476b05dc92f3ea01",
+  "base_catalog_commit": "8e2698994631ce8bc02a6ea1d0b79d52e0fea563",
+  "client": {
+    "version": "0.5.3",
+    "git_commit_hash": "8f7e70d",
+    "build_time": "2026-11-30T00:52:16.560694100+08:00",
+    "build_user": "runneradmin"
+  }
+}
