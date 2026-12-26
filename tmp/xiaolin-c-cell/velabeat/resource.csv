@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+velabeat,velabeat 触觉节拍器,canopus,xiaolin-c-cell,velabeat-AstroBox-Release,733c05a,icon.png,cover.png,Canopus;触觉;节拍;马达;模块,xiaomi,xmb10;xmb10nfc,
