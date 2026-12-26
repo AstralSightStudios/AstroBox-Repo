@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+979812513015,墨时,watchface,mechanic42d-alt,astrobox-resource-979812513015,d69a49a,media/icon.png,media/cover.jpg,水墨;书法;宣纸;山水;朱印;飞白;多样式;日期;息屏显示;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
