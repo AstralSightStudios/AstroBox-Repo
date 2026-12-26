@@ -783,7 +783,6 @@ com.jpf.wrist.speedracer,极速飞车,quick_app,jip79078-hash,speed-racer-astrob
 com.shatangju.play.draw,西部枪决,quick_app,andros92,astrobox-resource-com-shatangju-play-draw,bd883d4,media/icon.png,media/cover.png,射击;街机;像素,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
 com.shatangju.play.manor,幽宅六室,quick_app,andros92,astrobox-resource-com-shatangju-play-manor,d0920aa,media/icon.png,media/cover.png,冒险;生存;像素,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
 com.madan.schedule,环间本地日程,quick_app,Sha-ma,astrobox-resource-com-madan-schedule,b375052,media/icon-512.webp,media/cover-3x2-stacked.webp,日程;提醒;效率;工具;离线;本地提醒;时间管理;Canopus;小米手环10Pro,xiaomi,xmb9p;xmb10p,force_paid
-979808254647,哒哒快捷栏,watchface,Kocoe,astrobox-resource-979808254647,07018b7,media/1000050973.webp,media/1000051037.webp,优化;快捷栏;侧边;手势;使用体验,xiaomi,xmb10;xmb11;xmb9p;xmb10p;xmb10nfc;xmb11nfc,force_paid
 com.wgb.hsf.jaygjj.applesnake,贪吃的苹果蛇,quick_app,0233-wu,astrobox-resource-com-wgb-hsf-jaygjj-applesnake,12a1628,media/logo.png,media/页面 1 (1).png,游戏;益智;免费,xiaomi,xmb9p;xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9,
 979878760101,Rivage 海岸,watchface,Norulab,astrobox-resource-979878760101,970d54c,media/icon.png,media/cover.png,表盘;数字;时间;息屏,xiaomi,xmb10,
 com.openblack.map,腕上地图,quick_app,dm1366631,astrobox-resource-com-openblack-maps,b09b7f8,media/logo.png,media/header_wanshang_ditu_1200x800_paid.png,地图;离线地图;导航;骑行;徒步;工具,xiaomi,xmb10p,force_paid
@@ -944,3 +943,4 @@ com.migulu.shinaiyuri,真爱百合,quick_app,hdhdhdhdh1551,astrobox-resource-com
 979823122303,深海探照灯,watchface,jianding24,astrobox-resource-979823122303,2ec4bf0,media/icon.png,media/astrobox-cover.jpg,阿呜;表盘;深海;探索;动态;息屏,xiaomi,xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p;xmb10p;xmrw6;xmws4;xmws4xring;xmws441;xmws541;xmws5,force_paid
 cc.kealnb.screwpuzzle,打个螺丝,quick_app,Weal445,luosi,7de3144,media/打个螺丝-主图标.png,media/打个螺丝-宣传图.png,打螺丝;益智;闯关;解谜,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmb11;xmb9;xmb11nfc;xmb10nfc;xmb10,force_paid
 com.keal.fruitmatch,水果消消乐,quick_app,Weal445,shuiguo,2afc9e1,media/水果消消乐-主图标-透明.png,media/水果消消乐-薄荷绿果趣增强版.png,消消乐;休闲小游戏;闯关,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmb11;xmb11nfc;xmb9;xmb10nfc;xmb10,force_paid
+dada,哒哒快捷栏,canopus,Kocoe,astrobox-resource-979808254647,728a602,media/1000051095.png,media/1000051096.jpg,优化;快捷栏;侧边;手势;使用体验,xiaomi,xmb10;xmb11;xmb9p;xmb10p;xmb10nfc;xmb11nfc,force_paid
