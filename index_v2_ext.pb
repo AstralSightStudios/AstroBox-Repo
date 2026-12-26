@@ -1,4 +1,4 @@
- G����f����rP* ��.�����?�(���!�
+ �t|��>n��wl�u��)���he�v):�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3908,9 +3908,7 @@ force_paidp�
 xmrw5xringZxmrw6Zxmws4Zxmws441Zxmws3Z
 xmws4xringZxmb9pZxmws5Zxmws541b
 force_paidp�
-979829955896精准	watchface"Sakurakilove*astrobox-resource-97982995589625b7df05:media/30151.pngBmedia/30154.jpgJ表盘J动态JappleJ苹果JwatchOSRxiaomiZxmrw6Zxmb10Zxmb11Zxmb9Zxmb9pp�
-979843014621滚动的天空	watchface"OctopusCat101*astrobox-resource-97984301462126b5a044:media/rolling-sky.pngBmedia/RollingSky-AstroBox.jpgJ游戏J3dJ原生JnativeJ模块J滚动的天空RxiaomiZxmb9Zxmb9pZxmb10pZxmb10nfcZxmb10b
-force_paidp�
+979829955896精准	watchface"Sakurakilove*astrobox-resource-97982995589625b7df05:media/30151.pngBmedia/30154.jpgJ表盘J动态JappleJ苹果JwatchOSRxiaomiZxmrw6Zxmb10Zxmb11Zxmb9Zxmb9pp�
 com.whitebearovo.mario馬力歐兄弟	quick_app"whitebearovo*(astrobox-resource-com-whitebearovo-mario2c92237e:media/icon.pngBmedia/cover.pngJ遊戲J橫版J卷軸RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
@@ -4248,4 +4246,6 @@ force_paidp�
 xmrw5xringZxmrw6Zxmb10pZxmb9pZxmb11Zxmb11nfcZxmb9Zxmb10nfcZxmb10b
 force_paidp�
 dada哒哒快捷栏canopus"Kocoe*astrobox-resource-9798082546472728a602:media/1000051095.pngBmedia/1000051096.jpgJ优化J	快捷栏J侧边J手势J使用体验RxiaomiZxmb10Zxmb11Zxmb9pZxmb10pZxmb10nfcZxmb11nfcb
+force_paidp�
+979843014621滚动的天空	watchface"OctopusCat101*astrobox-resource-9798430146212e69c4b3:media/rolling-sky.pngBmedia/RollingSky-AstroBox.jpgJ游戏J3dJ原生JnativeJ模块J滚动的天空RxiaomiZxmb9Zxmb9pZxmb10pZxmb10nfcZxmb10Zxmb11Zxmb11nfcb
 force_paidp
