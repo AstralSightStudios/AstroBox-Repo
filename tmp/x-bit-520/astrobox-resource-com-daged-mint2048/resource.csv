@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.daged.mint2048,2048 Pro,quick_app,X-bit-520,astrobox-resource-com-daged-mint2048,3b9a1dd,media/app-icon-768.webp,media/cover-3x2-1800x1200.webp,游戏;休闲;付费,xiaomi,xmb10p,force_paid
