@@ -657,7 +657,6 @@ com.haooz.chedule,Nexio课程表,quick_app,Alittlejelly,NexioSchedule-for-MiBand
 com.xiaozhukeqi.basketballmaster,篮球高手,quick_app,huangchengkeqi-spec,astrobox-resource-com-vela-basketballmaster,7e4085a,media/logo_icon_round_192.png,media/9881.webp,游戏;竞技;热血;即时;篮球;运动,xiaomi,xmb10p;xmb9p,
 naiwapack,奶娃图标包,res_pack,leset0ng,naiwa-icon-pack-rel,f2d71a6,media/canopus-character.png,media/character-icon-pack-promo.png,图标;资源包;主题;搞笑;奶龙;卡通,xiaomi,xmb10p;xmb11;xmb11nfc;xmb10;xmb10nfc,force_paid
 corona,Corona模块,canopus,leset0ng,Corona-Relese,6a2a6b9,media/logo.png,media/Frame 29.png,模块;canopus;资源包;图标;主题;字体,xiaomi,xmb10p;xmb9p;xmb11;xmb11nfc;xmb10;xmb10nfc,
-com.komoridev.minicraft,Minicraft,quick_app,KomoriDev,kovela-minicraft,e4bc97c,media/logo.png,media/cover.png,像素;生存;沙盒;冒险;建造,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
 bandauth,BandAuth,canopus,qihe114514,astrobox-resource-bandauth,fe16ecd,media/9025.png,media/9023.webp,验证码;验证器;TOTP;模块;原生;canopus;bandauth;auth;2fa,xiaomi,xmb11nfc;xmb11;xmb10p,
 cn.amakanotwo.qihe,甜蜜女友 2,quick_app,qihe114514,astrobox-resource-cn-amakanotwo-qihe,615939a,media/icon.png,media/头头图.jpg,gal;游戏;galgame;<__NSFW__>,xiaomi,xmrw5;xmrw5xring;xmrw6;xmws5;xmws4;xmws4xring;xmws441;xmws3;xmb9;xmb9p;xmb10p;xmb10nfc;xmb10;xmb11nfc;xmb11;xmws541,force_paid
 com.monobeat.silent,节奏大师,quick_app,huangchengkeqi-spec,astrobox-resource-com-monobeat-silent,ce581cb,media/icon.png,media/e30d58b5-c976-40ba-9ef4-6c418a870c04.png,音游;手速;闯关;反应;小游戏;挑战,xiaomi,xmb10p;xmb9p,
@@ -959,3 +958,4 @@ com.qqrt.band,QQRT,quick_app,nanzhi8,astrobox-resource-com-qqrt-band,929cac3,med
 com.tmcat.timer,Ttimer,quick_app,TMcatt,Ttimer,9f74204,media/icon.png,media/Ttimer封面new3.png,魔方;工具;计时器,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p,
 979884968368,逐风卡丁车,watchface,OctopusCat101,astrobox-resource-979884968368,a775ef7,media/icon.png,media/AstroBox.webp,游戏;竞速;卡丁车;逐风卡丁车;native;原生;模块;原生游戏,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
 com.liyh.aichat,腕上AI,quick_app,LiYH2008,miband10pro-ai,98d69be,media/watchaiicon.webp,media/腕上AI-头图.webp,AI;聊天;助手;工具;免费,xiaomi,xmb10p;xmb9p,
+com.komoridev.minicraft,Minicraft,quick_app,KomoriDev,kovela-minicraft,aea0922,media/logo.png,media/cover.png,像素;生存;沙盒;冒险;建造,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
