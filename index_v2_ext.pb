@@ -1,4 +1,4 @@
- ��[K��c�Q��F���?�A�/������
+ hBP��,A^��whJF��d��z��c�����
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4256,4 +4256,6 @@ Pause and save your artwork before leaving. Open the drawing tools, tap the exit
 !com.pengminglang.bodypoetrycanvas腕上生花	quick_app"mechanic42d-alt*3astrobox-resource-com-pengminglang-bodypoetrycanvas2706294b:#media/腕上生花-内置图标.pngB&media/腕上生花-快应用头图.jpgJ腕上生花J绘画J重力互动RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
 979842547891	那面墙	watchface"yepan2695-web*that-wall-watchface2f989e19:media/那面墙.pngBmedia/That-Wall-Red.webpJ瓷砖J手写便签J撞色RxiaomiZxmb11nfcZxmb11Zxmb10nfcZxmb10Zxmb9pZxmb10pZxmrw6p�
-com.18sxb.aokana苍之彼方的四重奏	quick_app"18shixianbei*"astrobox-resource-com-18sxb-aokana26848419:media/logo.pngBmedia/1797696261241.webpJgalgameJ游戏J视觉小说J横屏RxiaomiZxmb10pZxmb9pp
+com.18sxb.aokana苍之彼方的四重奏	quick_app"18shixianbei*"astrobox-resource-com-18sxb-aokana26848419:media/logo.pngBmedia/1797696261241.webpJgalgameJ游戏J视觉小说J横屏RxiaomiZxmb10pZxmb9pp�
+com.smdyz.daofa道法资料库	quick_app"
+864zcv255m*astrobox-resource-vela-daofa213638f8:&media/道法资料库-应用图标.pngBmedia/封面_cover_1200x800.pngJ道德与法治J初中J道法J学习J政治RxiaomiZxmb10pZxmb10nfcZxmb10Zxmb9Zxmb9pZxmb11Zxmb11nfcbpaidp
