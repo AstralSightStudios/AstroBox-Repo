@@ -689,7 +689,6 @@ com.shatangju.puddingpop,布丁弹球,quick_app,andros92,astrobox-resource-com-s
 com.shatangju.curvekick,弧线破门,quick_app,andros92,astrobox-resource-com-shatangju-curvekick,a052bc1,media/icon.png,media/封面.png,任意球;双人对战;足球,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
 com.shatangju.catcanteen,猫巷食堂,quick_app,andros92,astrobox-resource-com-shatangju-catcanteen,a961a23,media/icon.png,media/封面.png,经营;烹饪;剧情,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
 com.shatangju.bellnight,月下狸行,quick_app,andros92,astrobox-resource-com-shatangju-bellnight,a9d9c5b,media/icon.png,media/封面.png,潜行;变身;跑酷,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
-com.liyh.aichat,腕上AI,quick_app,LiYH2008,miband10pro-ai,8834ed8,media/watchaiicon.webp,media/腕上AI-头图.webp,AI;聊天;助手;工具;免费,xiaomi,xmb10p;xmb9p,
 979825121152,Stone,watchface,HelloAttachment,Xiaomi,e83b3cc,media/Stone_icon_1x1.webp,media/Stone_hero_3x2_text_v3.webp,表盘;石纹;简约;黑白;大字;自然,xiaomi,xmb11;xmb10,force_paid
 979847661515,LUMEN 霜光,watchface,HavenMark,astrobox-resource-979847661515,3316dc0,media/lumen_watch6_icon_1x1.webp,media/01_主图_封面.webp,极简;高斯模糊;动态,xiaomi,xmrw6;xmrw5;xmb9p;xmb10p,
 com.shatangju.snowcurl,雪原冰壶,quick_app,andros92,astrobox-resource-com-shatangju-snowcurl,bf1823b,media/icon.png,media/封面.png,冰壶;体育;双人对战,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
@@ -959,3 +958,4 @@ vib_player,震动播放器,canopus,xie100056,vib_player,35fbc50,media/appicon-fi
 com.qqrt.band,QQRT,quick_app,nanzhi8,astrobox-resource-com-qqrt-band,929cac3,media/icon-6-neon.png,media/563718.jpg,QQ;社交;免费,xiaomi,xmb9p;xmb10p;xmws5;xmws4;xmrw5;xmrw5xring;xmrw6;xmws3,
 com.tmcat.timer,Ttimer,quick_app,TMcatt,Ttimer,9f74204,media/icon.png,media/Ttimer封面new3.png,魔方;工具;计时器,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p,
 979884968368,逐风卡丁车,watchface,OctopusCat101,astrobox-resource-979884968368,a775ef7,media/icon.png,media/AstroBox.webp,游戏;竞速;卡丁车;逐风卡丁车;native;原生;模块;原生游戏,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
+com.liyh.aichat,腕上AI,quick_app,LiYH2008,miband10pro-ai,98d69be,media/watchaiicon.webp,media/腕上AI-头图.webp,AI;聊天;助手;工具;免费,xiaomi,xmb10p;xmb9p,
