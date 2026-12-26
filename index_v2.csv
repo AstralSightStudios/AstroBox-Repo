@@ -909,7 +909,6 @@ icu.wangchen.fatfish,大肥鱼,quick_app,wangchengzs,astrobox-resource-icu-wangc
 com.migulu.hamidashi,常轨脱离,quick_app,hdhdhdhdh1551,astrobox-resource-com-migulu-hamidashi,2c5e5de,media/39300.png,media/39299.jpg,galgame;gal;快应用;游戏;恋爱;<__NSFW__>;<__NSFW_NO_BLUR__>,xiaomi,xmb9p;xmb10p;xmws3;xmws4;xmws4xring;xmws441;xmws5;xmws541;xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc;xmrw5;xmrw5xring;xmrw6,force_paid
 979832587903,登山赛车,watchface,sharpice6,astrobox-resource-979832587903,5871e30,media/logo.png,media/dssc.png,登山赛车;越野;闯关;原生;横屏,xiaomi,xmb9;xmb10;xmb10p;xmb11;xmb9p;xmrw6;xmb10nfc;xmb11nfc,force_paid
 com.lrc.sparkbox,SparkBox,quick_app,LR-C11,SparkBox,f56f72d,media/logo.png,media/1000085586.webp,工具箱;工具;手环工具箱;手表工具箱,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
-com.qqrt.band,QQRT,quick_app,nanzhi8,astrobox-resource-com-qqrt-band,9b0c479,media/icon-6-neon.png,media/563718.jpg,QQ;社交;免费,xiaomi,xmb9p;xmb10p;xmws5;xmws4;xmrw5;xmrw5xring;xmrw6;xmws3,
 top.zhsdev.ringchat,环间交流,quick_app,ZIserver,ringchat,e63a41a,media/icon-final.png,media/c7d85aac-2464-4787-80be-d9987738e6e61212.webp,交流;AstroLink;canopus;蓝牙,xiaomi,xmb9;xmb11nfc;xmb11;xmb10nfc;xmb10;xmb10p;xmb9p,
 979834909917,Turbo 3 Cockpit,watchface,JamClancy,astrobox-resource-979834909917,999a005,media/icon.png,media/cover.jpg,数字表盘;赛车仪表;大数字;心率;步数;电量;息屏显示,xiaomi,xmb10p,
 979881190057,Luce,watchface,JamClancy,astrobox-resource-979881190057,96bf686,media/icon.png,media/cover.jpg,指针表盘;双副盘;橙色;星期;步数;三针,xiaomi,xmb10p,
@@ -945,3 +944,4 @@ com.keal.fruitmatch,水果消消乐,quick_app,Weal445,shuiguo,2afc9e1,media/水�
 dada,哒哒快捷栏,canopus,Kocoe,astrobox-resource-979808254647,728a602,media/1000051095.png,media/1000051096.jpg,优化;快捷栏;侧边;手势;使用体验,xiaomi,xmb10;xmb11;xmb9p;xmb10p;xmb10nfc;xmb11nfc,force_paid
 979843014621,滚动的天空,watchface,OctopusCat101,astrobox-resource-979843014621,e69c4b3,media/rolling-sky.png,media/RollingSky-AstroBox.jpg,游戏;3d;原生;native;模块;滚动的天空,xiaomi,xmb9;xmb9p;xmb10p;xmb10nfc;xmb10;xmb11;xmb11nfc,force_paid
 cc.kealnb.melon,合成大西瓜,quick_app,Weal445,astrobox-resource-cc-kealnb-melon,1555539,media/合成西瓜-主图标.webp,media/合成西瓜-果篮宣传图-原版.png,合成大西瓜;休闲娱乐;挑战,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb9p;xmb10p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
+com.qqrt.band,QQRT,quick_app,nanzhi8,astrobox-resource-com-qqrt-band,fdd9f80,media/icon-6-neon.png,media/563718.jpg,QQ;社交;免费,xiaomi,xmb9p;xmb10p;xmws5;xmws4;xmrw5;xmrw5xring;xmrw6;xmws3,
