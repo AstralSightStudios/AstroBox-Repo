@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.qqrt.band",
+  "base_entry_digest": "caf7d0ca8ed74bda8ae45f6d0a15ca903a5a45ba9fae1d4083703e4128b4d692",
+  "base_catalog_commit": "384859c7e38453bd3f13d84706ce0bb0e65c71d1",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "e6b30e3",
+    "build_time": "2026-12-23T17:10:09.024505400+08:00",
+    "build_user": "runneradmin"
+  }
+}
