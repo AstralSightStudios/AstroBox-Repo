@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+979872022362,午夜放映,watchface,mechanic42d-alt,astrobox-resource-979872022362,097a305,media/icon.png,media/cover.jpg,动态表盘;电影院;电影票;胶片;复古灯牌;跑马灯;海报;双线数字;息屏显示;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
