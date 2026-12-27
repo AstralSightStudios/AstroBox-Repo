@@ -1,5 +1,4 @@
- �u
-��ݯ>$��}R���a����M]'nڃ<=���
+ %p2v�Κ|S5�/�빵�y/fu��f�ڮ�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3624,8 +3623,7 @@ jianding24*astrobox-resource-9798121305022cf79f3e:media/icon.pngBmedia/astro
 xmrw5xringZxmrw6Zxmws3Zxmws4Z
 xmws4xringZxmws441Zxmws541Zxmws5b
 force_paidp�
-com.lsmw.snowride.lite阿尔托的冒险	quick_app"leshimeiwei*(astrobox-resource-com-lsmw-snowride-lite2efc1176:media/icon.pngBmedia/cover.jpgJ滑雪J跑酷J单机J休闲J体育RxiaomiZxmrw6p�
-com.leshimeiwei.mahjong腕上麻将	quick_app"leshimeiwei*AstroBox-Repo23450e5c:media/icon.pngBmedia/cover.jpgJ麻将J棋牌J单机J休闲J四川麻将RxiaomiZxmrw6p�
+com.lsmw.snowride.lite阿尔托的冒险	quick_app"leshimeiwei*(astrobox-resource-com-lsmw-snowride-lite2efc1176:media/icon.pngBmedia/cover.jpgJ滑雪J跑酷J单机J休闲J体育RxiaomiZxmrw6p�
 com.ncb.sudoku.astro环间数独	quick_app"
 2167351437*&astrobox-resource-com-ncb-sudoku-astro24d01f7d:media/1000184408.webpBmedia/1000184409.webpJ	小游戏J数独J蓝牙联机J益智J休闲J数学RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmb9pZxmrw5Z
 xmrw5xringp�
@@ -4453,4 +4451,7 @@ force_paidp�
 com.shatangju.play.bloomshift交换消除	quick_app"andros92*/astrobox-resource-com-shatangju-play-bloomshift2b9cfe19:media/icon.pngBmedia/cover.pngJ消除J连锁J方块RxiaomiZxmb10pZxmb9pp�
 com.shatangju.play.cookiewheel饼干工坊	quick_app"andros92*0astrobox-resource-com-shatangju-play-cookiewheel204d3b11:media/icon.pngBmedia/cover.pngJ饼干J拼图J消除RxiaomiZxmb10pZxmb9pp�
 com.shatangju.play.arcfield切地探险	quick_app"andros92*-astrobox-resource-com-shatangju-play-arcfield29b2b6ae:media/icon.pngBmedia/cover.pngJ街机J圈地J躲避RxiaomiZxmb10pZxmb9pp�
-com.shatangju.play.breathhall气泡幽灵	quick_app"andros92*/astrobox-resource-com-shatangju-play-breathhall213078fb:media/icon.pngBmedia/cover.pngJ气泡J物理J解谜RxiaomiZxmb10pZxmb9pp
+com.shatangju.play.breathhall气泡幽灵	quick_app"andros92*/astrobox-resource-com-shatangju-play-breathhall213078fb:media/icon.pngBmedia/cover.pngJ气泡J物理J解谜RxiaomiZxmb10pZxmb9pp�
+com.leshimeiwei.mahjong腕上麻将	quick_app"leshimeiwei*AstroBox-Repo20ab9150:media/icon.pngBmedia/cover.jpgJ麻将J棋牌J单机J休闲J四川麻将RxiaomiZxmrw6Zxmrw5Z
+xmrw5xringZxmb10pZxmb9pZ
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5
