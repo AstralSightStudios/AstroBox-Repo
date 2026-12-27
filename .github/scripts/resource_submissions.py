@@ -36,6 +36,7 @@ from typing import Any
 
 
 CATALOG_PATH = "index_v2.csv"
+SERIES_PATH = Path("series_members.json")
 SUBMISSION_ROOT = "tmp"
 SUBMISSION_CSV_FILE = "resource.csv"
 SUBMISSION_REQUEST_FILE = "request.json"
@@ -108,6 +109,7 @@ class Request:
     original_id: str | None
     base_entry_digest: str | None
     base_catalog_commit: str | None
+    depends_on_resources: tuple[str, ...] = ()
 
 
 def escape_annotation(message: str) -> str:
@@ -346,12 +348,108 @@ def parse_request_json(text: str, path: str) -> Request:
         raise SubmissionError(
             f"{path} {mode} 请求必须提供 original_id、base_entry_digest、base_catalog_commit。"
         )
+    raw_deps = data.get("depends_on_resources")
+    deps: list[str] = []
+    if raw_deps is not None:
+        if not isinstance(raw_deps, list):
+            raise SubmissionError(f"{path} depends_on_resources 必须是字符串数组。")
+        if len(raw_deps) > 24:
+            raise SubmissionError(f"{path} depends_on_resources 最多允许 24 项。")
+        seen_deps: set[str] = set()
+        for item in raw_deps:
+            if not isinstance(item, str) or not item.strip():
+                raise SubmissionError(f"{path} depends_on_resources 包含无效的资源 ID。")
+            cleaned = item.strip()
+            key = cleaned.lower()
+            if key not in seen_deps:
+                seen_deps.add(key)
+                deps.append(cleaned)
     return Request(
         mode=mode,
         original_id=str(original_id).strip() if original_id is not None else None,
         base_entry_digest=str(digest).strip() if digest is not None else None,
         base_catalog_commit=str(commit).strip() if commit is not None else None,
+        depends_on_resources=tuple(deps),
     )
+
+
+def missing_dependency_ids(entries: list[Entry], request: Request) -> list[str]:
+    if not request.depends_on_resources:
+        return []
+    present = {item.get("id").lower() for item in entries}
+    return [dep for dep in request.depends_on_resources if dep.lower() not in present]
+
+
+def validate_series_members(entries: list[Entry], entry: Entry, request: Request) -> None:
+    if entry.get("restype") != "series":
+        if request.depends_on_resources:
+            raise SubmissionError("只有系列资源可以声明型号依赖。")
+        return
+    deps = request.depends_on_resources
+    if not 2 <= len(deps) <= 24:
+        raise SubmissionError("系列必须绑定 2 至 24 个不同的型号。")
+    for resource_id in deps:
+        if resource_id.lower() in {entry.get("id").lower(), (request.original_id or "").lower()}:
+            raise SubmissionError("系列不能绑定自身。")
+        child = find_entry(entries, resource_id)
+        if child and (child.get("restype") == "series" or child.get("id") != resource_id):
+            raise SubmissionError(f"子型号 {resource_id} 是系列或 ID 大小写不匹配。")
+
+
+def enrich_series_entry_devices(
+    entries: list[Entry],
+    entry: Entry,
+    request: Request,
+) -> None:
+    if entry.get("restype") != "series" or not request.depends_on_resources:
+        return
+    vendors: list[str] = []
+    devices: list[str] = []
+    seen_vendors: set[str] = set()
+    seen_devices: set[str] = set()
+    prices: list[str] = []
+    for dep_id in request.depends_on_resources:
+        dep_entry = find_entry(entries, dep_id)
+        if not dep_entry:
+            continue
+        prices.append(dep_entry.get("paid_type"))
+        for v in dep_entry.get("device_vendors").split(";"):
+            v = v.strip()
+            if v and v not in seen_vendors:
+                seen_vendors.add(v)
+                vendors.append(v)
+        for d in dep_entry.get("devices").split(";"):
+            d = d.strip()
+            if d and d not in seen_devices:
+                seen_devices.add(d)
+                devices.append(d)
+    entry.values["device_vendors"] = ";".join(vendors)
+    entry.values["devices"] = ";".join(devices)
+    all_paid = len(prices) == len(request.depends_on_resources) and all(p == "force_paid" for p in prices)
+    any_paid = any(p in {"paid", "force_paid"} for p in prices)
+    entry.values["paid_type"] = "force_paid" if all_paid else "paid" if any_paid else ""
+
+
+def refresh_series(entries: list[Entry], entry: Entry, request: Request) -> None:
+    # tmp 在合入后会被清理，保留成员关系，后续子型号改价、换 ID 或调整设备时同步重算。
+    groups = json.loads(SERIES_PATH.read_text(encoding="utf-8")) if SERIES_PATH.exists() else {}
+    previous = dict(groups)
+    new_id = entry.get("id")
+    old_id = request.original_id or new_id
+    groups.pop(old_id, None)
+    if request.mode == "edit" and old_id != new_id:
+        groups = {
+            host: [new_id if member == old_id else member for member in ids]
+            for host, ids in groups.items()
+        }
+    if entry.get("restype") == "series" and request.mode != "delete":
+        groups[new_id] = list(request.depends_on_resources)
+    for host, ids in groups.items():
+        parent = find_entry(entries, host)
+        if parent and parent.get("restype") == "series":
+            enrich_series_entry_devices(entries, parent, Request("edit", host, None, None, tuple(ids)))
+    if previous != groups:
+        SERIES_PATH.write_text(json.dumps(groups, ensure_ascii=False, sort_keys=True, indent=2) + "\n", encoding="utf-8")
 
 
 def submission_dir_from_file(filename: str) -> str | None:
@@ -406,6 +504,7 @@ def validate_edit_or_create(
     if not new_id:
         raise SubmissionError("资源 ID 不能为空。")
     validate_devices_format(entry)
+    validate_series_members(entries, entry, request)
     if request.mode == "create":
         duplicate = find_entry(entries, new_id)
         if duplicate:
@@ -965,15 +1064,64 @@ def command_auto_apply_delete() -> int:
         return 1
 
 
+def resolve_pr_by_submission_path(directory: str) -> dict[str, Any] | None:
+    """Resolve an older merged PR for a submission directory via GitHub commit history.
+
+    Used as a fallback when a deferred submission (e.g. a series waiting on
+    child resources) has aged beyond the 100-PR GraphQL window. Works with
+    shallow checkouts (`fetch-depth: 1`) and arbitrary repository history.
+    """
+    repo = github_repo()
+    encoded_path = urllib.parse.quote(directory, safe="")
+    try:
+        commits = api_request(
+            "GET",
+            f"/repos/{repo}/commits?path={encoded_path}&per_page=5",
+        )
+    except SubmissionError as exc:
+        apply_log(f"警告：按路径反查提交历史失败（{directory}）：{exc}")
+        return None
+    if not isinstance(commits, list):
+        return None
+    best: dict[str, Any] | None = None
+    best_merged_at = ""
+    for commit in commits:
+        sha = str((commit or {}).get("sha") or "").strip()
+        if not sha:
+            continue
+        try:
+            pulls = api_request("GET", f"/repos/{repo}/commits/{sha}/pulls")
+        except SubmissionError as exc:
+            apply_log(f"警告：按提交 {sha[:7]} 反查 PR 失败（{directory}）：{exc}")
+            continue
+        if not isinstance(pulls, list):
+            continue
+        for pr in pulls:
+            if not isinstance(pr, dict):
+                continue
+            merged_at = str(pr.get("merged_at") or "").strip()
+            number = pr.get("number")
+            if not merged_at or not number:
+                continue
+            if merged_at >= best_merged_at:
+                best_merged_at = merged_at
+                best = pr
+        if best is not None:
+            break
+    return best
+
+
 def map_submission_paths_to_prs(
     wanted_directories: set[str],
 ) -> tuple[dict[str, int], dict[int, str], dict[int, dict[str, Any]]]:
     """Map pending submission dirs to their owning merged PR.
 
-    Fast path inspects only PRs referenced by the push event payload;
-    a single GraphQL window scan fills in whatever is left (backlog,
-    squash merges, workflow_dispatch). Returns (dir->PR, PR->merged_at,
-    cached pull_info per PR).
+    Three-tier resolution:
+    1. Fast path inspects only PRs referenced by the push event payload.
+    2. A single GraphQL window scan fills in recent backlog / deferred PRs.
+    3. Any remaining directories (e.g. long-deferred series beyond the 100-PR
+       GraphQL window) are resolved directly via GitHub path commit history,
+       eliminating any history window limit even on shallow checkouts.
     """
     mapping = _PrMapping()
 
@@ -1014,6 +1162,21 @@ def map_submission_paths_to_prs(
             if directory in unmapped
         ]
         mapping.add(int(number), info, directories)
+
+    still_unmapped = sorted(
+        directory
+        for directory in wanted_directories
+        if directory not in mapping.path_to_pr
+    )
+    for directory in still_unmapped:
+        pr = resolve_pr_by_submission_path(directory)
+        if not pr:
+            continue
+        number = int(pr["number"])
+        mapping.add(number, pr, [directory])
+        apply_log(
+            f"{directory}：通过路径提交历史反查到已合并 PR #{number}（超出最近 100 条窗口兜底）"
+        )
 
     return mapping.path_to_pr, mapping.merged_at_map(), mapping.infos
 
@@ -1268,8 +1431,18 @@ def command_apply_pending() -> int:
         apply_log(
             "警告：以下目录未找到对应的已合并 PR，保持原样：" + ", ".join(unmapped)
         )
-    directories.sort(key=lambda directory: merged_at.get(path_to_pr[directory], ""))
+    def _sort_key(directory: str) -> tuple[int, str]:
+        has_deps = 0
+        try:
+            _, req = read_submission(directory)
+            has_deps = 1 if req.depends_on_resources else 0
+        except SubmissionError:
+            has_deps = 0
+        return (has_deps, merged_at.get(path_to_pr[directory], ""))
 
+    directories.sort(key=_sort_key)
+
+    deferred = 0
     for directory in directories:
         pr_number = path_to_pr[directory]
         info = pr_infos.get(pr_number)
@@ -1283,6 +1456,17 @@ def command_apply_pending() -> int:
         entry: Entry | None = None
         try:
             entry, request = read_submission(directory)
+            if request.mode != "delete":
+                validate_series_members(current_entries, entry, request)
+                missing = missing_dependency_ids(current_entries, request)
+                if missing:
+                    deferred += 1
+                    apply_log(
+                        f"{directory}（PR #{pr_number}）：暂缓上架 {entry.get('id')}，"
+                        f"等待依赖资源过审入库：{', '.join(missing)}"
+                    )
+                    continue
+                enrich_series_entry_devices(current_entries, entry, request)
             author_login = ((info.get("user") or {}).get("login") or "")
             action = prepare_apply_action(
                 current_entries,
@@ -1329,6 +1513,7 @@ def command_apply_pending() -> int:
                 else:
                     current_entries[original_index] = entry
 
+            refresh_series(current_entries, entry, request)
             write_index(current_entries)
             # Re-parse the serialized catalog so malformed rows (for example
             # unquoted commas) are caught before anything is pushed to main.
@@ -1359,14 +1544,20 @@ def command_apply_pending() -> int:
             errors += 1
             continue
 
-    _print_summary(started_at, applied, skipped, errors)
+    _print_summary(started_at, applied, skipped, errors, deferred)
     return 1 if errors else 0
 
 
-def _print_summary(started_at: float, applied: int, skipped: int, errors: int) -> None:
+def _print_summary(
+    started_at: float,
+    applied: int,
+    skipped: int,
+    errors: int,
+    deferred: int = 0,
+) -> None:
     elapsed = time.monotonic() - started_at
     apply_log(
-        f"完成：应用 {applied} / 跳过 {skipped} / 失败 {errors}，"
+        f"完成：应用 {applied} / 跳过 {skipped} / 暂缓等待依赖 {deferred} / 失败 {errors}，"
         f"REST 调用 {API_STATS['rest']} 次、GraphQL {API_STATS['graphql']} 次，"
         f"耗时 {elapsed:.1f}s"
     )
