@@ -1,5 +1,4 @@
- {ĖUu�&S�&Z��3@s�
-��l@�	;�
+ �h��`�.��Wݰ�����2���p���l��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4292,4 +4291,6 @@ force_paidp�
 979859868241墨游	watchface"mechanic42d-alt*astrobox-resource-97985986824120930963:media/icon.pngBmedia/cover.jpgJ水墨J国风J墨绿J青瓷J	毛笔字J留白J极简J双行时间J息屏显示J数字表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
 979803192223时来运转	watchface"mechanic42d-alt*astrobox-resource-979803192223263d18e0:media/icon.pngBmedia/cover.jpgJ港风J复古招牌J宋体J纸纹J印章J红蓝撞色J	大数字J日期J祝福J数字表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
+force_paidp�
+979856207826抱抱时间	watchface"mechanic42d-alt*astrobox-resource-97985620782621d7fd5b:media/icon.pngBmedia/cover.jpgJ动态表盘J爱心J拥抱J卡通J彩色数字J可爱J治愈J日期J彩色息屏J数字表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp
