@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.kubi.timer,腕上计时器,quick_app,Chengcheng121,astrobox-resource-com-kubi-timer,162ceb6,media/icon.png,media/_cover_1500.webp,计时;专注;工具,xiaomi,xmb9p,
