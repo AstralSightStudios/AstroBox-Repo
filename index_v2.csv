@@ -1067,3 +1067,8 @@ com.shatangju.play.warsteps,回合战棋,quick_app,andros92,astrobox-resource-co
 com.shatangju.play.cavenoir,暗窟远征,quick_app,andros92,astrobox-resource-com-shatangju-play-cavenoir,18744f7,media/icon.png,media/cover.png,地牢;探索;回合制,xiaomi,xmb10p;xmb9p,
 com.shatangju.play.bubblebay,泡泡龙,quick_app,andros92,astrobox-resource-com-shatangju-play-bubblebay,6b99c55,media/icon.png,media/cover.png,泡泡;反弹;消除,xiaomi,xmb10p;xmb9p,
 com.shatangju.play.wreckit,拆屋工,quick_app,andros92,astrobox-resource-com-shatangju-play-wreckit,de5e2d7,media/icon.png,media/cover.png,拆除;平台;策略,xiaomi,xmb10p;xmb9p,
+com.nailong.calc,奶龙计算器,quick_app,FovikHao-2010,nailong-calc-release,dc3ea2a,icon.png,cover.png,计算器;工具;离线,xiaomi,xmrw6,
+com.nailong.todo,奶龙待办,quick_app,FovikHao-2010,nailong-todo-release,284dcbf,icon.png,cover.png,待办;清单;效率;离线,xiaomi,xmrw6,
+com.nailong.timer,奶龙秒表,quick_app,FovikHao-2010,nailong-timer-release,dda7457,icon.png,cover.png,秒表;计时器;倒计时;离线,xiaomi,xmrw6,
+com.nailong.dice,奶龙骰子,quick_app,FovikHao-2010,nailong-dice-release,5e90dd4,icon.png,cover.png,骰子;随机;娱乐;离线,xiaomi,xmrw6,
+com.nailong.foresttrial,奶龙森林试炼,quick_app,FovikHao-2010,nailong-forest-trial-release,64e8f6e,icon.png,cover.png,游戏;生存;竞技场;离线,xiaomi,xmrw6,
