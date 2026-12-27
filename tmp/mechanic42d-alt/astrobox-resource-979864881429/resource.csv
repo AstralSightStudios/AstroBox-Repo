@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+979864881429,星月缎带,watchface,mechanic42d-alt,astrobox-resource-979864881429,fcc5821,media/icon.png,media/cover.jpg,动态表盘;弯月;缎带;星空;星光;粉紫;珍珠白;日期;息屏显示;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
