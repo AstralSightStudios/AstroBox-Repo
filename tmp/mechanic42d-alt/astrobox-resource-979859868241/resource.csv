@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+979859868241,墨游,watchface,mechanic42d-alt,astrobox-resource-979859868241,0930963,media/icon.png,media/cover.jpg,水墨;国风;墨绿;青瓷;毛笔字;留白;极简;双行时间;息屏显示;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
