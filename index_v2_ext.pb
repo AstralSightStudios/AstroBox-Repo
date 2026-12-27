@@ -1,4 +1,4 @@
- �݌Ņ+B�ˇN8bV,a �w�j޳���-���
+ �2R+Ne:�{@�c���Yh�Ҩ~aK�������
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4412,4 +4412,8 @@ xmrw5xringp�
 bend-three24534630:media/icon.pngBmedia/cover.pngJ步数J运动健康J动态RxiaomiZxmb10Zxmrw5Zxmb11Zxmb10pZxmrw6Zxmws5Zxmws3Zxmb9Zxmb9pZxmws441Zxmws541p�
 979878555810果冻时刻	watchface"xianshengxingge-watchface*
 jelly-time23f860f0:media/icon.pngBmedia/cover.pngJ数字J	黑色系J数据自定义RxiaomiZxmb10Zxmrw5Zxmb11Zxmb10pZxmrw6Zxmws5Zxmws3Zxmb9Zxmb9pZxmws441Zxmws541p�
-979895130374精密刻度	watchface"xianshengxingge-watchface*precision-scale2a628fb1:media/icon.pngBmedia/cover.pngJ数字J运动健康J刻度RxiaomiZxmb10Zxmrw5Zxmb11Zxmb10pZxmrw6Zxmws5Zxmws3Zxmb9Zxmb9pZxmws4Zxmws441Zxmws541p
+979895130374精密刻度	watchface"xianshengxingge-watchface*precision-scale2a628fb1:media/icon.pngBmedia/cover.pngJ数字J运动健康J刻度RxiaomiZxmb10Zxmrw5Zxmb11Zxmb10pZxmrw6Zxmws5Zxmws3Zxmb9Zxmb9pZxmws4Zxmws441Zxmws541p�
+979801388002点阵极客	watchface"xianshengxingge-watchface*
+dot-matrix278d29c2:media/icon.pngBmedia/cover.pngJ	像素风J数字J心率RxiaomiZxmb10Zxmrw5Zxmb11Zxmb10pZxmrw6Zxmws5Zxmws3Zxmb9Zxmb9pZxmws441Zxmws541p�
+979893747009白昼机甲	watchface"xianshengxingge-watchface*daylight-mecha235e0237:media/icon.pngBmedia/cover.pngJ未来科技J数字J彩色RxiaomiZxmb10Zxmrw5Zxmb11Zxmb10pZxmrw6Zxmws5Zxmws3Zxmb9Zxmb9pZxmws441Zxmws541p�
+979891954377便利店少女	watchface"xianshengxingge-watchface*corner-store22f4a64d:media/icon.webpBmedia/cover.jpgJ手绘插画J数字J彩色RxiaomiZxmb10Zxmrw5Zxmb11Zxmb10pZxmrw6Zxmws5Zxmws3Zxmb9Zxmb9pZxmws441Zxmws541p
