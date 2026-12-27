@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-com.rix19.betacloud.transporter,BC. Transporter,quick_app,Rixolino,BCTransporterWatch,999f295,media/105014.webp,media/105102.webp,transport;trains;bus;timetable;travel,xiaomi,xmws5,
+com.rix19.betacloud.transporter,BC. Transporter,quick_app,Rixolino,BCTransporterWatch,3e1a38a,media/105014.webp,media/105113.webp,transport;trains;bus;timetable;travel,xiaomi,xmws5,
