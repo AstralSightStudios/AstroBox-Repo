@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.dixian.tetris",
+  "base_entry_digest": "9d2b46b5016d19a7df24bb987fec7a3e6c141bb6655f5582801ca80eda7ac3c2",
+  "base_catalog_commit": "9982d34b71d2b318e26ae3f31856aa964725ee5a",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:17:07.568030628+08:00",
+    "build_user": "runner"
+  }
+}
