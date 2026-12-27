@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+kernelsu,KernelSU,canopus,L-web-web,KernelSU,edb91b4,media/KernelSU-图标-500x500.png,media/6dc1989d-55d6-4c13-a1ed-268a0c0f2c8e.png,模块;KernelSU;root,xiaomi,xmb11;xmb11nfc;xmb10p,
