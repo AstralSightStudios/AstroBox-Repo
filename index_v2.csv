@@ -975,7 +975,6 @@ xyz.bksystem.qjm,取件码Pro,quick_app,BKbkNB666,QUJIANMAPro,23560e9,media/icon
 979884510448,黑白字场,watchface,mechanic42d-alt,astrobox-resource-979884510448,67d0e82,media/icon.png,media/cover.jpg,黑白;字母排版;文字艺术;投影;极简;双行时间;日期;电量;息屏显示;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979895513927,翠金夜曲,watchface,mechanic42d-alt,astrobox-resource-979895513927,6991e16,media/icon.png,media/cover.jpg,动态表盘;祖母绿;金箔;宝石;星芒;扇形纹样;日期;电量;息屏显示;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 com.leshimeiwei.fishingjoy,捕鱼达人,quick_app,leshimeiwei,astrobox-resource-com-leshimeiwei-fishingjoy,4dea46d,media/icon.png,media/cover_3x2.webp,游戏;休闲;捕鱼;单机,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws541;xmws5,force_paid
-com.madan.schedule,环间本地日程,quick_app,Sha-ma,astrobox-resource-com-madan-schedule,66d4ebd,media/icon-512.webp,media/cover-1200x800.png,日程;提醒;效率;工具;离线;本地提醒;时间管理;Canopus;小米手环10Pro;小米手环 9Pro,xiaomi,xmb9p;xmb10p,force_paid
 979823011288,Zate Pro,watchface,Augus-robot,astrobox-resource-979823011288,8985c78,media/icon.png,media/cover.png,表盘;10;10pro;苹果;apple;极简;数字;秒;指针;运动;绿色,xiaomi,xmb10p;xmb9p,
 com.zzh.glassnotes,流沙记事本,quick_app,Augus-robot,astrobox-resource-com-zzh-glassclock,3257f7a,media/上架图标_1x1_1024.png,media/上架封面_3x2_1536x1024.png,工具;计时器;美化;校园,xiaomi,xmb10p;xmb9p,
 com.zzh.glasscalc,峥筝计算器,quick_app,Augus-robot,astrobox-resource-com-zzh-glasscalc,7e61ed8,media/icon.png,media/cover.png,工具;计算器;优化;系统;无源流沙;9;9pro;10;11;10pro,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
@@ -1018,3 +1017,4 @@ madan_alert,环间本地日程-通知模块,canopus,Sha-ma,astrobox-resource-mad
 com.tuohai.fruitcatch,MC接接乐,quick_app,guoxinyangnb-png,astrobox-resource-com-tuohai-fruitcatch,e9c45d1,media/11818.png,media/11905.jpg,mc;我的世界;休闲,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmws4;xmws5,force_paid
 com.hz12863.poemhigh,高中古诗词,quick_app,hz12863,astrobox-resource-com-hz12863-poemhigh,b4acf33,media/icon.png,media/cover.jpg,古诗词;高中;语文;学习;离线,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmrw6,
 979874172183,原生MC,watchface,cahkcs,yuashengmc,62dee3d,media/mc_icon_circle_128.png,media/promo_3x2_pixel_v203.png,沙盒;像素;联机;创造;生存;开放世界,xiaomi,xmb10;xmb11;xmb10nfc;xmb10p;xmb11nfc;xmb9;xmb9p;xmrw6;xmws4,force_paid
+com.madan.schedule,环间本地日程,quick_app,Sha-ma,astrobox-resource-com-madan-schedule,332649b,media/icon-512.webp,media/cover-1200x800.png,日程;提醒;效率;工具;离线;本地提醒;时间管理;Canopus;小米手环10Pro;小米手环 9Pro,xiaomi,xmb9p;xmb10p;xmb11;xmb11nfc;xmb10;xmb10nfc,force_paid
