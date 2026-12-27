@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+979893927294,时间来电,watchface,mechanic42d-alt,astrobox-resource-979893927294,34c0439,media/icon.png,media/cover.jpg,复古电话;听筒;拨号盘;闪电;黄色;大数字;星期;日期;电量;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
