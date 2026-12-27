@@ -1,4 +1,4 @@
- 9brp��p�bC{���y����F��ɦǷ�<K��
+ ���W&��C�����I����y����	��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4285,11 +4285,6 @@ force_paidp�
 979862219847霓虹夜场	watchface"mechanic42d-alt*astrobox-resource-9798622198472ea40efc:media/icon.pngBmedia/cover.jpgJ动态表盘J	霓虹灯J复古剧院J灯泡J箭头J红蓝撞色J星期J日期J息屏显示J数字表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
 979891576239心动来电	watchface"mechanic42d-alt*astrobox-resource-9798915762392b3796d9:media/icon.pngBmedia/cover.jpgJ动态表盘J复古电话J珍珠J爱心J对话气泡J粉紫J日期J电量J息屏显示J数字表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
-force_paidp�
-com.migulu.riddlejoker谜语小丑	quick_app"hdhdhdhdh1551*(astrobox-resource-com-migulu-riddlejoker29e84ff2:media/29945.pngBmedia/cover-v4.jpgJgalgameJ	快应用J恋爱JnsfwJ
-<__NSFW__>J<__NSFW_NO_BLUR__>RxiaomiZxmb9pZxmb10pZxmws3Zxmws4Z
-xmws4xringZxmws441Zxmws5Zxmws541Zxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmrw5Z
-xmrw5xringZxmrw6b
 force_paidp�
 979888456845像素抓抓乐	watchface"mechanic42d-alt*astrobox-resource-9798884568452b7e785d:media/icon.pngBmedia/cover.jpgJ动态表盘J	像素风J	娃娃机J小熊J	机械爪J紫色J爱心电量J低电量提示J街机J数字表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
@@ -4432,4 +4427,9 @@ force_paidp�
 <__NSFW__>J<__NSFW_NO_BLUR__>RxiaomiZ
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5Zxmrw5b
+force_paidp�
+com.migulu.riddlejoker谜语小丑	quick_app"hdhdhdhdh1551*(astrobox-resource-com-migulu-riddlejoker28b60067:media/29945.pngBmedia/cover-v4.jpgJgalgameJ	快应用J恋爱JnsfwJ
+<__NSFW__>J<__NSFW_NO_BLUR__>RxiaomiZxmb9pZxmb10pZxmws3Zxmws4Z
+xmws4xringZxmws441Zxmws5Zxmws541Zxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmrw5Z
+xmrw5xringZxmrw6b
 force_paidp
