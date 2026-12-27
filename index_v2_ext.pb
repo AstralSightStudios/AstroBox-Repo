@@ -1,4 +1,4 @@
- �Ml��k����G��K`�ɕ4�ʢ`nw4���
+ �W?�x�+�l�B;�+�����b�%�Ŷ+h��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4301,4 +4301,6 @@ force_paidp�
 979839760640	环间距	watchface"mechanic42d-alt*astrobox-resource-9798397606402bda2448:media/icon.pngBmedia/cover.jpgJ	同心圆J光环J银色J渐变J	立体感J极简J星期J日期J息屏显示J数字表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
 979818178980夜岭	watchface"mechanic42d-alt*astrobox-resource-9798181789802ddd87de:media/icon.pngBmedia/cover.jpgJ山脉J	等高线J暗色J极简J天气J气温J星期J日期J息屏显示J数字表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
+force_paidp�
+979863609370猫步霓虹	watchface"mechanic42d-alt*astrobox-resource-9798636093702903a86a:media/icon.webpBmedia/cover.jpgJ动态表盘J黑猫J少女J眨眼J	霓虹粉J插画J	大数字J日期J息屏显示J数字表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp
