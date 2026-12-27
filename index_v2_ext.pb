@@ -1,5 +1,4 @@
- 6i�~.��
-������b���p8�?����PI�
+ ��&Ӫ�e�����R�+�_q�,u3S���{=�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4317,4 +4316,7 @@ force_paidp�
 force_paidp�
 kebiao	课程表canopus"sbsb1008*kebiao2ae56c30:media/kebiao-icon.pngB+media/1798333136096_edit_95943008827547.jpgJ	课程表J课表J模块J免费RxiaomiZxmb10nfcZxmb11Zxmb11nfcZxmb10Zxmb10pZxmb9pZxmrw6p�
 com.18sxb.aokana苍之彼方的四重奏	quick_app"18shixianbei*"astrobox-resource-com-18sxb-aokana21aa68df:media/logo.pngBmedia/1797696261241.webpJgalgameJ游戏J视觉小说J横屏RxiaomiZxmb10pZxmb9pZxmrw5Zxmrw6p�
-979888900100八步朝暮	watchface"weiqiang612*astrobox-resource-979888900100239f55ce:media/icon.pngBmedia/cover.pngJ小米手环9ProJ像素J动态J原创J小筑RxiaomiZxmb9pp
+979888900100八步朝暮	watchface"weiqiang612*astrobox-resource-979888900100239f55ce:media/icon.pngBmedia/cover.pngJ小米手环9ProJ像素J动态J原创J小筑RxiaomiZxmb9pp�
+979833911378
+WLAN模块	watchface"
+rain123454*astrobox-resource-979833911378223ec6bf:media/11914.webpBmedia/11922.pngJWLANJ模块Js5RxiaomiZxmws5p
