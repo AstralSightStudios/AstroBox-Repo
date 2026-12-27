@@ -1033,7 +1033,6 @@ com.wrist.tarotdraw.pro,塔罗牌抽卡Pro,quick_app,corlanri,astrobox-resource-
 979893747009,白昼机甲,watchface,xianshengxingge-watchface,daylight-mecha,35e0237,media/icon.png,media/cover.png,未来科技;数字;彩色,xiaomi,xmb10;xmrw5;xmb11;xmb10p;xmrw6;xmws5;xmws3;xmb9;xmb9p;xmws441;xmws541,
 979891954377,便利店少女,watchface,xianshengxingge-watchface,corner-store,2f4a64d,media/icon.webp,media/cover.jpg,手绘插画;数字;彩色,xiaomi,xmb10;xmrw5;xmb11;xmb10p;xmrw6;xmws5;xmws3;xmb9;xmb9p;xmws441;xmws541,
 979898232191,代码雨,watchface,xianshengxingge-watchface,code-rain,2e23152,media/icon.webp,media/cover.png,数字;动效;点阵,xiaomi,xmb10;xmrw5,
-979821157096,色流,watchface,xianshengxingge-watchface,color-flow,7976722,media/icon.png,media/cover.png,数字;撞色;动态,xiaomi,xmb10;xmb11;xmws5,
 com.lkjhg.bandbox,BandBox,quick_app,lkjhg10576,MiBandBox,54c1c18,media/icon_astrobox.png,media/BandBox 头图 1200x800.png,工具箱;小米手环10;免费;小米手环10 Pro;小米手环9 Pro,xiaomi,xmb10;xmb10nfc;xmb10p;xmb9p;xmb11;xmb11nfc;xmb9;xmrw5;xmrw6;xmrw5xring;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
 979808742600,庄,watchface,hrsthrt74,zhuang-for-astrobox,cc3fc25,media/icon.png,media/cover.png,明日方舟;终末地;二次元;简约,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmws4xring;xmws441;xmws4;xmws541;xmws5,
 979808743200,「相变临界」,watchface,hrsthrt74,CPT-AK-for-astrobox,01a0dbf,media/icon.png,media/cover.png,明日方舟;凯尔希;二次元;动态;简约;简洁,xiaomi,xmb9p;xmb10p,
@@ -1069,3 +1068,4 @@ com.tddgd.velalxmusic,洛雪音乐,quick_app,tediandeguandian,vela-lx-music,e86c
 979819094185,涡流,watchface,xianshengxingge-watchface,vortex,4013dbd,media/icon.webp,media/cover.png,数字;动效;液态玻璃,xiaomi,xmb10;xmrw5;xmb11;xmb10p;xmrw6;xmws5;xmb9p;xmb10nfc;xmb11nfc,
 979867702354,雪上飞,watchface,xianshengxingge-watchface,snow-flight,b94a64e,media/icon.webp,media/cover.png,数字;插画;运动,xiaomi,xmb10;xmrw5;xmb10nfc,
 979865109543,滑雪小熊,watchface,xianshengxingge-watchface,snow-bear,24a1b0c,media/icon.webp,media/cover.png,数字;插画;运动,xiaomi,xmb10;xmrw5;xmb10nfc,
+979821157096,色流,watchface,xianshengxingge-watchface,color-flow,7e06d18,media/icon.png,media/cover.png,数字;撞色;动态,xiaomi,xmb10;xmb11;xmws5;xmb10nfc;xmb11nfc,
