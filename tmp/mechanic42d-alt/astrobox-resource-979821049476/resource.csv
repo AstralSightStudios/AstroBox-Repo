@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+979821049476,心动云端,watchface,mechanic42d-alt,astrobox-resource-979821049476,323f510,media/icon.png,media/cover.jpg,爱心;云朵;霓虹;星光;蓝紫;透明质感;双行时间;日期;息屏显示;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
