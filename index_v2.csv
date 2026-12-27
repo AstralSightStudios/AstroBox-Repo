@@ -931,7 +931,6 @@ com.linote.mu300band.lite,网络面板,quick_app,linote99,astrobox-resource-com-
 com.kjsjksjsjaiwjjw.video,米环相册,quick_app,33520276q-dotcom,astrobox-resource-com-kjsjksjsjaiwjjw-video,abf39ff,media/icon_1794060854995.png,media/mi-album-cover_v7_1200x800 (1).png,视频;相册;手表;手环;图片,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb9p;xmb10p;xmws3;xmws441;xmws4xring;xmws4;xmws541;xmws5,force_paid
 979873402976,余像 · 随机恐怖表盘,watchface,corlanri,astrobox-resource-979873402976,9048ec2,media/01-图标.png,media/02-封面.webp,恐怖;惊悚;暗黑;动态;随机;悬疑;极简;<__NSFW__>,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,
 com.jpf.wrist.schoolcrossing,放学过街,quick_app,jip79078-hash,school-crossing-astrobox,ad83e5d,media/icon.png,media/cover.jpg,游戏;休闲;街机;无尽,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
-com.dixian.tetris,俄罗斯方块,quick_app,dixiannb,astrobox-resource-com-dixian-tetris,f36f747,media/1000026827.png,media/1000026989.webp,俄罗斯方块;游戏;经典,xiaomi,xmb10p;xmb9p,
 top.zhsdev.ringchat,环聊,quick_app,ZIserver,ringchat,b43d44e,media/icon-final.png,media/环聊.webp,交流;AstroLink;蓝牙;Canopus;中继传输;美观;免费;环间交流;环聊,xiaomi,xmb9;xmb11nfc;xmb11;xmb10nfc;xmb10;xmb10p;xmb9p,
 979884968368,逐风卡丁车,watchface,OctopusCat101,astrobox-resource-979884968368,d6ba180,media/icon.png,media/AstroBox.webp,游戏;竞速;卡丁车;逐风卡丁车;native;原生;模块;原生游戏;3d,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
 979854087059,潮汐 · TIDE,watchface,onetwotheregogo-dot,astrobox-resource-979854087059,40e77d7,media/icon-1024.webp,media/cover.png,液态玻璃;多配色;电量联动,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,
@@ -1019,3 +1018,4 @@ com.migulu.kimikanojo,君与彼女与彼女之恋,quick_app,YHY110926,astrobox-r
 com.meihualu.lianyu,恋狱～月狂病～,quick_app,YHY110926,11116,5edcca7,media/恋狱-快应用图标-chibi-512.webp,media/恋狱-3比2封面-1800x1200-简洁版 (1).webp,移植;gal;美少女,xiaomi,xmb9p;xmb10p;xmrw5;xmrw6,force_paid
 com.shatangju.play.portlight,十字路口,quick_app,andros92,astrobox-resource-com-shatangju-play-portlight,1fd09c9,media/icon.png,media/cover.png,交通;反应;调度,xiaomi,xmb10p;xmb9p,
 979833911378,WLAN模块,watchface,rain123454,astrobox-resource-979833911378,1c30f30,media/11914.webp,media/11922.png,WLAN;模块;s5,xiaomi,xmws5,
+com.dixian.tetris,俄罗斯方块,quick_app,dixiannb,astrobox-resource-com-dixian-tetris,7421f71,media/1000026827.png,media/1000026989.webp,俄罗斯方块;游戏;经典,xiaomi,xmb10p;xmb9p;xmrw6;xmrw5,
