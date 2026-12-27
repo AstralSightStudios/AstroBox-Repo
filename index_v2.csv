@@ -455,7 +455,6 @@ com.xbmn.midnightwatch,熊出没午夜后宫,quick_app,xbtnb,astrobox-resource-c
 979837545041,DOOM LAUNCHER,watchface,IRKBI,doom-launcher,c6ed5dc,media/icon.png,media/IMG_20261120_190504.png,doom;游戏;原生;付费,xiaomi,xmb10p,force_paid
 com.k1al.phrasetrans,环间短语,quick_app,Weal445,duanyu,b63b20b,media/13615.jpg,media/13720.jpg,英语;短语;翻译;词典,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
 com.migulu.katawa,片轮少女,quick_app,hdhdhdhdh1551,astrobox-resource-com-migulu-katawa,4b27539,media/25413.png,media/25437.jpg,gal;快应用;游戏,xiaomi,xmb9p;xmb10p;xmws3;xmws4;xmws5;xmb9;xmb11;xmb10;xmb10nfc;xmb11nfc,
-com.zzh.glassnotes,流沙记事本,quick_app,Augus-robot,astrobox-resource-com-zzh-glassclock,3eed9d8,media/上架图标_1x1_1024.png,media/上架封面_3x2_1536x1024.png,工具;计时器;美化;校园,xiaomi,xmb10p;xmb9p,
 cn.ouo.qihe,OuO,quick_app,qihe114514,astrobox-resource-cn-ouo-qihe,e89df12,media/icon.png,media/幻灯片1.PNG,桌宠;游戏;OuO;可爱;表情;互动;触摸;横屏;多设备,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
 com.SoDictionary.solan,So词典-英/日汉词典,quick_app,Solan-486,Astrobox-Resource_Release,1da1b88,media/logo.png,media/Frame 1.png,词典;英语;英汉互译;日语;日文;日汉互译;英语词典;日语词典;学习;工具;翻译,xiaomi,xmb9;xmb9p;xmb10;xmb10nfc;xmrw5;xmrw5xring;xmrw6;xmb10p;xmws3;xmws4;xmws4xring;xmb11;xmws541;xmb11nfc;xmws5;xmws441,force_paid
 com.sixone.jump-game,跳一跳,quick_app,SixOneTeam,astrobox-resource-com-sixone-jump-game,6497c71,media/logo.png,media/跳一跳@2x.png,小米手环;跳一跳;游戏;sixone;闯关;付费,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
@@ -999,3 +998,4 @@ xyz.bksystem.qjm,取件码Pro,quick_app,BKbkNB666,QUJIANMAPro,23560e9,media/icon
 com.leshimeiwei.fishingjoy,捕鱼达人,quick_app,leshimeiwei,astrobox-resource-com-leshimeiwei-fishingjoy,4dea46d,media/icon.png,media/cover_3x2.webp,游戏;休闲;捕鱼;单机,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws541;xmws5,force_paid
 com.madan.schedule,环间本地日程,quick_app,Sha-ma,astrobox-resource-com-madan-schedule,66d4ebd,media/icon-512.webp,media/cover-1200x800.png,日程;提醒;效率;工具;离线;本地提醒;时间管理;Canopus;小米手环10Pro;小米手环 9Pro,xiaomi,xmb9p;xmb10p,force_paid
 979823011288,Zate Pro,watchface,Augus-robot,astrobox-resource-979823011288,8985c78,media/icon.png,media/cover.png,表盘;10;10pro;苹果;apple;极简;数字;秒;指针;运动;绿色,xiaomi,xmb10p;xmb9p,
+com.zzh.glassnotes,流沙记事本,quick_app,Augus-robot,astrobox-resource-com-zzh-glassclock,3257f7a,media/上架图标_1x1_1024.png,media/上架封面_3x2_1536x1024.png,工具;计时器;美化;校园,xiaomi,xmb10p;xmb9p,
