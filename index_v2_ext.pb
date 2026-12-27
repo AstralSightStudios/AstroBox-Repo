@@ -1,5 +1,4 @@
- Ze�d2���O
-=�]�BY�\C2S9?u�o�p�
+ -K_��ߘ�#ˊ�j7�1�14	�S��ᒱ��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4227,8 +4226,7 @@ force_paidp�
 <__NSFW__>J<__NSFW_NO_BLUR__>RxiaomiZxmb9pZxmb10pZxmws3Zxmws4Z
 xmws4xringZxmws441Zxmws5Zxmws541Zxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmrw5Z
 xmrw5xringZxmrw6b
-force_paidp�
-pastel-glass渐变柔光玻璃res_pack"linkshu-hub*metalglass-xiaomivela-linkshu246ac2d2:media/图标_上传用.pngBmedia/封面_图标包.jpgJcoronaJcanopusJpastelglassRxiaomiZxmb10nfcZxmb10Zxmb11Zxmb11nfcp�
+force_paidp�
 com.migulu.amakano3甜蜜女友3	quick_app"hdhdhdhdh1551*%astrobox-resource-com-migulu-amakano328ee989f:media/29583.pngBmedia/31482.jpgJgalgameJ	快应用JnsfwJ恋爱J
 <__NSFW__>J<__NSFW_NO_BLUR__>RxiaomiZ
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
@@ -4288,4 +4286,5 @@ force_paidp�
 979826207745叠历	watchface"mechanic42d-alt*astrobox-resource-9798262077452f8ca0a6:media/icon.pngBmedia/cover.jpgJ周历J日历J星期J	年月日J今日高亮J复古印刷J纸张J米白J断笔数字J数字表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
 com.naoh.whatchess胡闹象棋	quick_app"CHEN-EXE*$astrobox-resource-com-naoh-whatchess26e4908f:7media/圆角-file_00000000e11c9209942212c2f4bc2da1.webpBmedia/腕上画板 (5).webpJ象棋J游戏J棋盘RxiaomiZxmb9pZxmb10pb
-force_paidp
+force_paidp�
+pastel-glass渐变柔光玻璃res_pack"linkshu-hub*metalglass-xiaomivela-linkshu2d5a3c47:media/图标_上传用.pngBmedia/封面_图标包.jpgJcoronaJcanopusJpastelglassRxiaomiZxmb10nfcZxmb10Zxmb11Zxmb11nfcZxmb10pZxmb9pp
