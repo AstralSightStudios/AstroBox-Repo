@@ -1,4 +1,4 @@
- �i�俚:��o�J8:	�:0j_ɶw������
+ akB�]�E)�%������(ȽF(�۾E��z?��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3421,10 +3421,7 @@ To see the animations, AOD and how to use it, head over to Xiaohongshu (RedNote)
 - REDMI Watch 5
 
 動きや常時表示(AOD)、使い方は小紅書（RedNote）**@叫我Brin就好** をご覧ください。p�
-com.yg.huarong	华容道	quick_app"sinmyz* astrobox-resource-com-yg-huarong2ed220d9:media/4747.pngBmedia/5059.jpgJ	快应用J游戏J幼儿益智RxiaomiZxmws3Zxmrw6p�
-xyz.bksystem.qjm取件码Pro	quick_app"	BKbkNB666*QUJIANMAPro2a01a478:media/icon.pngB*media/640dff729c455e895357c2409a3a9509.pngJ快递J	取件码J物流J取件J取件码ProRxiaomiZ
-xmrw5xringZxmws3Zxmws4Zxmb9pZxmb10pZxmb10Zxmb9b
-force_paidp�#
+com.yg.huarong	华容道	quick_app"sinmyz* astrobox-resource-com-yg-huarong2ed220d9:media/4747.pngBmedia/5059.jpgJ	快应用J游戏J幼儿益智RxiaomiZxmws3Zxmrw6p�#
 979837752457橙卡 COLOR CARDS	watchface"	DevonStee*astrobox-resource-97983775245726ab2927:media/01-icon.pngBmedia/02-cover-v2.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J彩色卡片J五色切换J	大数字J圆润JAODJProJ小米手环表盘J红米手表6JREDMI Watch 6J红米手表5JREDMI Watch 5J
 Mi Band 10JXiaomi Smart Band 10J小米手环10J
 Mi Band 11JXiaomi Smart Band 11J小米手环11J	Mi Band 9JXiaomi Smart Band 9J小米手环9JMi Band 9 ProJ小米手环9ProJMi Band 10 ProJ小米手环10ProJ
@@ -4335,4 +4332,7 @@ force_paidp�
 979817091564	偷看你	watchface"mechanic42d-alt*astrobox-resource-979817091564232538a2:media/icon.pngBmedia/cover.jpgJ猫咪J咖啡J牛奶J情侣表盘J蓝猫J粉色J可爱J	双样式J日期J数字表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
 madan_alert环间本地日程-通知模块canopus"Sha-ma*astrobox-resource-madan_alert22ade749:media/icon-512.webpBmedia/cover-1200x800.pngJ日程J提醒J效率J工具J离线J本地提醒J时间管理JCanopusJ小米手环10ProRxiaomiZxmb9pZxmb10pb
+force_paidp�
+xyz.bksystem.qjm取件码Pro	quick_app"	BKbkNB666*QUJIANMAPro223560e9:media/icon.pngB+media/718132080832d0d813eca2237894952f.webpJ快递J	取件码J物流J取件J取件码ProRxiaomiZ
+xmrw5xringZxmws3Zxmws4Zxmb9pZxmb10pZxmb10Zxmb9Zxmws5b
 force_paidp
