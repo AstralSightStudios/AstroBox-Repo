@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "madan_alert",
+  "base_entry_digest": "c392b9edb6937a5e613fb7ce5d45a6bf657b6420d893f3712ec794c1ea1858f3",
+  "base_catalog_commit": "94c946acf82440321dd84fafceecdbc28c952a47",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:16:45.653015+08:00",
+    "build_user": "runneradmin"
+  }
+}
