@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+979826207745,叠历,watchface,mechanic42d-alt,astrobox-resource-979826207745,f8ca0a6,media/icon.png,media/cover.jpg,周历;日历;星期;年月日;今日高亮;复古印刷;纸张;米白;断笔数字;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
