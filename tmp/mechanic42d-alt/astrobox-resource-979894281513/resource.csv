@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+979894281513,彩虹糖字,watchface,mechanic42d-alt,astrobox-resource-979894281513,e72557a,media/icon.png,media/cover.jpg,糖果;彩虹;软糖;爱心;波点;彩色数字;日期;电量;息屏显示;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
