@@ -1,4 +1,4 @@
- }���Xyѭ���b�Y�e����y�����d��
+ �)͢Q��"�f�	�?JJ���X�4�{�zt��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4269,9 +4269,7 @@ force_paidp�
 979839591204星轨回环	watchface"mechanic42d-alt*astrobox-resource-97983959120427de2e68:media/icon.pngBmedia/cover.jpgJ渐变J数字表盘J运动数据RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
 com.tzh.starjournal星绪	quick_app"Tan1103*%astrobox-resource-com-tzh-starjournal207d7973:media/icon.pngBmedia/cover.webpJ心情日记J离线J小米手环RxiaomiZxmb10pp�
-com.tzh.motionlab运动实验室	quick_app"Tan1103*#astrobox-resource-com-tzh-motionlab2174edb1:media/icon.pngBmedia/cover.pngJ	加速度J数据可视化J小米手环RxiaomiZxmb10pp�
-com.madan.schedule环间本地日程	quick_app"Sha-ma*$astrobox-resource-com-madan-schedule2af5139b:media/icon-512.webpBmedia/cover-1200x800.pngJ日程J提醒J效率J工具J离线J本地提醒J时间管理JCanopusJ小米手环10ProRxiaomiZxmb9pZxmb10pb
-force_paidp�
+com.tzh.motionlab运动实验室	quick_app"Tan1103*#astrobox-resource-com-tzh-motionlab2174edb1:media/icon.pngBmedia/cover.pngJ	加速度J数据可视化J小米手环RxiaomiZxmb10pp�
 com.madan.danaiwa合成大奶娃	quick_app"Sha-ma*#astrobox-resource-com-madan-danaiwa257748a6:media/icon-512.webpBmedia/cover-1200x800.pngJ游戏J奶娃J合成大西瓜J合成大奶娃J免费RxiaomiZxmb9pZxmb10pp�
 979893927294时间来电	watchface"mechanic42d-alt*astrobox-resource-979893927294234c0439:media/icon.pngBmedia/cover.jpgJ复古电话J听筒J	拨号盘J闪电J黄色J	大数字J星期J日期J电量J数字表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
@@ -4342,4 +4340,10 @@ force_paidp�
 979884510448黑白字场	watchface"mechanic42d-alt*astrobox-resource-979884510448267d0e82:media/icon.pngBmedia/cover.jpgJ黑白J字母排版J文字艺术J投影J极简J双行时间J日期J电量J息屏显示J数字表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
 979895513927翠金夜曲	watchface"mechanic42d-alt*astrobox-resource-97989551392726991e16:media/icon.pngBmedia/cover.jpgJ动态表盘J	祖母绿J金箔J宝石J星芒J扇形纹样J日期J电量J息屏显示J数字表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
-force_paidp
+force_paidp�
+com.leshimeiwei.fishingjoy捕鱼达人	quick_app"leshimeiwei*,astrobox-resource-com-leshimeiwei-fishingjoy24dea46d:media/icon.pngBmedia/cover_3x2.webpJ游戏J休闲J捕鱼J单机RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws541Zxmws5b
+force_paidp�
+com.madan.schedule环间本地日程	quick_app"Sha-ma*$astrobox-resource-com-madan-schedule266d4ebd:media/icon-512.webpBmedia/cover-1200x800.pngJ日程J提醒J效率J工具J离线J本地提醒J时间管理JCanopusJ小米手环10ProJ小米手环 9ProRxiaomiZxmb9pZxmb10pb
+force_paidp�
+979823011288Zate Pro	watchface"Augus-robot*astrobox-resource-97982301128828985c78:media/icon.pngBmedia/cover.pngJ表盘J10J10proJ苹果JappleJ极简J数字J秒J指针J运动J绿色RxiaomiZxmb10pZxmb9pp
