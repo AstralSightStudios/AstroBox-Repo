@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+979862219847,霓虹夜场,watchface,mechanic42d-alt,astrobox-resource-979862219847,ea40efc,media/icon.png,media/cover.jpg,动态表盘;霓虹灯;复古剧院;灯泡;箭头;红蓝撞色;星期;日期;息屏显示;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
