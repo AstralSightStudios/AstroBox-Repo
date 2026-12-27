@@ -1,2 +1,0 @@
-id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-979898363545,叠色印记,watchface,mechanic42d-alt,astrobox-resource-979898363545,69f8d82,media/icon.png,media/cover.jpg,彩色数字;叠色;纸艺;彩条;立体感;双行时间;日期;电量;息屏显示;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
