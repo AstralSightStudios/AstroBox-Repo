@@ -1,4 +1,4 @@
- ,3;_�L-��l!3BtޙǾMɚHZ"�
+ ��Ư��m�BCx"���U�yz�S�h���XI�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4400,4 +4400,6 @@ force_paidp�
 com.shatangju.play.flipport投块高手	quick_app"andros92*-astrobox-resource-com-shatangju-play-flipport2fbcd687:media/icon.pngBmedia/cover.pngJ方块J消除J反弹RxiaomiZxmb10pZxmb9pp�
 com.haooz.cheduleNexio课程表	quick_app"Alittlejelly*NexioSchedule-for-MiBand2fa53803:media/show_icon.pngBmedia/cover-1.pngJ	课程表J	悬浮tabJ简约课表RxiaomiZxmb10pZxmb10Zxmb11Zxmb10nfcZxmb11nfcZxmrw5Zxmrw6Z
 xmrw5xringZxmb9Zxmb9pZ
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
+com.shatangju.play.ringdesk电话大作战	quick_app"andros92*-astrobox-resource-com-shatangju-play-ringdesk28cc29ce:media/icon.pngBmedia/cover.pngJ街机J跑酷J调度RxiaomiZxmb10pZxmb9pp�
+com.shatangju.play.roadshift公路赛车	quick_app"andros92*.astrobox-resource-com-shatangju-play-roadshift24189b0a:media/icon.pngBmedia/cover.pngJ赛车J驾驶J街机RxiaomiZxmb10pZxmb9pp
