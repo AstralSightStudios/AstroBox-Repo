@@ -1,4 +1,4 @@
- V�5�Ï���+��TT�7�A�	Fe�w	l��
+ `S�|M*��}\Ҿ�Ǖ�P�H���Յf��@[F�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4409,4 +4409,6 @@ force_paidp�
 979828599457琉璃	watchface"FlashingChen*astrobox-resource-9798285994572940b606:media/图标.pngBmedia/liuli-cover-screen.jpgJ表盘J液态玻璃J大字J息屏显示JREDMI Watch 5RxiaomiZ
 xmrw5xringp�
 979861550849回弯三线	watchface"xianshengxingge-watchface*
-bend-three24534630:media/icon.pngBmedia/cover.pngJ步数J运动健康J动态RxiaomiZxmb10Zxmrw5Zxmb11Zxmb10pZxmrw6Zxmws5Zxmws3Zxmb9Zxmb9pZxmws441Zxmws541p
+bend-three24534630:media/icon.pngBmedia/cover.pngJ步数J运动健康J动态RxiaomiZxmb10Zxmrw5Zxmb11Zxmb10pZxmrw6Zxmws5Zxmws3Zxmb9Zxmb9pZxmws441Zxmws541p�
+979878555810果冻时刻	watchface"xianshengxingge-watchface*
+jelly-time23f860f0:media/icon.pngBmedia/cover.pngJ数字J	黑色系J数据自定义RxiaomiZxmb10Zxmrw5Zxmb11Zxmb10pZxmrw6Zxmws5Zxmws3Zxmb9Zxmb9pZxmws441Zxmws541p
