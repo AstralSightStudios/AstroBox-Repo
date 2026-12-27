@@ -1,4 +1,4 @@
- v��r x^�X>u`�Իu��P-�xy����z,^�
+ ���?���UFl�j�g2zP�L,�u�.r��Z�3�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4364,4 +4364,6 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5Zxmrw5b
 force_paidp�
 979825673503霓虹站台	watchface"mechanic42d-alt*astrobox-resource-97982567350326f4f5d9:media/icon.pngBmedia/cover.jpgJ相册表盘J自定义背景J霓虹J城市夜景J	天际线J街头海报J网点J日期J电量J数字表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
+force_paidp�
+979855162855心动雪景球	watchface"mechanic42d-alt*astrobox-resource-9798551628552525601a:media/icon.pngBmedia/cover.jpgJ动态表盘J	水晶球J星星J星环J流光J粉色渐变J日期J电量J息屏显示J数字表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp
