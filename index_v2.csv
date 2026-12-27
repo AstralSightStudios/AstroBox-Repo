@@ -695,7 +695,6 @@ io.github.guoxinyang.yiyan,片语,quick_app,guoxinyangnb-png,astrobox-resource-i
 979812130501,山海列车,watchface,jianding24,astrobox-resource-979812130501,868dafb,media/icon.png,media/astrobox-cover.jpg,表盘;列车;插画;多主题;息屏,xiaomi,xmb9p;xmb10p;xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc;xmrw5;xmrw5xring;xmrw6;xmws3;xmws4;xmws4xring;xmws441;xmws541;xmws5,force_paid
 979812130502,山河初醒,watchface,jianding24,astrobox-resource-979812130502,cf79f3e,media/icon.png,media/astrobox-cover.jpg,表盘;山水;插画;多主题;息屏,xiaomi,xmb9p;xmb10p;xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc;xmrw5;xmrw5xring;xmrw6;xmws3;xmws4;xmws4xring;xmws441;xmws541;xmws5,force_paid
 com.lsmw.snowride.lite,阿尔托的冒险,quick_app,leshimeiwei,astrobox-resource-com-lsmw-snowride-lite,efc1176,media/icon.png,media/cover.jpg,滑雪;跑酷;单机;休闲;体育,xiaomi,xmrw6,
-com.leshimeiwei.mahjong,腕上麻将,quick_app,leshimeiwei,AstroBox-Repo,3450e5c,media/icon.png,media/cover.jpg,麻将;棋牌;单机;休闲;四川麻将,xiaomi,xmrw6,
 com.ncb.sudoku.astro,环间数独,quick_app,2167351437,astrobox-resource-com-ncb-sudoku-astro,4d01f7d,media/1000184408.webp,media/1000184409.webp,小游戏;数独;蓝牙联机;益智;休闲;数学,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmb9p;xmrw5;xmrw5xring,
 979855813564,小懒猫 | Lazy cat,watchface,HelloAttachment,Xiaomi_LazyCat,0f8f106,media/02_icon_192.png,media/01_cover_1200x800_v4.png,猫咪;动物;可爱;动画;简约,xiaomi,xmb10;xmb11,force_paid
 com.sxm.sxgames.daoguan,一起来倒管,quick_app,SXM081115,astrobox-resource-com-sxm-sxgames-daoguan,8ea6598,media/icon.png,media/cb3c3241faeaf2ef615a4341d9edb106.jpg,倒管;休闲益智;液体分类;排行榜;一起来倒管;小米手环10;小米手环9;小米手环10 pro;小米手环11;小米手环9 nfc;小米手环10 nfc;小米手环11 nfc;Redmi Watch;Xiaomi Watch;SX游戏世界,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
@@ -1067,3 +1066,4 @@ com.shatangju.play.bloomshift,交换消除,quick_app,andros92,astrobox-resource-
 com.shatangju.play.cookiewheel,饼干工坊,quick_app,andros92,astrobox-resource-com-shatangju-play-cookiewheel,04d3b11,media/icon.png,media/cover.png,饼干;拼图;消除,xiaomi,xmb10p;xmb9p,
 com.shatangju.play.arcfield,切地探险,quick_app,andros92,astrobox-resource-com-shatangju-play-arcfield,9b2b6ae,media/icon.png,media/cover.png,街机;圈地;躲避,xiaomi,xmb10p;xmb9p,
 com.shatangju.play.breathhall,气泡幽灵,quick_app,andros92,astrobox-resource-com-shatangju-play-breathhall,13078fb,media/icon.png,media/cover.png,气泡;物理;解谜,xiaomi,xmb10p;xmb9p,
+com.leshimeiwei.mahjong,腕上麻将,quick_app,leshimeiwei,AstroBox-Repo,0ab9150,media/icon.png,media/cover.jpg,麻将;棋牌;单机;休闲;四川麻将,xiaomi,xmrw6;xmrw5;xmrw5xring;xmb10p;xmb9p;xmws4xring;xmws441;xmws4;xmws541;xmws5,
