@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.whitebearovo.dolingo",
+  "base_entry_digest": "817ba6ceaec9c6d7dc9bf776c286fa8ca341c08efe9a75a89abb38fac7c654dc",
+  "base_catalog_commit": "eeeacc20456ec6424a7cf45021d83236b3bbbaa0",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:16:45.653015+08:00",
+    "build_user": "runneradmin"
+  }
+}
