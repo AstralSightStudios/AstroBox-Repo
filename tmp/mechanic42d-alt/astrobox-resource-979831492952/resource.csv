@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+979831492952,糖果电台,watchface,mechanic42d-alt,astrobox-resource-979831492952,0dae3d2,media/icon.png,media/cover.jpg,动态表盘;收音机;音符;音乐主题;糖果色;复古;薄荷绿;立体感;息屏显示;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
