@@ -1,4 +1,4 @@
- ���a�_i��"�S�ݍ�j�U+1�����b$�
+ b�8MJ��@���<�X��b�V]�dN��w��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4351,4 +4351,5 @@ xmws4xringZxmws3Zxmb9pZxmb9Zxmb11nfcZxmb11Zxmb10pZxmb10nfcZxmb10Zxmrw6Z
 xmrw5xringZxmrw5p�
 com.meihualu.xujing墟境	quick_app"	YHY110926*1111321600dc6:*media/8bb5a958ea1b449a2b4a4b397999f2b9.jpgBmedia/墟境-封面-3x2.webpJ游戏J10pJ挂机J修仙RxiaomiZxmb10pZxmb9pb
 force_paidp�
-kernelsuKernelSUcanopus"	L-web-web*KernelSU2e367859:!media/KernelSU-图标-500x500.pngB/media/KernelSU-封面-灰底-1800x1200-终.webpJ模块JKernelSUJrootRxiaomiZxmb11Zxmb11nfcZxmb10pp
+kernelsuKernelSUcanopus"	L-web-web*KernelSU2e367859:!media/KernelSU-图标-500x500.pngB/media/KernelSU-封面-灰底-1800x1200-终.webpJ模块JKernelSUJrootRxiaomiZxmb11Zxmb11nfcZxmb10pp�
+bandkit_packBandKit 卡包canopus"xiatou-starrail*bandkit-pack-astrobox26020cad:media/1000008617.webpBmedia/1000008676.pngJ主题美化JCanopus模块J小米手环10J小米手环11J卡包RxiaomiZxmb11Zxmb10Zxmb10nfcZxmb11nfcp
