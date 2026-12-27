@@ -1025,7 +1025,6 @@ com.Dreamqiu.seconds,60秒避难所,quick_app,Dreamqiucn,astrobox-resource-com-d
 com.Dreamqiu.parsecs,60秒太空避难所,quick_app,Dreamqiucn,astrobox-resource-com-dreamqiu-parsecs,68a9145,media/logo.png,media/60秒太空避难所.png,60秒避难所;游戏;60,xiaomi;vivo,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9;vivowgt2,force_paid
 com.wrist.tarotdraw.pro,塔罗牌抽卡Pro,quick_app,corlanri,astrobox-resource-com-wrist-tarotdraw-pro,3164469,media/香槟金像素星与塔罗牌-2.webp,media/奢华金色星芒塔罗牌-1.webp,塔罗牌;抽卡;趣味;娱乐;随机;游戏,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
 979828599457,琉璃,watchface,FlashingChen,astrobox-resource-979828599457,940b606,media/图标.png,media/liuli-cover-screen.jpg,表盘;液态玻璃;大字;息屏显示;REDMI Watch 5,xiaomi,xmrw5xring,
-979898232191,代码雨,watchface,xianshengxingge-watchface,code-rain,2e23152,media/icon.webp,media/cover.png,数字;动效;点阵,xiaomi,xmb10;xmrw5,
 com.lkjhg.bandbox,BandBox,quick_app,lkjhg10576,MiBandBox,54c1c18,media/icon_astrobox.png,media/BandBox 头图 1200x800.png,工具箱;小米手环10;免费;小米手环10 Pro;小米手环9 Pro,xiaomi,xmb10;xmb10nfc;xmb10p;xmb9p;xmb11;xmb11nfc;xmb9;xmrw5;xmrw6;xmrw5xring;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
 979808742600,庄,watchface,hrsthrt74,zhuang-for-astrobox,cc3fc25,media/icon.png,media/cover.png,明日方舟;终末地;二次元;简约,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmws4xring;xmws441;xmws4;xmws541;xmws5,
 979808743200,「相变临界」,watchface,hrsthrt74,CPT-AK-for-astrobox,01a0dbf,media/icon.png,media/cover.png,明日方舟;凯尔希;二次元;动态;简约;简洁,xiaomi,xmb9p;xmb10p,
@@ -1070,3 +1069,4 @@ com.tddgd.velalxmusic,洛雪音乐,quick_app,tediandeguandian,vela-lx-music,e86c
 979861550849,回弯三线,watchface,xianshengxingge-watchface,bend-three,d0848d5,media/icon.png,media/cover.png,步数;运动健康;动态,xiaomi,xmb10;xmrw5;xmb11;xmb10p;xmrw6;xmws5;xmws3;xmb9;xmb9p;xmws441;xmws541;xmb10nfc;xmb11nfc,
 979802351647,跨线时分,watchface,xianshengxingge-watchface,crossline,4379092,media/icon.png,media/cover.png,数字;步数;运动健康,xiaomi,xmb10;xmrw5;xmb11;xmb10p;xmrw6;xmws5;xmws3;xmb9;xmb9p;xmws441;xmws541;xmb10nfc;xmb11nfc,
 com.shatangju.play.ringleap,马戏团,quick_app,andros92,astrobox-resource-com-shatangju-play-ringleap,0c9b993,media/icon.png,media/cover.png,马戏;街机;跳跃,xiaomi,xmb10p;xmb9p,
+979898232191,代码雨,watchface,xianshengxingge-watchface,code-rain,007dee3,media/icon.webp,media/cover.png,数字;动效;点阵,xiaomi,xmb10;xmrw5;xmb10nfc,
