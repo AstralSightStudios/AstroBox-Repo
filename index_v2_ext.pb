@@ -1,4 +1,4 @@
- �|�EP��Gz��}��l��b^⾐�@3]��
+ ��w��Tev�v���u��ٍ���`���Xd����
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4463,4 +4463,5 @@ bend-three2d0848d5:media/icon.pngBmedia/cover.pngJ步数J运动健康J动�
 com.openblack.map腕上地图	quick_app"	dm1366631*$astrobox-resource-com-openblack-maps2d354ee7:media/logo.pngB,media/header_wanshang_ditu_1200x800_paid.pngJ地图J离线地图J导航J骑行J徒步J工具RxiaomiZxmb10pb
 force_paidp�
 979853987375交轨仪表	watchface"xianshengxingge-watchface*astrobox-watchface23e53f0b:media/icon.webpBmedia/封面.pngJ运动健康J步数J数字RxiaomiZxmb10Zxmrw5Zxmb11Zxmb10pZxmrw6Zxmb9pZxmws3Zxmws441Zxmws541Zxmws5Zxmb9Zxmb10nfcZxmb11nfcp�
-979867714687圣诞树粒子动效	watchface"xianshengxingge-watchface*christmas-tree2d80dffd:media/icon.webpBmedia/cover.pngJ	圣诞节J动态J数据自定义RxiaomiZxmb10Zxmrw5Zxmb11Zxmb10pZxmrw6Zxmws5Zxmws3Zxmb9Zxmb9pZxmws441Zxmws541Zxmb10nfcZxmb11nfcp
+979867714687圣诞树粒子动效	watchface"xianshengxingge-watchface*christmas-tree2d80dffd:media/icon.webpBmedia/cover.pngJ	圣诞节J动态J数据自定义RxiaomiZxmb10Zxmrw5Zxmb11Zxmb10pZxmrw6Zxmws5Zxmws3Zxmb9Zxmb9pZxmws441Zxmws541Zxmb10nfcZxmb11nfcp�
+979886449675大字情绪感知	watchface"xianshengxingge-watchface*	mood-type2140ad64:media/icon.pngBmedia/cover.pngJ数字J压力J大字RxiaomiZxmb10Zxmrw5Zxmb11Zxmb10pZxmrw6Zxmws5Zxmb10nfcZxmb11nfcp
