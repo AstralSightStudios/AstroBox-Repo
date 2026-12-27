@@ -1,4 +1,4 @@
- ���W&��C�����I����y����	��
+ �x�ѕ15kƔ���W��+�Q,M/�Qg�f!Z��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4287,11 +4287,6 @@ force_paidp�
 979891576239心动来电	watchface"mechanic42d-alt*astrobox-resource-9798915762392b3796d9:media/icon.pngBmedia/cover.jpgJ动态表盘J复古电话J珍珠J爱心J对话气泡J粉紫J日期J电量J息屏显示J数字表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
 979888456845像素抓抓乐	watchface"mechanic42d-alt*astrobox-resource-9798884568452b7e785d:media/icon.pngBmedia/cover.jpgJ动态表盘J	像素风J	娃娃机J小熊J	机械爪J紫色J爱心电量J低电量提示J街机J数字表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
-force_paidp�
-com.migulu.subahibi	素晴日	quick_app"hdhdhdhdh1551*%astrobox-resource-com-migulu-subahibi277c867e:media/icon.pngBmedia/40594.jpgJgalgameJ视觉小说J	素晴日J剧情J
-<__NSFW__>J<__NSFW_NO_BLUR__>RxiaomiZxmb9pZxmb10pZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmws3Zxmws4Zxmws441Z
-xmws4xringZxmws5Zxmws541Zxmrw5Z
-xmrw5xringZxmrw6b
 force_paidp�
 979831492952糖果电台	watchface"mechanic42d-alt*astrobox-resource-97983149295220dae3d2:media/icon.pngBmedia/cover.jpgJ动态表盘J	收音机J音符J音乐主题J	糖果色J复古J	薄荷绿J	立体感J息屏显示J数字表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
@@ -4431,5 +4426,10 @@ force_paidp�
 com.migulu.riddlejoker谜语小丑	quick_app"hdhdhdhdh1551*(astrobox-resource-com-migulu-riddlejoker28b60067:media/29945.pngBmedia/cover-v4.jpgJgalgameJ	快应用J恋爱JnsfwJ
 <__NSFW__>J<__NSFW_NO_BLUR__>RxiaomiZxmb9pZxmb10pZxmws3Zxmws4Z
 xmws4xringZxmws441Zxmws5Zxmws541Zxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmrw5Z
+xmrw5xringZxmrw6b
+force_paidp�
+com.migulu.subahibi	素晴日	quick_app"hdhdhdhdh1551*%astrobox-resource-com-migulu-subahibi2d10a6e4:media/icon.pngBmedia/40594.jpgJgalgameJ视觉小说J	素晴日J剧情J
+<__NSFW__>J<__NSFW_NO_BLUR__>RxiaomiZxmb9pZxmb10pZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmws3Zxmws4Zxmws441Z
+xmws4xringZxmws5Zxmws541Zxmrw5Z
 xmrw5xringZxmrw6b
 force_paidp
