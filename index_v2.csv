@@ -1036,7 +1036,6 @@ com.wrist.tarotdraw.pro,塔罗牌抽卡Pro,quick_app,corlanri,astrobox-resource-
 979821157096,色流,watchface,xianshengxingge-watchface,color-flow,7976722,media/icon.png,media/cover.png,数字;撞色;动态,xiaomi,xmb10;xmb11;xmws5,
 com.lkjhg.bandbox,BandBox,quick_app,lkjhg10576,MiBandBox,54c1c18,media/icon_astrobox.png,media/BandBox 头图 1200x800.png,工具箱;小米手环10;免费;小米手环10 Pro;小米手环9 Pro,xiaomi,xmb10;xmb10nfc;xmb10p;xmb9p;xmb11;xmb11nfc;xmb9;xmrw5;xmrw6;xmrw5xring;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
 979865109543,滑雪小熊,watchface,xianshengxingge-watchface,snow-bear,a701db3,media/icon.webp,media/cover.png,数字;插画;运动,xiaomi,xmb10;xmrw5,
-979867702354,雪上飞,watchface,xianshengxingge-watchface,snow-flight,9cd90d0,media/icon.webp,media/cover.png,数字;插画;运动,xiaomi,xmb10;xmrw5,
 979808742600,庄,watchface,hrsthrt74,zhuang-for-astrobox,cc3fc25,media/icon.png,media/cover.png,明日方舟;终末地;二次元;简约,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmws4xring;xmws441;xmws4;xmws541;xmws5,
 979808743200,「相变临界」,watchface,hrsthrt74,CPT-AK-for-astrobox,01a0dbf,media/icon.png,media/cover.png,明日方舟;凯尔希;二次元;动态;简约;简洁,xiaomi,xmb9p;xmb10p,
 979884968368,逐风卡丁车,watchface,OctopusCat101,astrobox-resource-979884968368,4bed5e1,media/icon.png,media/AstroBox.webp,游戏;竞速;卡丁车;逐风卡丁车;native;原生;模块;原生游戏;3d,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
@@ -1069,3 +1068,4 @@ com.tddgd.velalxmusic,洛雪音乐,quick_app,tediandeguandian,vela-lx-music,e86c
 979862891741,软糖心情感知,watchface,xianshengxingge-watchface,gummy-mood,9625de9,media/icon.webp,media/cover.png,数字;压力;动效,xiaomi,xmb10;xmrw5;xmb11;xmb10p;xmrw6;xmws5;xmb10nfc;xmb11nfc,
 979843526551,绒绒心情感知,watchface,xianshengxingge-watchface,fuzzy-mood,702379d,media/icon.webp,media/cover.png,数字;压力;动效,xiaomi,xmb10;xmrw5;xmb11;xmb10p;xmrw6;xmws5;xmb10nfc;xmb11nfc,
 979819094185,涡流,watchface,xianshengxingge-watchface,vortex,4013dbd,media/icon.webp,media/cover.png,数字;动效;液态玻璃,xiaomi,xmb10;xmrw5;xmb11;xmb10p;xmrw6;xmws5;xmb9p;xmb10nfc;xmb11nfc,
+979867702354,雪上飞,watchface,xianshengxingge-watchface,snow-flight,b94a64e,media/icon.webp,media/cover.png,数字;插画;运动,xiaomi,xmb10;xmrw5;xmb10nfc,
