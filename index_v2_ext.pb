@@ -1,4 +1,4 @@
- 5������殮��cs�+�<�����K��
+ ���g!���ö�}�4=�`��\}�J�U ,h<��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4360,4 +4360,6 @@ force_paidp�
 979825278252草莓晴空	watchface"mechanic42d-alt*astrobox-resource-979825278252203e3b64:media/icon.pngBmedia/cover.jpgJ动态表盘J草莓J	冰淇淋J甜品J	玻璃杯J蓝天J星光J可爱J彩色息屏J数字表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
 979818902004彩球偷看	watchface"mechanic42d-alt*astrobox-resource-9798189020042b402b48:media/icon.pngBmedia/cover.jpgJ动态表盘J	扭蛋机J弹跳J	糖果色J彩球J复古玩具J	明黄色J日期J息屏显示J数字表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
+force_paidp�
+979872022362午夜放映	watchface"mechanic42d-alt*astrobox-resource-9798720223622097a305:media/icon.pngBmedia/cover.jpgJ动态表盘J	电影院J	电影票J胶片J复古灯牌J	跑马灯J海报J双线数字J息屏显示J数字表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp
