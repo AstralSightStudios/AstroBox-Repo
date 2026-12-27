@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+979817091564,偷看你,watchface,mechanic42d-alt,astrobox-resource-979817091564,32538a2,media/icon.png,media/cover.jpg,猫咪;咖啡;牛奶;情侣表盘;蓝猫;粉色;可爱;双样式;日期;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
