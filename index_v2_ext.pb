@@ -1,4 +1,4 @@
- 5�8�j�g99���;D�̋'*l$p��%(JG��
+ ���Q'�G�`��wE���lo����X�&��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4381,9 +4381,7 @@ xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 com.shatangju.play.clockout保住饭碗	quick_app"andros92*-astrobox-resource-com-shatangju-play-clockout2d410d4b:media/icon.pngBmedia/cover.pngJ猜拳J反应J职场RxiaomiZxmb10pZxmb9pp�
 com.shatangju.play.twindeck双堆快牌	quick_app"andros92*-astrobox-resource-com-shatangju-play-twindeck2de08a65:media/icon.pngBmedia/cover.pngJ纸牌J竞速J反应RxiaomiZxmb10pZxmb9pp�
 com.shatangju.play.polekit磁力拼板	quick_app"andros92*,astrobox-resource-com-shatangju-play-polekit2d966a48:media/icon.pngBmedia/cover.pngJ拼图J磁力J益智RxiaomiZxmb10pZxmb9pp�
-com.shatangju.play.regent弑君	quick_app"andros92*+astrobox-resource-com-shatangju-play-regent2e5b8d53:media/icon.pngBmedia/cover.pngJ卡牌J策略J对战RxiaomiZxmb10pZxmb9pp�
-979884968368逐风卡丁车	watchface"OctopusCat101*astrobox-resource-979884968368260a9418:media/icon.pngBmedia/AstroBox.webpJ游戏J竞速J	卡丁车J逐风卡丁车JnativeJ原生J模块J原生游戏J3dRxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
-force_paidp�
+com.shatangju.play.regent弑君	quick_app"andros92*+astrobox-resource-com-shatangju-play-regent2e5b8d53:media/icon.pngBmedia/cover.pngJ卡牌J策略J对战RxiaomiZxmb10pZxmb9pp�
 com.shatangju.play.flipport投块高手	quick_app"andros92*-astrobox-resource-com-shatangju-play-flipport2fbcd687:media/icon.pngBmedia/cover.pngJ方块J消除J反弹RxiaomiZxmb10pZxmb9pp�
 com.haooz.cheduleNexio课程表	quick_app"Alittlejelly*NexioSchedule-for-MiBand2fa53803:media/show_icon.pngBmedia/cover-1.pngJ	课程表J	悬浮tabJ简约课表RxiaomiZxmb10pZxmb10Zxmb11Zxmb10nfcZxmb11nfcZxmrw5Zxmrw6Z
 xmrw5xringZxmb9Zxmb9pZ
@@ -4432,4 +4430,6 @@ gummy-mood22ae5d06:media/icon.webpBmedia/cover.pngJ数字J压力J动效Rx
 979808742600庄	watchface"	hrsthrt74*zhuang-for-astrobox2cc3fc25:media/icon.pngBmedia/cover.pngJ明日方舟J	终末地J	二次元J简约RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZ
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
-979808743200「相变临界」	watchface"	hrsthrt74*CPT-AK-for-astrobox2dd23465:media/icon.pngBmedia/cover.pngJ明日方舟J	凯尔希J	二次元J动态J简约J简洁RxiaomiZxmb9pZxmb10pp
+979808743200「相变临界」	watchface"	hrsthrt74*CPT-AK-for-astrobox2dd23465:media/icon.pngBmedia/cover.pngJ明日方舟J	凯尔希J	二次元J动态J简约J简洁RxiaomiZxmb9pZxmb10pp�
+979884968368逐风卡丁车	watchface"OctopusCat101*astrobox-resource-97988496836824bed5e1:media/icon.pngBmedia/AstroBox.webpJ游戏J竞速J	卡丁车J逐风卡丁车JnativeJ原生J模块J原生游戏J3dRxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
+force_paidp
