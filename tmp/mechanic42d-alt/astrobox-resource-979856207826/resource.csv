@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+979856207826,抱抱时间,watchface,mechanic42d-alt,astrobox-resource-979856207826,1d7fd5b,media/icon.png,media/cover.jpg,动态表盘;爱心;拥抱;卡通;彩色数字;可爱;治愈;日期;彩色息屏;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
