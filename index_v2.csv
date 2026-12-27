@@ -943,7 +943,6 @@ top.zhsdev.ringchat,环聊,quick_app,ZIserver,ringchat,b43d44e,media/icon-final.
 979839591204,星轨回环,watchface,mechanic42d-alt,astrobox-resource-979839591204,7de2e68,media/icon.png,media/cover.jpg,渐变;数字表盘;运动数据,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 com.tzh.starjournal,星绪,quick_app,Tan1103,astrobox-resource-com-tzh-starjournal,07d7973,media/icon.png,media/cover.webp,心情日记;离线;小米手环,xiaomi,xmb10p,
 com.tzh.motionlab,运动实验室,quick_app,Tan1103,astrobox-resource-com-tzh-motionlab,174edb1,media/icon.png,media/cover.png,加速度;数据可视化;小米手环,xiaomi,xmb10p,
-com.madan.danaiwa,合成大奶娃,quick_app,Sha-ma,astrobox-resource-com-madan-danaiwa,e2c7d23,media/icon-512.webp,media/cover-1200x800.png,游戏;奶娃;合成大西瓜;合成大奶娃;免费;<__NSFW__>,xiaomi,xmb9p;xmb10p,
 979893927294,时间来电,watchface,mechanic42d-alt,astrobox-resource-979893927294,34c0439,media/icon.png,media/cover.jpg,复古电话;听筒;拨号盘;闪电;黄色;大数字;星期;日期;电量;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979826207745,叠历,watchface,mechanic42d-alt,astrobox-resource-979826207745,f8ca0a6,media/icon.png,media/cover.jpg,周历;日历;星期;年月日;今日高亮;复古印刷;纸张;米白;断笔数字;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 com.naoh.whatchess,胡闹象棋,quick_app,CHEN-EXE,astrobox-resource-com-naoh-whatchess,6e4908f,media/圆角-file_00000000e11c9209942212c2f4bc2da1.webp,media/腕上画板 (5).webp,象棋;游戏;棋盘,xiaomi,xmb9p;xmb10p,force_paid
@@ -1010,3 +1009,4 @@ io.github.luckywszl.ysyyard,犹格索托斯的庭院,quick_app,luckymolong,astro
 com.flashingchen.wanbao,腕报,quick_app,FlashingChen,astrobox-resource-com-flashingchen-wanbao,e9b686d,media/腕报新图标-1.2.3.png,media/1-封面.png,AI资讯;额度监控;开源;快应用;腕报,xiaomi,xmrw5xring,
 com.pkr.handheld,宝可梦肉鸽,quick_app,play3yy,bkmygv1.2,f7468af,media/61319.png,media/63627.jpg,快应用;宝可梦;宝可梦肉鸽;小米手环9Pro;离线;像素;fixed;小米手环10pro;多人联机;rw6;小米手环10,xiaomi,xmb9p;xmb10p;xmrw5;xmrw6;xmb10;xmb10nfc;xmb11nfc;xmb11,
 pastel-glass,渐变柔光玻璃,res_pack,linkshu-hub,metalglass-xiaomivela-linkshu,3649070,media/图标_上传用.png,media/封面_图标包.jpg,corona;canopus;pastelglass,xiaomi,xmb10nfc;xmb10;xmb11;xmb11nfc;xmb10p;xmb9p,
+com.madan.danaiwa,合成大奶娃,quick_app,Sha-ma,astrobox-resource-com-madan-danaiwa,7dc81af,media/icon-512.webp,media/cover-1200x800.png,游戏;奶娃;合成大西瓜;合成大奶娃;免费;<__NSFW__>,xiaomi,xmb9p;xmb10p;xmb11,
