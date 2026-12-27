@@ -1,4 +1,4 @@
- %�Ũ\{�ř;��[������e���F�;FD��
+ +Qn�%��a��]�.^:X�����KX���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4336,4 +4336,8 @@ force_paidp�
 xyz.bksystem.qjm取件码Pro	quick_app"	BKbkNB666*QUJIANMAPro223560e9:media/icon.pngB+media/718132080832d0d813eca2237894952f.webpJ快递J	取件码J物流J取件J取件码ProRxiaomiZ
 xmrw5xringZxmws3Zxmws4Zxmb9pZxmb10pZxmb10Zxmb9Zxmws5b
 force_paidp�
-979859456380原生水果忍者	watchface"NOWAkmms*astrobox-resource-9798594563802cdaa46b:media/2471.pngBmedia/2472.jpgJ免费J原生J游戏RxiaomiZxmb10pp
+979859456380原生水果忍者	watchface"NOWAkmms*astrobox-resource-9798594563802cdaa46b:media/2471.pngBmedia/2472.jpgJ免费J原生J游戏RxiaomiZxmb10pp�
+979894281513彩虹糖字	watchface"mechanic42d-alt*astrobox-resource-9798942815132e72557a:media/icon.pngBmedia/cover.jpgJ糖果J彩虹J软糖J爱心J波点J彩色数字J日期J电量J息屏显示J数字表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
+force_paidp�
+979884510448黑白字场	watchface"mechanic42d-alt*astrobox-resource-979884510448267d0e82:media/icon.pngBmedia/cover.jpgJ黑白J字母排版J文字艺术J投影J极简J双行时间J日期J电量J息屏显示J数字表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
+force_paidp
