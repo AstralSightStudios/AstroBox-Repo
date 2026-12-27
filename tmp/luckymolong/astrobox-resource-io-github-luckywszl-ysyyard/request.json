@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "io.github.luckywszl.ysyyard",
+  "base_entry_digest": "8222ad06019163c6eb9e62e51421a9795bcb1ce86ea2788260d829f030ba8ab8",
+  "base_catalog_commit": "550263e919581ccdd47d97d1a16208f8e244b729",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:16:45.653015+08:00",
+    "build_user": "runneradmin"
+  }
+}
