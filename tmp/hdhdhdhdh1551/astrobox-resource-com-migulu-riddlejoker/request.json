@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.migulu.riddlejoker",
+  "base_entry_digest": "1493c2fcea4f2f317612e6b473ec3e4840f35515e035c150484ad911acfdb130",
+  "base_catalog_commit": "6e34c1bafdc99bf59fc22c8ba93f0b51fffbb35d",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:17:07.568030628+08:00",
+    "build_user": "runner"
+  }
+}
