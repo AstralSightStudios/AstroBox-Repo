@@ -1,4 +1,4 @@
- 63���-��R�I�e��e�h=Nm)��Q���
+ ׇW4�ց<�h�"�U�^�*�]7SP�JA���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4352,4 +4352,5 @@ force_paidp�
 bandkit_packBandKit 卡包canopus"xiatou-starrail*bandkit-pack-astrobox26020cad:media/1000008617.webpBmedia/1000008676.pngJ主题美化JCanopus模块J小米手环10J小米手环11J卡包RxiaomiZxmb11Zxmb10Zxmb10nfcZxmb11nfcp�
 979887660254	表情球	watchface"	KomoriDev*kovela-emotion-balls221c1885:media/icon.pngBmedia/cover.pngJ动态J萌宠J互动J	大数字JAODJ	多样式RxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5bpaidp�
-com.bantiaoyu.game20482048精简版	quick_app"bantiaoyugu*'com.bantiaoyu.game2048_AstroBox_Release2352e204:icon.pngB	cover.jpgJ2048J益智J数字合并J手环游戏J单机J小米手环JVela快应用RxiaomiZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcp
+com.bantiaoyu.game20482048精简版	quick_app"bantiaoyugu*'com.bantiaoyu.game2048_AstroBox_Release2352e204:icon.pngB	cover.jpgJ2048J益智J数字合并J手环游戏J单机J小米手环JVela快应用RxiaomiZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
+miniyuanyuan迷你阮阮canopus"xhxvjdg*astrobox-resource-miniyuanyuan23c11261:media/icon.webpBmedia/cover.webpJ本地aiJ本地部署J稠密RxiaomiZxmb9pZxmb10Zxmb10pZxmb11p
