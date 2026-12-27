@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.migulu.senrenbanka",
+  "base_entry_digest": "fe4c928e169ad4412092bf92a034521d96a3d1b8cb6bdbf851bff27e0d05e768",
+  "base_catalog_commit": "d91fb7603367ed4a6e81d313d0acf83fe2d78590",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:17:07.568030628+08:00",
+    "build_user": "runner"
+  }
+}
