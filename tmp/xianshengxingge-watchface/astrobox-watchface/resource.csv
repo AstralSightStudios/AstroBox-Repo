@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-979853987375,交轨仪表,watchface,xianshengxingge-watchface,astrobox-watchface,68e6b4e,media/icon.webp,media/封面.png,运动健康;步数;数字,xiaomi,xmb10;xmrw5;xmb11;xmb10p;xmrw6;xmb9p;xmws3;xmws441;xmws541;xmws5;xmb9,
+979853987375,交轨仪表,watchface,xianshengxingge-watchface,astrobox-watchface,3e53f0b,media/icon.webp,media/封面.png,运动健康;步数;数字,xiaomi,xmb10;xmrw5;xmb11;xmb10p;xmrw6;xmb9p;xmws3;xmws441;xmws541;xmws5;xmb9;xmb10nfc;xmb11nfc,
