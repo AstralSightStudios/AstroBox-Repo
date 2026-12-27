@@ -810,7 +810,6 @@ rhodesicons,罗德岛终端,res_pack,SXM081115,astrobox-resource-rhodesicons,6a9
 979814441723,鸣潮表盘 第三弹,watchface,lkjhg10576,astrobox-resource-979814441723,e6b9651,media/icon-03.png,media/cover-03.jpg,鸣潮;小米手环10;小米手环11;表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,
 979891128832,鸣潮表盘 第四弹,watchface,lkjhg10576,astrobox-resource-979891128832,b5992a6,media/icon-04.png,media/cover-04.jpg,鸣潮;小米手环10;小米手环11;表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,
 com.shatangju.play.castn,抢水钓线,quick_app,andros92,astrobox-resource-com-shatangju-play-castn,6832c4a,media/icon.png,media/cover.png,钓鱼;休闲;街机,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
-madan_alert,环间本地日程-通知模块,canopus,Sha-ma,astrobox-resource-madan_alert,d7a31fa,media/icon-512.webp,media/cover-1200x800.png,日程;提醒;效率;工具;离线;本地提醒;时间管理;Canopus;小米手环10Pro,xiaomi,xmb9p;xmb10p,force_paid
 979823991150,FORMA 刻度,watchface,HavenMark,astrobox-resource-979823991150,393cfd2,media/00_图标_1x1.webp,media/01_主图_封面_暗绿版_v7.webp,极简;高级;动态;暗色,xiaomi,xmrw6;xmb10;xmb11;xmb9;xmb9p;xmb10p,
 com.lkjhg.bandbox,BandBox,quick_app,lkjhg10576,MiBandBox,3bcc133,media/icon_astrobox.png,media/BandBox 头图 1200x800.png,工具箱;小米手环10;免费;小米手环10 Pro;小米手环9 Pro,xiaomi,xmb10;xmb10nfc;xmb10p;xmb9p;xmb11;xmb11nfc;xmb9;xmrw5;xmrw6;xmrw5xring;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
 com.shatangju.play.outthumb,掌上超车,quick_app,andros92,astrobox-resource-com-shatangju-play-outthumb,04c5af8,media/icon.png,media/cover.png,赛车;竞速;街机,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
@@ -993,3 +992,4 @@ com.18sxb.aokana,苍之彼方的四重奏,quick_app,18shixianbei,astrobox-resour
 979821049476,心动云端,watchface,mechanic42d-alt,astrobox-resource-979821049476,323f510,media/icon.png,media/cover.jpg,爱心;云朵;霓虹;星光;蓝紫;透明质感;双行时间;日期;息屏显示;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979839478885,鹤鲤福签,watchface,mechanic42d-alt,astrobox-resource-979839478885,f49a06a,media/icon.png,media/cover.jpg,国风;木刻;仙鹤;锦鲤;吉印;祈福;海浪;手绘;双行时间;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979817091564,偷看你,watchface,mechanic42d-alt,astrobox-resource-979817091564,32538a2,media/icon.png,media/cover.jpg,猫咪;咖啡;牛奶;情侣表盘;蓝猫;粉色;可爱;双样式;日期;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
+madan_alert,环间本地日程-通知模块,canopus,Sha-ma,astrobox-resource-madan_alert,2ade749,media/icon-512.webp,media/cover-1200x800.png,日程;提醒;效率;工具;离线;本地提醒;时间管理;Canopus;小米手环10Pro,xiaomi,xmb9p;xmb10p,force_paid
