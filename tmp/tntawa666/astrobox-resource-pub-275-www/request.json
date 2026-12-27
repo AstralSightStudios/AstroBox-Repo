@@ -1,1 +1,13 @@
-ewogICJzY2hlbWFfdmVyc2lvbiI6IDEsCiAgIm1vZGUiOiAiZWRpdCIsCiAgIm9yaWdpbmFsX2lkIjogImNvbS50bnRhd2E2NjYuaHVhbmppYW5fY2FsYyIsCiAgImJhc2VfZW50cnlfZGlnZXN0IjogImE0NDEyNjZlMGNiNDJkMGQyYTYyZDdmOTg1Yjk0NzhkMzk5YzM5ZWY1ZTI2YTM2OTM2NmI1MjkxNjM4M2Y5ZjkiLAogICJiYXNlX2NhdGFsb2dfY29tbWl0IjogImY2YTZhZGU1MmMwMjc1MTUzOTE1ZjI2MmZkMDE0YzVmYjNjOTEyZDkiLAogICJjbGllbnQiOiB7CiAgICAidmVyc2lvbiI6ICIwLjUuMyIsCiAgICAiZ2l0X2NvbW1pdF9oYXNoIjogIjhmN2U3MGQiLAogICAgImJ1aWxkX3RpbWUiOiAiMjAyNi0xMS0zMFQwMDo1Mzo1MS42ODc1NTkrMDg6MDAiLAogICAgImJ1aWxkX3VzZXIiOiAicnVubmVyIgogIH0KfQo=
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.tntawa666.huanjian_calc",
+  "base_entry_digest": "a441266e0cb42d0d2a62d7f985b9478d399c39ef5e26a369366b52916383f9f9",
+  "base_catalog_commit": "f6a6ade52c0275153915f262fd014c5fb3c912d9",
+  "client": {
+    "version": "0.5.3",
+    "git_commit_hash": "8f7e70d",
+    "build_time": "2026-11-30T00:53:51.687559+08:00",
+    "build_user": "runner"
+  }
+}
