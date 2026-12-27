@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.lingxi.game3072,3072,quick_app,lingxi-x,xiaomi-band-3072,fc0f894,media/icon-192x192.png,media/cover-1200x800.png,游戏;小米;2048;3072,xiaomi,xmb11nfc;xmb11,
