@@ -1,4 +1,4 @@
- +�����W3i3�E��5�a|�&Ċ���]�
+ sK�Z���t��^���[۪���o����[��y�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4204,8 +4204,7 @@ force_paidp�
 <__NSFW__>RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
 com.jpf.wrist.schoolcrossing放学过街	quick_app"jip79078-hash*school-crossing-astrobox2ad83e5d:media/icon.pngBmedia/cover.jpgJ游戏J休闲J街机J无尽RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
-com.dixian.tetris俄罗斯方块	quick_app"dixiannb*#astrobox-resource-com-dixian-tetris2f36f747:media/1000026827.pngBmedia/1000026989.webpJ俄罗斯方块J游戏J经典RxiaomiZxmb10pZxmb9pp�
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 top.zhsdev.ringchat环聊	quick_app"ZIserver*ringchat2b43d44e:media/icon-final.pngBmedia/环聊.webpJ交流J	AstroLinkJ蓝牙JCanopusJ中继传输J美观J免费J环间交流J环聊RxiaomiZxmb9Zxmb11nfcZxmb11Zxmb10nfcZxmb10Zxmb10pZxmb9pp�
 979884968368逐风卡丁车	watchface"OctopusCat101*astrobox-resource-9798849683682d6ba180:media/icon.pngBmedia/AstroBox.webpJ游戏J竞速J	卡丁车J逐风卡丁车JnativeJ原生J模块J原生游戏J3dRxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
 force_paidp�
@@ -4385,4 +4384,5 @@ force_paidp�
 com.shatangju.play.portlight十字路口	quick_app"andros92*.astrobox-resource-com-shatangju-play-portlight21fd09c9:media/icon.pngBmedia/cover.pngJ交通J反应J调度RxiaomiZxmb10pZxmb9pp�
 979833911378
 WLAN模块	watchface"
-rain123454*astrobox-resource-97983391137821c30f30:media/11914.webpBmedia/11922.pngJWLANJ模块Js5RxiaomiZxmws5p
+rain123454*astrobox-resource-97983391137821c30f30:media/11914.webpBmedia/11922.pngJWLANJ模块Js5RxiaomiZxmws5p�
+com.dixian.tetris俄罗斯方块	quick_app"dixiannb*#astrobox-resource-com-dixian-tetris27421f71:media/1000026827.pngBmedia/1000026989.webpJ俄罗斯方块J游戏J经典RxiaomiZxmb10pZxmb9pZxmrw6Zxmrw5p
