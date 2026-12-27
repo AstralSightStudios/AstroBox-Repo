@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.Dreamqiu.parsecs",
+  "base_entry_digest": "e5c0a22c88d073dd2a168f76140260c09ebcd39a19a2c7759b313410be646500",
+  "base_catalog_commit": "4c2240727af08520942aaf02fb13227fbc595451",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:15:00.945251+08:00",
+    "build_user": "runner"
+  }
+}
