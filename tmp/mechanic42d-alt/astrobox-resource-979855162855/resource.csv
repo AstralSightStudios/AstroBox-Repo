@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+979855162855,心动雪景球,watchface,mechanic42d-alt,astrobox-resource-979855162855,525601a,media/icon.png,media/cover.jpg,动态表盘;水晶球;星星;星环;流光;粉色渐变;日期;电量;息屏显示;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
