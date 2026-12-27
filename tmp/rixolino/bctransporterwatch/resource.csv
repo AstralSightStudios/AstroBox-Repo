@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-com.rix19.betacloud.transporter,BC. Transporter for Xiaomi Watch,quick_app,Rixolino,BCTransporterWatch,701a5f2,media/bct-icona.webp,media/104993.png,transport;trains;bus;timetable;travel,xiaomi,xmws5,
+com.rix19.betacloud.transporter,BC. Transporter,quick_app,Rixolino,BCTransporterWatch,7935316,media/105014.webp,media/105028.png,transport;trains;bus;timetable;travel,xiaomi,xmws5,
