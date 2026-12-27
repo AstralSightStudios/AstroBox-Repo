@@ -761,7 +761,6 @@ com.jpf.wrist.speedracer,极速飞车,quick_app,jip79078-hash,speed-racer-astrob
 com.shatangju.play.draw,西部枪决,quick_app,andros92,astrobox-resource-com-shatangju-play-draw,bd883d4,media/icon.png,media/cover.png,射击;街机;像素,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
 com.shatangju.play.manor,幽宅六室,quick_app,andros92,astrobox-resource-com-shatangju-play-manor,d0920aa,media/icon.png,media/cover.png,冒险;生存;像素,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
 979878760101,Rivage 海岸,watchface,Norulab,astrobox-resource-979878760101,970d54c,media/icon.png,media/cover.png,表盘;数字;时间;息屏,xiaomi,xmb10,
-com.openblack.map,腕上地图,quick_app,dm1366631,astrobox-resource-com-openblack-maps,b09b7f8,media/logo.png,media/header_wanshang_ditu_1200x800_paid.png,地图;离线地图;导航;骑行;徒步;工具,xiaomi,xmb10p,force_paid
 com.sxm.endfield.cards,妙趣游乐,quick_app,SXM081115,astrobox-resource-com-sxm-endfield-cards,94c3db5,media/logo.png,media/cover.png,妙趣游乐;终末地;蜃晞芒;sxm;卡牌游戏;斗地主;比大小,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
 com.cheel.poem.high,高中古诗词,quick_app,Lejiya,com.Dreamqiu.poem.high.Cheel,28460c7,media/logo.png,media/1000095531.png,高中;古诗词;学习,xiaomi,xmb11nfc;xmb11,
 979812100901,旅行喵伴,watchface,jianding24,astrobox-resource-979812100901,0a1044d,media/icon.webp,media/cover.webp,阿呜;小猫;互动;旅行;明信片;喵伴,xiaomi,xmb9p;xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc;xmrw6;xmb10p;xmws4;xmws4xring;xmws441;xmws541;xmws5,force_paid
@@ -1071,3 +1070,4 @@ com.tddgd.velalxmusic,洛雪音乐,quick_app,tediandeguandian,vela-lx-music,e86c
 com.shatangju.play.ringleap,马戏团,quick_app,andros92,astrobox-resource-com-shatangju-play-ringleap,0c9b993,media/icon.png,media/cover.png,马戏;街机;跳跃,xiaomi,xmb10p;xmb9p,
 979898232191,代码雨,watchface,xianshengxingge-watchface,code-rain,007dee3,media/icon.webp,media/cover.png,数字;动效;点阵,xiaomi,xmb10;xmrw5;xmb10nfc,
 979882494510,米环管理Pro,watchface,zuanyingabc,astrobox-resource-979882494510,e67bbe7,media/icon2_resized.webp,media/11.webp,米环管理;实用;免费;工具,xiaomi,xmb10p,
+com.openblack.map,腕上地图,quick_app,dm1366631,astrobox-resource-com-openblack-maps,d354ee7,media/logo.png,media/header_wanshang_ditu_1200x800_paid.png,地图;离线地图;导航;骑行;徒步;工具,xiaomi,xmb10p,force_paid
