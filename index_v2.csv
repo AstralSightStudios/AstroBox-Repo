@@ -972,7 +972,6 @@ com.18sxb.aokana,苍之彼方的四重奏,quick_app,18shixianbei,astrobox-resour
 979821049476,心动云端,watchface,mechanic42d-alt,astrobox-resource-979821049476,323f510,media/icon.png,media/cover.jpg,爱心;云朵;霓虹;星光;蓝紫;透明质感;双行时间;日期;息屏显示;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979839478885,鹤鲤福签,watchface,mechanic42d-alt,astrobox-resource-979839478885,f49a06a,media/icon.png,media/cover.jpg,国风;木刻;仙鹤;锦鲤;吉印;祈福;海浪;手绘;双行时间;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979817091564,偷看你,watchface,mechanic42d-alt,astrobox-resource-979817091564,32538a2,media/icon.png,media/cover.jpg,猫咪;咖啡;牛奶;情侣表盘;蓝猫;粉色;可爱;双样式;日期;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
-madan_alert,环间本地日程-通知模块,canopus,Sha-ma,astrobox-resource-madan_alert,2ade749,media/icon-512.webp,media/cover-1200x800.png,日程;提醒;效率;工具;离线;本地提醒;时间管理;Canopus;小米手环10Pro,xiaomi,xmb9p;xmb10p,force_paid
 xyz.bksystem.qjm,取件码Pro,quick_app,BKbkNB666,QUJIANMAPro,23560e9,media/icon.png,media/718132080832d0d813eca2237894952f.webp,快递;取件码;物流;取件;取件码Pro,xiaomi,xmrw5xring;xmws3;xmws4;xmb9p;xmb10p;xmb10;xmb9;xmws5,force_paid
 979859456380,原生水果忍者,watchface,NOWAkmms,astrobox-resource-979859456380,cdaa46b,media/2471.png,media/2472.jpg,免费;原生;游戏,xiaomi,xmb10p,
 979894281513,彩虹糖字,watchface,mechanic42d-alt,astrobox-resource-979894281513,e72557a,media/icon.png,media/cover.jpg,糖果;彩虹;软糖;爱心;波点;彩色数字;日期;电量;息屏显示;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
@@ -1017,3 +1016,4 @@ com.madan.danaiwa,合成大奶娃,quick_app,Sha-ma,astrobox-resource-com-madan-d
 979874516488,几何课,watchface,mechanic42d-alt,astrobox-resource-979874516488,74cf3fd,media/icon.png,media/cover.jpg,手写数字;几何;文具;直尺;方格纸;校园;薄荷绿;日期;电量;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979800078901,绯色印记,watchface,mechanic42d-alt,astrobox-resource-979800078901,8a99594,media/icon.png,media/cover.jpg,蝴蝶结;织绳;磨砂质感;圆角数字;柔和色系;四色可选;多样式;日期;息屏显示;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979812872195,星愿轨迹,watchface,mechanic42d-alt,astrobox-resource-979812872195,37b68ef,media/icon.png,media/cover.jpg,动态表盘;星座;弯月;星光;粉紫;星空;珠光数字;日期;息屏显示;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
+madan_alert,环间本地日程-通知模块,canopus,Sha-ma,astrobox-resource-madan_alert,f3050f4,media/icon-512.webp,media/cover-1200x800.png,日程;提醒;效率;工具;离线;本地提醒;时间管理;Canopus;9 Pro;9;10;11;10 Pro,xiaomi,xmb9p;xmb10p;xmb11;xmb10;xmb10nfc;xmb11nfc,force_paid
