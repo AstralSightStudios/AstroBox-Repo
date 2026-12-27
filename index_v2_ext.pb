@@ -1,4 +1,4 @@
- %p2v�Κ|S5�/�빵�y/fu��f�ڮ�
+ �ʮyh���o@��_N	K�+$Hd��*��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4451,7 +4451,9 @@ force_paidp�
 com.shatangju.play.bloomshift交换消除	quick_app"andros92*/astrobox-resource-com-shatangju-play-bloomshift2b9cfe19:media/icon.pngBmedia/cover.pngJ消除J连锁J方块RxiaomiZxmb10pZxmb9pp�
 com.shatangju.play.cookiewheel饼干工坊	quick_app"andros92*0astrobox-resource-com-shatangju-play-cookiewheel204d3b11:media/icon.pngBmedia/cover.pngJ饼干J拼图J消除RxiaomiZxmb10pZxmb9pp�
 com.shatangju.play.arcfield切地探险	quick_app"andros92*-astrobox-resource-com-shatangju-play-arcfield29b2b6ae:media/icon.pngBmedia/cover.pngJ街机J圈地J躲避RxiaomiZxmb10pZxmb9pp�
-com.shatangju.play.breathhall气泡幽灵	quick_app"andros92*/astrobox-resource-com-shatangju-play-breathhall213078fb:media/icon.pngBmedia/cover.pngJ气泡J物理J解谜RxiaomiZxmb10pZxmb9pp�
+com.shatangju.play.breathhall气泡幽灵	quick_app"andros92*/astrobox-resource-com-shatangju-play-breathhall213078fb:media/icon.pngBmedia/cover.pngJ气泡J物理J解谜RxiaomiZxmb10pZxmb9pp�
 com.leshimeiwei.mahjong腕上麻将	quick_app"leshimeiwei*AstroBox-Repo20ab9150:media/icon.pngBmedia/cover.jpgJ麻将J棋牌J单机J休闲J四川麻将RxiaomiZxmrw6Zxmrw5Z
 xmrw5xringZxmb10pZxmb9pZ
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
+979877018980城市天际线	watchface"liuhua5201314*astrobox-resource-9798770189802593fb87:media/66720.pngBmedia/66727.pngJ游戏J原生应用J模拟都市J我是市长J城市天际线J西奥小镇J建设城市RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
+force_paidp
