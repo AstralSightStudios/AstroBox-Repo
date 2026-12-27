@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.keal.wristpingpong",
+  "base_entry_digest": "e8d47de878d10c753dcc2a9343e0e09e65ca2fde3a1f16be066a1411f49add44",
+  "base_catalog_commit": "6e34c1bafdc99bf59fc22c8ba93f0b51fffbb35d",
+  "client": {
+    "version": "0.5.1",
+    "git_commit_hash": "1edf221",
+    "build_time": "2026-11-12T23:14:02.109788129+08:00",
+    "build_user": "runner"
+  }
+}
