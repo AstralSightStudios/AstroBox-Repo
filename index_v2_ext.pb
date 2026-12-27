@@ -1,5 +1,6 @@
- �냈�	
-$b�kԐ�,5*���ϵI���
+ s�b�Gy�
+�.��;�&jB�I�
+q���o�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4445,4 +4446,12 @@ force_paidp�
 com.shatangju.play.cookiewheel饼干工坊	quick_app"andros92*0astrobox-resource-com-shatangju-play-cookiewheel204d3b11:media/icon.pngBmedia/cover.pngJ饼干J拼图J消除RxiaomiZxmb10pZxmb9pp�
 com.shatangju.play.arcfield切地探险	quick_app"andros92*-astrobox-resource-com-shatangju-play-arcfield29b2b6ae:media/icon.pngBmedia/cover.pngJ街机J圈地J躲避RxiaomiZxmb10pZxmb9pp�
 com.shatangju.play.breathhall气泡幽灵	quick_app"andros92*/astrobox-resource-com-shatangju-play-breathhall213078fb:media/icon.pngBmedia/cover.pngJ气泡J物理J解谜RxiaomiZxmb10pZxmb9pp�
-com.shatangju.play.greenshift	割草机	quick_app"andros92*/astrobox-resource-com-shatangju-play-greenshift2514c651:media/icon.pngBmedia/cover.pngJ割草J路线J规划RxiaomiZxmb10pZxmb9pp
+com.shatangju.play.greenshift	割草机	quick_app"andros92*/astrobox-resource-com-shatangju-play-greenshift2514c651:media/icon.pngBmedia/cover.pngJ割草J路线J规划RxiaomiZxmb10pZxmb9pp�
+com.shatangju.play.twinrescue双企鹅救援	quick_app"andros92*/astrobox-resource-com-shatangju-play-twinrescue2c80a4f2:media/icon.pngBmedia/cover.pngJ企鹅J迷宫J救援RxiaomiZxmb10pZxmb9pp�
+com.shatangju.play.echo镜影换位	quick_app"andros92*)astrobox-resource-com-shatangju-play-echo2108c59d:media/icon.pngBmedia/cover.pngJ镜像J平台J解谜RxiaomiZxmb10pZxmb9pp�
+com.shatangju.play.rail电车驾驶	quick_app"andros92*)astrobox-resource-com-shatangju-play-rail21a3959c:media/icon.pngBmedia/cover.pngJ列车J驾驶J模拟RxiaomiZxmb10pZxmb9pp�
+com.shatangju.play.bossduel独战首领	quick_app"andros92*-astrobox-resource-com-shatangju-play-bossduel28bc565c:media/icon.pngBmedia/cover.pngJ首领J躲避J动作RxiaomiZxmb10pZxmb9pp�
+com.shatangju.play.warsteps回合战棋	quick_app"andros92*-astrobox-resource-com-shatangju-play-warsteps2fe832a9:media/icon.pngBmedia/cover.pngJ策略J	回合制J战棋RxiaomiZxmb10pZxmb9pp�
+com.shatangju.play.cavenoir暗窟远征	quick_app"andros92*-astrobox-resource-com-shatangju-play-cavenoir218744f7:media/icon.pngBmedia/cover.pngJ地牢J探索J	回合制RxiaomiZxmb10pZxmb9pp�
+com.shatangju.play.bubblebay	泡泡龙	quick_app"andros92*.astrobox-resource-com-shatangju-play-bubblebay26b99c55:media/icon.pngBmedia/cover.pngJ泡泡J反弹J消除RxiaomiZxmb10pZxmb9pp�
+com.shatangju.play.wreckit	拆屋工	quick_app"andros92*,astrobox-resource-com-shatangju-play-wreckit2de5e2d7:media/icon.pngBmedia/cover.pngJ拆除J平台J策略RxiaomiZxmb10pZxmb9pp
