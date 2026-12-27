@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+979825673503,霓虹站台,watchface,mechanic42d-alt,astrobox-resource-979825673503,6f4f5d9,media/icon.png,media/cover.jpg,相册表盘;自定义背景;霓虹;城市夜景;天际线;街头海报;网点;日期;电量;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
