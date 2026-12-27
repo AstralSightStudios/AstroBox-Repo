@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+979895513927,翠金夜曲,watchface,mechanic42d-alt,astrobox-resource-979895513927,6991e16,media/icon.png,media/cover.jpg,动态表盘;祖母绿;金箔;宝石;星芒;扇形纹样;日期;电量;息屏显示;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
