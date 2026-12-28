@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.wrist.zhixue,腕上智学网,quick_app,Monkey-Dohn,wrist-zhixue,cb2846e,media/icon.png,media/cover.webp,智学网;学习;小米手环;学情报告;在线作业,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,
