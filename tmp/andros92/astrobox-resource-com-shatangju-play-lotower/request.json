@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.shatangju.play.lotower",
+  "base_entry_digest": "6e3361d8d8967b9cada31e5dc72d3142a837ab0ca1683d4b2145ba483345f94f",
+  "base_catalog_commit": "f149fc1f18715e1b1369f75304bed059953c5215",
+  "client": {
+    "version": "0.4.0",
+    "git_commit_hash": "14c1c8b",
+    "build_time": "2026-10-03T19:10:19.209664297+08:00",
+    "build_user": "runner"
+  }
+}
