@@ -52,7 +52,6 @@
           "url": "kern/index.md",
           "resourceIds": [
             "kern",
-            "com.kern.demo",
             "com.sxm.kern.starkeys",
             "com.kern.tide",
             "com.sxm.kern.dive",
