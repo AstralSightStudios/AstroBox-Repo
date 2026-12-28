@@ -1051,7 +1051,6 @@ madan_alert,环间本地日程-通知模块,canopus,Sha-ma,astrobox-resource-mad
 com.shatangju.play.pipeyard,管道之梦,quick_app,andros92,astrobox-resource-com-shatangju-play-pipeyard,a8fdac4,media/icon.png,media/cover.png,管道;拼图;策略,xiaomi,xmb10p;xmb9p,
 com.yg.dsusage,DS用量,quick_app,sinmyz,astrobox-resource-com-yg-dsusage,8362a4d,media/7311.webp,media/7412.jpg,工具;快应用;实用,xiaomi,xmrw5;xmrw6;xmws3;xmws4,
 com.bantiaoyu.flipclock,翻页时钟,quick_app,bantiaoyugu,com.bantiaoyu.flipclock_AstroBox_Release,4b0b59c,icon.png,cover.jpg,翻页时钟;时钟;极简;工具;手环快应用;小米手环;Vela快应用,xiaomi,xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc,
-979861924193,流转,watchface,yepan2695-web,flux-watchface,b1122e6,media/icon.webp,media/流转 · 复审封面-大字.webp,动态表盘;数字时钟;双色;息屏显示;流转,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 com.linote.mu300band.lite,网络面板,quick_app,linote99,astrobox-resource-com-linote-mu300band-lite,a438a1a,media/1000037337.png,media/1000037674.png,网络;流量;信号;openwrt;看板;f50;短信;UFI,xiaomi,xmb9;xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,paid
 com.acd.darkharbor,暗港撤离,quick_app,xhxvjdg,astrobox-resource-com-acd-darkharbor,c4df101,media/Dark Harbor app icon.webp,media/darkharbor_promo_cover_3x2_v2.webp,搜打撤;游戏;预售,xiaomi,xmb10p,force_paid
 979829955896,精准,watchface,Sakurakilove,astrobox-resource-979829955896,3d67320,media/30151.png,media/30154.jpg,表盘;动态;apple;苹果;watchOS,xiaomi,xmrw6;xmb10;xmb11;xmb9;xmb9p,
@@ -1107,3 +1106,4 @@ com.migulu.hamidashi,常轨脱离,quick_app,hdhdhdhdh1551,astrobox-resource-com-
 com.ashafizullah.klikband,KlikBand,quick_app,ashafizullah,astrobox-resource-com.ashafizullah.klikband,6d0dbe3,icon.png,cover.png,伊斯兰;穆斯林;礼拜时间;赞珠;伊斯兰历;实用工具;免费;离线;开源;Islam;Muslim;Prayer Times;Sholat,xiaomi,xmb9;xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmrw5;xmrw5xring;xmrw6;xmws3;xmws4;xmws441;xmws4xring;xmws5;xmws541,
 979895752930,余温,watchface,HavenMark,astrobox-resource-979895752930,1fe10d8,media/00_图标_余温.webp,media/01_主图_余温.webp,动态;星球;高级;极简,xiaomi,xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
 com.andred.dancingline,跳舞的线,quick_app,andred-1,astrobox-resource-com-andred-dancingline,a5e0175,media/1000042187.png,media/1000042196.webp,跳舞的线;跳舞;游戏,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb11;xmb10p;xmb10nfc;xmb11nfc;xmb9;xmb9p,force_paid
+979861924193,流转,watchface,yepan2695-web,flux-watchface,4aa716a,media/icon.webp,media/流转 · 三种屏形-原版大字封面.webp,动态表盘;数字时钟;双色;息屏显示;流转,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmrw6;xmb10p;xmb9p,force_paid
