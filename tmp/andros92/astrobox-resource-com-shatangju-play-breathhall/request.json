@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.shatangju.play.breathhall",
+  "base_entry_digest": "34e20bdfd8a19ca7fae9b63c771a4a6d1bbbe5bb07acf7a2aa6c06157caa968d",
+  "base_catalog_commit": "64b5484feda5934f862fa0f92cca05da7b8b73a7",
+  "client": {
+    "version": "0.4.0",
+    "git_commit_hash": "14c1c8b",
+    "build_time": "2026-10-03T19:10:19.209664297+08:00",
+    "build_user": "runner"
+  }
+}
