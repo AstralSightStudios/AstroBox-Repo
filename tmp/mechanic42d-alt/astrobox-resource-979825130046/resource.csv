@@ -1,2 +1,0 @@
-id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-979825130046,环中表,watchface,mechanic42d-alt,astrobox-resource-979825130046,43a3d91,media/icon.png,media/cover.jpg,手表模拟;互动表盘;数字表盘;指针表盘;表带切换;蜂窝菜单;月相;运动三环;自定义,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
