@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.shatangju.play.portlight",
+  "base_entry_digest": "56ad5f4aace98cadeb0764e78e7b6bc07e48155ae41372a9120a95ef013307b6",
+  "base_catalog_commit": "d21820a59a222065e6ec406fe4734c9c172b9259",
+  "client": {
+    "version": "0.4.0",
+    "git_commit_hash": "14c1c8b",
+    "build_time": "2026-10-03T19:10:19.209664297+08:00",
+    "build_user": "runner"
+  }
+}
