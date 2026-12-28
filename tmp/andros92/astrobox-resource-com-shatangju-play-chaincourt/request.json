@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.shatangju.play.chaincourt",
+  "base_entry_digest": "bca249d93693b363c473220f9aa65fd9100fe265ba779c91cd1d40dc3fef9135",
+  "base_catalog_commit": "d21820a59a222065e6ec406fe4734c9c172b9259",
+  "client": {
+    "version": "0.4.0",
+    "git_commit_hash": "14c1c8b",
+    "build_time": "2026-10-03T19:10:19.209664297+08:00",
+    "build_user": "runner"
+  }
+}
