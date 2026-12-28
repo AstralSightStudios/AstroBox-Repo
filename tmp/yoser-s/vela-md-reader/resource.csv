@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.mdreader.watch,MD阅读,quick_app,yoser-s,vela-md-reader,9b2e0c4,media/icon-512.png,media/cover-3x2.png,阅读;文档;MD,xiaomi,xmrw6,
