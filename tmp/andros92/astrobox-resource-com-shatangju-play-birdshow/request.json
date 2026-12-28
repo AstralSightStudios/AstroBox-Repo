@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.shatangju.play.birdshow",
+  "base_entry_digest": "abbf38be543a6487e7e54527af60a1561f79a5d415f3a40d9361252093a85ac7",
+  "base_catalog_commit": "f149fc1f18715e1b1369f75304bed059953c5215",
+  "client": {
+    "version": "0.4.0",
+    "git_commit_hash": "14c1c8b",
+    "build_time": "2026-10-03T19:10:19.209664297+08:00",
+    "build_user": "runner"
+  }
+}
