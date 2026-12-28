@@ -1,4 +1,4 @@
- �l$�gk$JU=A"|�+~�����)�$�E�+�
+ ��O���8����"��� {Vhޤ�!�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4353,8 +4353,7 @@ force_paidp�
 io.github.wildchiken.inkblocks墨团消消块	quick_app"
 Wildchiken*InkBlocks_AstroBox_Release2f2557cf:media/icon.pngBmedia/cover.webpJ游戏J离线J消除RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
-com.shatangju.play.chaincourt连击出牌	quick_app"andros92*/astrobox-resource-com-shatangju-play-chaincourt27e2e184:media/icon.pngBmedia/cover.pngJ卡牌J连击J策略RxiaomiZxmb10pZxmb9pp�
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 com.shatangju.play.clockout保住饭碗	quick_app"andros92*-astrobox-resource-com-shatangju-play-clockout2d410d4b:media/icon.pngBmedia/cover.pngJ猜拳J反应J职场RxiaomiZxmb10pZxmb9pp�
 com.shatangju.play.twindeck双堆快牌	quick_app"andros92*-astrobox-resource-com-shatangju-play-twindeck2de08a65:media/icon.pngBmedia/cover.pngJ纸牌J竞速J反应RxiaomiZxmb10pZxmb9pp�
 com.shatangju.play.polekit磁力拼板	quick_app"andros92*,astrobox-resource-com-shatangju-play-polekit2d966a48:media/icon.pngBmedia/cover.pngJ拼图J磁力J益智RxiaomiZxmb10pZxmb9pp�
@@ -4502,4 +4501,6 @@ force_paidp�
 979861924193流转	watchface"yepan2695-web*flux-watchface24aa716a:media/icon.webpB4media/流转 · 三种屏形-原版大字封面.webpJ动态表盘J数字时钟J双色J息屏显示J流转RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmrw6Zxmb10pZxmb9pb
 force_paidp�
 com.shatangju.play.portlight十字路口	quick_app"andros92*.astrobox-resource-com-shatangju-play-portlight20f7a895:media/icon.pngBmedia/cover.pngJ交通J反应J调度RxiaomiZxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmrw5Z
+xmrw5xringZxmrw6p�
+com.shatangju.play.chaincourt连击出牌	quick_app"andros92*/astrobox-resource-com-shatangju-play-chaincourt280e529d:media/icon.pngBmedia/cover.pngJ卡牌J连击J策略RxiaomiZxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmrw5Z
 xmrw5xringZxmrw6p
