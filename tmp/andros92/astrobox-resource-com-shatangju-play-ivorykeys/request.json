@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.shatangju.play.ivorykeys",
+  "base_entry_digest": "7168fdc2bb131d3f59b9edafa1ca5cc4e9d23ecd1b6928cff5ce886778aa5632",
+  "base_catalog_commit": "f149fc1f18715e1b1369f75304bed059953c5215",
+  "client": {
+    "version": "0.4.0",
+    "git_commit_hash": "14c1c8b",
+    "build_time": "2026-10-03T19:10:19.209664297+08:00",
+    "build_user": "runner"
+  }
+}
