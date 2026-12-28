@@ -1,4 +1,4 @@
- d��ǹ������wN�T�-�;����i��!�
+ �l$�gk$JU=A"|�+~�����)�$�E�+�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4337,8 +4337,7 @@ force_paidp�
 com.migulu.kimikanojo君与彼女与彼女之恋	quick_app"	YHY110926*'astrobox-resource-com-migulu-kimikanojo2e2d1a73:%media/圆形封面-新字-书法.webpBFmedia/君与彼女-标题背景-3x2-带标题-书法字体-大字.webpJgalJ视觉小说J彼女RxiaomiZxmrw5Zxmb10pZxmrw6Zxmb9pb
 force_paidp�
 com.meihualu.lianyu恋狱～月狂病～	quick_app"	YHY110926*1111625edcca7:+media/恋狱-快应用图标-chibi-512.webpB5media/恋狱-3比2封面-1800x1200-简洁版 (1).webpJ移植JgalJ	美少女RxiaomiZxmb9pZxmb10pZxmrw5Zxmrw6b
-force_paidp�
-com.shatangju.play.portlight十字路口	quick_app"andros92*.astrobox-resource-com-shatangju-play-portlight21fd09c9:media/icon.pngBmedia/cover.pngJ交通J反应J调度RxiaomiZxmb10pZxmb9pp�
+force_paidp�
 979833911378
 WLAN模块	watchface"
 rain123454*astrobox-resource-97983391137821c30f30:media/11914.webpBmedia/11922.pngJWLANJ模块Js5RxiaomiZxmws5p�
@@ -4501,4 +4500,6 @@ xmws4xringZxmws5Zxmws541p�
 xmrw5xringZxmrw6Zxmb10Zxmb11Zxmb10pZxmb10nfcZxmb11nfcZxmb9Zxmb9pb
 force_paidp�
 979861924193流转	watchface"yepan2695-web*flux-watchface24aa716a:media/icon.webpB4media/流转 · 三种屏形-原版大字封面.webpJ动态表盘J数字时钟J双色J息屏显示J流转RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmrw6Zxmb10pZxmb9pb
-force_paidp
+force_paidp�
+com.shatangju.play.portlight十字路口	quick_app"andros92*.astrobox-resource-com-shatangju-play-portlight20f7a895:media/icon.pngBmedia/cover.pngJ交通J反应J调度RxiaomiZxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmrw5Z
+xmrw5xringZxmrw6p
