@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.shatangju.play.bloomshift",
+  "base_entry_digest": "4c2217a3715b4f3718c93c59164c6029bde571ef8d43d879623fac08967c4258",
+  "base_catalog_commit": "b02b100afe334850c1fdfe334d79ff93140d73ae",
+  "client": {
+    "version": "0.4.0",
+    "git_commit_hash": "14c1c8b",
+    "build_time": "2026-10-03T19:10:19.209664297+08:00",
+    "build_user": "runner"
+  }
+}
