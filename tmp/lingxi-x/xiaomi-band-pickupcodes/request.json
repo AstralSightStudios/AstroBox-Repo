@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.lingxi.pickupcodes",
+  "base_entry_digest": "b2ff45d422657a72b7ac65feef195f2e3b843ec4eef828a81e08f44e8b0beadf",
+  "base_catalog_commit": "c976a4d3039fd432cf8f98a6373b500a40d6cf51",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "e6b30e3",
+    "build_time": "2026-12-23T17:06:40.208263016+08:00",
+    "build_user": "runner"
+  }
+}
