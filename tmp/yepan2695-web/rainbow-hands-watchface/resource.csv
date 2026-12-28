@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+979836965805,彩虹指针,watchface,yepan2695-web,rainbow-hands-watchface,8a12227,media/icon.webp,media/彩虹指针 · 三种屏形.webp,动态表盘;指针;彩虹;息屏显示,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmrw6;xmb10p;xmb9p,force_paid
