@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+io.github.dwvwvvwvwb.velacmd,VelaCmd,quick_app,dwvwvvwvwb,velacmd_astrobox,10980d8,media/icon-500.png,media/cover.png,Shell;终端;Termux;工具;效率;Shizuku,xiaomi,xmb9,
