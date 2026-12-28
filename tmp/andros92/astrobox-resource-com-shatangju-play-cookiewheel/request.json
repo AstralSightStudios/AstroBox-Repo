@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.shatangju.play.cookiewheel",
+  "base_entry_digest": "b25d351f0fe66ca5ccb27f197bc016271af92aa57b6492118c0bc3edca72f861",
+  "base_catalog_commit": "c976a4d3039fd432cf8f98a6373b500a40d6cf51",
+  "client": {
+    "version": "0.4.0",
+    "git_commit_hash": "14c1c8b",
+    "build_time": "2026-10-03T19:10:19.209664297+08:00",
+    "build_user": "runner"
+  }
+}
