@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.migulu.cafestella",
+  "base_entry_digest": "d5c9404c0b04c0f251eb14ae11e88a30205f549456b7b66ef144c1d54f0406bf",
+  "base_catalog_commit": "6e34c1bafdc99bf59fc22c8ba93f0b51fffbb35d",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:17:07.568030628+08:00",
+    "build_user": "runner"
+  }
+}
