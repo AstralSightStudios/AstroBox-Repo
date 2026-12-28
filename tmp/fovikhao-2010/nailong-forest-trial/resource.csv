@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-com.nailong.foresttrial,奶龙森林试炼,quick_app,FovikHao-2010,nailong-forest-trial,827bce3,media/icon.webp,media/c.png,游戏;生存;竞技场;离线,xiaomi,xmrw6,
+io.github.fovikhao2010.foresttrial,奶龙森林试炼,quick_app,FovikHao-2010,nailong-forest-trial,38b962a,media/icon.webp,media/cover.webp,游戏;生存;竞技场;离线,xiaomi,xmrw6,
