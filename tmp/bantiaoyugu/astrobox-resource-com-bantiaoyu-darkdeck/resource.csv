@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-com.bantiaoyu.darkdeck,暗牌迷途,quick_app,bantiaoyugu,astrobox-resource-com-bantiaoyu-darkdeck,ef22654,media/icon.png,media/cover.jpg,卡牌;肉鸽;地牢;单机;手环;快应用,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
+com.bantiaoyu.darkdeck,暗牌迷途,quick_app,bantiaoyugu,astrobox-resource-com-bantiaoyu-darkdeck,7a31cf7,media/icon.png,media/cover.jpg,卡牌;肉鸽;地牢;单机;手环;快应用,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
