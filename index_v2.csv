@@ -1006,7 +1006,6 @@ com.lkjhg.bandbox,BandBox,quick_app,lkjhg10576,MiBandBox,54c1c18,media/icon_astr
 979808743200,「相变临界」,watchface,hrsthrt74,CPT-AK-for-astrobox,01a0dbf,media/icon.png,media/cover.png,明日方舟;凯尔希;二次元;动态;简约;简洁,xiaomi,xmb9p;xmb10p,
 979884968368,逐风卡丁车,watchface,OctopusCat101,astrobox-resource-979884968368,4bed5e1,media/icon.png,media/AstroBox.webp,游戏;竞速;卡丁车;逐风卡丁车;native;原生;模块;原生游戏;3d,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
 madan_alert,环间本地日程-通知模块,canopus,Sha-ma,astrobox-resource-madan_alert,85d8920,media/icon-512.webp,media/cover-1200x800.png,日程;提醒;效率;工具;离线;本地提醒;时间管理;Canopus;9 Pro;9;10;11;10 Pro,xiaomi,xmb9p;xmb10p;xmb11;xmb10;xmb10nfc;xmb11nfc,force_paid
-com.shatangju.play.pipeyard,管道之梦,quick_app,andros92,astrobox-resource-com-shatangju-play-pipeyard,a8fdac4,media/icon.png,media/cover.png,管道;拼图;策略,xiaomi,xmb10p;xmb9p,
 com.yg.dsusage,DS用量,quick_app,sinmyz,astrobox-resource-com-yg-dsusage,8362a4d,media/7311.webp,media/7412.jpg,工具;快应用;实用,xiaomi,xmrw5;xmrw6;xmws3;xmws4,
 com.linote.mu300band.lite,网络面板,quick_app,linote99,astrobox-resource-com-linote-mu300band-lite,a438a1a,media/1000037337.png,media/1000037674.png,网络;流量;信号;openwrt;看板;f50;短信;UFI,xiaomi,xmb9;xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,paid
 com.acd.darkharbor,暗港撤离,quick_app,xhxvjdg,astrobox-resource-com-acd-darkharbor,c4df101,media/Dark Harbor app icon.webp,media/darkharbor_promo_cover_3x2_v2.webp,搜打撤;游戏;预售,xiaomi,xmb10p,force_paid
@@ -1120,3 +1119,4 @@ com.shatangju.play.pingrally,乒乓对决,quick_app,andros92,astrobox-resource-c
 com.shatangju.play.jackatlas,炸弹杰克,quick_app,andros92,astrobox-resource-com-shatangju-play-jackatlas,4335bff,media/icon.png,media/cover.png,跳跃;街机;收集,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
 com.shatangju.play.lotower,罗罗大冒险,quick_app,andros92,astrobox-resource-com-shatangju-play-lotower,267b04d,media/icon.png,media/cover.png,解谜;推箱;迷宫,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
 com.shatangju.play.pillclinic,马力欧医生,quick_app,andros92,astrobox-resource-com-shatangju-play-pillclinic,b272a1c,media/icon.png,media/cover.png,胶囊;配色;消除,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
+com.shatangju.play.pipeyard,管道之梦,quick_app,andros92,astrobox-resource-com-shatangju-play-pipeyard,35cba15,media/icon.png,media/cover.png,管道;拼图;策略,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
