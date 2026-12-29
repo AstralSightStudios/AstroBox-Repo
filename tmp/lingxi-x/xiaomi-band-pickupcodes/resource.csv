@@ -1,2 +1,0 @@
-id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-com.lingxi.pickupcodes,取件码,quick_app,lingxi-x,xiaomi-band-pickupcodes,1c04004,media/icon-192x192.png,media/cover-1200x800.png,快递;取件;快应用,xiaomi,xmb11nfc;xmb11,
