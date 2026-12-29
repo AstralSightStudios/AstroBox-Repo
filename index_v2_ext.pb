@@ -1,4 +1,4 @@
- �q��ת&�aF�a-���+�19V}Zl�Bk�
+ ��*#Whh��IE��\��,p���:���a��h��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4342,8 +4342,7 @@ force_paidp�
 force_paidp�
 com.tuohai.fruitcatchMC接接乐	quick_app"guoxinyangnb-png*'astrobox-resource-com-tuohai-fruitcatch2797f393:media/11818.pngBmedia/11905.jpgJmcJ我的世界J休闲RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10pZxmb9pZxmws4Zxmws5b
-force_paidp�
-com.hz12863.poemhigh高中古诗词	quick_app"hz12863*&astrobox-resource-com-hz12863-poemhigh2b4acf33:media/icon.pngBmedia/cover.jpgJ	古诗词J高中J语文J学习J离线RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmrw6p�
+force_paidp�
 com.shatangju.play.skyforge方块射手	quick_app"andros92*-astrobox-resource-com-shatangju-play-skyforge2fe032ba:media/icon.pngBmedia/cover.pngJ射击J方块J消除RxiaomiZxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmrw5Z
 xmrw5xringZxmrw6p�
 979874172183原生MC	watchface"cahkcs*
@@ -4651,4 +4650,5 @@ force_paidp�
 kernKerncanopus"	SXM081115*astrobox-resource-kern2b004684:media/icon.webpBmedia/cover.webpJKernJ游戏引擎J原生游戏RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb9pZxmb11Zxmb11nfcp�
 com.bantiaoyu.gobblet套娃井字棋	quick_app"bantiaoyugu*&com.bantiaoyu.gobblet_AstroBox_Release2ea70413:icon.pngB	cover.jpgJ套娃井字棋J	井字棋J益智J棋类J策略J手环游戏J单机J小米手环JVela快应用RxiaomiZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
 com.bantiaoyu.darkdeck暗牌迷途	quick_app"bantiaoyugu*(astrobox-resource-com-bantiaoyu-darkdeck2d87c238:media/icon.pngBmedia/cover.jpgJ卡牌J肉鸽J地牢J单机J手环J	快应用RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
-force_paidp
+force_paidp�
+com.hz12863.poemhigh高中古诗词	quick_app"hz12863*&astrobox-resource-com-hz12863-poemhigh20d11dd9:media/icon.pngBmedia/cover.jpgJ	古诗词J高中J语文J学习J离线RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmrw6Zxmb9p
