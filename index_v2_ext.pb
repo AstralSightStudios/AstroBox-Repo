@@ -1,4 +1,4 @@
- �~s�S4�f3H�Ŷ�,r���x%��9�O��
+ �y7)@U[��c��2C�9�G!J��>y�U�s��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3949,11 +3949,6 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
 force_paidp�
 com.leshimeiwei.realdrums真实架子鼓	quick_app"leshimeiwei*+astrobox-resource-com-leshimeiwei-realdrums28626740:media/icon-round.pngBmedia/cover.jpgJ	架子鼓J音乐J乐器J	节拍器J演奏RxiaomiZxmrw6b
-force_paidp�
-com.lsmw.roulette恶魔轮盘赌	quick_app"leshimeiwei*#astrobox-resource-com-lsmw-roulette2ccea95a:media/icon.pngBmedia/cover.jpgJ单机J策略J	回合制J惊悚J
-<__NSFW__>J<__NSFW_NO_BLUR__>RxiaomiZxmrw6Zxmrw5Z
-xmrw5xringZxmb10pZxmb9pZxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
 force_paidp�
 com.shatangju.play.warsteps回合战棋	quick_app"andros92*-astrobox-resource-com-shatangju-play-warsteps28212133:media/icon.pngBmedia/cover.pngJ策略J	回合制J战棋RxiaomiZxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmrw5Z
 xmrw5xringZxmrw6p�
@@ -4647,4 +4642,9 @@ Watch face buatan komunitas, bukan produk resmi Xiaomi.2:
 
 完全离线。使用印尼宗教部方法时显示印尼语，其他情况显示英语。适用于小米手环 9。
 
-社区制作的表盘，非小米官方产品。p
+社区制作的表盘，非小米官方产品。p�
+com.lsmw.roulette恶魔轮盘赌	quick_app"leshimeiwei*#astrobox-resource-com-lsmw-roulette244ffb21:media/icon.pngBmedia/cover.jpgJ单机J策略J	回合制J惊悚J
+<__NSFW__>J<__NSFW_NO_BLUR__>RxiaomiZxmrw6Zxmrw5Z
+xmrw5xringZxmb10pZxmb9pZxmws3Z
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
+force_paidp
