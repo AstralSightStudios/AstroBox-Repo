@@ -827,7 +827,6 @@ com.andred.butcher,屠夫躲猫猫,quick_app,andred-1,astrobox-resource-com-andr
 com.hz12863.krdict,韩语词典,quick_app,hz12863,astrobox-resource-com-hz12863-krdict,22855f5,media/icon.png,media/cover.jpg,韩语;韩语词典;韩汉词典;词典;学习;离线,xiaomi,xmb10;xmb10nfc;xmb9p;xmb10p;xmb11;xmb11nfc,
 979810558294,像素火影,watchface,xbtnb,astrobox-resource-979810558294,d34daa9,media/77230.png,media/77229.jpg,像素;格斗;火影;蓝牙联机;原生,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmrw6;xmb9,force_paid
 com.shatangju.play.bloomshift,交换消除,quick_app,andros92,astrobox-resource-com-shatangju-play-bloomshift,3a7399c,media/icon.png,media/cover.png,消除;连锁;方块,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
-top.wdtngzs.watchcalc,WatchCalc,quick_app,MrJiaGe,astrobox-resource-top-wdtngzs-watchcalc,45c5ef7,media/logo.png,media/WatchCalc-advice.webp,实用工具;高等数学;计算器;方程;矩阵;函数;数学;CAS,xiaomi,xmrw6,force_paid
 org.keal.betteruno,更好的UNO,quick_app,Weal445,uno,6b78003,media/14793.png,media/14792.png,UNO;卡牌;益智;双人,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
 com.infatuation.underkeep,地牢之下,quick_app,infatuation326,astrobox-resource-com-infatuation-underkeep,f18698f,media/band-icon.png,media/cover.png,肉鸽;Roguelike;地牢;像素;动作,xiaomi,xmb10p;xmb9p,force_paid
 979877290111,图文模块Pro,watchface,Qiqi29,astrobox-resource-979877290111,0532900,media/图标 300w.png,media/封面图 900x600.png,简洁;自定义;Watch;模块;高级;Apple,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
@@ -1124,3 +1123,4 @@ io.github.wildchiken.wristvideo,腕映,quick_app,Wildchiken,WristVideo_AstroBox_
 com.leshi.fumiao.watch6,欢乐斗地主,quick_app,leshimeiwei,astrobox-resource-com-leshi-fumiao-watch6,b5ba7b7,media/icon.webp,media/cover.jpg,斗地主;单机;棋牌;扑克牌;休闲,xiaomi,xmrw6;xmrw5;xmrw5xring;xmb9p;xmb10p;xmb10;xmws5;xmws541;xmb10nfc;xmb11;xmb11nfc,
 979875660401,KlikBand Purnama,watchface,ashafizullah,astrobox-resource-klikband-purnama,58bdf1d,icon.png,cover.jpg,表盘;穆斯林;礼拜时间;伊斯兰历;月相,xiaomi,xmb9,
 com.lsmw.roulette,恶魔轮盘赌,quick_app,leshimeiwei,astrobox-resource-com-lsmw-roulette,44ffb21,media/icon.png,media/cover.jpg,单机;策略;回合制;惊悚;<__NSFW__>;<__NSFW_NO_BLUR__>,xiaomi,xmrw6;xmrw5;xmrw5xring;xmb10p;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
+top.wdtngzs.watchcalc,WatchCalc,quick_app,MrJiaGe,astrobox-resource-top-wdtngzs-watchcalc,d52fcf1,media/logo.png,media/WatchCalc-advice.webp,实用工具;高等数学;计算器;方程;矩阵;函数;数学;CAS,xiaomi,xmrw6;xmrw5;xmrw5xring;xmb9p;xmb10p,force_paid
