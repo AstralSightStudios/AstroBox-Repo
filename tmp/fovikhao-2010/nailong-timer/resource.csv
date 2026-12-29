@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-io.github.fovikhao2010.timer,奶龙秒表,quick_app,FovikHao-2010,nailong-timer,3f4e932,media/icon.png,media/timercover.png,秒表;计时器;倒计时;离线,xiaomi,xmrw6,
+io.github.fovikhao2010.timer,奶龙秒表,quick_app,FovikHao-2010,nailong-timer,80f736b,media/icon.png,media/cover-v3.png,秒表;计时器;倒计时;离线,xiaomi,xmrw6,
