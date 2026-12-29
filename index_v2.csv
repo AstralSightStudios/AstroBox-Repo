@@ -816,7 +816,6 @@ com.andred.butcher,屠夫躲猫猫,quick_app,andred-1,astrobox-resource-com-andr
 com.hz12863.krdict,韩语词典,quick_app,hz12863,astrobox-resource-com-hz12863-krdict,22855f5,media/icon.png,media/cover.jpg,韩语;韩语词典;韩汉词典;词典;学习;离线,xiaomi,xmb10;xmb10nfc;xmb9p;xmb10p;xmb11;xmb11nfc,
 979810558294,像素火影,watchface,xbtnb,astrobox-resource-979810558294,d34daa9,media/77230.png,media/77229.jpg,像素;格斗;火影;蓝牙联机;原生,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmrw6;xmb9,force_paid
 top.wdtngzs.watchcalc,WatchCalc,quick_app,MrJiaGe,astrobox-resource-top-wdtngzs-watchcalc,45c5ef7,media/logo.png,media/WatchCalc-advice.webp,实用工具;高等数学;计算器;方程;矩阵;函数;数学;CAS,xiaomi,xmrw6,force_paid
-com.shatangju.play.rail,电车驾驶,quick_app,andros92,astrobox-resource-com-shatangju-play-rail,1a3959c,media/icon.png,media/cover.png,列车;驾驶;模拟,xiaomi,xmb10p;xmb9p,
 org.keal.betteruno,更好的UNO,quick_app,Weal445,uno,6b78003,media/14793.png,media/14792.png,UNO;卡牌;益智;双人,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
 com.infatuation.underkeep,地牢之下,quick_app,infatuation326,astrobox-resource-com-infatuation-underkeep,f18698f,media/band-icon.png,media/cover.png,肉鸽;Roguelike;地牢;像素;动作,xiaomi,xmb10p;xmb9p,force_paid
 979877290111,图文模块Pro,watchface,Qiqi29,astrobox-resource-979877290111,0532900,media/图标 300w.png,media/封面图 900x600.png,简洁;自定义;Watch;模块;高级;Apple,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
@@ -1120,3 +1119,4 @@ com.shatangju.play.breathhall,气泡幽灵,quick_app,andros92,astrobox-resource-
 com.shatangju.play.greenshift,割草机,quick_app,andros92,astrobox-resource-com-shatangju-play-greenshift,4646aa5,media/icon.png,media/cover.png,割草;路线;规划,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
 com.shatangju.play.twinrescue,双企鹅救援,quick_app,andros92,astrobox-resource-com-shatangju-play-twinrescue,daf6e19,media/icon.png,media/cover.png,企鹅;迷宫;救援,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
 com.shatangju.play.echo,镜影换位,quick_app,andros92,astrobox-resource-com-shatangju-play-echo,5c5b712,media/icon.png,media/cover.png,镜像;平台;解谜,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
+com.shatangju.play.rail,电车驾驶,quick_app,andros92,astrobox-resource-com-shatangju-play-rail,157c9ce,media/icon.png,media/cover.png,列车;驾驶;模拟,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
