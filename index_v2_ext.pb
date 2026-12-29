@@ -1,4 +1,4 @@
- ���e 1@�H�7�^,,����Wփݲ3��e���
+ ���Av��J�Usܤ�w�������5U��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4541,4 +4541,5 @@ Watch face buatan komunitas, bukan produk resmi Xiaomi.2?
 
 完全离线。使用印尼宗教部方法时显示印尼语，其他情况显示英语。适用于小米手环 9。
 
-社区制作的表盘，非小米官方产品。p
+社区制作的表盘，非小米官方产品。p�
+heipet罗小黑桌宠canopus"Kocoe*astrobox-resource-heipet250508ea:media/1371.webpBmedia/1370.webpJ桌宠J娱乐J	罗小黑RxiaomiZxmb10pp
