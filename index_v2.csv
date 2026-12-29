@@ -1039,7 +1039,6 @@ com.tddgd.velalxmusic,洛雪音乐,quick_app,tediandeguandian,vela-lx-music,e86c
 979802351647,跨线时分,watchface,xianshengxingge-watchface,crossline,4379092,media/icon.png,media/cover.png,数字;步数;运动健康,xiaomi,xmb10;xmrw5;xmb11;xmb10p;xmrw6;xmws5;xmws3;xmb9;xmb9p;xmws441;xmws541;xmb10nfc;xmb11nfc,
 979898232191,代码雨,watchface,xianshengxingge-watchface,code-rain,007dee3,media/icon.webp,media/cover.png,数字;动效;点阵,xiaomi,xmb10;xmrw5;xmb10nfc,
 979882494510,米环管理Pro,watchface,zuanyingabc,astrobox-resource-979882494510,e67bbe7,media/icon2_resized.webp,media/11.webp,米环管理;实用;免费;工具,xiaomi,xmb10p,
-com.shatangju.play.wormtide,百战天虫,quick_app,andros92,astrobox-resource-com-shatangju-play-wormtide,f506646,media/icon.png,media/cover.png,策略;炮战;回合制,xiaomi,xmb10p;xmb9p,
 com.openblack.map,腕上地图,quick_app,dm1366631,astrobox-resource-com-openblack-maps,d354ee7,media/logo.png,media/header_wanshang_ditu_1200x800_paid.png,地图;离线地图;导航;骑行;徒步;工具,xiaomi,xmb10p,force_paid
 979853987375,交轨仪表,watchface,xianshengxingge-watchface,astrobox-watchface,3e53f0b,media/icon.webp,media/封面.png,运动健康;步数;数字,xiaomi,xmb10;xmrw5;xmb11;xmb10p;xmrw6;xmb9p;xmws3;xmws441;xmws541;xmws5;xmb9;xmb10nfc;xmb11nfc,
 979867714687,圣诞树粒子动效,watchface,xianshengxingge-watchface,christmas-tree,d80dffd,media/icon.webp,media/cover.png,圣诞节;动态;数据自定义,xiaomi,xmb10;xmrw5;xmb11;xmb10p;xmrw6;xmws5;xmws3;xmb9;xmb9p;xmws441;xmws541;xmb10nfc;xmb11nfc,
@@ -1120,3 +1119,4 @@ com.shatangju.play.skygull,太空海鸥,quick_app,andros92,astrobox-resource-com
 com.shatangju.play.griddle,汉堡大厨,quick_app,andros92,astrobox-resource-com-shatangju-play-griddle,4e4dbb5,media/icon.png,media/cover.png,街机;汉堡;动作,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
 com.shatangju.play.ivorykeys,别踩白块,quick_app,andros92,astrobox-resource-com-shatangju-play-ivorykeys,e461492,media/icon.png,media/cover.png,反应;节奏;点击,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
 com.shatangju.play.gatorpin,鳄鱼弹珠台,quick_app,andros92,astrobox-resource-com-shatangju-play-gatorpin,6636c64,media/icon.png,media/cover.png,弹珠;鳄鱼;街机,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
+com.shatangju.play.wormtide,百战天虫,quick_app,andros92,astrobox-resource-com-shatangju-play-wormtide,e44524f,media/icon.png,media/cover.png,策略;炮战;回合制,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
