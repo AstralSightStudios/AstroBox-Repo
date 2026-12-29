@@ -1,4 +1,4 @@
- �'�S,D�f$L�rkF�v�������Q��bu�
+ 5>�w&�";e�?�)�Pp8�4y����!�5�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4437,8 +4437,7 @@ force_paidp�
 979886449675大字情绪感知	watchface"xianshengxingge-watchface*	mood-type2140ad64:media/icon.pngBmedia/cover.pngJ数字J压力J大字RxiaomiZxmb10Zxmrw5Zxmb11Zxmb10pZxmrw6Zxmws5Zxmb10nfcZxmb11nfcp�
 979845807697班味监测	watchface"xianshengxingge-watchface*office-hours22fa52a1:media/icon.pngBmedia/cover.pngJ数字J压力J动效RxiaomiZxmb10Zxmrw5Zxmb11Zxmb10pZxmrw6Zxmws5Zxmb10nfcZxmb11nfcp�
 com.migulu.zelda.la塞尔达传说 织梦岛	quick_app"hdhdhdhdh1551*%astrobox-resource-com-migulu-zelda.la25983264:media/icon.pngBmedia/41181.jpgJ游戏J冒险J	塞尔达J	织梦岛RxiaomiZxmb9pZxmb10pb
-force_paidp�
-	bc_notify	bc_notifycanopus"CHEN-EXE*astrobox-resource-bc_notify22f990be:media/logo (2).pngBmedia/bcnor0.pngJ通知提醒J	课程表J小米手环9ProJ小米手环10ProRxiaomiZxmb9pZxmb10pp�
+force_paidp�
 com.naoh.velarps猜拳	quick_app"CHEN-EXE*"astrobox-resource-com-naoh-velarps2fb6ff6c:media/icon.pngBmedia/15.pngJ猜拳J石头剪刀布J游戏J休闲RxiaomiZxmb9pZxmb10pb
 force_paidp�
 com.migulu.subahibi	素晴日	quick_app"hdhdhdhdh1551*%astrobox-resource-com-migulu-subahibi2afa4b04:media/icon.pngBmedia/40594.jpgJgalgameJ视觉小说J	素晴日J剧情J
@@ -4520,4 +4519,5 @@ force_paidp�
 com.kjsjksjsjaiwjjw.video米环相册	quick_app"33520276q-dotcom*+astrobox-resource-com-kjsjksjsjaiwjjw-video2c9733eb:media/icon_1794060854995.pngB(media/mi-album-cover_v7_1200x800 (1).pngJ视频J相册J手表J手环J图片RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb9pZxmb10pZxmws3Zxmws441Z
 xmws4xringZxmws4Zxmws541Zxmws5b
-force_paidp
+force_paidp�
+	bc_notify	bc_notifycanopus"CHEN-EXE*astrobox-resource-bc_notify226ea082:media/logo (2).pngBmedia/bcnor0.pngJ通知提醒J	课程表J小米手环9ProJ小米手环10ProRxiaomiZxmb9pZxmb10pp
