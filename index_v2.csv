@@ -1011,7 +1011,6 @@ com.linote.mu300band.lite,网络面板,quick_app,linote99,astrobox-resource-com-
 com.acd.darkharbor,暗港撤离,quick_app,xhxvjdg,astrobox-resource-com-acd-darkharbor,c4df101,media/Dark Harbor app icon.webp,media/darkharbor_promo_cover_3x2_v2.webp,搜打撤;游戏;预售,xiaomi,xmb10p,force_paid
 979829955896,精准,watchface,Sakurakilove,astrobox-resource-979829955896,3d67320,media/30151.png,media/30154.jpg,表盘;动态;apple;苹果;watchOS,xiaomi,xmrw6;xmb10;xmb11;xmb9;xmb9p,
 com.leshimeiwei.mahjong,腕上麻将,quick_app,leshimeiwei,AstroBox-Repo,0ab9150,media/icon.png,media/cover.jpg,麻将;棋牌;单机;休闲;四川麻将,xiaomi,xmrw6;xmrw5;xmrw5xring;xmb10p;xmb9p;xmws4xring;xmws441;xmws4;xmws541;xmws5,
-com.shatangju.play.skyforge,方块射手,quick_app,andros92,astrobox-resource-com-shatangju-play-skyforge,eb6e942,media/icon.png,media/cover.png,射击;方块;消除,xiaomi,xmb10p;xmb9p,
 979877018980,城市天际线,watchface,liuhua5201314,astrobox-resource-979877018980,593fb87,media/66720.png,media/66727.png,游戏;原生应用;模拟都市;我是市长;城市天际线;西奥小镇;建设城市,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
 com.tddgd.velalxmusic,洛雪音乐,quick_app,tediandeguandian,vela-lx-music,e86c869,media/洛雪音乐🌟🌟🌟.png,media/洛雪音乐🌟🌟🌟 (8).webp,音乐;music;免费;离线;下载,xiaomi,xmrw5;xmws3;xmws441;xmws541;xmrw6;xmws4;xmws5;xmws4xring;xmrw5xring,
 979804424616,水彩心情日记,watchface,xianshengxingge-watchface,watercolor-diary,9ff62fc,media/icon.webp,media/cover.png,数字;压力;水彩,xiaomi,xmb10;xmrw5;xmb11;xmb10p;xmrw6;xmws5;xmb10nfc;xmb11nfc,
@@ -1120,3 +1119,4 @@ com.shatangju.play.jackatlas,炸弹杰克,quick_app,andros92,astrobox-resource-c
 com.shatangju.play.lotower,罗罗大冒险,quick_app,andros92,astrobox-resource-com-shatangju-play-lotower,267b04d,media/icon.png,media/cover.png,解谜;推箱;迷宫,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
 com.shatangju.play.pillclinic,马力欧医生,quick_app,andros92,astrobox-resource-com-shatangju-play-pillclinic,b272a1c,media/icon.png,media/cover.png,胶囊;配色;消除,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
 com.shatangju.play.pipeyard,管道之梦,quick_app,andros92,astrobox-resource-com-shatangju-play-pipeyard,35cba15,media/icon.png,media/cover.png,管道;拼图;策略,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
+com.shatangju.play.skyforge,方块射手,quick_app,andros92,astrobox-resource-com-shatangju-play-skyforge,fe032ba,media/icon.png,media/cover.png,射击;方块;消除,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
