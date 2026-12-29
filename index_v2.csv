@@ -1016,7 +1016,6 @@ endfield,帝江号终端,res_pack,ChiHuan0807,astrobox-resource-endfield,eed9164
 979808745300,World Beyond,watchface,hrsthrt74,world-beyond-for-astrobox,a0436c3,media/icon.png,media/cover.png,卡比;星之卡比;任天堂;玻璃;可爱;简约;大数字,xiaomi,xmb11;xmb11nfc,
 io.github.wildchiken.inkblocks,墨团消消块,quick_app,Wildchiken,InkBlocks_AstroBox_Release,223d9b2,media/icon.png,media/cover.webp,游戏;离线;消除,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
 com.haooz.chedule,Nexio课程表,quick_app,Alittlejelly,NexioSchedule-for-MiBand,fa53803,media/show_icon.png,media/cover-1.png,课程表;悬浮tab;简约课表,xiaomi,xmb10p;xmb10;xmb11;xmb10nfc;xmb11nfc;xmrw5;xmrw6;xmrw5xring;xmb9;xmb9p;xmws4xring;xmws441;xmws4;xmws541;xmws5,
-com.shatangju.play.warsteps,回合战棋,quick_app,andros92,astrobox-resource-com-shatangju-play-warsteps,fe832a9,media/icon.png,media/cover.png,策略;回合制;战棋,xiaomi,xmb10p;xmb9p,
 com.Dreamqiu.seconds,60秒避难所,quick_app,Dreamqiucn,astrobox-resource-com-dreamqiu-seconds,10eab74,media/logo.png,media/60秒避难所.png,游戏;避难所;60秒避难所,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb9p;xmb9;xmb11;xmb11nfc,force_paid
 com.Dreamqiu.parsecs,60秒太空避难所,quick_app,Dreamqiucn,astrobox-resource-com-dreamqiu-parsecs,68a9145,media/logo.png,media/60秒太空避难所.png,60秒避难所;游戏;60,xiaomi;vivo,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9;vivowgt2,force_paid
 com.shatangju.play.birdshow,史努比魔术秀,quick_app,andros92,astrobox-resource-com-shatangju-play-birdshow,94d5eed,media/icon.png,media/cover.png,解谜;迷宫;动作,xiaomi,xmb10p;xmb9p,
@@ -1120,3 +1119,4 @@ com.shatangju.play.twinrescue,双企鹅救援,quick_app,andros92,astrobox-resour
 com.shatangju.play.echo,镜影换位,quick_app,andros92,astrobox-resource-com-shatangju-play-echo,5c5b712,media/icon.png,media/cover.png,镜像;平台;解谜,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
 com.shatangju.play.rail,电车驾驶,quick_app,andros92,astrobox-resource-com-shatangju-play-rail,157c9ce,media/icon.png,media/cover.png,列车;驾驶;模拟,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
 com.shatangju.play.bossduel,独战首领,quick_app,andros92,astrobox-resource-com-shatangju-play-bossduel,1022519,media/icon.png,media/cover.png,首领;躲避;动作,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
+com.shatangju.play.warsteps,回合战棋,quick_app,andros92,astrobox-resource-com-shatangju-play-warsteps,8212133,media/icon.png,media/cover.png,策略;回合制;战棋,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
