@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-io.github.fovikhao2010.chat,奶龙聊天,quick_app,FovikHao-2010,astrobox-resource-io-github-fovikhao2010-chat,0e349ce,media/icon.webp,media/cover-v7.png,AI聊天;奶龙;手表应用,xiaomi,xmrw6,paid
+io.github.fovikhao2010.chat,星芽聊天,quick_app,FovikHao-2010,astrobox-resource-io-github-fovikhao2010-chat,526d8e8,media/icon.webp,media/cover-xingya.png,AI聊天;手表应用;星芽,xiaomi,xmrw6,paid
