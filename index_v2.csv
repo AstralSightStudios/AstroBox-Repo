@@ -899,7 +899,6 @@ appswitcher,AppSwitcher组件,canopus,play3yy,astrobox-resource-appswitcher,51cd
 com.komoridev.projectile,抛,quick_app,KomoriDev,kovela-projectile,94914d8,media/icon.png,media/cover.png,游戏;休闲;清新;治愈,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
 979870273367,腕上生花表盘,watchface,mechanic42d-alt,astrobox-resource-979870273367,6fc46ff,media/腕上生花-Box图标.webp,media/腕上生花-表盘款-双机对齐头图.jpg,腕上生花;手写数字;互动表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p;xmb10p;xmb9;xmrw6,force_paid
 com.pengminglang.bodypoetrycanvas,腕上生花,quick_app,mechanic42d-alt,astrobox-resource-com-pengminglang-bodypoetrycanvas,706294b,media/腕上生花-内置图标.png,media/腕上生花-快应用头图.jpg,腕上生花;绘画;重力互动,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
-com.shatangju.play.greenshift,割草机,quick_app,andros92,astrobox-resource-com-shatangju-play-greenshift,514c651,media/icon.png,media/cover.png,割草;路线;规划,xiaomi,xmb10p;xmb9p,
 979842547891,那面墙,watchface,yepan2695-web,that-wall-watchface,f989e19,media/那面墙.png,media/That-Wall-Red.webp,瓷砖;手写便签;撞色,xiaomi,xmb11nfc;xmb11;xmb10nfc;xmb10;xmb9p;xmb10p;xmrw6,
 com.shatangju.play.jackatlas,炸弹杰克,quick_app,andros92,astrobox-resource-com-shatangju-play-jackatlas,1dd5c2b,media/icon.png,media/cover.png,跳跃;街机;收集,xiaomi,xmb10p;xmb9p,
 com.smdyz.daofa,道法资料库,quick_app,864zcv255m,astrobox-resource-vela-daofa,13638f8,media/道法资料库-应用图标.png,media/封面_cover_1200x800.png,道德与法治;初中;道法;学习;政治,xiaomi,xmb10p;xmb10nfc;xmb10;xmb9;xmb9p;xmb11;xmb11nfc,paid
@@ -1120,3 +1119,4 @@ com.shatangju.play.cookiewheel,饼干工坊,quick_app,andros92,astrobox-resource
 com.shatangju.play.bloomshift,交换消除,quick_app,andros92,astrobox-resource-com-shatangju-play-bloomshift,3a7399c,media/icon.png,media/cover.png,消除;连锁;方块,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
 com.shatangju.play.arcfield,切地探险,quick_app,andros92,astrobox-resource-com-shatangju-play-arcfield,8390f6b,media/icon.png,media/cover.png,街机;圈地;躲避,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
 com.shatangju.play.breathhall,气泡幽灵,quick_app,andros92,astrobox-resource-com-shatangju-play-breathhall,e8a7818,media/icon.png,media/cover.png,气泡;物理;解谜,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
+com.shatangju.play.greenshift,割草机,quick_app,andros92,astrobox-resource-com-shatangju-play-greenshift,4646aa5,media/icon.png,media/cover.png,割草;路线;规划,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
