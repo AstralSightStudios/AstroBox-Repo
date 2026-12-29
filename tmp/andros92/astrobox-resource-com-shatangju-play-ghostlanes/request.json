@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.shatangju.play.ghostlanes",
+  "base_entry_digest": "3cbdff53b4014c1025e9433d089497d8ec9e2c17416570f1175c53af71b85f12",
+  "base_catalog_commit": "f149fc1f18715e1b1369f75304bed059953c5215",
+  "client": {
+    "version": "0.4.0",
+    "git_commit_hash": "14c1c8b",
+    "build_time": "2026-10-03T19:10:19.209664297+08:00",
+    "build_user": "runner"
+  }
+}
