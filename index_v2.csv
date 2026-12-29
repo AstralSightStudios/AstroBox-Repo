@@ -983,7 +983,6 @@ com.shatangju.play.fireteam,火场救援,quick_app,andros92,astrobox-resource-co
 979825278252,草莓晴空,watchface,mechanic42d-alt,astrobox-resource-979825278252,03e3b64,media/icon.png,media/cover.jpg,动态表盘;草莓;冰淇淋;甜品;玻璃杯;蓝天;星光;可爱;彩色息屏;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979818902004,彩球偷看,watchface,mechanic42d-alt,astrobox-resource-979818902004,b402b48,media/icon.png,media/cover.jpg,动态表盘;扭蛋机;弹跳;糖果色;彩球;复古玩具;明黄色;日期;息屏显示;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979872022362,午夜放映,watchface,mechanic42d-alt,astrobox-resource-979872022362,097a305,media/icon.png,media/cover.jpg,动态表盘;电影院;电影票;胶片;复古灯牌;跑马灯;海报;双线数字;息屏显示;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
-com.shatangju.play.echo,镜影换位,quick_app,andros92,astrobox-resource-com-shatangju-play-echo,108c59d,media/icon.png,media/cover.png,镜像;平台;解谜,xiaomi,xmb10p;xmb9p,
 979825673503,霓虹站台,watchface,mechanic42d-alt,astrobox-resource-979825673503,6f4f5d9,media/icon.png,media/cover.jpg,相册表盘;自定义背景;霓虹;城市夜景;天际线;街头海报;网点;日期;电量;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979855162855,心动雪景球,watchface,mechanic42d-alt,astrobox-resource-979855162855,525601a,media/icon.png,media/cover.jpg,动态表盘;水晶球;星星;星环;流光;粉色渐变;日期;电量;息屏显示;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979862219847,霓虹夜场,watchface,mechanic42d-alt,astrobox-resource-979862219847,ea40efc,media/icon.png,media/cover.jpg,动态表盘;霓虹灯;复古剧院;灯泡;箭头;红蓝撞色;星期;日期;息屏显示;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
@@ -1120,3 +1119,4 @@ com.shatangju.play.arcfield,切地探险,quick_app,andros92,astrobox-resource-co
 com.shatangju.play.breathhall,气泡幽灵,quick_app,andros92,astrobox-resource-com-shatangju-play-breathhall,e8a7818,media/icon.png,media/cover.png,气泡;物理;解谜,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
 com.shatangju.play.greenshift,割草机,quick_app,andros92,astrobox-resource-com-shatangju-play-greenshift,4646aa5,media/icon.png,media/cover.png,割草;路线;规划,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
 com.shatangju.play.twinrescue,双企鹅救援,quick_app,andros92,astrobox-resource-com-shatangju-play-twinrescue,daf6e19,media/icon.png,media/cover.png,企鹅;迷宫;救援,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
+com.shatangju.play.echo,镜影换位,quick_app,andros92,astrobox-resource-com-shatangju-play-echo,5c5b712,media/icon.png,media/cover.png,镜像;平台;解谜,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
