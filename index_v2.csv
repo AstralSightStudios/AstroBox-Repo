@@ -932,7 +932,6 @@ com.tzh.starjournal,星绪,quick_app,Tan1103,astrobox-resource-com-tzh-starjourn
 com.tzh.motionlab,运动实验室,quick_app,Tan1103,astrobox-resource-com-tzh-motionlab,174edb1,media/icon.png,media/cover.png,加速度;数据可视化;小米手环,xiaomi,xmb10p,
 979893927294,时间来电,watchface,mechanic42d-alt,astrobox-resource-979893927294,34c0439,media/icon.png,media/cover.jpg,复古电话;听筒;拨号盘;闪电;黄色;大数字;星期;日期;电量;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979826207745,叠历,watchface,mechanic42d-alt,astrobox-resource-979826207745,f8ca0a6,media/icon.png,media/cover.jpg,周历;日历;星期;年月日;今日高亮;复古印刷;纸张;米白;断笔数字;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
-com.shatangju.play.sunwing,太阳战机,quick_app,andros92,astrobox-resource-com-shatangju-play-sunwing,80b0455,media/icon.png,media/cover.png,飞行;射击;弹幕,xiaomi,xmb10p;xmb9p,
 com.naoh.whatchess,胡闹象棋,quick_app,CHEN-EXE,astrobox-resource-com-naoh-whatchess,6e4908f,media/圆角-file_00000000e11c9209942212c2f4bc2da1.webp,media/腕上画板 (5).webp,象棋;游戏;棋盘,xiaomi,xmb9p;xmb10p,force_paid
 979859868241,墨游,watchface,mechanic42d-alt,astrobox-resource-979859868241,0930963,media/icon.png,media/cover.jpg,水墨;国风;墨绿;青瓷;毛笔字;留白;极简;双行时间;息屏显示;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979803192223,时来运转,watchface,mechanic42d-alt,astrobox-resource-979803192223,63d18e0,media/icon.png,media/cover.jpg,港风;复古招牌;宋体;纸纹;印章;红蓝撞色;大数字;日期;祝福;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
@@ -1120,3 +1119,4 @@ com.shatangju.play.bubblebay,泡泡龙,quick_app,andros92,astrobox-resource-com-
 com.shatangju.play.wreckit,拆屋工,quick_app,andros92,astrobox-resource-com-shatangju-play-wreckit,ef7c510,media/icon.png,media/cover.png,拆除;平台;策略,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
 com.shatangju.play.ringleap,马戏团,quick_app,andros92,astrobox-resource-com-shatangju-play-ringleap,1fc41aa,media/icon.png,media/cover.png,马戏;街机;跳跃,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
 com.shatangju.play.fireteam,火场救援,quick_app,andros92,astrobox-resource-com-shatangju-play-fireteam,cc4ebec,media/icon.png,media/cover.png,救援;反应;街机,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
+com.shatangju.play.sunwing,太阳战机,quick_app,andros92,astrobox-resource-com-shatangju-play-sunwing,fe3d28b,media/icon.png,media/cover.png,飞行;射击;弹幕,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
