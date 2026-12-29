@@ -42,6 +42,9 @@
         // | `resource`             | `resourceId`, `resBackgroundColorGradient`（双色数组）                             | 方块状标准资源 |
         // | `author`               | `id`, `name`, `description`, `avatarUrl`                                         | 作者介绍      |
 
+
+        
+        
         {
             "type": "blog",
             "title": "AstroBox 2.2.5 更新日志",
@@ -50,6 +53,26 @@
             "backgroundImg": "weekly/cover.png",
             "backgroundColor": "#DBD7C7",
             "url": "weekly/index.md"
+        },
+        {
+          "type": "multi_resource_blog",
+          "title": "赋予快应用原生之力",
+          "tag": "资源推荐",
+          "introduction": "让手环在快应用流畅运行原生 2D/3D 游戏",
+          "backgroundImg": "kern/square.webp",
+          "backgroundColor": "#262624",
+          "url": "kern/index.md",
+          "resourceIds": [
+            "kern",
+            "com.sxm.kern.starkeys",
+            "com.kern.tide",
+            "com.sxm.kern.dive",
+            "com.sxm.kern.skybound"
+          ],
+          "resBackgroundColorGradient": [
+            "#535143",
+            "#262624"
+          ]
         },
         {
           "type": "blog",
