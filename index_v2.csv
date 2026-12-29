@@ -1023,7 +1023,6 @@ com.lkjhg.bandbox,BandBox,quick_app,lkjhg10576,MiBandBox,54c1c18,media/icon_astr
 979808742600,庄,watchface,hrsthrt74,zhuang-for-astrobox,cc3fc25,media/icon.png,media/cover.png,明日方舟;终末地;二次元;简约,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmws4xring;xmws441;xmws4;xmws541;xmws5,
 979808743200,「相变临界」,watchface,hrsthrt74,CPT-AK-for-astrobox,01a0dbf,media/icon.png,media/cover.png,明日方舟;凯尔希;二次元;动态;简约;简洁,xiaomi,xmb9p;xmb10p,
 979884968368,逐风卡丁车,watchface,OctopusCat101,astrobox-resource-979884968368,4bed5e1,media/icon.png,media/AstroBox.webp,游戏;竞速;卡丁车;逐风卡丁车;native;原生;模块;原生游戏;3d,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
-com.shatangju.play.wreckit,拆屋工,quick_app,andros92,astrobox-resource-com-shatangju-play-wreckit,de5e2d7,media/icon.png,media/cover.png,拆除;平台;策略,xiaomi,xmb10p;xmb9p,
 madan_alert,环间本地日程-通知模块,canopus,Sha-ma,astrobox-resource-madan_alert,85d8920,media/icon-512.webp,media/cover-1200x800.png,日程;提醒;效率;工具;离线;本地提醒;时间管理;Canopus;9 Pro;9;10;11;10 Pro,xiaomi,xmb9p;xmb10p;xmb11;xmb10;xmb10nfc;xmb11nfc,force_paid
 com.shatangju.play.pipeyard,管道之梦,quick_app,andros92,astrobox-resource-com-shatangju-play-pipeyard,a8fdac4,media/icon.png,media/cover.png,管道;拼图;策略,xiaomi,xmb10p;xmb9p,
 com.yg.dsusage,DS用量,quick_app,sinmyz,astrobox-resource-com-yg-dsusage,8362a4d,media/7311.webp,media/7412.jpg,工具;快应用;实用,xiaomi,xmrw5;xmrw6;xmws3;xmws4,
@@ -1120,3 +1119,4 @@ com.shatangju.play.bossduel,独战首领,quick_app,andros92,astrobox-resource-co
 com.shatangju.play.warsteps,回合战棋,quick_app,andros92,astrobox-resource-com-shatangju-play-warsteps,8212133,media/icon.png,media/cover.png,策略;回合制;战棋,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
 com.shatangju.play.cavenoir,暗窟远征,quick_app,andros92,astrobox-resource-com-shatangju-play-cavenoir,9aea23e,media/icon.png,media/cover.png,地牢;探索;回合制,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
 com.shatangju.play.bubblebay,泡泡龙,quick_app,andros92,astrobox-resource-com-shatangju-play-bubblebay,aca9ec2,media/icon.png,media/cover.png,泡泡;反弹;消除,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
+com.shatangju.play.wreckit,拆屋工,quick_app,andros92,astrobox-resource-com-shatangju-play-wreckit,ef7c510,media/icon.png,media/cover.png,拆除;平台;策略,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
