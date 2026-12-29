@@ -1,4 +1,4 @@
- �0ɴ�Z���_UKf^eI��VH�k�$�yd2~�
+ �~s�S4�f3H�Ŷ�,r���x%��9�O��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3917,9 +3917,7 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 force_paidp�
 com.tuohai.wanmeimusic完美网易云	quick_app"guoxinyangnb-png*(astrobox-resource-com-tuohai-wanmeimusic29815698:media/10739.pngBmedia/10738.pngJ	网易云J免费J听歌RxiaomiZ
 xmrw5xringZxmrw5Zxmrw6Zxmws5Zxmws4Z
-xmws4xringp�
-com.leshi.fumiao.watch6欢乐斗地主	quick_app"leshimeiwei*)astrobox-resource-com-leshi-fumiao-watch62745e267:media/icon.pngBmedia/cover.jpgJ	斗地主J单机J棋牌J	扑克牌J休闲RxiaomiZxmrw6Zxmrw5Z
-xmrw5xringZxmb9pZxmb10pZxmb10Zxmws5Zxmws541Zxmb10nfcZxmb11Zxmb11nfcp�
+xmws4xringp�
 979879861091RETRO DIGITAL SOLO	watchface"	DevonStee*astrobox-resource-9798798610912af719ab:media/01-图标-1比1.pngBmedia/02-封面-v2.webpJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好J小米JXiaomiJ小米表盘J表盘J	watchfaceJ卡西欧风格J复古J	电子表J液晶J数字J	大数字J	多样式JAODJ小米手环表盘J蓝色J	薄荷绿J步数J快捷按键J小米手环J小米手环9ProJ小米手环10ProJ红米J红米手表5J红米手表6JMi Band 9 ProJMi Band 10 ProJREDMI Watch 5JREDMI Watch 6JretroJdigitalJLCDJXiaomi Smart Band 9 ProJXiaomi Smart Band 10 ProRxiaomiZxmb9pZxmb10pZxmrw6Zxmrw5b
 force_paidp�
 979849812164Zip Type	watchface"yepan2695-web*zip-type-watchface2c58a9d4:media/icon.pngBmedia/ZipType-Denim.webpJ拉链J数字表盘J动态秒针J三色J息屏显示J12小时制J24小时制RxiaomiZxmb11Zxmb11nfcZxmb10Zxmb10nfcZxmrw6Zxmb10pb
@@ -4624,6 +4622,26 @@ Watch face buatan komunitas, bukan produk resmi Xiaomi.28
 preview/sunset.png
 preview/night.pngj�
 zh�活泼的贴纸风穆斯林礼拜时间表盘：彩色大数字，轮流睡觉的太阳和月亮，五张礼拜贴纸中下一次礼拜的那张会变大，背景颜色随礼拜时间变化。另显示剩余时间，以及伊斯兰历和公历日期。
+
+需要配合免费快应用 KlikBand（1.28.0 或更高版本，AstroBox 可下载）：城市、计算方法、晡礼学派和伊斯兰历校正均取自该应用。请先打开一次 KlikBand 并选择城市，在此之前不显示礼拜时间。
+
+完全离线。使用印尼宗教部方法时显示印尼语，其他情况显示英语。适用于小米手环 9。
+
+社区制作的表盘，非小米官方产品。p�
+com.leshi.fumiao.watch6欢乐斗地主	quick_app"leshimeiwei*)astrobox-resource-com-leshi-fumiao-watch62b5ba7b7:media/icon.webpBmedia/cover.jpgJ	斗地主J单机J棋牌J	扑克牌J休闲RxiaomiZxmrw6Zxmrw5Z
+xmrw5xringZxmb9pZxmb10pZxmb10Zxmws5Zxmws541Zxmb10nfcZxmb11Zxmb11nfcp�
+979875660401KlikBand Purnama	watchface"ashafizullah*"astrobox-resource-klikband-purnama258bdf1d:icon.pngB	cover.jpgJ表盘J	穆斯林J礼拜时间J伊斯兰历J月相RxiaomiZxmb9j�
+id�Watch face waktu sholat yang elegan: bentuk bulan mengikuti tanggal Hijriah, dari sabit tipis sampai purnama, di dalam cincin yang terisi menuju waktu sholat berikutnya. Di bawahnya ada jam, sisa waktu, jadwal lima waktu, serta tanggal Hijriah dan Masehi.
+
+Perlu aplikasi KlikBand (gratis, versi 1.28.0 atau lebih baru, ada di AstroBox): kota, metode hitung, mazhab Ashar dan koreksi Hijriah diambil dari sana. Buka KlikBand sekali dan pilih kota Anda; sebelum itu jadwal sholat belum tampil.
+
+Berjalan offline. Berbahasa Indonesia dengan metode Kemenag, selain itu berbahasa Inggris. Untuk Xiaomi Smart Band 9.
+
+Watch face buatan komunitas, bukan produk resmi Xiaomi.2:
+preview/full.png
+preview/half.png
+preview/crescent.pngj�
+zh�优雅的穆斯林礼拜时间表盘：月亮随伊斯兰历日期从细月牙变到满月（印尼语 purnama 意为满月），外圈随着下一次礼拜的临近逐渐点亮。下方显示时间、剩余时间、当天五次礼拜时间，以及伊斯兰历和公历日期。
 
 需要配合免费快应用 KlikBand（1.28.0 或更高版本，AstroBox 可下载）：城市、计算方法、晡礼学派和伊斯兰历校正均取自该应用。请先打开一次 KlikBand 并选择城市，在此之前不显示礼拜时间。
 
