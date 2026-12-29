@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.naoh.bandclass.classschedule",
+  "base_entry_digest": "716a215471845dd4c855be976a1867b4798740f15f83107cd003e94209526558",
+  "base_catalog_commit": "64c6a0635e77167987cbb6c22944e1cc8287ac9f",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "e6b30e3",
+    "build_time": "2026-12-23T17:06:40.208263016+08:00",
+    "build_user": "runner"
+  }
+}
