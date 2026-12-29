@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-kern,Kern,canopus,SXM081115,astrobox-resource-kern,e6a74f2,media/icon.webp,media/cover.webp,Kern;游戏引擎;原生游戏,xiaomi,xmb10;xmb10nfc;xmb10p;xmb9p;xmb11;xmb11nfc,force_paid
+kern,Kern,canopus,SXM081115,astrobox-resource-kern,cd24538,media/icon.webp,media/cover.webp,Kern;游戏引擎;原生游戏,xiaomi,xmb10;xmb10nfc;xmb10p;xmb9p;xmb11;xmb11nfc,force_paid
