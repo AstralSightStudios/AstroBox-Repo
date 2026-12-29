@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-io.github.fovikhao2010.calc,奶龙计算器,quick_app,FovikHao-2010,nailong-calc,63cbb30,media/icon.png,media/calccover.png,计算器;工具;离线,xiaomi,xmrw6,
+io.github.fovikhao2010.calc,奶龙计算器,quick_app,FovikHao-2010,nailong-calc,ef707c7,media/icon.png,media/cover-v3.png,计算器;工具;离线,xiaomi,xmrw6,
