@@ -1,4 +1,4 @@
- �e��?ꐌr�ܤ�(��9��doJ��R�
+ 7��Š�Ɇ"~`�c�~�af�q�����	����
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4665,4 +4665,6 @@ force_paidp�
 force_paidp�
 io.github.yoser_s.md_readerMD阅读	quick_app"yoser-s*vela-md-reader2ed23990:media/icon-512.pngBmedia/cover-3x2.pngJ阅读J文档JMDRxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmws5Zxmws541Zxmb11Zxmb11nfcp�
-979858130239鱼跃	watchface"	JamClancy*astrobox-resource-97985813023922358b3e:media/icon.pngBmedia/cover.jpgJ动态表盘J钓鱼J游鱼J心率联动J天气J步数J分时配色RxiaomiZxmb10pp
+979858130239鱼跃	watchface"	JamClancy*astrobox-resource-97985813023922358b3e:media/icon.pngBmedia/cover.jpgJ动态表盘J钓鱼J游鱼J心率联动J天气J步数J分时配色RxiaomiZxmb10pp�
+979826221110Re:Zero 双子霓虹	watchface"jimieguang-watchfaces*rezero-twin-neon-wf2b678596:media/icon.pngBmedia/cover.webpJ动漫J	二次元JReZeroJ霓虹J动态RxiaomiZxmb10pj�
+enRe:Zero Twin Neon�Free fan-made Rem & Ram Twin Neon watchface for Xiaomi Smart Band 10 Pro (336x480), featuring AMOLED pure-black design and dual curved liquid arc gauges for steps and heart rate.p
