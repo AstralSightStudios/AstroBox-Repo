@@ -1086,7 +1086,7 @@ com.shatangju.play.clockout,保住饭碗,quick_app,andros92,astrobox-resource-co
 979825130046,环中表,watchface,mechanic42d-alt,astrobox-resource-979825130046,43a3d91,media/icon.png,media/cover.jpg,手表模拟;互动表盘;数字表盘;指针表盘;表带切换;蜂窝菜单;月相;运动三环;自定义,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 com.shatangju.play.greenshift,割草机,quick_app,andros92,astrobox-resource-com-shatangju-play-greenshift,4646aa5,media/icon.png,media/cover.png,割草;路线;规划,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
 979813159354,登山赛车,watchface,Weal445,astrobox-resource-979813159354,92e1137,media/登山赛车-透明底.webp,media/登山赛车-宣传图.png,登山赛车;表盘游戏;赛车;休闲,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
-com.kern.demo,Kern测试,quick_app,SXM081115,astrobox-resource-com-kern-demo,b93bcda,media/icon.webp,media/cover.webp,Kern;Kern测试;手环跑分;性能测试,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,
+com.kern.demo,Kern测试,quick_app,SXM081115,astrobox-resource-com-kern-demo,463fa78,media/icon.webp,media/cover.webp,Kern;Kern测试;手环跑分;性能测试,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,
 com.kern.tide,潮灯,quick_app,SXM081115,astrobox-resource-com-kern-tide,93558c3,media/icon.webp,media/cover.webp,潮灯;3D;原生游戏;Kern,xiaomi,xmb10p;xmb11;xmb11nfc;xmb9p;xmb10;xmb10nfc,
 com.sxm.kern.starkeys,星键,quick_app,SXM081115,astrobox-resource-com-sxm-kern-starkeys,25d0d72,media/icon.webp,media/cover.webp,音游;Kern;音键;音乐,xiaomi,xmb10p;xmb11;xmb11nfc;xmb9p;xmb10;xmb10nfc,
 com.sxm.kern.dive,深海突围,quick_app,SXM081115,astrobox-resource-com-sxm-kern-dive,37045a6,media/icon.webp,media/cover.webp,Kern;Dive;深海突围;原生游戏,xiaomi,xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb10,force_paid
