@@ -1,4 +1,4 @@
- <Eߒ�F!�u���<�amT�߬{f�sˠR�
+ *z����Ed���H���g���g��C	�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -509,10 +509,7 @@ force_paidp�
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
 force_paidp�
 979891213390拾光	watchface"Sakurakilove*astrobox-resource-9798912133902162fc17:media/27720.pngBmedia/27753.jpgJ图标J主题J表盘RxiaomiZxmrw6b
-force_paidp�
-com.cycle.vela经期追踪	quick_app"
-NengGanHui*
-cycle-vela2f85d9cb:media/logo.pngBmedia/toutu_compressed.pngJ经期管理J经期预测J女性健康RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11nfcZxmb11Zxmb9Zxmb9pp�
+force_paidp�
 979870552520「汐」- 相册表盘	watchface"
 shantuskat*astrobox-resource-9798705525202f031d8f:media/画板 71.pngBmedia/头图.pngJ相册J	自定义J机能J科技J汐J照片RxiaomiZxmb10pZxmb9pb
 force_paidp�
@@ -4675,4 +4672,7 @@ force_paidp�
 force_paidp�
 com.leshimeiwei.realfleet真实海战棋	quick_app"leshimeiwei*+astrobox-resource-com-leshimeiwei-realfleet2c893cf2:media/icon.webpBmedia/approved_cover.jpgJ游戏J策略J棋类J单机RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmws541Zxmws5b
-force_paidp
+force_paidp�
+com.cycle.vela经期追踪	quick_app"
+NengGanHui*
+cycle-vela2b64a1ec:media/logo.pngBmedia/toutu_compressed.pngJ经期管理J经期预测J女性健康RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11nfcZxmb11Zxmb9Zxmb9pp
