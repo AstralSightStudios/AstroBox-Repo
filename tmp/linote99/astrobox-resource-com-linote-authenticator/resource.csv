@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.linote.authenticator,腕上保险箱,quick_app,linote99,astrobox-resource-com-linote-authenticator,c2c5b14,media/1000037894.png,media/1000038961.png,验证;工具;密码;备忘录;小说;相册;漫画;图片;视频;电子书,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10p;xmb10nfc;xmb11;xmb9;xmb11nfc;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,paid
