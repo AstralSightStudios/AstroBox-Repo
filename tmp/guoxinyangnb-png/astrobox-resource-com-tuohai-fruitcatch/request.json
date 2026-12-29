@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.tuohai.fruitcatch",
+  "base_entry_digest": "6745fbb2ba50de406ee5682e366b659392b65c6de8f3beca4c4f9e7e90ede4eb",
+  "base_catalog_commit": "4dc17a68e3945897a82b726c17dd3a9ff3a41312",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:17:07.568030628+08:00",
+    "build_user": "runner"
+  }
+}
