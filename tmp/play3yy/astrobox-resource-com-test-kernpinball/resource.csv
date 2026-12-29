@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.test.kernpinball,霓虹弹球,quick_app,play3yy,astrobox-resource-com-test-kernpinball,0927cd3,media/1798551789308.webp,media/1798550972593.png,kern;弹球;快应用;fixnd,xiaomi,xmb10nfc;xmb10;xmb10p;xmb9p;xmb11;xmb11nfc,
