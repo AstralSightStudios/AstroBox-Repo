@@ -1,4 +1,4 @@
- ²œ†cõÍ³í²!?	­\ÅAJÒ@‡âf!æó^ÊÃ
+ ¶Ë÷/Úh»)óÙ²§J³UoHB!ş"•Ú÷~Ã
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJå¤åˆ»J	StarfieldJæ˜Ÿç©ºJè¡¨ç›˜Jç®€çº¦RxiaomiZxmws3Zxmws4p¸
 LegacyItem8å–µå–µç”µå­ä¹¦	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJå®ç”¨å·¥å…·J	ç”µå­ä¹¦Jé˜…è¯»Jå°è¯´RxiaomiZxmb10Zxmb10nfcZxmb9pp–
 LegacyItem9è·ƒç•Œ	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJæ™¯æ·±Jå£çº¸Jè¡¨ç›˜Jæ•°æ®å±•ç¤ºRxiaomiZxmb9ppÄ
@@ -4545,4 +4545,8 @@ xmrw5xringZxmrw6p”
 com.shatangju.play.regentå¼‘å›	quick_app"andros92*+astrobox-resource-com-shatangju-play-regent242e4ad1:media/icon.pngBmedia/cover.pngJå¡ç‰ŒJç­–ç•¥Jå¯¹æˆ˜RxiaomiZxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmrw5Z
 xmrw5xringZxmrw6pŒ
 com.shatangju.play.flipportæŠ•å—é«˜æ‰‹	quick_app"andros92*-astrobox-resource-com-shatangju-play-flipport2291ef6f:media/icon.pngBmedia/cover.pngJæ–¹å—Jæ¶ˆé™¤Jåå¼¹RxiaomiZxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmrw5Z
-xmrw5xringZxmrw6p
+xmrw5xringZxmrw6p°
+io.github.wildchiken.wristvideoè…•æ˜ 	quick_app"
+Wildchiken*WristVideo_AstroBox_Release2828ade0:media/icon.pngBmedia/cover.pngJè§†é¢‘J	æ’­æ”¾å™¨Jç¦»çº¿RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p
