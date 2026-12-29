@@ -973,7 +973,6 @@ com.meihualu.xujing,墟境,quick_app,YHY110926,11113,1600dc6,media/8bb5a958ea1b4
 bandkit_pack,BandKit 卡包,canopus,xiatou-starrail,bandkit-pack-astrobox,6020cad,media/1000008617.webp,media/1000008676.png,主题美化;Canopus模块;小米手环10;小米手环11;卡包,xiaomi,xmb11;xmb10;xmb10nfc;xmb11nfc,
 com.bantiaoyu.game2048,2048精简版,quick_app,bantiaoyugu,com.bantiaoyu.game2048_AstroBox_Release,352e204,icon.png,cover.jpg,2048;益智;数字合并;手环游戏;单机;小米手环;Vela快应用,xiaomi,xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc,
 miniyuanyuan,迷你阮阮,canopus,xhxvjdg,astrobox-resource-miniyuanyuan,3c11261,media/icon.webp,media/cover.webp,本地ai;本地部署;稠密,xiaomi,xmb9p;xmb10;xmb10p;xmb11,
-com.shatangju.play.fireteam,火场救援,quick_app,andros92,astrobox-resource-com-shatangju-play-fireteam,92cdac8,media/icon.png,media/cover.png,救援;反应;街机,xiaomi,xmb10p;xmb9p,
 979841460831,小鳄鱼爱洗澡,watchface,yezhennb,yz-wear-game,709d203,media/56185.webp,media/56152.jpg,游戏;休闲;小鳄鱼;爱洗澡,xiaomi,xmb10;xmb10nfc;xmb10p;xmb9;xmb9p;xmrw6,force_paid
 979870023873,频率拼板,watchface,mechanic42d-alt,astrobox-resource-979870023873,6915edb,media/icon.png,media/cover.jpg,动态表盘;模型拼板;游戏手柄;磁带;翻盖手机;耳机;复古电子;蓝色;息屏显示;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979825278252,草莓晴空,watchface,mechanic42d-alt,astrobox-resource-979825278252,03e3b64,media/icon.png,media/cover.jpg,动态表盘;草莓;冰淇淋;甜品;玻璃杯;蓝天;星光;可爱;彩色息屏;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
@@ -1120,3 +1119,4 @@ com.shatangju.play.cavenoir,暗窟远征,quick_app,andros92,astrobox-resource-co
 com.shatangju.play.bubblebay,泡泡龙,quick_app,andros92,astrobox-resource-com-shatangju-play-bubblebay,aca9ec2,media/icon.png,media/cover.png,泡泡;反弹;消除,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
 com.shatangju.play.wreckit,拆屋工,quick_app,andros92,astrobox-resource-com-shatangju-play-wreckit,ef7c510,media/icon.png,media/cover.png,拆除;平台;策略,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
 com.shatangju.play.ringleap,马戏团,quick_app,andros92,astrobox-resource-com-shatangju-play-ringleap,1fc41aa,media/icon.png,media/cover.png,马戏;街机;跳跃,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
+com.shatangju.play.fireteam,火场救援,quick_app,andros92,astrobox-resource-com-shatangju-play-fireteam,cc4ebec,media/icon.png,media/cover.png,救援;反应;街机,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
