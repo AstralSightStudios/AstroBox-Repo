@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.cycle.vela",
+  "base_entry_digest": "261de19bab7141a8b785a278ccf8212a0766e3ac6cd34fc2c2e8d74c42ae2d00",
+  "base_catalog_commit": "a0845423d8fa074a3cabc77238e4f629c7ee5f09",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:16:45.653015+08:00",
+    "build_user": "runneradmin"
+  }
+}
