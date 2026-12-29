@@ -1020,7 +1020,6 @@ endfield,帝江号终端,res_pack,ChiHuan0807,astrobox-resource-endfield,eed9164
 979843014621,滚动的天空,watchface,OctopusCat101,astrobox-resource-979843014621,f2102cc,media/rolling-sky.png,media/RollingSky-AstroBox.jpg,游戏;3d;原生;native;模块;滚动的天空,xiaomi,xmb9;xmb9p;xmb10p;xmb10nfc;xmb10;xmb11;xmb11nfc,force_paid
 979808745300,World Beyond,watchface,hrsthrt74,world-beyond-for-astrobox,a0436c3,media/icon.png,media/cover.png,卡比;星之卡比;任天堂;玻璃;可爱;简约;大数字,xiaomi,xmb11;xmb11nfc,
 io.github.wildchiken.inkblocks,墨团消消块,quick_app,Wildchiken,InkBlocks_AstroBox_Release,223d9b2,media/icon.png,media/cover.webp,游戏;离线;消除,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
-com.shatangju.play.flipport,投块高手,quick_app,andros92,astrobox-resource-com-shatangju-play-flipport,fbcd687,media/icon.png,media/cover.png,方块;消除;反弹,xiaomi,xmb10p;xmb9p,
 com.haooz.chedule,Nexio课程表,quick_app,Alittlejelly,NexioSchedule-for-MiBand,fa53803,media/show_icon.png,media/cover-1.png,课程表;悬浮tab;简约课表,xiaomi,xmb10p;xmb10;xmb11;xmb10nfc;xmb11nfc;xmrw5;xmrw6;xmrw5xring;xmb9;xmb9p;xmws4xring;xmws441;xmws4;xmws541;xmws5,
 com.shatangju.play.warsteps,回合战棋,quick_app,andros92,astrobox-resource-com-shatangju-play-warsteps,fe832a9,media/icon.png,media/cover.png,策略;回合制;战棋,xiaomi,xmb10p;xmb9p,
 com.shatangju.play.ringdesk,电话大作战,quick_app,andros92,astrobox-resource-com-shatangju-play-ringdesk,8cc29ce,media/icon.png,media/cover.png,街机;跑酷;调度,xiaomi,xmb10p;xmb9p,
@@ -1119,3 +1118,4 @@ com.wristnote.band,腕记,quick_app,Wildchiken,WristNote_AstroBox_Release,000323
 com.shatangju.play.polekit,磁力拼板,quick_app,andros92,astrobox-resource-com-shatangju-play-polekit,ba2dc55,media/icon.png,media/cover.png,拼图;磁力;益智,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
 com.madan.danaiwa,合成大奶娃,quick_app,Sha-ma,astrobox-resource-com-madan-danaiwa,773da10,media/icon-512.webp,media/cover-1200x800.png,游戏;奶娃;合成大西瓜;合成大奶娃;免费;<__NSFW__>;<__NSFW_NO_BLUR__>,xiaomi,xmb9p;xmb10p;xmb11;xmb9,
 com.shatangju.play.regent,弑君,quick_app,andros92,astrobox-resource-com-shatangju-play-regent,42e4ad1,media/icon.png,media/cover.png,卡牌;策略;对战,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
+com.shatangju.play.flipport,投块高手,quick_app,andros92,astrobox-resource-com-shatangju-play-flipport,291ef6f,media/icon.png,media/cover.png,方块;消除;反弹,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
