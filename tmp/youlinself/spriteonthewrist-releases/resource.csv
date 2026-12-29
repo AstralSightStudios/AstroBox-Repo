@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-com.wristling.game,腕上精灵,quick_app,youlinself,SpriteOnTheWrist-Releases,671d2d6,media/icon.png,media/Gemini_Generated_Image (1).webp,精灵养成;挂机类;任务,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
+com.youlinself.wristling,腕上精灵,quick_app,youlinself,SpriteOnTheWrist-Releases,43e7c4a,media/AstroBox_icon_192_transparent.png,media/ChatGPT 图像 2026年12月29日 13_38_23.jpg,精灵养成;挂机类;任务,xiaomi,xmb9;xmws4,
