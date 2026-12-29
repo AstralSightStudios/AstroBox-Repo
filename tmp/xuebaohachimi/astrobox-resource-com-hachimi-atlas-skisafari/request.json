@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "create",
+  "original_id": null,
+  "base_entry_digest": null,
+  "base_catalog_commit": "64c6a0635e77167987cbb6c22944e1cc8287ac9f",
+  "client": {
+    "version": "0.6.0+atlashub.cli",
+    "git_commit_hash": "62e5574",
+    "build_time": "2026-12-29T22:48:42.349Z",
+    "build_user": "XuebaoHachimi"
+  }
+}
