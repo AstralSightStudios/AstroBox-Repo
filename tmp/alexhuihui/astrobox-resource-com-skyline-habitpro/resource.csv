@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.skyline.habitpro,环间习惯Pro,quick_app,Alexhuihui,astrobox-resource-com-skyline-habitpro,22eacf1,media/icon.png,media/cover.jpg,实用工具;喝水;习惯;打卡;统计;离线,xiaomi,xmb9;xmb9p;xmb10;xmb10nfc;xmws3;xmws4,paid
