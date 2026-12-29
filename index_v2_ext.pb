@@ -1,5 +1,4 @@
- '����CK�K��ߪ�:���~p�	<�
-,��h��
+ ���e 1@�H�7�^,,����Wփݲ3��e���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4523,4 +4522,23 @@ force_paidp�
 	bc_notify	bc_notifycanopus"CHEN-EXE*astrobox-resource-bc_notify226ea082:media/logo (2).pngBmedia/bcnor0.pngJ通知提醒J	课程表J小米手环9ProJ小米手环10ProRxiaomiZxmb9pZxmb10pp�
 979868623375加州	watchface"yepan2695-web*california-watchface296d2437:media/头像.webpB:media/加州 · 两种数字。一种经典。-封面.webpJ指针表盘J月相J日期J息屏显示J加州RxiaomiZxmrw6b
 force_paidp�
-com.bantiaoyu.flipclock翻页时钟	quick_app"bantiaoyugu*(com.bantiaoyu.flipclock_AstroBox_Release212a661b:icon.pngB	cover.jpgJ翻页时钟J时钟J极简J工具J手环快应用J小米手环JVela快应用RxiaomiZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcp
+com.bantiaoyu.flipclock翻页时钟	quick_app"bantiaoyugu*(com.bantiaoyu.flipclock_AstroBox_Release212a661b:icon.pngB	cover.jpgJ翻页时钟J时钟J极简J工具J手环快应用J小米手环JVela快应用RxiaomiZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
+com.huilei567.fundband基金看板	quick_app"	huilei567*fund20106966:media/logo.pngBmedia/封面-3比2.pngJ基金JETFJ小米手环10proRxiaomiZxmb10pp�
+979875660101KlikBand Mihrab	watchface"ashafizullah*!astrobox-resource-klikband-mihrab285c4272:icon.pngB	cover.jpgJ表盘J	穆斯林J礼拜时间J伊斯兰历J数字RxiaomiZxmb9j�
+id�Watch face waktu sholat: mihrab hijau zamrud dan emas dengan nama sholat berikutnya dalam tulisan Arab, sisa waktunya, jadwal lima waktu, serta tanggal Hijriah dan Masehi.
+
+Perlu aplikasi KlikBand (gratis, versi 1.28.0 atau lebih baru, ada di AstroBox): kota, metode hitung, mazhab Ashar dan koreksi Hijriah diambil dari sana. Buka KlikBand sekali dan pilih kota Anda; sebelum itu jadwal sholat belum tampil.
+
+Berjalan offline. Berbahasa Indonesia dengan metode Kemenag, selain itu berbahasa Inggris. Untuk Xiaomi Smart Band 9.
+
+Watch face buatan komunitas, bukan produk resmi Xiaomi.2?
+preview/jakarta.png
+preview/makkah.png
+preview/istanbul.pngj�
+zh�穆斯林礼拜时间表盘：祖母绿与金色的米哈拉布（礼拜龛）造型，显示下一次礼拜的阿拉伯文名称、剩余时间、当天五次礼拜时间，以及伊斯兰历和公历日期。
+
+需要配合免费快应用 KlikBand（1.28.0 或更高版本，AstroBox 可下载）：城市、计算方法、晡礼学派和伊斯兰历校正均取自该应用。请先打开一次 KlikBand 并选择城市，在此之前不显示礼拜时间。
+
+完全离线。使用印尼宗教部方法时显示印尼语，其他情况显示英语。适用于小米手环 9。
+
+社区制作的表盘，非小米官方产品。p
