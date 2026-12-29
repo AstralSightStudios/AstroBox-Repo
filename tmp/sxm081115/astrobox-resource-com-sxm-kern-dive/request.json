@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.sxm.kern.dive",
+  "base_entry_digest": "ed5c69f63cdce01b1244d3bac98b93264833422ee6bc3e77e06447e1a767fe47",
+  "base_catalog_commit": "f772e54a51c556682f6e73d4a2f61153adfce397",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "831fc02",
+    "build_time": "2026-12-23T16:40:01.715714300+08:00",
+    "build_user": "34979"
+  }
+}
