@@ -1,4 +1,4 @@
- l�&��}�Nh�&�a�c��o��2��Jm��Ǘ�
+ �0ɴ�Z���_UKf^eI��VH�k�$�yd2~�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4606,6 +4606,24 @@ Watch face buatan komunitas, bukan produk resmi Xiaomi.28
 preview/sunset.png
 preview/night.pngj�
 zh�像素风穆斯林礼拜时间表盘：小清真寺上方的天空随礼拜时间从黎明变到夜晚，太阳和月亮划过天空，屋顶上的小猫在宵礼后入睡。显示距下一次礼拜的剩余时间、当天五次礼拜时间，以及伊斯兰历和公历日期。
+
+需要配合免费快应用 KlikBand（1.28.0 或更高版本，AstroBox 可下载）：城市、计算方法、晡礼学派和伊斯兰历校正均取自该应用。请先打开一次 KlikBand 并选择城市，在此之前不显示礼拜时间。
+
+完全离线。使用印尼宗教部方法时显示印尼语，其他情况显示英语。适用于小米手环 9。
+
+社区制作的表盘，非小米官方产品。p�
+979875660301KlikBand Stiker	watchface"ashafizullah*!astrobox-resource-klikband-stiker2dfbe29e:icon.pngB	cover.jpgJ表盘J	穆斯林J礼拜时间J伊斯兰历J可爱RxiaomiZxmb9j�
+id�Watch face waktu sholat yang ceria, tersusun dari stiker: angka besar warna-warni, matahari dan bulan yang bergantian tidur, dan lima stiker waktu sholat dengan yang berikutnya membesar. Warna latarnya berganti mengikuti waktu sholat. Ada juga sisa waktu serta tanggal Hijriah dan Masehi.
+
+Perlu aplikasi KlikBand (gratis, versi 1.28.0 atau lebih baru, ada di AstroBox): kota, metode hitung, mazhab Ashar dan koreksi Hijriah diambil dari sana. Buka KlikBand sekali dan pilih kota Anda; sebelum itu jadwal sholat belum tampil.
+
+Berjalan offline. Berbahasa Indonesia dengan metode Kemenag, selain itu berbahasa Inggris. Untuk Xiaomi Smart Band 9.
+
+Watch face buatan komunitas, bukan produk resmi Xiaomi.28
+preview/day.png
+preview/sunset.png
+preview/night.pngj�
+zh�活泼的贴纸风穆斯林礼拜时间表盘：彩色大数字，轮流睡觉的太阳和月亮，五张礼拜贴纸中下一次礼拜的那张会变大，背景颜色随礼拜时间变化。另显示剩余时间，以及伊斯兰历和公历日期。
 
 需要配合免费快应用 KlikBand（1.28.0 或更高版本，AstroBox 可下载）：城市、计算方法、晡礼学派和伊斯兰历校正均取自该应用。请先打开一次 KlikBand 并选择城市，在此之前不显示礼拜时间。
 
