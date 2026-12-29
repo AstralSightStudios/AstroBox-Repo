@@ -905,7 +905,6 @@ com.skillman.xiuxian,修仙,quick_app,QiYongWu,astrobox-resource-com-skillman-xi
 cc.feb.starisle.focus,星屿微光,quick_app,febthreth,astrobox-resource-cc-feb-starisle-focus,c1e9b84,media/微光像素岛-应用图标.png,media/星屿微光-AstroBox-正式封面.png,休闲;娱乐;建造,xiaomi,xmb9p;xmb10p,force_paid
 979888888888,环间冲浪,watchface,0233-wu,astrobox-resource-979888888888,93b4271,media/7CAEB5BDA82B983FB103F725C72E8FDA.png,media/页面 1 (2).png,游戏;免费;动作,xiaomi,xmb10p;xmb9p,
 com.wgb.hsf.jaygjj.applesnake,贪吃的苹果蛇,quick_app,0233-wu,astrobox-resource-com-wgb-hsf-jaygjj-applesnake,d774a93,media/logo.png,media/页面 1 (1).png,游戏;益智;免费,xiaomi,xmb9p;xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9,
-com.shatangju.play.griddle,汉堡大厨,quick_app,andros92,astrobox-resource-com-shatangju-play-griddle,8069e83,media/icon.png,media/cover.png,街机;汉堡;动作,xiaomi,xmb10p;xmb9p,
 com.meihualu.qingxi,青溪,quick_app,YHY110926,astrobox-resource-com-meihualu-qingxi,c913dbb,media/qingxi-quickapp-icon-192.png,media/qingxi-cover-3x2.webp,像素;悠闲;RPG,xiaomi,xmb10p;xmb9p,force_paid
 979816458985,小鸟·挤挤时间,watchface,mechanic42d-alt,astrobox-resource-979816458985,e48c84e,media/icon.webp,media/cover.webp,互动表盘;捏捏表盘;小鸟,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979810061636,酸黄瓜·挤挤时间,watchface,mechanic42d-alt,astrobox-resource-979810061636,e3bb992,media/icon.webp,media/cover.webp,互动表盘;捏捏表盘;酸黄瓜,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
@@ -1120,3 +1119,4 @@ com.shatangju.play.pulleyburst,滑轮泡泡龙,quick_app,andros92,astrobox-resou
 com.shatangju.play.dustloop,越野摩托,quick_app,andros92,astrobox-resource-com-shatangju-play-dustloop,8c222ef,media/icon.png,media/cover.png,摩托;越野;竞速,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
 com.shatangju.play.boblbay,泡泡探险,quick_app,andros92,astrobox-resource-com-shatangju-play-boblbay,a3f6030,media/icon.png,media/cover.png,潜水;物理;探险,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
 com.shatangju.play.skygull,太空海鸥,quick_app,andros92,astrobox-resource-com-shatangju-play-skygull,2a18e2b,media/icon.png,media/cover.png,飞行;平台;冒险,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
+com.shatangju.play.griddle,汉堡大厨,quick_app,andros92,astrobox-resource-com-shatangju-play-griddle,4e4dbb5,media/icon.png,media/cover.png,街机;汉堡;动作,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
