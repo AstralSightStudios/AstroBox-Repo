@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-io.github.fovikhao2010.dice,奶龙骰子,quick_app,FovikHao-2010,nailong-dice,d80375f,media/icon.png,media/dicecover.png,骰子;随机;娱乐;离线,xiaomi,xmrw6,
+io.github.fovikhao2010.dice,奶龙骰子,quick_app,FovikHao-2010,nailong-dice,1b613aa,media/icon.png,media/cover-v3.png,骰子;随机;娱乐;离线,xiaomi,xmrw6,
