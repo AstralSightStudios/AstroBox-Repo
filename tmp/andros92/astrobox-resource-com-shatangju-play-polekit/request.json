@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.shatangju.play.polekit",
+  "base_entry_digest": "98a291afdb15e0660703e4761b5439db0611106502bb0df1cc757460023f8c3a",
+  "base_catalog_commit": "da69a163cb41f00f5a237dda85840b8c2f3693f4",
+  "client": {
+    "version": "0.4.0",
+    "git_commit_hash": "14c1c8b",
+    "build_time": "2026-10-03T19:10:19.209664297+08:00",
+    "build_user": "runner"
+  }
+}
