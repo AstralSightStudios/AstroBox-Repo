@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.hachimi.atlas.brotato",
+  "base_entry_digest": "766c30bcb27900209fdc595f038b3bff9c2383548257c8ff6273f07525f54f48",
+  "base_catalog_commit": "64c6a0635e77167987cbb6c22944e1cc8287ac9f",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:15:00.945251+08:00",
+    "build_user": "runner"
+  }
+}
