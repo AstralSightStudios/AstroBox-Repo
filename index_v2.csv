@@ -254,7 +254,6 @@ com.openblack.mahjong-next,麻将,quick_app,dm1366631,astrobox-resource-com-open
 com.reid.Pomodoro,Pomodoro,quick_app,ReidPu,astrobox-resource-com-reid-pomodoro,540b2f2,media/logo.png,media/pomodoro_cover_flow_master.jpg,番茄钟;专注;自我提升,xiaomi,xmws3;xmws4,
 com.cahkcs.toxun,传输助手,quick_app,cahkcs,MapWire,3f7d828,media/logo.png,media/chuanshuzhushou_cover_1200x800.jpg,传输;通讯;九号电动车;工具,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
 979891213390,拾光,watchface,Sakurakilove,astrobox-resource-979891213390,162fc17,media/27720.png,media/27753.jpg,图标;主题;表盘,xiaomi,xmrw6,force_paid
-com.cycle.vela,经期追踪,quick_app,NengGanHui,cycle-vela,f85d9cb,media/logo.png,media/toutu_compressed.png,经期管理;经期预测;女性健康,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11nfc;xmb11;xmb9;xmb9p,
 979870552520,「汐」- 相册表盘,watchface,shantuskat,astrobox-resource-979870552520,f031d8f,media/画板 71.png,media/头图.png,相册;自定义;机能;科技;汐;照片,xiaomi,xmb10p;xmb9p,force_paid
 979887519328,耐克PRO（样式2）,watchface,Hobjl-lian,astrobox-resource-979887519328,8b99030,media/icon.png,media/cover.png,Hobjl;表盘;小米手环;运动,xiaomi,xmb9p;xmb10p,force_paid
 com.komoridev.tankturmoil,坦克动荡,quick_app,KomoriDev,kovela-tankturmoil,7c2eac7,media/icon.png,media/cover.png,游戏;娱乐;趣味,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
@@ -1138,3 +1137,6 @@ io.github.yoser_s.md_reader,MD阅读,quick_app,yoser-s,vela-md-reader,ed23990,me
 979858130239,鱼跃,watchface,JamClancy,astrobox-resource-979858130239,2358b3e,media/icon.png,media/cover.jpg,动态表盘;钓鱼;游鱼;心率联动;天气;步数;分时配色,xiaomi,xmb10p,
 979826221110,Re:Zero 双子霓虹,watchface,jimieguang-watchfaces,rezero-twin-neon-wf,b678596,media/icon.png,media/cover.webp,动漫;二次元;ReZero;霓虹;动态,xiaomi,xmb10p,
 com.gushang.wuyiba,吴一把,quick_app,gs0910x,astrobox-resource-com-gushang-wuyiba,b88745c,media/图标.png,media/封面.png,休闲;回合制;游戏;策略,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmb11;xmb10;xmb10nfc;xmb9;xmb11nfc,force_paid
+com.test.kernvampire,吸血鬼幸存者,quick_app,play3yy,astrobox-resource-com-test-kernvampire,4712beb,media/1798559151146.png,media/1798558208028.webp,吸血鬼幸存者;kern;肉鸽;fixnd,xiaomi,xmb10;xmb10nfc;xmb11;xmb10p;xmb11nfc;xmb9p,force_paid
+com.leshimeiwei.realfleet,真实海战棋,quick_app,leshimeiwei,astrobox-resource-com-leshimeiwei-realfleet,c893cf2,media/icon.webp,media/approved_cover.jpg,游戏;策略;棋类;单机,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmws541;xmws5,force_paid
+com.cycle.vela,经期追踪,quick_app,NengGanHui,cycle-vela,b64a1ec,media/logo.png,media/toutu_compressed.png,经期管理;经期预测;女性健康,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11nfc;xmb11;xmb9;xmb9p,
