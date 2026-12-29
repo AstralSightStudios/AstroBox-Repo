@@ -1,4 +1,4 @@
- �y7)@U[��c��2C�9�G!J��>y�U�s��
+ j����&��.���)�1z;�56X�w�}\ir���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3929,9 +3929,7 @@ force_paidp�
 979810558294像素火影	watchface"xbtnb*astrobox-resource-9798105582942d34daa9:media/77230.pngBmedia/77229.jpgJ像素J格斗J火影J蓝牙联机J原生RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmrw6Zxmb9b
 force_paidp�
 com.shatangju.play.bloomshift交换消除	quick_app"andros92*/astrobox-resource-com-shatangju-play-bloomshift23a7399c:media/icon.pngBmedia/cover.pngJ消除J连锁J方块RxiaomiZxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmrw5Z
-xmrw5xringZxmrw6p�
-top.wdtngzs.watchcalc	WatchCalc	quick_app"MrJiaGe*'astrobox-resource-top-wdtngzs-watchcalc245c5ef7:media/logo.pngBmedia/WatchCalc-advice.webpJ实用工具J高等数学J	计算器J方程J矩阵J函数J数学JCASRxiaomiZxmrw6b
-force_paidp�
+xmrw5xringZxmrw6p�
 org.keal.betteruno更好的UNO	quick_app"Weal445*uno26b78003:media/14793.pngBmedia/14792.pngJUNOJ卡牌J益智J双人RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
 force_paidp�
@@ -4647,4 +4645,7 @@ Watch face buatan komunitas, bukan produk resmi Xiaomi.2:
 <__NSFW__>J<__NSFW_NO_BLUR__>RxiaomiZxmrw6Zxmrw5Z
 xmrw5xringZxmb10pZxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
+force_paidp�
+top.wdtngzs.watchcalc	WatchCalc	quick_app"MrJiaGe*'astrobox-resource-top-wdtngzs-watchcalc2d52fcf1:media/logo.pngBmedia/WatchCalc-advice.webpJ实用工具J高等数学J	计算器J方程J矩阵J函数J数学JCASRxiaomiZxmrw6Zxmrw5Z
+xmrw5xringZxmb9pZxmb10pb
 force_paidp
