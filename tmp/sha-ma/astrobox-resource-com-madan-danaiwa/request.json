@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.madan.danaiwa",
+  "base_entry_digest": "b60024903b612e1d3348e0b7bf06f4e4468d0a5683f6b73e356fedcd307f2997",
+  "base_catalog_commit": "57e6cb63a958ba9dd6c4bec6f79a22c5ec468c43",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "e6b30e3",
+    "build_time": "2026-12-23T17:10:09.024505400+08:00",
+    "build_user": "runneradmin"
+  }
+}
