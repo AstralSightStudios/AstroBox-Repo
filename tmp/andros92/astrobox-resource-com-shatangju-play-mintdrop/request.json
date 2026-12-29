@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.shatangju.play.mintdrop",
+  "base_entry_digest": "b09674ee08ff27573410c9aa15f3a01985a2c84ce999768ebca5e9ea49c5610f",
+  "base_catalog_commit": "c976a4d3039fd432cf8f98a6373b500a40d6cf51",
+  "client": {
+    "version": "0.4.0",
+    "git_commit_hash": "14c1c8b",
+    "build_time": "2026-10-03T19:10:19.209664297+08:00",
+    "build_user": "runner"
+  }
+}
