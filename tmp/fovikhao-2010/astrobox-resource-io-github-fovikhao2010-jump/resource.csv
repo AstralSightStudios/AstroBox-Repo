@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-io.github.fovikhao2010.jump,奶龙跳一跳,quick_app,FovikHao-2010,astrobox-resource-io-github-fovikhao2010-jump,b17314e,media/icon.webp,media/cover-v3.png,游戏;休闲;付费;单机,xiaomi,xmrw6,paid
+io.github.fovikhao2010.jump,星芽跳一跳,quick_app,FovikHao-2010,astrobox-resource-io-github-fovikhao2010-jump,084bf4d,media/icon.webp,media/cover-xingya.png,游戏;休闲;付费;单机,xiaomi,xmrw6,paid
