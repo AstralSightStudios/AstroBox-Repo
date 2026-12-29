@@ -1,4 +1,4 @@
- �ڌ��+e���x�K��_>���9w��+Q}ٟ��
+ #��E,�[�6�)	k�J���Xޅ�L`h/���_�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4203,7 +4203,7 @@ Choose handwritten, simple, pixel or italic digits. Set the date and weekday dis
 com.jpf.wrist.schoolcrossing放学过街	quick_app"jip79078-hash*school-crossing-astrobox2ad83e5d:media/icon.pngBmedia/cover.jpgJ游戏J休闲J街机J无尽RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
-top.zhsdev.ringchat环聊	quick_app"ZIserver*ringchat2b43d44e:media/icon-final.pngBmedia/环聊.webpJ交流J	AstroLinkJ蓝牙JCanopusJ中继传输J美观J免费J环间交流J环聊RxiaomiZxmb9Zxmb11nfcZxmb11Zxmb10nfcZxmb10Zxmb10pZxmb9pp�
+top.zhsdev.ringchat环聊	quick_app"ZIserver*ringchat2cf220e8:media/icon-final.pngBmedia/环聊.webpJ交流J	AstroLinkJ蓝牙JCanopusJ中继传输J美观J免费J环间交流J环聊RxiaomiZxmb9Zxmb11nfcZxmb11Zxmb10nfcZxmb10Zxmb10pZxmb9pp�
 979854087059潮汐 · TIDE	watchface"onetwotheregogo-dot*astrobox-resource-979854087059240e77d7:media/icon-1024.webpBmedia/cover.pngJ液态玻璃J	多配色J电量联动RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
 979839591204星轨回环	watchface"mechanic42d-alt*astrobox-resource-97983959120427de2e68:media/icon.pngBmedia/cover.jpgJ渐变J数字表盘J运动数据RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
@@ -4653,4 +4653,7 @@ xmws4xringZxmws441Zxmws4Zxmws541Zxmws5bpaidp�
 xmrw5xringZxmrw6Zxmb10pZxmb9pZxmws4Zxmws5b
 force_paidp�
 com.test.kernpinball霓虹弹球	quick_app"play3yy*&astrobox-resource-com-test-kernpinball20927cd3:media/1798551789308.webpBmedia/1798550972593.pngJkernJ弹球J	快应用JfixndRxiaomiZxmb10nfcZxmb10Zxmb10pZxmb9pZxmb11Zxmb11nfcp�
-979829500371	星期弧	watchface"	JamClancy*astrobox-resource-979829500371246f6f84:media/icon.pngBmedia/cover.jpgJ数字表盘J	大数字J环绕星期J电量百分比J红黑J24小时制J息屏显示RxiaomiZxmb10pp
+979829500371	星期弧	watchface"	JamClancy*astrobox-resource-979829500371246f6f84:media/icon.pngBmedia/cover.jpgJ数字表盘J	大数字J环绕星期J电量百分比J红黑J24小时制J息屏显示RxiaomiZxmb10pp�
+979803090101	PixelTank	watchface"sukuvisuallab*	PixelTank2a3f6435:media/icon.pngBmedia/cover.pngJ表盘J像素J鱼缸J动态RxiaomiZxmb10nfcZxmb9pp�
+com.hachimi.atlas.brotato土豆兄弟other"XuebaoHachimi*+astrobox-resource-com-hachimi-atlas-brotato25505b6b:media/icon.pngBmedia/cover.pngJ游戏J动作J生存J射击J肉鸽J单机J自动攻击J装备搭配RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp
