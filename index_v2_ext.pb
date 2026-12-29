@@ -1,4 +1,4 @@
- ��j4�UbJ�����Ϡ�=<��@� '�+*n�
+ �e��?ꐌr�ܤ�(��9��doJ��R�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4664,4 +4664,5 @@ force_paidp�
 icu.wangchen.lyrics腕上歌词本	quick_app"wangchengzs*%astrobox-resource-icu-wangchen-lyrics213596aa:$media/mo-1798394689545-f9f10743.webpB1media/歌词本-AstroBox橙色唱片侧视版.jpgJ	歌词本J	快应用J歌RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmrw6b
 force_paidp�
 io.github.yoser_s.md_readerMD阅读	quick_app"yoser-s*vela-md-reader2ed23990:media/icon-512.pngBmedia/cover-3x2.pngJ阅读J文档JMDRxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmws5Zxmws541Zxmb11Zxmb11nfcp
+xmrw5xringZxmrw6Zxmws5Zxmws541Zxmb11Zxmb11nfcp�
+979858130239鱼跃	watchface"	JamClancy*astrobox-resource-97985813023922358b3e:media/icon.pngBmedia/cover.jpgJ动态表盘J钓鱼J游鱼J心率联动J天气J步数J分时配色RxiaomiZxmb10pp
