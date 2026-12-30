@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.hachimi.atlas.gungeon,挺进地牢,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-gungeon,e0b8aa2,media/icon.png,media/cover.webp,游戏;动作;地牢;弹幕;冒险;单机,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
