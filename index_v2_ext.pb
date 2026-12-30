@@ -1,4 +1,5 @@
- ܓw�QP|�MWpf�x�DC>���B+�_�����
+ ���;8
+�� k��z�x��؜Un��0��n	�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3834,10 +3835,6 @@ force_paidp�
 com.shatangju.play.frostball企鹅大战	quick_app"andros92*.astrobox-resource-com-shatangju-play-frostball2ab1ab6b:media/icon.pngBmedia/cover.pngJ体育J街机J对战RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 tilt_cursor手势控制canopus"Eternalovenn*astrobox-resource-tilt_cursor2641e5fd:media/1000108599.webpBmedia/1000108601.webpJcanopusJ	第三方J优化JchaosRxiaomiZxmb10pb
-force_paidp�
-com.xufrancisco.mail腕上邮箱	quick_app"33520276q-dotcom**astrobox-resource-com-kjsjksjsjaiwjjw-mail2b88b9bb:media/icon_1797256781636.pngBmedia/1000015867.pngJ电子邮件J电子邮箱J手表J手环J手表发邮件RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmws4Zxmws441Zxmws3Z
-xmws4xringZxmb9pZxmws5Zxmws541b
 force_paidp�
 com.whitebearovo.mario馬力歐兄弟	quick_app"whitebearovo*(astrobox-resource-com-whitebearovo-mario2dc0e7f9:media/icon.pngB2media/Gemini_Generated_Image_a91346db3f3bf2ca.webpJ遊戲J橫版J卷軸RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
@@ -4476,7 +4473,7 @@ force_paidp�
 xmrw5xringZxmrw6Zxmb9pZxmb10pZxmws3Zxmws441Z
 xmws4xringZxmws4Zxmws541Zxmws5b
 force_paidp�
-979868623375加州	watchface"yepan2695-web*california-watchface296d2437:media/头像.webpB:media/加州 · 两种数字。一种经典。-封面.webpJ指针表盘J月相J日期J息屏显示J加州RxiaomiZxmrw6b
+979868623375加州	watchface"yepan2695-web*california-watchface2d3406d1:media/头像.webpB:media/加州 · 两种数字。一种经典。-封面.webpJ指针表盘J月相J日期J息屏显示J加州RxiaomiZxmrw6b
 force_paidp�
 com.bantiaoyu.flipclock翻页时钟	quick_app"bantiaoyugu*(com.bantiaoyu.flipclock_AstroBox_Release212a661b:icon.pngB	cover.jpgJ翻页时钟J时钟J极简J工具J手环快应用J小米手环JVela快应用RxiaomiZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
 com.shatangju.play.birdshow史努比魔术秀	quick_app"andros92*-astrobox-resource-com-shatangju-play-birdshow2619030f:media/icon.pngBmedia/cover.pngJ解谜J迷宫J动作RxiaomiZxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmrw5Z
@@ -4790,4 +4787,8 @@ force_paidp�
 force_paidp�
 com.leshimeiwei.sanguosha三国	quick_app"leshimeiwei*%astrobox-resource-com-watch-sanguosha2fd2836f:media/icon.webpBmedia/cover.jpgJ游戏J三国J卡牌J策略J单机RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10pZxmb9pZxmws541Zxmws5b
+force_paidp�
+com.xufrancisco.mail腕上邮箱	quick_app"33520276q-dotcom**astrobox-resource-com-kjsjksjsjaiwjjw-mail21fcd66e:media/icon_1797256781636.pngBmedia/1000015867.pngJ电子邮件J电子邮箱J手表J手环J手表发邮件RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmws4Zxmws441Zxmws3Z
+xmws4xringZxmb9pZxmws5Zxmws541b
 force_paidp
