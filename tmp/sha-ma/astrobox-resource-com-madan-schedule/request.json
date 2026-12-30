@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.madan.schedule",
+  "base_entry_digest": "e047d196b3528a4d1b792622068ec11e8599003036583e65103c1a92b82edd0c",
+  "base_catalog_commit": "fd6a1c2cf81e114e3c36109257e5b46679562256",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "e6b30e3",
+    "build_time": "2026-12-23T17:10:09.024505400+08:00",
+    "build_user": "runneradmin"
+  }
+}
