@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.dreamqiu.atlas.motor,死亡摩托,other,Dreamqiucn,astrobox-resource-com-dreamqiu-atlas-motor,b7f54db,media/icon.webp,media/cover.webp,AtlasHub;游戏;动作,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
