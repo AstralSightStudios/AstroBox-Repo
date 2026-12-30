@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.hachimi.atlas.badpiggies,捣蛋猪,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-badpiggies,897cbb1,media/icon.png,media/cover.webp,游戏;益智;物理;拼装;解谜;单机;闯关;横竖屏,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
