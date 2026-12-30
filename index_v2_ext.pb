@@ -1,4 +1,4 @@
- ح-G����|����G��<Vs(����x��C"��
+ ��"iIOD�ڪ��XJ��8ZپAz��I��P�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4781,4 +4781,6 @@ force_paidp�
 com.linote.skyrunner霓虹天际跑者	quick_app"linote99*&astrobox-resource-com-linote-skyrunner22d34023:media/1000039137.webpBmedia/1000039138.webpJ跑酷J游戏J霓虹JkernRxiaomiZxmb10Zxmb10pZxmb11Zxmb9Zxmb9pp�
 com.linote.neondrift.kern霓虹漂移	quick_app"linote99*+astrobox-resource-com-linote-neondrift-kern2f440189:media/1000039112.webpBmedia/1000039111.webpJ赛车J游戏JkernJ霓虹RxiaomiZxmb10Zxmb10pZxmb11Zxmb9Zxmb9pp�
 madan_alert环间本地日程-通知模块canopus"Sha-ma*astrobox-resource-madan_alert2d40212c:media/icon-512.webpBmedia/cover-1200x800.pngJ日程J提醒J效率J工具J离线J本地提醒J时间管理JCanopusJ9 ProJ9J10J11J10 ProRxiaomiZxmb9pZxmb10pZxmb11Zxmb10Zxmb10nfcZxmb11nfcb
-force_paidp
+force_paidp�
+io.github.fovikhao2010.breakout星芽打砖块	quick_app"FovikHao-2010*1astrobox-resource-io-github-fovikhao2010-breakout29b0a818:media/icon.webpBmedia/cover-v16.webpJ游戏J休闲J付费J单机RxiaomiZxmrw6bpaidp�
+io.github.fovikhao2010.todo星芽待办	quick_app"FovikHao-2010*nailong-todo2b62e759:media/icon.webpBmedia/cover-v16.pngJ待办J清单J效率J离线RxiaomiZxmrw6p
