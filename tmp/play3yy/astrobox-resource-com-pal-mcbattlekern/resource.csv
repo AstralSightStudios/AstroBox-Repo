@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-com.pal.mcbattlekern,mc大乱斗,quick_app,play3yy,astrobox-resource-com-pal-mcbattlekern,3140240,media/MC大乱斗_应用图标_117.png,media/MC大乱斗_1.9.2_宣传图_3x2.webp,mc;kern;快应用,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,
+com.pal.mcbattlekern,mc大乱斗,quick_app,play3yy,astrobox-resource-com-pal-mcbattlekern,dd61df8,media/MC大乱斗_应用图标_117.png,media/MC大乱斗_1.9.2_宣传图_3x2.webp,mc;kern;快应用,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,
