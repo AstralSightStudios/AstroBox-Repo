@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.watch.sanguosha,三国完整版,quick_app,leshimeiwei,astrobox-resource-com-watch-sanguosha,3c40451,media/icon.webp,media/cover.jpg,游戏;三国;卡牌;策略;单机,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmws541;xmws5,force_paid
