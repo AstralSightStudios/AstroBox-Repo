@@ -1121,7 +1121,6 @@ com.test.kernpinball,霓虹弹球,quick_app,play3yy,astrobox-resource-com-test-k
 979803090101,PixelTank,watchface,sukuvisuallab,PixelTank,a3f6435,media/icon.png,media/cover.png,表盘;像素;鱼缸;动态,xiaomi,xmb10nfc;xmb9p,
 com.hachimi.atlas.brotato,土豆兄弟,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-brotato,8cea6fd,media/icon.png,media/土豆兄弟-窄白边版.png,游戏;动作;生存;射击;肉鸽;单机;自动攻击;装备搭配,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
 com.chenhai.pixelpond,像素鱼塘,quick_app,ch1297,astrobox-resource-com-chenhai-pixelpond,fd751c1,media/42518.png,media/42517.png,像素风;钓鱼;图鉴收集;水族箱;休闲养成,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
-979826215704,Re:Zero Q版便当,watchface,jimieguang-watchfaces,rezero-chibi-bento-wf,c171199,media/icon.png,media/cover.webp,动漫;二次元;ReZero;Q版;动态,xiaomi,xmb10p,
 icu.wangchen.lyrics,腕上歌词本,quick_app,wangchengzs,astrobox-resource-icu-wangchen-lyrics,13596aa,media/mo-1798394689545-f9f10743.webp,media/歌词本-AstroBox橙色唱片侧视版.jpg,歌词本;快应用;歌,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmrw6,force_paid
 io.github.yoser_s.md_reader,MD阅读,quick_app,yoser-s,vela-md-reader,ed23990,media/icon-512.png,media/cover-3x2.png,阅读;文档;MD,xiaomi,xmrw5;xmrw5xring;xmrw6;xmws5;xmws541;xmb11;xmb11nfc,
 979858130239,鱼跃,watchface,JamClancy,astrobox-resource-979858130239,33ecd8b,media/icon.png,media/cover.jpg,动态表盘;钓鱼;游鱼;心率联动;天气;步数;分时配色,xiaomi,xmb10p;xmb9p,
@@ -1173,3 +1172,4 @@ com.duskwood.warden,方块尸潮,quick_app,guoxinyangnb-png,astrobox-resource-co
 top.wdtngzs.watchcalc,WatchCalc,quick_app,MrJiaGe,astrobox-resource-top-wdtngzs-watchcalc,c70a9c4,media/logo.png,media/WatchCalc-advice.webp,实用工具;高等数学;计算器;方程;矩阵;函数;数学;CAS,xiaomi,xmrw6;xmrw5;xmrw5xring;xmb9p;xmb10p,force_paid
 xyz.bksystem.qjm,取件码Pro,quick_app,BKbkNB666,QUJIANMAPro,6afc930,media/icon.png,media/718132080832d0d813eca2237894952f.webp,快递;取件码;物流;取件;取件码Pro,xiaomi,xmrw5xring;xmws3;xmws4;xmb9p;xmb10p;xmb10;xmb9;xmws5,force_paid
 com.dreamqiu.atlas.solar,星球毁灭模拟器,other,Dreamqiucn,astrobox-resource-com-dreamqiu-atlas-solar,bd2e50e,media/icon.webp,media/cover.webp,AtlasHub;游戏;模拟,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
+979826215704,Re:Zero Q版便当,watchface,jimieguang-watchfaces,rezero-chibi-bento-wf,2a97846,media/icon.png,media/cover.webp,动漫;二次元;ReZero;Q版;动态,xiaomi,xmb10p,
