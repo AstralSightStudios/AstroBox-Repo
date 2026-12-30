@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-com.dreamqiu.atlas.solar,星球毁灭模拟器,other,Dreamqiucn,astrobox-resource-com-dreamqiu-atlas-solar,da9b252,media/icon.webp,media/cover.webp,AtlasHub;游戏;模拟,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
+com.dreamqiu.atlas.solar,星球毁灭模拟器,other,Dreamqiucn,astrobox-resource-com-dreamqiu-atlas-solar,bd2e50e,media/icon.webp,media/cover.webp,AtlasHub;游戏;模拟,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
