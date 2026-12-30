@@ -254,7 +254,6 @@ com.openblack.mahjong-next,麻将,quick_app,dm1366631,astrobox-resource-com-open
 com.reid.Pomodoro,Pomodoro,quick_app,ReidPu,astrobox-resource-com-reid-pomodoro,540b2f2,media/logo.png,media/pomodoro_cover_flow_master.jpg,番茄钟;专注;自我提升,xiaomi,xmws3;xmws4,
 com.cahkcs.toxun,传输助手,quick_app,cahkcs,MapWire,3f7d828,media/logo.png,media/chuanshuzhushou_cover_1200x800.jpg,传输;通讯;九号电动车;工具,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
 979891213390,拾光,watchface,Sakurakilove,astrobox-resource-979891213390,162fc17,media/27720.png,media/27753.jpg,图标;主题;表盘,xiaomi,xmrw6,force_paid
-com.cycle.vela,经期追踪,quick_app,NengGanHui,cycle-vela,f85d9cb,media/logo.png,media/toutu_compressed.png,经期管理;经期预测;女性健康,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11nfc;xmb11;xmb9;xmb9p,
 979870552520,「汐」- 相册表盘,watchface,shantuskat,astrobox-resource-979870552520,f031d8f,media/画板 71.png,media/头图.png,相册;自定义;机能;科技;汐;照片,xiaomi,xmb10p;xmb9p,force_paid
 979887519328,耐克PRO（样式2）,watchface,Hobjl-lian,astrobox-resource-979887519328,8b99030,media/icon.png,media/cover.png,Hobjl;表盘;小米手环;运动,xiaomi,xmb9p;xmb10p,force_paid
 com.komoridev.tankturmoil,坦克动荡,quick_app,KomoriDev,kovela-tankturmoil,7c2eac7,media/icon.png,media/cover.png,游戏;娱乐;趣味,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
@@ -936,7 +935,7 @@ com.komoridev.minicraft,Minicraft,quick_app,KomoriDev,kovela-minicraft,aea0922,m
 979849519035,腕上生花 pro,watchface,mechanic42d-alt,astrobox-resource-979849519035,ee8450f,media/04-笔迹录制-黑底.png,media/腕上生花Pro-烟花净版-横版.jpg,绘画表盘;笔迹回放;互动表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p;xmb10p;xmb9;xmrw6,force_paid
 979873402976,余像 · 随机恐怖表盘,watchface,corlanri,astrobox-resource-979873402976,9048ec2,media/01-图标.png,media/02-封面.webp,恐怖;惊悚;暗黑;动态;随机;悬疑;极简;<__NSFW__>,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,
 com.jpf.wrist.schoolcrossing,放学过街,quick_app,jip79078-hash,school-crossing-astrobox,ad83e5d,media/icon.png,media/cover.jpg,游戏;休闲;街机;无尽,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
-top.zhsdev.ringchat,环聊,quick_app,ZIserver,ringchat,b43d44e,media/icon-final.png,media/环聊.webp,交流;AstroLink;蓝牙;Canopus;中继传输;美观;免费;环间交流;环聊,xiaomi,xmb9;xmb11nfc;xmb11;xmb10nfc;xmb10;xmb10p;xmb9p,
+top.zhsdev.ringchat,环聊,quick_app,ZIserver,ringchat,cf220e8,media/icon-final.png,media/环聊.webp,交流;AstroLink;蓝牙;Canopus;中继传输;美观;免费;环间交流;环聊,xiaomi,xmb9;xmb11nfc;xmb11;xmb10nfc;xmb10;xmb10p;xmb9p,
 979854087059,潮汐 · TIDE,watchface,onetwotheregogo-dot,astrobox-resource-979854087059,40e77d7,media/icon-1024.webp,media/cover.png,液态玻璃;多配色;电量联动,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,
 979839591204,星轨回环,watchface,mechanic42d-alt,astrobox-resource-979839591204,7de2e68,media/icon.png,media/cover.jpg,渐变;数字表盘;运动数据,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 com.tzh.starjournal,星绪,quick_app,Tan1103,astrobox-resource-com-tzh-starjournal,07d7973,media/icon.png,media/cover.webp,心情日记;离线;小米手环,xiaomi,xmb10p,
@@ -1009,8 +1008,6 @@ pastel-glass,渐变柔光玻璃,res_pack,linkshu-hub,metalglass-xiaomivela-links
 979800078901,绯色印记,watchface,mechanic42d-alt,astrobox-resource-979800078901,8a99594,media/icon.png,media/cover.jpg,蝴蝶结;织绳;磨砂质感;圆角数字;柔和色系;四色可选;多样式;日期;息屏显示;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979812872195,星愿轨迹,watchface,mechanic42d-alt,astrobox-resource-979812872195,37b68ef,media/icon.png,media/cover.jpg,动态表盘;星座;弯月;星光;粉紫;星空;珠光数字;日期;息屏显示;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979814178084,午夜追踪·特工,watchface,mechanic42d-alt,astrobox-resource-979814178084,f75d4dc,media/icon.png,media/cover.jpg,动态表盘;特工;追逐;探照灯;奔跑;夜景;红领带;日期;息屏显示;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
-com.tuohai.fruitcatch,MC接接乐,quick_app,guoxinyangnb-png,astrobox-resource-com-tuohai-fruitcatch,797f393,media/11818.png,media/11905.jpg,mc;我的世界;休闲,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmws4;xmws5,force_paid
-com.hz12863.poemhigh,高中古诗词,quick_app,hz12863,astrobox-resource-com-hz12863-poemhigh,b4acf33,media/icon.png,media/cover.jpg,古诗词;高中;语文;学习;离线,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmrw6,
 com.shatangju.play.skyforge,方块射手,quick_app,andros92,astrobox-resource-com-shatangju-play-skyforge,fe032ba,media/icon.png,media/cover.png,射击;方块;消除,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
 979874172183,原生MC,watchface,cahkcs,yuashengmc,62dee3d,media/mc_icon_circle_128.png,media/promo_3x2_pixel_v203.png,沙盒;像素;联机;创造;生存;开放世界,xiaomi,xmb10;xmb11;xmb10nfc;xmb10p;xmb11nfc;xmb9;xmb9p;xmrw6;xmws4,force_paid
 com.madan.schedule,环间本地日程,quick_app,Sha-ma,astrobox-resource-com-madan-schedule,332649b,media/icon-512.webp,media/cover-1200x800.png,日程;提醒;效率;工具;离线;本地提醒;时间管理;Canopus;小米手环10Pro;小米手环 9Pro,xiaomi,xmb9p;xmb10p;xmb11;xmb11nfc;xmb10;xmb10nfc,force_paid
@@ -1069,10 +1066,9 @@ com.migulu.zelda.la,塞尔达传说 织梦岛,quick_app,hdhdhdhdh1551,astrobox-r
 com.naoh.velarps,猜拳,quick_app,CHEN-EXE,astrobox-resource-com-naoh-velarps,fb6ff6c,media/icon.png,media/15.png,猜拳;石头剪刀布;游戏;休闲,xiaomi,xmb9p;xmb10p,force_paid
 nexio_alert,Nexio_Alert,canopus,Alittlejelly,Nexio_Alert,ca1b975,media/画板 2.png,media/画板 1.png,Nexio;课表;通知;Canopus,xiaomi,xmb10p;xmb11;xmb11nfc;xmb10nfc;xmb10;xmb9p,force_paid
 com.shatangju.play.korokit,骰子迷城,quick_app,andros92,astrobox-resource-com-shatangju-play-korokit,f86a640,media/icon.png,media/cover.png,骰子;迷宫;解谜,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
-com.linote.authenticator,腕上保险箱,quick_app,linote99,astrobox-resource-com-linote-authenticator,edd5180,media/1000037894.png,media/1000038678.png,验证;工具;密码;备忘录;小说;相册;漫画;图片;视频;电子书,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10p;xmb10nfc;xmb11;xmb9;xmb11nfc;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,paid
 979816930101,深渊圣咏,watchface,owhileo,astrobox-resource-979816930101,65ab19b,media/icon.png,media/cover.webp,明日方舟;克莱门莎;动态;昼夜;息屏显示;二次元;免费,xiaomi,xmb10p;xmb9p;xmrw5;xmrw6,
 979831960535,致敬飞跃动态,watchface,xianshengxingge-watchface,leap,e820f61,media/icon.webp,media/cover.png,动效;数字;赛车,xiaomi,xmb10;xmrw5;xmb11;xmws5;xmb10nfc;xmb11nfc,
-com.lingxi.pickupcodes,取件码,quick_app,lingxi-x,xiaomi-band-pickupcodes,25d6613,media/icon-192x192.png,media/cover-1200x800.png,快递;取件;快应用,xiaomi,xmb11;xmb11nfc,
+com.lingxi.pickupcodes,取件码,quick_app,lingxi-x,xiaomi-band-pickupcodes,1c04004,media/icon-192x192.png,media/cover-1200x800.png,快递;取件;快应用,xiaomi,xmb11nfc;xmb11,
 com.ashafizullah.klikband,KlikBand,quick_app,ashafizullah,astrobox-resource-com.ashafizullah.klikband,6d0dbe3,icon.png,cover.png,伊斯兰;穆斯林;礼拜时间;赞珠;伊斯兰历;实用工具;免费;离线;开源;Islam;Muslim;Prayer Times;Sholat,xiaomi,xmb9;xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmrw5;xmrw5xring;xmrw6;xmws3;xmws4;xmws441;xmws4xring;xmws5;xmws541,
 979895752930,余温,watchface,HavenMark,astrobox-resource-979895752930,1fe10d8,media/00_图标_余温.webp,media/01_主图_余温.webp,动态;星球;高级;极简,xiaomi,xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
 com.andred.dancingline,跳舞的线,quick_app,andred-1,astrobox-resource-com-andred-dancingline,a5e0175,media/1000042187.png,media/1000042196.webp,跳舞的线;跳舞;游戏,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb11;xmb10p;xmb10nfc;xmb11nfc;xmb9;xmb9p,force_paid
@@ -1086,12 +1082,11 @@ com.shatangju.play.clockout,保住饭碗,quick_app,andros92,astrobox-resource-co
 979825130046,环中表,watchface,mechanic42d-alt,astrobox-resource-979825130046,43a3d91,media/icon.png,media/cover.jpg,手表模拟;互动表盘;数字表盘;指针表盘;表带切换;蜂窝菜单;月相;运动三环;自定义,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 com.shatangju.play.greenshift,割草机,quick_app,andros92,astrobox-resource-com-shatangju-play-greenshift,4646aa5,media/icon.png,media/cover.png,割草;路线;规划,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
 979813159354,登山赛车,watchface,Weal445,astrobox-resource-979813159354,92e1137,media/登山赛车-透明底.webp,media/登山赛车-宣传图.png,登山赛车;表盘游戏;赛车;休闲,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
-kern,Kern,canopus,SXM081115,astrobox-resource-kern,cdffeba,media/icon.webp,media/cover.webp,Kern;游戏引擎;原生游戏,xiaomi,xmb10;xmb10nfc;xmb10p;xmb9p;xmb11;xmb11nfc,force_paid
-com.kern.demo,Kern测试,quick_app,SXM081115,astrobox-resource-com-kern-demo,21ac759,media/icon.webp,media/cover.webp,Kern;Kern测试;手环跑分;性能测试,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,
-com.kern.tide,潮灯,quick_app,SXM081115,astrobox-resource-com-kern-tide,93558c3,media/icon.webp,media/cover.webp,潮灯;3D;原生游戏;Kern,xiaomi,xmb10p;xmb11;xmb11nfc;xmb9p;xmb10;xmb10nfc,
-com.sxm.kern.starkeys,星键,quick_app,SXM081115,astrobox-resource-com-sxm-kern-starkeys,25d0d72,media/icon.webp,media/cover.webp,音游;Kern;音键;音乐,xiaomi,xmb10p;xmb11;xmb11nfc;xmb9p;xmb10;xmb10nfc,
-com.sxm.kern.dive,深海突围,quick_app,SXM081115,astrobox-resource-com-sxm-kern-dive,2b049fe,media/icon.webp,media/cover.webp,Kern;Dive;深海突围;原生游戏,xiaomi,xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb10,force_paid
-com.sxm.kern.skybound,云际航线,quick_app,SXM081115,astrobox-resource-com-sxm-kern-skybound,3a1c282,media/icon.webp,media/cover.webp,Kern;3D;原生游戏;云际航线,xiaomi,xmb10p;xmb11;xmb11nfc;xmb9p;xmb10;xmb10nfc,force_paid
+com.kern.demo,Kern测试,quick_app,SXM081115,astrobox-resource-com-kern-demo,463fa78,media/icon.webp,media/cover.webp,Kern;Kern测试;手环跑分;性能测试,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,
+com.kern.tide,潮灯,quick_app,SXM081115,astrobox-resource-com-kern-tide,8261506,media/icon.webp,media/cover.webp,潮灯;3D;原生游戏;Kern,xiaomi,xmb10p;xmb11;xmb11nfc;xmb9p;xmb10;xmb10nfc,
+com.sxm.kern.starkeys,星键,quick_app,SXM081115,astrobox-resource-com-sxm-kern-starkeys,75d43bc,media/icon.webp,media/cover.webp,音游;Kern;音键;音乐,xiaomi,xmb10p;xmb11;xmb11nfc;xmb9p;xmb10;xmb10nfc,
+com.sxm.kern.dive,深海突围,quick_app,SXM081115,astrobox-resource-com-sxm-kern-dive,2802013,media/icon.webp,media/cover.webp,Kern;Dive;深海突围;原生游戏,xiaomi,xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb10,force_paid
+com.sxm.kern.skybound,云际航线,quick_app,SXM081115,astrobox-resource-com-sxm-kern-skybound,2704a66,media/icon.webp,media/cover.webp,Kern;3D;原生游戏;云际航线,xiaomi,xmb10p;xmb11;xmb11nfc;xmb9p;xmb10;xmb10nfc,force_paid
 com.naoh.bandclass.classschedule,BandClass,quick_app,CHEN-EXE,BandClass_Astrobox,edfedfd,media/容器 14 (2).png,media/幻灯片 4_3 - 2.png,小米手环9Pro;课程表;BandClass;倒计时;小米手环10Pro;红米手表5;红米手表6,xiaomi,xmrw5;xmrw6;xmb10nfc;xmb10;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4;xmws5,
 com.kjsjksjsjaiwjjw.video,米环相册,quick_app,33520276q-dotcom,astrobox-resource-com-kjsjksjsjaiwjjw-video,c9733eb,media/icon_1794060854995.png,media/mi-album-cover_v7_1200x800 (1).png,视频;相册;手表;手环;图片,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb9p;xmb10p;xmws3;xmws441;xmws4xring;xmws4;xmws541;xmws5,force_paid
 bc_notify,bc_notify,canopus,CHEN-EXE,astrobox-resource-bc_notify,26ea082,media/logo (2).png,media/bcnor0.png,通知提醒;课程表;小米手环9Pro;小米手环10Pro,xiaomi,xmb9p;xmb10p,
@@ -1125,3 +1120,23 @@ com.leshi.fumiao.watch6,欢乐斗地主,quick_app,leshimeiwei,astrobox-resource-
 com.lsmw.roulette,恶魔轮盘赌,quick_app,leshimeiwei,astrobox-resource-com-lsmw-roulette,44ffb21,media/icon.png,media/cover.jpg,单机;策略;回合制;惊悚;<__NSFW__>;<__NSFW_NO_BLUR__>,xiaomi,xmrw6;xmrw5;xmrw5xring;xmb10p;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
 top.wdtngzs.watchcalc,WatchCalc,quick_app,MrJiaGe,astrobox-resource-top-wdtngzs-watchcalc,d52fcf1,media/logo.png,media/WatchCalc-advice.webp,实用工具;高等数学;计算器;方程;矩阵;函数;数学;CAS,xiaomi,xmrw6;xmrw5;xmrw5xring;xmb9p;xmb10p,force_paid
 com.rix19.betacloud.transporter,BC. Transporter,quick_app,Rixolino,BCTransporterWatch,dc70482,media/105014.webp,media/105291.png,transport;trains;bus;timetable;travel,xiaomi,xmws5,
+kern,Kern,canopus,SXM081115,astrobox-resource-kern,ae084af,media/icon.webp,media/cover.webp,Kern;游戏引擎;原生游戏,xiaomi,xmb10;xmb10nfc;xmb10p;xmb9p;xmb11;xmb11nfc,
+com.bantiaoyu.gobblet,套娃井字棋,quick_app,bantiaoyugu,com.bantiaoyu.gobblet_AstroBox_Release,ea70413,icon.png,cover.jpg,套娃井字棋;井字棋;益智;棋类;策略;手环游戏;单机;小米手环;Vela快应用,xiaomi,xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc,
+com.bantiaoyu.darkdeck,暗牌迷途,quick_app,bantiaoyugu,astrobox-resource-com-bantiaoyu-darkdeck,d87c238,media/icon.png,media/cover.jpg,卡牌;肉鸽;地牢;单机;手环;快应用,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
+com.hz12863.poemhigh,高中古诗词,quick_app,hz12863,astrobox-resource-com-hz12863-poemhigh,0d11dd9,media/icon.png,media/cover.jpg,古诗词;高中;语文;学习;离线,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmrw6;xmb9;,
+com.linote.authenticator,腕上保险箱,quick_app,linote99,astrobox-resource-com-linote-authenticator,c2c5b14,media/1000037894.png,media/1000038961.png,验证;工具;密码;备忘录;小说;相册;漫画;图片;视频;电子书,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10p;xmb10nfc;xmb11;xmb9;xmb11nfc;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,paid
+com.tuohai.fruitcatch,MC接接乐,quick_app,guoxinyangnb-png,astrobox-resource-com-tuohai-fruitcatch,ccb5f1b,media/11818.png,media/11905.jpg,mc;我的世界;休闲,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmws4;xmws5,force_paid
+com.test.kernpinball,霓虹弹球,quick_app,play3yy,astrobox-resource-com-test-kernpinball,0927cd3,media/1798551789308.webp,media/1798550972593.png,kern;弹球;快应用;fixnd,xiaomi,xmb10nfc;xmb10;xmb10p;xmb9p;xmb11;xmb11nfc,
+979829500371,星期弧,watchface,JamClancy,astrobox-resource-979829500371,46f6f84,media/icon.png,media/cover.jpg,数字表盘;大数字;环绕星期;电量百分比;红黑;24小时制;息屏显示,xiaomi,xmb10p,
+979803090101,PixelTank,watchface,sukuvisuallab,PixelTank,a3f6435,media/icon.png,media/cover.png,表盘;像素;鱼缸;动态,xiaomi,xmb10nfc;xmb9p,
+com.hachimi.atlas.brotato,土豆兄弟,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-brotato,5505b6b,media/icon.png,media/cover.png,游戏;动作;生存;射击;肉鸽;单机;自动攻击;装备搭配,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
+com.chenhai.pixelpond,像素鱼塘,quick_app,ch1297,astrobox-resource-com-chenhai-pixelpond,fd751c1,media/42518.png,media/42517.png,像素风;钓鱼;图鉴收集;水族箱;休闲养成,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
+979826215704,Re:Zero Q版便当,watchface,jimieguang-watchfaces,rezero-chibi-bento-wf,c171199,media/icon.png,media/cover.webp,动漫;二次元;ReZero;Q版;动态,xiaomi,xmb10p,
+icu.wangchen.lyrics,腕上歌词本,quick_app,wangchengzs,astrobox-resource-icu-wangchen-lyrics,13596aa,media/mo-1798394689545-f9f10743.webp,media/歌词本-AstroBox橙色唱片侧视版.jpg,歌词本;快应用;歌,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmrw6,force_paid
+io.github.yoser_s.md_reader,MD阅读,quick_app,yoser-s,vela-md-reader,ed23990,media/icon-512.png,media/cover-3x2.png,阅读;文档;MD,xiaomi,xmrw5;xmrw5xring;xmrw6;xmws5;xmws541;xmb11;xmb11nfc,
+979858130239,鱼跃,watchface,JamClancy,astrobox-resource-979858130239,2358b3e,media/icon.png,media/cover.jpg,动态表盘;钓鱼;游鱼;心率联动;天气;步数;分时配色,xiaomi,xmb10p,
+979826221110,Re:Zero 双子霓虹,watchface,jimieguang-watchfaces,rezero-twin-neon-wf,b678596,media/icon.png,media/cover.webp,动漫;二次元;ReZero;霓虹;动态,xiaomi,xmb10p,
+com.gushang.wuyiba,吴一把,quick_app,gs0910x,astrobox-resource-com-gushang-wuyiba,b88745c,media/图标.png,media/封面.png,休闲;回合制;游戏;策略,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmb11;xmb10;xmb10nfc;xmb9;xmb11nfc,force_paid
+com.test.kernvampire,吸血鬼幸存者,quick_app,play3yy,astrobox-resource-com-test-kernvampire,4712beb,media/1798559151146.png,media/1798558208028.webp,吸血鬼幸存者;kern;肉鸽;fixnd,xiaomi,xmb10;xmb10nfc;xmb11;xmb10p;xmb11nfc;xmb9p,force_paid
+com.leshimeiwei.realfleet,真实海战棋,quick_app,leshimeiwei,astrobox-resource-com-leshimeiwei-realfleet,c893cf2,media/icon.webp,media/approved_cover.jpg,游戏;策略;棋类;单机,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmws541;xmws5,force_paid
+com.cycle.vela,经期追踪,quick_app,NengGanHui,cycle-vela,b64a1ec,media/logo.png,media/toutu_compressed.png,经期管理;经期预测;女性健康,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11nfc;xmb11;xmb9;xmb9p,
