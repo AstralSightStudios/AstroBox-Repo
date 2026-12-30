@@ -1,4 +1,4 @@
- �c�;NQ���gL��"م���M�yJ:�i�'�
+ ��$�✀���=34�xwx��O�G�<�f�Ţ2�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4787,4 +4787,7 @@ force_paidp�
 com.hachimi.atlas.shapez异形工厂other"XuebaoHachimi**astrobox-resource-com-hachimi-atlas-shapez25a3651c:media/icon.pngBmedia/cover.webpJ游戏J模拟J工厂J	自动化J解谜J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
 force_paidp�
 com.chenhai.fogpost雾港来信	quick_app"ch1297*%astrobox-resource-com-chenhai-fogpost29d5571b:media/42550.pngBmedia/42592.pngJ	像素风J剧情解谜J模拟经营J海岛探索J休闲游戏RxiaomiZxmb9Zxmb11nfcZxmb11Zxmb10pZxmb10nfcZxmb10Zxmb9pb
+force_paidp�
+com.leshimeiwei.sanguosha三国	quick_app"leshimeiwei*%astrobox-resource-com-watch-sanguosha2fd2836f:media/icon.webpBmedia/cover.jpgJ游戏J三国J卡牌J策略J单机RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10pZxmb9pZxmws541Zxmws5b
 force_paidp
