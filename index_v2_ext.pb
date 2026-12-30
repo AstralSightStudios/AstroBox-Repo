@@ -1,4 +1,4 @@
- c�:�;��P1xH�#��+Q�t��>�	ğ�І�+�
+ �2���N��^��29Ș��Рõ�2�ov�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3674,10 +3674,7 @@ force_paidp�
 com.shatangju.play.cookiewheel饼干工坊	quick_app"andros92*0astrobox-resource-com-shatangju-play-cookiewheel261e0bdf:media/icon.pngBmedia/cover.pngJ饼干J拼图J消除RxiaomiZxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmrw5Z
 xmrw5xringZxmrw6p�
 979802658995Surf	watchface"skdkzzx*surf-bandface2c772dfd:media/icon_512x512.pngBmedia/Surf-AstroBox-cover.jpgJsurfJ冲浪J休闲J	排行榜RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11nfcZxmb11b
-force_paidp�
-979814672031机械键帽	watchface"
-jianding24*astrobox-resource-9798146720312eb231cb:media/icon.pngBmedia/astrobox-cover.jpgJ表盘J机械键帽J交互RxiaomiZxmb9Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmrw6Zxmws4Z
-xmws4xringZxmws441Zxmws541Zxmws5p�
+force_paidp�
 com.shatangju.retrodrilldown钻地小子	quick_app"andros92*.astrobox-resource-com-shatangju-retrodrilldown2ccd1461:media/icon.pngBmedia/cover.pngJ动作J钻地J街机RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 com.shatangju.retroalphafight街头霸王ZERO	quick_app"andros92*/astrobox-resource-com-shatangju-retroalphafight2c1d0a6c:media/icon.pngBmedia/cover.pngJ格斗J街机J动作RxiaomiZxmrw5Z
@@ -4684,4 +4681,7 @@ xmrw5xringZxmrw5Zxmrw6Zxmws5Zxmws4Z
 xmws4xringp�
 com.dreamqiu.atlas.shelter辐射避难所other"
 Dreamqiucn*,astrobox-resource-com-dreamqiu-atlas-shelter2f106e63:media/icon.pngBmedia/cover.webpJAtlasHubJ游戏J模拟RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
-force_paidp
+force_paidp�
+979814672031机械键帽	watchface"
+jianding24*astrobox-resource-9798146720312dee1d29:media/icon.pngBmedia/astrobox-cover.jpgJ阿呜J表盘J机械键帽J交互RxiaomiZxmb9Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmrw6Zxmws4Z
+xmws4xringZxmws441Zxmws541Zxmws5p
