@@ -20,8 +20,12 @@ jobs:
       github.event.workflow_run.event == 'pull_request'
     runs-on: ubuntu-latest
     # 删除申请串行处理，避免两个删除 PR 同时改同一行目录。
+    # 默认的 queue: single 在并发组里只保留 1 个 pending，新 run 会取消旧的
+    # pending（cancel-in-progress: false 只保护运行中的 run），批量删除时会有
+    # 部分 PR 被静默丢弃；queue: max 让所有待处理事件排队串行执行。
     concurrency:
       group: resource-delete-apply
+      queue: max
       cancel-in-progress: false
     permissions:
       contents: write
