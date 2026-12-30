@@ -1,4 +1,5 @@
- �5���⠪�b�w��m������k��g�F�!�
+ >(�����l��iF
+/}|k��S�(����
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4727,4 +4728,10 @@ force_paidp�
 com.hachimi.atlas.skisafari滑雪大冒险other"XuebaoHachimi*-astrobox-resource-com-hachimi-atlas-skisafari2db76572:media/icon.pngBmedia/cover.webpJ游戏J动作J滑雪J跑酷J横屏J单机J竞速J挑战RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
 force_paidp�
 com.hachimi.atlas.snakebattle贪吃蛇大作战other"XuebaoHachimi*/astrobox-resource-com-hachimi-atlas-snakebattle2e6d3f69:media/icon.pngBmedia/cover.webpJ游戏J休闲J	贪吃蛇J竞技J单机J限时挑战J皮肤J	横竖屏RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp�
+com.hachimi.atlas.sts1杀戮尖塔other"XuebaoHachimi*(astrobox-resource-com-hachimi-atlas-sts1220ec851:media/icon.pngBmedia/cover.webpJ游戏J卡牌J策略J牌组构筑J	回合制J肉鸽J单机J爬塔RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp�
+com.hachimi.atlas.sts2杀戮尖塔2other"XuebaoHachimi*(astrobox-resource-com-hachimi-atlas-sts221064d4c:media/icon.pngBmedia/cover.webpJ游戏J卡牌J策略J牌组构筑J	回合制J肉鸽J单机J爬塔RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp�
+com.hachimi.atlas.cuttherope	割绳子other"XuebaoHachimi*.astrobox-resource-com-hachimi-atlas-cuttherope24a41a30:media/icon.pngBmedia/cover.webpJ游戏J益智J物理J解谜J闯关J休闲J单机J收集RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
 force_paidp
