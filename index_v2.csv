@@ -999,7 +999,6 @@ pastel-glass,渐变柔光玻璃,res_pack,linkshu-hub,metalglass-xiaomivela-links
 979814178084,午夜追踪·特工,watchface,mechanic42d-alt,astrobox-resource-979814178084,f75d4dc,media/icon.png,media/cover.jpg,动态表盘;特工;追逐;探照灯;奔跑;夜景;红领带;日期;息屏显示;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 com.shatangju.play.skyforge,方块射手,quick_app,andros92,astrobox-resource-com-shatangju-play-skyforge,fe032ba,media/icon.png,media/cover.png,射击;方块;消除,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
 979874172183,原生MC,watchface,cahkcs,yuashengmc,62dee3d,media/mc_icon_circle_128.png,media/promo_3x2_pixel_v203.png,沙盒;像素;联机;创造;生存;开放世界,xiaomi,xmb10;xmb11;xmb10nfc;xmb10p;xmb11nfc;xmb9;xmb9p;xmrw6;xmws4,force_paid
-com.madan.schedule,环间本地日程,quick_app,Sha-ma,astrobox-resource-com-madan-schedule,332649b,media/icon-512.webp,media/cover-1200x800.png,日程;提醒;效率;工具;离线;本地提醒;时间管理;Canopus;小米手环10Pro;小米手环 9Pro,xiaomi,xmb9p;xmb10p;xmb11;xmb11nfc;xmb10;xmb10nfc,force_paid
 com.migulu.kimikanojo,君与彼女与彼女之恋,quick_app,YHY110926,astrobox-resource-com-migulu-kimikanojo,e2d1a73,media/圆形封面-新字-书法.webp,media/君与彼女-标题背景-3x2-带标题-书法字体-大字.webp,gal;视觉小说;彼女,xiaomi,xmrw5;xmb10p;xmrw6;xmb9p,force_paid
 com.meihualu.lianyu,恋狱～月狂病～,quick_app,YHY110926,11116,5edcca7,media/恋狱-快应用图标-chibi-512.webp,media/恋狱-3比2封面-1800x1200-简洁版 (1).webp,移植;gal;美少女,xiaomi,xmb9p;xmb10p;xmrw5;xmrw6,force_paid
 979833911378,WLAN模块,watchface,rain123454,astrobox-resource-979833911378,1c30f30,media/11914.webp,media/11922.png,WLAN;模块;s5,xiaomi,xmws5,
@@ -1187,3 +1186,4 @@ com.xufrancisco.mail,腕上邮箱,quick_app,33520276q-dotcom,astrobox-resource-c
 io.github.fovikhao2010.nearlink,星芽近连,quick_app,FovikHao-2010,astrobox-resource-io-github-fovikhao2010-nearlink,166e08b,media/icon.png,media/cover-v16.png,蓝牙;对战;星芽;聊天,xiaomi,xmrw6,
 io.github.fovikhao2010.chat,星芽聊天,quick_app,FovikHao-2010,astrobox-resource-io-github-fovikhao2010-chat,da8e103,media/icon.webp,media/cover-v16.png,AI聊天;手表应用;星芽,xiaomi,xmrw6,paid
 io.github.fovikhao2010.stack,星芽叠叠消,quick_app,FovikHao-2010,astrobox-resource-io-github-fovikhao2010-stack,1f07256,media/icon.webp,media/cover-v16.png,游戏;消除;益智;休闲,xiaomi,xmrw6,paid
+com.madan.schedule,环间本地日程,quick_app,Sha-ma,astrobox-resource-com-madan-schedule,4820b57,media/icon-512.webp,media/cover-1200x800.png,日程;提醒;效率;工具;离线;本地提醒;时间管理;Canopus;小米手环10Pro;小米手环 9Pro;小米手环 10;小米手环11,xiaomi,xmb9p;xmb10p;xmb11;xmb11nfc;xmb10;xmb10nfc,force_paid
