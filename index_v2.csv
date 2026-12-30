@@ -1083,7 +1083,6 @@ com.kern.demo,Kern测试,quick_app,SXM081115,astrobox-resource-com-kern-demo,463
 com.kern.tide,潮灯,quick_app,SXM081115,astrobox-resource-com-kern-tide,8261506,media/icon.webp,media/cover.webp,潮灯;3D;原生游戏;Kern,xiaomi,xmb10p;xmb11;xmb11nfc;xmb9p;xmb10;xmb10nfc,
 com.sxm.kern.starkeys,星键,quick_app,SXM081115,astrobox-resource-com-sxm-kern-starkeys,75d43bc,media/icon.webp,media/cover.webp,音游;Kern;音键;音乐,xiaomi,xmb10p;xmb11;xmb11nfc;xmb9p;xmb10;xmb10nfc,
 com.sxm.kern.dive,深海突围,quick_app,SXM081115,astrobox-resource-com-sxm-kern-dive,2802013,media/icon.webp,media/cover.webp,Kern;Dive;深海突围;原生游戏,xiaomi,xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb10,force_paid
-com.sxm.kern.skybound,云际航线,quick_app,SXM081115,astrobox-resource-com-sxm-kern-skybound,2704a66,media/icon.webp,media/cover.webp,Kern;3D;原生游戏;云际航线,xiaomi,xmb10p;xmb11;xmb11nfc;xmb9p;xmb10;xmb10nfc,force_paid
 com.kjsjksjsjaiwjjw.video,米环相册,quick_app,33520276q-dotcom,astrobox-resource-com-kjsjksjsjaiwjjw-video,c9733eb,media/icon_1794060854995.png,media/mi-album-cover_v7_1200x800 (1).png,视频;相册;手表;手环;图片,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb9p;xmb10p;xmws3;xmws441;xmws4xring;xmws4;xmws541;xmws5,force_paid
 979868623375,加州,watchface,yepan2695-web,california-watchface,96d2437,media/头像.webp,media/加州 · 两种数字。一种经典。-封面.webp,指针表盘;月相;日期;息屏显示;加州,xiaomi,xmrw6,force_paid
 com.bantiaoyu.flipclock,翻页时钟,quick_app,bantiaoyugu,com.bantiaoyu.flipclock_AstroBox_Release,12a661b,icon.png,cover.jpg,翻页时钟;时钟;极简;工具;手环快应用;小米手环;Vela快应用,xiaomi,xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc,
@@ -1168,3 +1167,4 @@ com.hachimi.atlas.badpiggies,捣蛋猪,other,XuebaoHachimi,astrobox-resource-com
 com.hachimi.atlas.fruitninja,水果忍者,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-fruitninja,549f48b,media/icon.png,media/cover.webp,游戏;休闲;动作;切水果;街机;连击;单机;横竖屏,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
 com.youlinself.wristling,腕上精灵,quick_app,youlinself,SpriteOnTheWrist-Releases,0f6044d,media/腕上精灵_D版高清图标_192.png,media/腕上精灵_D版高清封面_1200x800.webp,精灵养成;挂机类;任务,xiaomi,xmb9;xmws4,
 madan_alert,环间本地日程-通知模块,canopus,Sha-ma,astrobox-resource-madan_alert,c6a8877,media/icon-512.webp,media/cover-1200x800.png,日程;提醒;效率;工具;离线;本地提醒;时间管理;Canopus;9 Pro;9;10;11;10 Pro,xiaomi,xmb9p;xmb10p;xmb11;xmb10;xmb10nfc;xmb11nfc,force_paid
+com.sxm.kern.skybound,云际航线,quick_app,SXM081115,astrobox-resource-com-sxm-kern-skybound,ef07773,media/icon.webp,media/cover.webp,Kern;3D;原生游戏;云际航线,xiaomi,xmb10p;xmb11;xmb11nfc;xmb9p;xmb10;xmb10nfc,force_paid
