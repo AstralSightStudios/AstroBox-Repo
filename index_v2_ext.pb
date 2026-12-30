@@ -1,5 +1,5 @@
- >(�����l��iF
-/}|k��S�(����
+ �
+�D��Y�������T���VȥEi�Uf�۞�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4734,4 +4734,12 @@ force_paidp�
 com.hachimi.atlas.sts2杀戮尖塔2other"XuebaoHachimi*(astrobox-resource-com-hachimi-atlas-sts221064d4c:media/icon.pngBmedia/cover.webpJ游戏J卡牌J策略J牌组构筑J	回合制J肉鸽J单机J爬塔RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
 force_paidp�
 com.hachimi.atlas.cuttherope	割绳子other"XuebaoHachimi*.astrobox-resource-com-hachimi-atlas-cuttherope24a41a30:media/icon.pngBmedia/cover.webpJ游戏J益智J物理J解谜J闯关J休闲J单机J收集RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
-force_paidp
+force_paidp�
+com.hachimi.atlas.nso主播女孩重度依赖other"XuebaoHachimi*'astrobox-resource-com-hachimi-atlas-nso2c1cad9f:media/icon.pngBmedia/cover.webpJ游戏J模拟J剧情J养成J	多结局J像素J单机J直播RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp�
+com.hachimi.atlas.badpiggies	捣蛋猪other"XuebaoHachimi*.astrobox-resource-com-hachimi-atlas-badpiggies2897cbb1:media/icon.pngBmedia/cover.webpJ游戏J益智J物理J拼装J解谜J单机J闯关J	横竖屏RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp�
+com.hachimi.atlas.fruitninja水果忍者other"XuebaoHachimi*.astrobox-resource-com-hachimi-atlas-fruitninja2549f48b:media/icon.pngBmedia/cover.webpJ游戏J休闲J动作J	切水果J街机J连击J单机J	横竖屏RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp�
+com.youlinself.wristling腕上精灵	quick_app"
+youlinself*SpriteOnTheWrist-Releases20f6044d:+media/腕上精灵_D版高清图标_192.pngB1media/腕上精灵_D版高清封面_1200x800.webpJ精灵养成J	挂机类J任务RxiaomiZxmb9Zxmws4p
