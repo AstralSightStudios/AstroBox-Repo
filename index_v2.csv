@@ -1191,3 +1191,4 @@ com.linote.neondrift.kern,霓虹漂移,quick_app,linote99,astrobox-resource-com-
 madan_alert,环间本地日程-通知模块,canopus,Sha-ma,astrobox-resource-madan_alert,d40212c,media/icon-512.webp,media/cover-1200x800.png,日程;提醒;效率;工具;离线;本地提醒;时间管理;Canopus;9 Pro;9;10;11;10 Pro,xiaomi,xmb9p;xmb10p;xmb11;xmb10;xmb10nfc;xmb11nfc,force_paid
 io.github.fovikhao2010.breakout,星芽打砖块,quick_app,FovikHao-2010,astrobox-resource-io-github-fovikhao2010-breakout,9b0a818,media/icon.webp,media/cover-v16.webp,游戏;休闲;付费;单机,xiaomi,xmrw6,paid
 io.github.fovikhao2010.todo,星芽待办,quick_app,FovikHao-2010,nailong-todo,b62e759,media/icon.webp,media/cover-v16.png,待办;清单;效率;离线,xiaomi,xmrw6,
+io.github.fovikhao2010.foresttrial,星芽森林试炼,quick_app,FovikHao-2010,nailong-forest-trial,bc71a32,media/icon.png,media/cover-v16.webp,游戏;生存;竞技场;离线,xiaomi,xmrw6,
