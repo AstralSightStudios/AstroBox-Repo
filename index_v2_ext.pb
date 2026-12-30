@@ -1,4 +1,4 @@
- 3a#@XA@�#�����P׬�+�+���yh�
+ �;=���ʎ��D�O���+A�X�#��o[q���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4753,4 +4753,36 @@ force_paidp�
 979826215704Re:Zero Q版便当	watchface"jimieguang-watchfaces*rezero-chibi-bento-wf22a97846:media/icon.pngBmedia/cover.webpJ动漫J	二次元JReZeroJQ版J动态RxiaomiZxmb10pj�
 enRe:Zero Chibi Bento�Fan-made watchface for Xiaomi Smart Band 10 Pro. Step-goal progress, heart rate, weekday and battery. The battery fill turns red at 20% or lower.p�
 979828599457琉璃	watchface"FlashingChen*astrobox-resource-9798285994572(8fd10bef30d021db62fec910d8d694194854eaf2:media/图标.pngBmedia/liuli-cover-screen.jpgJ表盘J液态玻璃J大字J息屏显示JREDMI Watch 5JREDMI Watch 6J小米 Watch S3RxiaomiZ
-xmrw5xringZxmrw6Zxmws3p
+xmrw5xringZxmrw6Zxmws3p�
+com.hachimi.atlas.subway地铁跑酷other"XuebaoHachimi**astrobox-resource-com-hachimi-atlas-subway26bbc375:media/icon.pngBmedia/cover.webpJ游戏J动作J跑酷J滑板J收集J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp�
+!com.hachimi.atlas.hillclimbracing登山赛车other"XuebaoHachimi*3astrobox-resource-com-hachimi-atlas-hillclimbracing2034374e:media/icon.pngBmedia/cover.webpJ游戏J赛车J驾驶J物理J越野J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp�
+com.hachimi.atlas.drawstickman画个火柴人other"XuebaoHachimi*0astrobox-resource-com-hachimi-atlas-drawstickman25f285a2:media/icon.pngBmedia/cover.webpJ游戏J解谜J冒险J绘画J剧情J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp�
+com.hachimi.atlas.blackhole黑洞吞城other"XuebaoHachimi*-astrobox-resource-com-hachimi-atlas-blackhole2c7a6441:media/icon.webpBmedia/cover.webpJ游戏J休闲J吞噬J城市J竞技J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp�
+com.hachimi.atlas.gungeon挺进地牢other"XuebaoHachimi*+astrobox-resource-com-hachimi-atlas-gungeon2e0b8aa2:media/icon.pngBmedia/cover.webpJ游戏J动作J地牢J弹幕J冒险J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp�
+com.hachimi.atlas.powder粉末游戏other"XuebaoHachimi**astrobox-resource-com-hachimi-atlas-powder2be458fa:media/icon.webpBmedia/cover.webpJ游戏J沙盒J物理J创造J体感J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp�
+ com.hachimi.atlas.humanevolution人类无限进化other"XuebaoHachimi*2astrobox-resource-com-hachimi-atlas-humanevolution219845c5:media/icon.pngBmedia/cover.webpJ游戏J策略J养成J进化J塔防J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp�
+ com.hachimi.atlas.jetpackjoyride疯狂喷气机other"XuebaoHachimi*2astrobox-resource-com-hachimi-atlas-jetpackjoyride2939b402:media/icon.pngBmedia/cover.webpJ游戏J动作J跑酷J飞行J收集J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp�
+ com.hachimi.atlas.castlecrashers城堡破坏者other"XuebaoHachimi*2astrobox-resource-com-hachimi-atlas-castlecrashers2106fc17:media/icon.pngBmedia/cover.webpJ游戏J动作J闯关J格斗J冒险J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp�
+com.hachimi.atlas.dadnme狂扁小朋友other"XuebaoHachimi**astrobox-resource-com-hachimi-atlas-dadnme249d2420:media/icon.pngBmedia/cover.webpJ游戏J动作J格斗J街机J闯关J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp�
+com.hachimi.atlas.undertale传说之下other"XuebaoHachimi*-astrobox-resource-com-hachimi-atlas-undertale2cf08833:media/icon.webpBmedia/cover.webpJ游戏J角色扮演J冒险J剧情J像素J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp�
+com.hachimi.atlas.davethediver潜水员戴夫other"XuebaoHachimi*0astrobox-resource-com-hachimi-atlas-davethediver2292ffde:media/icon.pngBmedia/cover.webpJ游戏J冒险J潜水J经营J像素J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp�
+com.hachimi.atlas.safari狂野动物园other"XuebaoHachimi**astrobox-resource-com-hachimi-atlas-safari2fef77c0:media/icon.webpBmedia/cover.webpJ游戏J跑酷J动物J收集J经营J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp�
+com.hachimi.atlas.ball_battle小球对战other"XuebaoHachimi*/astrobox-resource-com-hachimi-atlas-ball_battle2ab54fdc:media/icon.webpBmedia/cover.webpJ游戏J策略J对战J物理J休闲J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp�
+com.hachimi.atlas.ricochet弹射地牢other"XuebaoHachimi*,astrobox-resource-com-hachimi-atlas-ricochet2bd7006c:media/icon.webpBmedia/cover.webpJ游戏J地牢J弹射J魔法J冒险J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp�
+com.hachimi.atlas.shapez异形工厂other"XuebaoHachimi**astrobox-resource-com-hachimi-atlas-shapez25a3651c:media/icon.pngBmedia/cover.webpJ游戏J模拟J工厂J	自动化J解谜J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp
