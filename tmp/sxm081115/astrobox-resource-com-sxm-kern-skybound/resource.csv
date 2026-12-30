@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.sxm.kern.skybound,云际航线,quick_app,SXM081115,astrobox-resource-com-sxm-kern-skybound,0816e91,media/icon.webp,media/cover.webp,Kern;3D;原生游戏;云际航线,xiaomi,xmb10p;xmb11;xmb11nfc;xmb9p;xmb10;xmb10nfc,force_paid
