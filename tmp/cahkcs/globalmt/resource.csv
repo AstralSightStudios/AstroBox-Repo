@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+979869370560,全局双指,watchface,cahkcs,globalmt,f8257fd,media/gmt_icon_512.webp,media/GlobalMT-Cover-3x2.webp,全局双指;多点触控;系统工具;游戏辅助;实用插件,xiaomi,xmb10nfc;xmb11nfc;xmb11;xmb9;xmb10p;xmb9p;xmrw6;xmb10,force_paid
