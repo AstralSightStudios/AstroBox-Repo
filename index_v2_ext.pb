@@ -1,4 +1,5 @@
- ;�r��~D�(y�(��tSO�=�k`��5�%�
+ ǋ�n
+��y�*�V1��J�u?b�GS�$�%��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4688,4 +4689,7 @@ xmws4xringZxmws441Zxmws541Zxmws5p�
 com.dreamqiu.atlas.polybridge2桥梁建造师2other"
 Dreamqiucn*0astrobox-resource-com-dreamqiu-atlas-polybridge22108a896:media/icon.pngBmedia/cover.webpJAtlasHubJ游戏J益智RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
 force_paidp�
-979875557275碧潮	watchface"xianshengxingge-watchface*bi-chao2fcdd765:media/icon.webpBmedia/cover.webpJ数字J渐变J	自定义RxiaomiZxmrw5Zxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Zxmws441Zxmws541Zxmws5p
+979875557275碧潮	watchface"xianshengxingge-watchface*bi-chao2fcdd765:media/icon.webpBmedia/cover.webpJ数字J渐变J	自定义RxiaomiZxmrw5Zxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Zxmws441Zxmws541Zxmws5p�
+com.dreamqiu.atlas.melon甜瓜游乐场other"
+Dreamqiucn**astrobox-resource-com-dreamqiu-atlas-melon2da42d47:media/icon.pngBmedia/cover.webpJAtlasHubJ游戏J模拟RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp
