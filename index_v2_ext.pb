@@ -1,4 +1,4 @@
- �<Qr�~'+Q��|VY(���q�����>t��hP�
+ �5���⠪�b�w��m������k��g�F�!�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4717,4 +4717,14 @@ force_paidp�
 Dreamqiucn*&astrobox-resource-com-dreamqiu-atlas-v240e92cb:media/icon.webpBmedia/cover.webpJAtlasHubJ游戏J冒险RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
 force_paidp�
 com.chenhai.lingmu灵木问道	quick_app"ch1297*$astrobox-resource-com-chenhai-lingmu2d091e7b:media/34847.pngBmedia/42485.jpgJ修仙J手环游戏J角色扮演J放置养成RxiaomiZxmb11Zxmb11nfcZxmb9Zxmb9pZxmb10Zxmb10nfcZxmb10pb
+force_paidp�
+com.hachimi.atlas.temple神庙逃亡other"XuebaoHachimi**astrobox-resource-com-hachimi-atlas-temple25a4b8ae:media/icon.webpBmedia/cover.webpJ游戏J动作J跑酷J体感J冒险J3DJ单机J收集RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp�
+com.hachimi.atlas.pukey酒鬼女神的酒诡other"XuebaoHachimi*)astrobox-resource-com-hachimi-atlas-pukey21740648:media/icon.pngBmedia/cover.webpJ游戏J策略J推理J卡牌J剧情J	回合制J单机J	多结局RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp�
+com.hachimi.atlas.stickwar火柴人战争：遗产other"XuebaoHachimi*,astrobox-resource-com-hachimi-atlas-stickwar2aa34bc3:media/icon.pngBmedia/cover.webpJ游戏J策略J即时战略J战役J塔防J单机J	火柴人J	横竖屏RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp�
+com.hachimi.atlas.skisafari滑雪大冒险other"XuebaoHachimi*-astrobox-resource-com-hachimi-atlas-skisafari2db76572:media/icon.pngBmedia/cover.webpJ游戏J动作J滑雪J跑酷J横屏J单机J竞速J挑战RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp�
+com.hachimi.atlas.snakebattle贪吃蛇大作战other"XuebaoHachimi*/astrobox-resource-com-hachimi-atlas-snakebattle2e6d3f69:media/icon.pngBmedia/cover.webpJ游戏J休闲J	贪吃蛇J竞技J单机J限时挑战J皮肤J	横竖屏RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
 force_paidp
