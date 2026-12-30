@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-com.chenhai.fogpost,雾港来信,quick_app,ch1297,astrobox-resource-com-chenhai-fogpost,de2f7f7,media/42550.png,media/42592.png,像素风;剧情解谜;模拟经营;海岛探索;休闲游戏,xiaomi,xmb9;xmb11nfc;xmb11;xmb10p;xmb10nfc;xmb10;xmb9p,force_paid
+com.chenhai.fogpost,雾港来信,quick_app,ch1297,astrobox-resource-com-chenhai-fogpost,9d5571b,media/42550.png,media/42592.png,像素风;剧情解谜;模拟经营;海岛探索;休闲游戏,xiaomi,xmb9;xmb11nfc;xmb11;xmb10p;xmb10nfc;xmb10;xmb9p,force_paid
