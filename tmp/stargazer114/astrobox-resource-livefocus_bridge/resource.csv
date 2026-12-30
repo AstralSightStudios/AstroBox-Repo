@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+livefocus_bridge,LiveFocus Bridge,canopus,StarGazer114,astrobox-resource-livefocus_bridge,2501f50,media/icon_192x192.png,media/cover_1200x800.png,Canopus;焦点通知;实况通知;流体云;模块;系统增强;小米手环10Pro,xiaomi,xmb10p,
