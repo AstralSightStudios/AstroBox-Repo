@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.dreamqiu.atlas.polybridge2",
+  "base_entry_digest": "892168bac038b04196145b7c5f13be1b2bc2d04c338d2fa6b9563b1eae95fe3f",
+  "base_catalog_commit": "e87154a1d70492776cebc03719b0e8c7d067a409",
+  "client": {
+    "version": "0.6.0+atlashub.cli",
+    "git_commit_hash": "44940ef",
+    "build_time": "2026-12-30T09:53:53.759Z",
+    "build_user": "Dreamqiucn"
+  }
+}
