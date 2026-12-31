@@ -1,0 +1,21 @@
+{
+  "startAt": "2027-01-07T00:00:00+08:00",
+  "endAt": "2027-01-18T23:59:59+08:00",
+  "locales": {
+    "zh_CN": {
+      "title": "初代 iPhone 亮相 20 周年",
+      "description": "2007 年 1 月 9 日，Steve Jobs 在旧金山 Macworld 大会上首次展示 iPhone。电话、音乐与互联网汇聚于一块多点触控屏幕，开启了移动计算的新纪元。\n\n表盘设计改编自 [相册表盘 Cupertino](https://abox.run/open?source=resv2&id=979808744800&provider=OfficialV2)，原作者：@hrsthrt74。\n地球影像：Blue Marble (2002)，NASA Goddard Space Flight Center / Reto Stöckli / Robert Simmon。"
+    },
+    "en_US": {
+      "title": "20 Years of iPhone",
+      "description": "On January 9, 2007, Steve Jobs unveiled the original iPhone at Macworld in San Francisco. Bringing a phone, an iPod, and the internet together on a single Multi-Touch display, it ushered in a new era of mobile computing.\n\nWatch face adapted from [Cupertino](https://abox.run/open?source=resv2&id=979808744800&provider=OfficialV2) by @hrsthrt74.\nEarth imagery: Blue Marble (2002), NASA Goddard Space Flight Center / Reto Stöckli / Robert Simmon."
+    }
+  },
+  "images": {
+    "watch": "0.webp",
+    "band": "1.webp",
+    "bandPro": "2.webp",
+    "RMWatch": "3.webp",
+    "RMWatch6": "4.webp"
+  }
+}
