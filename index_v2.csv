@@ -1114,7 +1114,6 @@ com.gushang.wuyiba,吴一把,quick_app,gs0910x,astrobox-resource-com-gushang-wuy
 com.test.kernvampire,吸血鬼幸存者,quick_app,play3yy,astrobox-resource-com-test-kernvampire,4712beb,media/1798559151146.png,media/1798558208028.webp,吸血鬼幸存者;kern;肉鸽;fixnd,xiaomi,xmb10;xmb10nfc;xmb11;xmb10p;xmb11nfc;xmb9p,force_paid
 com.leshimeiwei.realfleet,真实海战棋,quick_app,leshimeiwei,astrobox-resource-com-leshimeiwei-realfleet,c893cf2,media/icon.webp,media/approved_cover.jpg,游戏;策略;棋类;单机,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmws541;xmws5,force_paid
 com.cycle.vela,经期追踪,quick_app,NengGanHui,cycle-vela,b64a1ec,media/logo.png,media/toutu_compressed.png,经期管理;经期预测;女性健康,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11nfc;xmb11;xmb9;xmb9p,
-bc_notify,bc_notify,canopus,CHEN-EXE,astrobox-resource-bc_notify,562c314,media/logo (2).png,media/bcnor0.png,通知提醒;课程表;小米手环9Pro;小米手环10Pro,xiaomi,xmb9p;xmb10p,
 com.naoh.bandclass.classschedule,BandClass,quick_app,CHEN-EXE,BandClass_Astrobox,e3c65f7,media/容器 14 (2).png,media/幻灯片 4_3 - 2.png,小米手环9Pro;课程表;BandClass;倒计时;小米手环10Pro;红米手表5;红米手表6,xiaomi,xmrw5;xmrw6;xmb10nfc;xmb10;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4;xmws5,
 com.leshimeiwei.realgo,真实围棋,quick_app,leshimeiwei,astrobox-resource-com-leshimeiwei-realgo,2c12255,media/icon.webp,media/cover.jpg,游戏;棋类;围棋;单机;策略,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws541;xmws5,force_paid
 979809304177,净空,watchface,ygzdyg,clearsky,2107d51,media/icon.webp,media/fm.jpg,存储;内存;存储空间;清理内存;清理空间;垃圾;缓存;清理缓存;内存管理;缓存管理;清理;释放;clear,xiaomi,xmb10nfc;xmb10,
@@ -1189,3 +1188,4 @@ io.github.fovikhao2010.todo,星芽待办,quick_app,FovikHao-2010,nailong-todo,b6
 io.github.fovikhao2010.foresttrial,星芽森林试炼,quick_app,FovikHao-2010,nailong-forest-trial,bc71a32,media/icon.png,media/cover-v16.webp,游戏;生存;竞技场;离线,xiaomi,xmrw6,
 io.github.fovikhao2010.dice,星芽骰子,quick_app,FovikHao-2010,nailong-dice,17b7854,media/icon.webp,media/cover-v16.png,骰子;随机;娱乐;离线,xiaomi,xmrw6,
 com.naoh.whatchess,胡闹象棋,quick_app,CHEN-EXE,astrobox-resource-com-naoh-whatchess,9799de9,media/圆角-file_00000000e11c9209942212c2f4bc2da1.webp,media/腕上画板 (5).webp,象棋;游戏;棋盘,xiaomi,xmb9p;xmb10p,force_paid
+bc_notify,bc_notify,canopus,CHEN-EXE,astrobox-resource-bc_notify,6bf5597,media/logo (2).png,media/bcnotifybanner.png,通知提醒;课程表;小米手环9Pro;小米手环10Pro,xiaomi,xmb9p;xmb10p,
