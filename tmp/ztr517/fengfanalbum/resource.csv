@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-com.mk.photo,风帆相册,quick_app,ztr517,FengFanAlbum,979d444,media/photo2_clean.webp,media/photo1_clean.jpg,快应用;风帆相册;明快科创,xiaomi,xmrw5xring;xmrw5;xmb10;xmb11;xmb10nfc;xmb11nfc,
+com.mk.photo,风帆相册,quick_app,ztr517,FengFanAlbum,7eb6f92,media/photo2_clean.webp,media/cover-1200x800.jpg,快应用;风帆相册;明快科创,xiaomi,xmrw5xring;xmrw5;xmb10;xmb11;xmb10nfc;xmb11nfc,
