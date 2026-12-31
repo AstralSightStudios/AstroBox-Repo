@@ -1,4 +1,4 @@
- �p��z���.V\�Ng�H��,�(�?�F[	�|K�
+ �Q��9�z�$m�	EJ�A��p��Or]R-DxU�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4803,4 +4803,10 @@ Dreamqiucn*/astrobox-resource-com-dreamqiu-atlas-angrybirds2117aa28:media/icon
 force_paidp�
 "com.dreamqiu.atlas.angrybirdsspace愤怒的小鸟太空版other"
 Dreamqiucn*4astrobox-resource-com-dreamqiu-atlas-angrybirdsspace2adbfa1b:media/icon.pngBmedia/cover.webpJ游戏J益智J弹弓J引力J太空J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp�
+com.dreamqiu.atlas.earntodie2战车撞僵尸2other"
+Dreamqiucn*/astrobox-resource-com-dreamqiu-atlas-earntodie229608499:media/icon.pngBmedia/cover.webpJ游戏J动作J赛车J僵尸J改装J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp�
+com.dreamqiu.atlas.dontstarve饥荒other"
+Dreamqiucn*/astrobox-resource-com-dreamqiu-atlas-dontstarve2a2cbcab:media/icon.pngBmedia/cover.webpJ游戏J生存J冒险J沙盒J采集J建造RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
 force_paidp
