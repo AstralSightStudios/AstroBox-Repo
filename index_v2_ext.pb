@@ -1,4 +1,4 @@
- ����=��|di�3�dKM�H)����a�S$٫�
+ ) �O3�.��nn�G�!њ#c.�$���e�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4826,4 +4826,5 @@ force_paidp�
 appswitcherAppSwitcher组件canopus"play3yy*astrobox-resource-appswitcher20532f1f:media/65078.pngB!media/Image_1798712948921_582.jpgJ模块J	侧边栏JfixedJ9proRxiaomiZxmb9pZxmb11Zxmb11nfcZxmb10Zxmb10nfcZxmb10pb
 force_paidp�
 com.fortis.reactor能源大亨	quick_app"	Pepsi-wxl*Reactor2bc53764:media/icon.pngBmedia/cover.pngJ经营J建造J研究RxiaomiZxmb9pb
-force_paidp
+force_paidp�
+com.fortis.pogocat猫咪大弹跳	quick_app"	Pepsi-wxl*Pogo_Cat27015f6e:media/icon.pngBmedia/cover.pngJ休闲J跳跃J无限模式RxiaomiZxmb9pp
