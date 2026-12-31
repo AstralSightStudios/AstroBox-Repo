@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "space_clean",
+  "base_entry_digest": "84781ded54970f893d7ea034ed4f666e6647254609d6b70a050caafcfd0f73f0",
+  "base_catalog_commit": "0ae4d4adc53a64cbcd6b6f7ca74c0a37b225e0de",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-31T23:34:41+08:00",
+    "build_user": "runner"
+  }
+}
