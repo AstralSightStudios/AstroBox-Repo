@@ -1,4 +1,4 @@
- >51p����<��R�{Y�&0q�ߪ�̚�L��
+ e��#Z8$$S���C*�@�vY�\���1�J�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4442,8 +4442,7 @@ xmrw5xringZxmrw6Zxmb9pZxmb10pZxmws3Zxmws441Z
 xmws4xringZxmws4Zxmws541Zxmws5b
 force_paidp�
 979868623375加州	watchface"yepan2695-web*california-watchface2d3406d1:media/头像.webpB:media/加州 · 两种数字。一种经典。-封面.webpJ指针表盘J月相J日期J息屏显示J加州RxiaomiZxmrw6b
-force_paidp�
-com.bantiaoyu.flipclock翻页时钟	quick_app"bantiaoyugu*(com.bantiaoyu.flipclock_AstroBox_Release212a661b:icon.pngB	cover.jpgJ翻页时钟J时钟J极简J工具J手环快应用J小米手环JVela快应用RxiaomiZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
+force_paidp�
 com.shatangju.play.birdshow史努比魔术秀	quick_app"andros92*-astrobox-resource-com-shatangju-play-birdshow2619030f:media/icon.pngBmedia/cover.pngJ解谜J迷宫J动作RxiaomiZxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmrw5Z
 xmrw5xringZxmrw6p�
 com.huilei567.fundband基金看板	quick_app"	huilei567*fund20106966:media/logo.pngBmedia/封面-3比2.pngJ基金JETFJ小米手环10proRxiaomiZxmb10pp�
@@ -4789,4 +4788,5 @@ force_paidp�
 force_paidp�
 979830759601手工喷漆	watchface"yepan2695-web*hand-spray-watchface2fbbc7b3:media/头像.pngBmedia/封面.pngJ原创表盘J数字表盘J翻腕动效J息屏显示J喷漆RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pb
 force_paidp�
-979809304177净空	watchface"ygzdyg*clearsky20ee90ce:media/icon.webpBmedia/fm.jpgJ存储J内存J存储空间J清理内存J清理空间J垃圾J缓存J清理缓存J内存管理J缓存管理J清理J释放JclearRxiaomiZxmb10nfcZxmb10Zxmrw6Zxmb11Zxmb11nfcZxmb9pp
+979809304177净空	watchface"ygzdyg*clearsky20ee90ce:media/icon.webpBmedia/fm.jpgJ存储J内存J存储空间J清理内存J清理空间J垃圾J缓存J清理缓存J内存管理J缓存管理J清理J释放JclearRxiaomiZxmb10nfcZxmb10Zxmrw6Zxmb11Zxmb11nfcZxmb9pp�
+com.bantiaoyu.flipclock翻页时钟	quick_app"bantiaoyugu*(com.bantiaoyu.flipclock_AstroBox_Release26559f8c:icon.pngB	cover.jpgJ翻页时钟J时钟J极简J工具J手环快应用J小米手环JVela快应用RxiaomiZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcp
