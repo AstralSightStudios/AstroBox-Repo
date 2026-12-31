@@ -1190,7 +1190,6 @@ com.hachimi.atlas.reefrush,幻海捕鱼,other,XuebaoHachimi,astrobox-resource-co
 979809304177,净空,watchface,ygzdyg,clearsky,0ee90ce,media/icon.webp,media/fm.jpg,存储;内存;存储空间;清理内存;清理空间;垃圾;缓存;清理缓存;内存管理;缓存管理;清理;释放;clear,xiaomi,xmb10nfc;xmb10;xmrw6;xmb11;xmb11nfc;xmb9p,
 com.bantiaoyu.flipclock,翻页时钟,quick_app,bantiaoyugu,com.bantiaoyu.flipclock_AstroBox_Release,6559f8c,icon.png,cover.jpg,翻页时钟;时钟;极简;工具;手环快应用;小米手环;Vela快应用,xiaomi,xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc,
 com.baka.wristgomoku,腕上五子棋,quick_app,Nyx-233,astrobox-resource-wristgomoku,149e981,media/logo.png,media/cover.jpg,五子棋;游戏;快应用;联机;canopus;astrolink;多人,xiaomi,xmb11;xmb11nfc;xmb10p,force_paid
-com.bandrush.racer,极速狂飙,quick_app,Wildchiken,BandRush_AstroBox_Release,8be3091,media/icon.png,media/cover.png,游戏;赛车;竞速;离线;Kern,xiaomi,xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,force_paid
 com.hz12863.jpdict,日语词典,quick_app,hz12863,astrobox-resource-com-hz12863-jpdict,7bce762,media/icon.png,media/cover.jpg,日语;词典;学习;离线,xiaomi,xmb9;xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmws4;xmws4xring,
 com.test.kernvampire,吸血鬼幸存者,quick_app,play3yy,astrobox-resource-com-test-kernvampire,01c326f,media/1798559151146.png,media/1798558208028.webp,吸血鬼幸存者;kern;肉鸽;fixnd,xiaomi,xmb10;xmb10nfc;xmb11;xmb10p;xmb11nfc;xmb9p,force_paid
 com.dreamqiu.atlas.rustedwarfare,铁锈战争,other,Dreamqiucn,astrobox-resource-com-dreamqiu-atlas-rustedwarfare,fc03df1,media/icon.png,media/cover.webp,游戏;策略;即时战略;单机;战争;建造,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
@@ -1207,3 +1206,4 @@ com.whitebearovo.shalujianta,杀戮尖塔,quick_app,whitebearovo,astrobox-resour
 appswitcher,AppSwitcher组件,canopus,play3yy,astrobox-resource-appswitcher,06b43dc,media/65078.png,media/Image_1798712948921_582.jpg,模块;侧边栏;fixed;9pro,xiaomi,xmb9p;xmb11;xmb11nfc;xmb10;xmb10nfc;xmb10p,force_paid
 io.github.o_o1112.bandcalc,极简计算器,quick_app,O-O1112,astrobox-resource-io-github-o_o1112-bandcalc,0b5e028,media/logo_192x192_circle.png,media/astrobox_cover.jpg,实用工具;计算器;科学计算;极简;小米手环9Pro,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
 com.pkr.handheld,宝可梦肉鸽,quick_app,play3yy,bkmygv1.2,e779cc5,media/61319.png,media/63627.jpg,快应用;宝可梦;宝可梦肉鸽;小米手环9Pro;离线;像素;fixed;小米手环10pro;多人联机;rw6;小米手环10,xiaomi,xmb9p;xmb10p;xmb10;xmb10nfc;xmb11nfc;xmb11,
+com.bandrush.racer,极速狂飙,quick_app,Wildchiken,BandRush_AstroBox_Release,88ee6ec,media/icon.png,media/cover.png,游戏;赛车;竞速;离线;Kern,xiaomi,xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,force_paid
