@@ -1,5 +1,4 @@
- Q���p$"�l�|����
-1�hzޤ{��9��
+ 嵨$�@��s.�*�=�h��K.��Vy_MS?1c�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4780,4 +4779,6 @@ force_paidp�
 979826221110Re:Zero 双子霓虹	watchface"jimieguang-watchfaces*rezero-twin-neon-wf2b970754:media/icon.pngBmedia/cover.webpJ动漫J	二次元JReZeroJ霓虹J动态RxiaomiZxmb10pj�
 enRe:Zero Twin Neon�Fan-made watchface for Xiaomi Smart Band 10 Pro. The left gauge shows 0–10,000 steps, the right 40–180 BPM. Date, weekday and battery are also shown.p�
 979826212216 Re:Zero 爱蜜莉雅昼夜切换	watchface"jimieguang-watchfaces*rezero-emilia-daynight-wf2fedeee7:media/icon.pngBmedia/cover.webpJ动漫J	二次元JReZeroJ爱蜜莉雅J昼夜切换RxiaomiZxmb10pj�
-enRe:Zero Emilia Day & Night�Fan-made watchface for Xiaomi Smart Band 10 Pro. Layered papercut forest: 10:00–19:59 shows Emilia and Puck in the sunlit forest, and 20:00–9:59 accompanies her by the starlit frozen lake. Displays time, weekday, date and battery.p
+enRe:Zero Emilia Day & Night�Fan-made watchface for Xiaomi Smart Band 10 Pro. Layered papercut forest: 10:00–19:59 shows Emilia and Puck in the sunlit forest, and 20:00–9:59 accompanies her by the starlit frozen lake. Displays time, weekday, date and battery.p�
+com.hachimi.atlas.turmoil石油大亨other"XuebaoHachimi*+astrobox-resource-com-hachimi-atlas-turmoil25f9350b:media/icon.pngBmedia/cover.webpJ游戏J经营J策略J采油J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp
