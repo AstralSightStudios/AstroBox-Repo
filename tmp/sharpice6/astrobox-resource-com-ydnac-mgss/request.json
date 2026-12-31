@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.ydnac.mgss",
+  "base_entry_digest": "d40ea093b9be80c67a264faf9e3f7338bb4ac00aba15390ada0bc39f00a73c9f",
+  "base_catalog_commit": "cc514c7bc432d85e1279a724a41f7942f89ca9bb",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:16:45.653015+08:00",
+    "build_user": "runneradmin"
+  }
+}
