@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.example.wristschedule,腕上日程表,quick_app,mlemtion,VelaTimetable,983b4c1,media/icon.webp,media/封面.png,计划;课表;效率;日程表;待办清单;学生;番茄钟;学习工具,xiaomi,xmrw6,
