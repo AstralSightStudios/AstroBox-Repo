@@ -1,4 +1,4 @@
- �J"m�a��`#���{m�Z�n�k]!�p���
+ �x�ʴ���ń�XV�u?���X}��:�!��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4821,4 +4821,7 @@ force_paidp�
 io.github.luckywszl.ysyyard犹格索托斯的庭院	quick_app"luckymolong*-astrobox-resource-io-github-luckywszl-ysyyard286558f8:media/icon.pngB>media/GPTImage_2026-12-06_171637_gpt-image-2.5-sunburst_1.webpJ游戏J模拟经营J剧情J	克苏鲁J炼金RxiaomiZxmb10pZxmb9pZxmrw5Z
 xmrw5xringZxmrw6Zxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
+force_paidp�
+com.taskschd.cookiecliker星夜曲奇	quick_app"taskschd1145*+astrobox-resource-com-taskschd-cookiecliker20914690:media/logo.pngBmedia/astrobox-gameplay.pngJ休闲游戏J放置挂机J点击游戏J烘焙J解压RxiaomiZxmrw5Z
+xmrw5xringZxmb9pZxmrw6Zxmb10pb
 force_paidp
