@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "icu.wangchen.fatfish",
+  "base_entry_digest": "7faab36350c60b9c44798f3fa89ecb820fc8eb47f2e7b7a85e40a11d772d826e",
+  "base_catalog_commit": "1d7c76a02564cd828e4ba436c8c15d5ff6619a51",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "f52f2fb",
+    "build_time": "2026-12-31T18:12:08.723161500+08:00",
+    "build_user": "runneradmin"
+  }
+}
