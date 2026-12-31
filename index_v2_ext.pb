@@ -1,5 +1,4 @@
- Cy(
-��.�A�Gd�ϛ)�}��-��.lԏ�
+ ����=��|di�3�dKM�H)����a�S$٫�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4825,4 +4824,6 @@ xmws4xringZxmws4Zxmws441Zxmws541Zxmws5b
 force_paidp�
 pastel-glass渐变柔光玻璃res_pack"linkshu-hub*metalglass-xiaomivela-linkshu279abfa6:media/图标_上传用.pngBmedia/封面_图标包.jpgJcoronaJcanopusJpastelglassRxiaomiZxmb10nfcZxmb10Zxmb11Zxmb11nfcZxmb10pZxmb9pp�
 appswitcherAppSwitcher组件canopus"play3yy*astrobox-resource-appswitcher20532f1f:media/65078.pngB!media/Image_1798712948921_582.jpgJ模块J	侧边栏JfixedJ9proRxiaomiZxmb9pZxmb11Zxmb11nfcZxmb10Zxmb10nfcZxmb10pb
+force_paidp�
+com.fortis.reactor能源大亨	quick_app"	Pepsi-wxl*Reactor2bc53764:media/icon.pngBmedia/cover.pngJ经营J建造J研究RxiaomiZxmb9pb
 force_paidp
