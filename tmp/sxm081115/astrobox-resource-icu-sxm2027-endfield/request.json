@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "icu.sxm2027.endfield",
+  "base_entry_digest": "9c3f1f19712fc93a1f5273616261dadc9e2c9eeb1cd0b7d02b94c006d08c0266",
+  "base_catalog_commit": "cf1d98f048f81c878aa222aa92472d49ed3ccf01",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "831fc02",
+    "build_time": "2026-12-23T16:40:01.715714300+08:00",
+    "build_user": "34979"
+  }
+}
