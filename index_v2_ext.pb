@@ -1,5 +1,5 @@
- h�vY[�:ս�;60p䉧,�^w
-ak�>I�
+ A6�����'����?��_Z�
+����.�#��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4619,8 +4619,7 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmws541Zxmw
 force_paidp�
 com.cycle.vela经期追踪	quick_app"
 NengGanHui*
-cycle-vela2b64a1ec:media/logo.pngBmedia/toutu_compressed.pngJ经期管理J经期预测J女性健康RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11nfcZxmb11Zxmb9Zxmb9pp�
-	bc_notify	bc_notifycanopus"CHEN-EXE*astrobox-resource-bc_notify2562c314:media/logo (2).pngBmedia/bcnor0.pngJ通知提醒J	课程表J小米手环9ProJ小米手环10ProRxiaomiZxmb9pZxmb10pp�
+cycle-vela2b64a1ec:media/logo.pngBmedia/toutu_compressed.pngJ经期管理J经期预测J女性健康RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11nfcZxmb11Zxmb9Zxmb9pp�
  com.naoh.bandclass.classschedule	BandClass	quick_app"CHEN-EXE*BandClass_Astrobox2e3c65f7:media/容器 14 (2).pngBmedia/幻灯片 4_3 - 2.pngJ小米手环9ProJ	课程表J	BandClassJ	倒计时J小米手环10ProJ红米手表5J红米手表6RxiaomiZxmrw5Zxmrw6Zxmb10nfcZxmb10Zxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Zxmws4Zxmws5p�
 com.leshimeiwei.realgo真实围棋	quick_app"leshimeiwei*(astrobox-resource-com-leshimeiwei-realgo22c12255:media/icon.webpBmedia/cover.jpgJ游戏J棋类J围棋J单机J策略RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws541Zxmws5b
@@ -4778,4 +4777,5 @@ force_paidp�
 "io.github.fovikhao2010.foresttrial星芽森林试炼	quick_app"FovikHao-2010*nailong-forest-trial2bc71a32:media/icon.pngBmedia/cover-v16.webpJ游戏J生存J	竞技场J离线RxiaomiZxmrw6p�
 io.github.fovikhao2010.dice星芽骰子	quick_app"FovikHao-2010*nailong-dice217b7854:media/icon.webpBmedia/cover-v16.pngJ骰子J随机J娱乐J离线RxiaomiZxmrw6p�
 com.naoh.whatchess胡闹象棋	quick_app"CHEN-EXE*$astrobox-resource-com-naoh-whatchess29799de9:7media/圆角-file_00000000e11c9209942212c2f4bc2da1.webpBmedia/腕上画板 (5).webpJ象棋J游戏J棋盘RxiaomiZxmb9pZxmb10pb
-force_paidp
+force_paidp�
+	bc_notify	bc_notifycanopus"CHEN-EXE*astrobox-resource-bc_notify26bf5597:media/logo (2).pngBmedia/bcnotifybanner.pngJ通知提醒J	课程表J小米手环9ProJ小米手环10ProRxiaomiZxmb9pZxmb10pp
