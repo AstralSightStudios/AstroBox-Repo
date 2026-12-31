@@ -542,7 +542,6 @@ game.alex.spaceintercept,Перехват,quick_app,Alex-De-Vep,astrobox-resourc
 game.alex.ashknight,Рыцарь тракта,quick_app,Alex-De-Vep,astrobox-resource-game.alex.ashknight,2b31538,icon.png,cover.png,игры;платформер;приключения,xiaomi,xmb10,
 game.alex.horizonrace037,Горизонт,quick_app,Alex-De-Vep,astrobox-resource-game.alex.horizonrace037,92f62f1,icon.png,cover.png,игры;гонки;аркада,xiaomi,xmb10,
 game.alex.poultryraid,Poultry Raid,quick_app,Alex-De-Vep,astrobox-resource-game.alex.poultryraid,a3767fc,icon.png,cover.png,игры;аркада;шутер,xiaomi,xmb10,
-moe.mcns.Eclipse,Eclipse星语,quick_app,FelixFan-CN,astrobox-resource-moe-mcns-eclipse,b33d9f8,media/icon_round.png,media/504068dfb1bd9227b930db5bda5cb60f_720.png,AI;聊天;独立;助手;工具;JS;脚本,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmws3;xmws4xring;xmws4;xmws441;xmws541;xmws5,force_paid
 979873086943,翻点 fandian,watchface,Hobjl-lian,astrobox-resource-979873086943,2d810ab,media/icon-256.png,media/cover-1200x800.png,Hobjl;表盘;免费,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,
 979859386844,玻璃时间,watchface,mechanic42d-alt,kidming-glass-time,dc90685,media/icon.webp,media/cover.jpg,玻璃时间;重力感应;互动表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979831798173,赤刻,watchface,mechanic42d-alt,kidming-crimson-hour,5a92045,media/icon.webp,media/cover.jpg,赤刻;骨架;互动表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
@@ -1209,3 +1208,4 @@ space_clean,空间清理,canopus,bantiaoyugu,astrobox-resource-space-clean,9d4e6
 io.github.luckywszl.ysyyard,犹格索托斯的庭院,quick_app,luckymolong,astrobox-resource-io-github-luckywszl-ysyyard,86558f8,media/icon.png,media/GPTImage_2026-12-06_171637_gpt-image-2.5-sunburst_1.webp,游戏;模拟经营;剧情;克苏鲁;炼金,xiaomi,xmb10p;xmb9p;xmrw5;xmrw5xring;xmrw6;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
 com.taskschd.cookiecliker,星夜曲奇,quick_app,taskschd1145,astrobox-resource-com-taskschd-cookiecliker,0914690,media/logo.png,media/astrobox-gameplay.png,休闲游戏;放置挂机;点击游戏;烘焙;解压,xiaomi,xmrw5;xmrw5xring;xmb9p;xmrw6;xmb10p,force_paid
 979821471859,超级橘喵播放器,watchface,wyq94nb-code,super-orange-cat-player-release,9133b7d,media/nikugirl_mint_player_icon_100.png,media/切图 3 (3).png,音乐;视频;播放器;播放;短剧;休闲;MP4;MP3;橘喵;超级橘喵播放器;喵喵,xiaomi,xmb10p;xmb11;xmb11nfc;xmb10;xmb10nfc;xmb9p,force_paid
+moe.mcns.Eclipse,Eclipse星语,quick_app,FelixFan-CN,astrobox-resource-moe-mcns-eclipse,6af1ca6,media/icon_round.png,media/504068dfb1bd9227b930db5bda5cb60f_720.png,AI;聊天;独立;助手;工具;JS;脚本,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmws3;xmws4xring;xmws4;xmws441;xmws541;xmws5,force_paid
