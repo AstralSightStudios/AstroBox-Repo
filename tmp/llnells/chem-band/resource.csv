@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.dsh.chemband,初中化学,quick_app,llnells,chem-band,1951a8d,media/21372.png,media/21373.jpg,学习;初中;化学,xiaomi,xmb10p,paid
