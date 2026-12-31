@@ -1,4 +1,4 @@
- ��Ӈ��j�<�up������>����2�֘�z��
+ �9}��	�����պ��q��ʖD��W���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4614,8 +4614,7 @@ NengGanHui*
 cycle-vela2b64a1ec:media/logo.pngBmedia/toutu_compressed.pngJ经期管理J经期预测J女性健康RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11nfcZxmb11Zxmb9Zxmb9pp�
 com.leshimeiwei.realgo真实围棋	quick_app"leshimeiwei*(astrobox-resource-com-leshimeiwei-realgo22c12255:media/icon.webpBmedia/cover.jpgJ游戏J棋类J围棋J单机J策略RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws541Zxmws5b
-force_paidp�
-979809304177净空	watchface"ygzdyg*clearsky22107d51:media/icon.webpBmedia/fm.jpgJ存储J内存J存储空间J清理内存J清理空间J垃圾J缓存J清理缓存J内存管理J缓存管理J清理J释放JclearRxiaomiZxmb10nfcZxmb10p�
+force_paidp�
 979869370560全局双指	watchface"cahkcs*globalmt2f8257fd:media/gmt_icon_512.webpBmedia/GlobalMT-Cover-3x2.webpJ全局双指J多点触控J系统工具J游戏辅助J实用插件RxiaomiZxmb10nfcZxmb11nfcZxmb11Zxmb9Zxmb10pZxmb9pZxmrw6Zxmb10b
 force_paidp�
 com.tuohai.wanmeimusic更好的网易云	quick_app"guoxinyangnb-png*(astrobox-resource-com-tuohai-wanmeimusic2fd92f34:media/10739.pngBmedia/13336.pngJ	网易云J免费J听歌RxiaomiZ
@@ -4789,4 +4788,5 @@ force_paidp�
 com.hachimi.atlas.reefrush幻海捕鱼other"XuebaoHachimi*,astrobox-resource-com-hachimi-atlas-reefrush2fb904f5:media/icon.pngBmedia/cover.webpJ游戏J休闲J海洋J街机J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
 force_paidp�
 979830759601手工喷漆	watchface"yepan2695-web*hand-spray-watchface2fbbc7b3:media/头像.pngBmedia/封面.pngJ原创表盘J数字表盘J翻腕动效J息屏显示J喷漆RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pb
-force_paidp
+force_paidp�
+979809304177净空	watchface"ygzdyg*clearsky20ee90ce:media/icon.webpBmedia/fm.jpgJ存储J内存J存储空间J清理内存J清理空间J垃圾J缓存J清理缓存J内存管理J缓存管理J清理J释放JclearRxiaomiZxmb10nfcZxmb10Zxmrw6Zxmb11Zxmb11nfcZxmb9pp
