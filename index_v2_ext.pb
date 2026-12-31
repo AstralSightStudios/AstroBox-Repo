@@ -1,4 +1,4 @@
- ������B,xgMh!����u�|�,JX<���
+ �I�A�^����1��"0�;����!>�OCa�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1633,8 +1633,7 @@ All content and ideas can be viewed on Xiaohongshu (RedNote) @叫我Brin就好j�
 ja!白いロボット TRICOLOR FRAME�TRICOLOR FRAME — 白いロボット、白・青・赤・黄
 あまり説明はしません（笑）。少しずつ更新していきます。メカの動きの機能を追加できそうだと思っています
 現在 Xiaomi Smart Band 10 / 11（NFC版含む）/ 9 Pro / 10 Pro に対応しています
-すべての内容とアイデアは小紅書（RedNote）の @叫我Brin就好 でご覧いただけますp�
-979820260926Chaos	watchface"WenHuaYiYang*astrobox-resource-97982026092629688b7e:media/chaos_icon_resized.pngBmedia/desc.pngJ模块J美化JChaosJ工具RxiaomiZxmb10pZxmb9pp�
+すべての内容とアイデアは小紅書（RedNote）の @叫我Brin就好 でご覧いただけますp�
 com.arenatiles.band别踩白块	quick_app"huangchengkeqi-spec*%astrobox-resource-com-arenatiles-band29c7a481:/media/钢琴块-应用图标-480x480-压缩.pngB.media/ad5d0312-acc7-407c-b1cd-7ba99e627829.pngJ休闲J即时J娱乐J手速J反应J动作RxiaomiZxmb10pp�
 com.doom.wadloaderDOOM WAD LOADER	quick_app"IRKBI*$astrobox-resource-com-doom-wadloader223ee4ce:media/icon.pngBmedia/IMG_20261115_090853.pngJdoomJ工具J	接收器RxiaomiZxmb10pp�
 979806059446&晨昏序 － 腕上天文观测表盘	watchface"auberdominique23-hash*Chenhunxu-fix22e3d27ec:media/1000019718.pngBmedia/1000013033.pngJ原创J时间感知J日光RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
@@ -4827,4 +4826,5 @@ force_paidp�
 space_clean空间清理canopus"bantiaoyugu*astrobox-resource-space-clean26fb60cf:media/icon.pngBmedia/cover.pngJ空间清理J清理J缓存JCanopusJ模块J工具RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pb
 force_paidp�
 com.meihualu.lianyu恋狱～月狂病～	quick_app"	YHY110926*1111623ad3182:+media/恋狱-快应用图标-chibi-512.webpB5media/恋狱-3比2封面-1800x1200-简洁版 (1).webpJ移植JgalJ	美少女RxiaomiZxmb9pZxmb10pZxmrw5Zxmrw6b
-force_paidp
+force_paidp�
+979820260926Chaos	watchface"WenHuaYiYang*astrobox-resource-979820260926292c1ffc:media/chaos_icon_resized.pngB"media/Chaos-2.0-Cover-1200x800.pngJ模块J美化JChaosJ工具RxiaomiZxmb10pZxmrw6p
