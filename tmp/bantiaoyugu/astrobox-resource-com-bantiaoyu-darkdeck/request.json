@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.bantiaoyu.darkdeck",
+  "base_entry_digest": "772c5a46e4c039cec338f58cf4c104fe45b7cab75dc82c439e4d959d1e921eaa",
+  "base_catalog_commit": "087e282e71d14a2595f05221d54eab00c71b17cc",
+  "client": {
+    "version": "0.6.0"
+  }
+}
