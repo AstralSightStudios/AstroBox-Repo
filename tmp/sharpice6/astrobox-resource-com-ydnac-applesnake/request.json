@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.ydnac.applesnake",
+  "base_entry_digest": "225d7834f6e078485fff86adc59f53ec594c4d2af1fcd5b1a198ab659b4dfe39",
+  "base_catalog_commit": "d526b3122fef47c771a34166e1cfa0c45f469e78",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:16:45.653015+08:00",
+    "build_user": "runneradmin"
+  }
+}
