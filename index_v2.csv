@@ -1146,7 +1146,6 @@ io.github.wildchiken.sunchaser,逐日,quick_app,Wildchiken,SunChaser_AstroBox_Re
 979876862233,MOLTEN 熔字,watchface,HavenMark,astrobox-resource-979876862233,be4c548,media/00_图标_熔字.webp,media/01_主图_熔字.webp,极简;动态;数据;高级,xiaomi,xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
 com.pal.mcbattlekern,mc大乱斗,quick_app,play3yy,astrobox-resource-com-pal-mcbattlekern,86ed738,media/MC大乱斗_应用图标_117.png,media/1798608987912.webp,mc;kern;快应用,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,
 com.linote.authenticator,腕上保险箱,quick_app,linote99,astrobox-resource-com-linote-authenticator,9e7ce97,media/1000037894.png,media/1000039057.png,验证;工具;密码;备忘录;小说;相册;漫画;图片;视频;电子书,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10p;xmb10nfc;xmb11;xmb9;xmb11nfc;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,paid
-com.duskwood.warden,方块尸潮,quick_app,guoxinyangnb-png,astrobox-resource-com-duskwood-warden,34a706e,media/13478.webp,media/13477.png,僵尸;mc;射击,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmws4;xmws5,force_paid
 979874177723,跳脱,watchface,yepan2695-web,pop-out-watchface,81c8efe,media/头像.webp,media/跳脱-3比2横版封面-10与11.webp,指针表盘;日期;息屏显示;液滴动效;复古,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 top.wdtngzs.watchcalc,WatchCalc,quick_app,MrJiaGe,astrobox-resource-top-wdtngzs-watchcalc,c70a9c4,media/logo.png,media/WatchCalc-advice.webp,实用工具;高等数学;计算器;方程;矩阵;函数;数学;CAS,xiaomi,xmrw6;xmrw5;xmrw5xring;xmb9p;xmb10p,force_paid
 xyz.bksystem.qjm,取件码Pro,quick_app,BKbkNB666,QUJIANMAPro,6afc930,media/icon.png,media/718132080832d0d813eca2237894952f.webp,快递;取件码;物流;取件;取件码Pro,xiaomi,xmrw5xring;xmws3;xmws4;xmb9p;xmb10p;xmb10;xmb9;xmws5,force_paid
@@ -1189,3 +1188,4 @@ com.naoh.bandclass.classschedule,BandClass,quick_app,CHEN-EXE,BandClass_Astrobox
 com.pal.fingerblastkern,指尖射爆,quick_app,play3yy,astrobox-resource-979882565576,87028cd,media/62937.png,media/62941.jpg,射击;9pro;10pro;fixed,xiaomi,xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,
 979883425857,双行数字Pro,watchface,yamu81663-dot,Numeral_Duo_Pro,acb3bb4,media/5333.png,media/5501.png,简约;大数字;多色;aw,xiaomi,xmb9p;xmb10p,
 979874172183,原生MC,watchface,cahkcs,yuashengmc,167d578,media/mc_icon_circle_128.png,media/promo_3x2_pixel_v203.png,沙盒;像素;联机;创造;生存;开放世界,xiaomi,xmb10;xmb11;xmb10nfc;xmb10p;xmb11nfc;xmb9;xmb9p;xmrw6;xmws4;xmws5,force_paid
+com.duskwood.warden,方块尸潮,quick_app,guoxinyangnb-png,astrobox-resource-com-duskwood-warden,fde5530,media/13478.webp,media/13477.png,僵尸;mc;射击,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmws4;xmws5,force_paid
