@@ -956,7 +956,6 @@ com.zzh.glassnotes,流沙记事本,quick_app,Augus-robot,astrobox-resource-com-z
 com.zzh.glasscalc,峥筝计算器,quick_app,Augus-robot,astrobox-resource-com-zzh-glasscalc,7e61ed8,media/icon.png,media/cover.png,工具;计算器;优化;系统;无源流沙;9;9pro;10;11;10pro,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
 com.shatangju.play.goldshaft,淘金者,quick_app,andros92,astrobox-resource-com-shatangju-play-goldshaft,cd2a23d,media/icon.png,media/cover.png,挖掘;平台;冒险,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
 com.lhy.juanjuan,卷卷小盒,quick_app,DDlhy,astrobox-resource-care-juanjuan-box,7ba22ed,media/logo.png,media/download.png,跨性别;用药;记录;mtf;ftm,xiaomi,xmws5;xmws541;xmws4;xmws441;xmws4xring;xmws3;xmb9p;xmb9;xmb11nfc;xmb11;xmb10p;xmb10nfc;xmb10;xmrw6;xmrw5xring;xmrw5,
-com.meihualu.xujing,墟境,quick_app,YHY110926,11113,1600dc6,media/8bb5a958ea1b449a2b4a4b397999f2b9.jpg,media/墟境-封面-3x2.webp,游戏;10p;挂机;修仙,xiaomi,xmb10p;xmb9p,force_paid
 bandkit_pack,BandKit 卡包,canopus,xiatou-starrail,bandkit-pack-astrobox,6020cad,media/1000008617.webp,media/1000008676.png,主题美化;Canopus模块;小米手环10;小米手环11;卡包,xiaomi,xmb11;xmb10;xmb10nfc;xmb11nfc,
 com.bantiaoyu.game2048,2048精简版,quick_app,bantiaoyugu,com.bantiaoyu.game2048_AstroBox_Release,352e204,icon.png,cover.jpg,2048;益智;数字合并;手环游戏;单机;小米手环;Vela快应用,xiaomi,xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc,
 miniyuanyuan,迷你阮阮,canopus,xhxvjdg,astrobox-resource-miniyuanyuan,3c11261,media/icon.webp,media/cover.webp,本地ai;本地部署;稠密,xiaomi,xmb9p;xmb10;xmb10p;xmb11,
@@ -1211,3 +1210,4 @@ com.fortis.pogocat,猫咪大弹跳,quick_app,Pepsi-wxl,Pogo_Cat,7015f6e,media/ic
 979893598744,星轨弹球,watchface,lucaswenbo,bin_orbit_pinball,1a5ba2b,media/file_00000000916c920dbade771102718127.png,media/file_00000000135491f5b473c670844992a4.jpg,表盘;互动表盘;游戏;弹球;街机;休闲游戏;星空;霓虹;数字表盘,xiaomi,xmrw6;xmb10;xmb10p;xmb10nfc;xmb9;xmb9p;xmws4;xmws3;xmb11;xmb11nfc,
 bc_notify,bc_notify,canopus,CHEN-EXE,astrobox-resource-bc_notify,f7fc026,media/logo (2).png,media/bcnotifybanner.png,通知提醒;课程表;小米手环9Pro;小米手环10Pro,xiaomi,xmb9p;xmb10p,
 io.github.wildchiken.sunchaser,逐日,quick_app,Wildchiken,SunChaser_AstroBox_Release,ef9b533,media/icon.png,media/cover.webp,飞行射击;弹幕;街机;单机;闯关;每日挑战,xiaomi,xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,
+com.meihualu.xujing,墟境,quick_app,YHY110926,11113,a1d56d4,media/8bb5a958ea1b449a2b4a4b397999f2b9.jpg,media/墟境-封面-3x2.webp,游戏;10p;挂机;修仙,xiaomi,xmb10p;xmb9p,force_paid
