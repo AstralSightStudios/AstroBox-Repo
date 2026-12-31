@@ -1195,3 +1195,4 @@ com.hachimi.atlas.reefrush,幻海捕鱼,other,XuebaoHachimi,astrobox-resource-co
 979830759601,手工喷漆,watchface,yepan2695-web,hand-spray-watchface,fbbc7b3,media/头像.png,media/封面.png,原创表盘;数字表盘;翻腕动效;息屏显示;喷漆,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,force_paid
 979809304177,净空,watchface,ygzdyg,clearsky,0ee90ce,media/icon.webp,media/fm.jpg,存储;内存;存储空间;清理内存;清理空间;垃圾;缓存;清理缓存;内存管理;缓存管理;清理;释放;clear,xiaomi,xmb10nfc;xmb10;xmrw6;xmb11;xmb11nfc;xmb9p,
 com.bantiaoyu.flipclock,翻页时钟,quick_app,bantiaoyugu,com.bantiaoyu.flipclock_AstroBox_Release,6559f8c,icon.png,cover.jpg,翻页时钟;时钟;极简;工具;手环快应用;小米手环;Vela快应用,xiaomi,xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc,
+com.baka.wristgomoku,腕上五子棋,quick_app,Nyx-233,astrobox-resource-wristgomoku,149e981,media/logo.png,media/cover.jpg,五子棋;游戏;快应用;联机;canopus;astrolink;多人,xiaomi,xmb11;xmb11nfc;xmb10p,force_paid
