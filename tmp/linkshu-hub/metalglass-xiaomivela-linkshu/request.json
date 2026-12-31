@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "pastel-glass",
+  "base_entry_digest": "a5cd1cfb1659a5ab6bda5d57f6efb7026a5b172e2d440a0a1220b99360a6d5ec",
+  "base_catalog_commit": "0d27ec191a92e45155a82802edc2fcc23f2a9170",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "e6b30e3",
+    "build_time": "2026-12-23T17:10:09.024505400+08:00",
+    "build_user": "runneradmin"
+  }
+}
