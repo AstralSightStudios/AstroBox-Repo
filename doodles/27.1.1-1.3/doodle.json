@@ -1,0 +1,21 @@
+{
+  "startAt": "2027-01-01T00:00:00+08:00",
+  "endAt": "2027-01-03T23:59:59+08:00",
+  "locales": {
+    "zh_CN": {
+      "title": "2027，元旦快乐！",
+      "description": "新年的第一块表盘，写着 2027。愿你在新的一年里，有时间做喜欢的事，也有时间陪喜欢的人。"
+    },
+    "en_US": {
+      "title": "Happy New Year, 2027!",
+      "description": "The first watch face of the year reads 2027. May the year ahead bring you time for the things you love and the people you love."
+    }
+  },
+  "images": {
+    "watch": "0.webp",
+    "band": "1.webp",
+    "bandPro": "2.webp",
+    "RMWatch": "3.webp",
+    "RMWatch6": "4.webp"
+  }
+}
