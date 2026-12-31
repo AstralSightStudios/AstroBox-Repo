@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+recfix,Recfix录音机解容,canopus,code11459191,astrobox-resource-recfix,319e980,media/recfix-icon-1024.webp,media/recfix-cover-3x2.webp,录音;解除限制;破解;内存不足;存储不足;无法录音,xiaomi,xmb10p,force_paid
