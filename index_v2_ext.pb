@@ -1,4 +1,4 @@
- ���r�ʙ�#��P$F�p�O�<�h�X���y��
+ ��ynV��k��ⶀ굟�:�ݑK�Q�#4�|�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1935,11 +1935,7 @@ force_paidp�
 game.alex.horizonrace037Горизонт	quick_app"Alex-De-Vep**astrobox-resource-game.alex.horizonrace037292f62f1:icon.pngB	cover.pngJигрыJ
 гонкиJаркадаRxiaomiZxmb10p�
 game.alex.poultryraidPoultry Raid	quick_app"Alex-De-Vep*'astrobox-resource-game.alex.poultryraid2a3767fc:icon.pngB	cover.pngJигрыJаркадаJ
-шутерRxiaomiZxmb10p�
-moe.mcns.EclipseEclipse星语	quick_app"FelixFan-CN*"astrobox-resource-moe-mcns-eclipse2b33d9f8:media/icon_round.pngB.media/504068dfb1bd9227b930db5bda5cb60f_720.pngJAIJ聊天J独立J助手J工具JJSJ脚本RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10pZxmb9pZxmws3Z
-xmws4xringZxmws4Zxmws441Zxmws541Zxmws5b
-force_paidp�
+шутерRxiaomiZxmb10p�
 979873086943翻点 fandian	watchface"
 Hobjl-lian*astrobox-resource-97987308694322d810ab:media/icon-256.pngBmedia/cover-1200x800.pngJHobjlJ表盘J免费RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcp�
@@ -4824,4 +4820,8 @@ force_paidp�
 xmrw5xringZxmb9pZxmrw6Zxmb10pb
 force_paidp�
 979821471859超级橘喵播放器	watchface"wyq94nb-code*super-orange-cat-player-release29133b7d:'media/nikugirl_mint_player_icon_100.pngBmedia/切图 3 (3).pngJ音乐J视频J	播放器J播放J短剧J休闲JMP4JMP3J橘喵J超级橘喵播放器J喵喵RxiaomiZxmb10pZxmb11Zxmb11nfcZxmb10Zxmb10nfcZxmb9pb
+force_paidp�
+moe.mcns.EclipseEclipse星语	quick_app"FelixFan-CN*"astrobox-resource-moe-mcns-eclipse26af1ca6:media/icon_round.pngB.media/504068dfb1bd9227b930db5bda5cb60f_720.pngJAIJ聊天J独立J助手J工具JJSJ脚本RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10pZxmb9pZxmws3Z
+xmws4xringZxmws4Zxmws441Zxmws541Zxmws5b
 force_paidp
