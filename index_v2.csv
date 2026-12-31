@@ -1111,7 +1111,6 @@ com.test.kernvampire,吸血鬼幸存者,quick_app,play3yy,astrobox-resource-com-
 com.leshimeiwei.realfleet,真实海战棋,quick_app,leshimeiwei,astrobox-resource-com-leshimeiwei-realfleet,c893cf2,media/icon.webp,media/approved_cover.jpg,游戏;策略;棋类;单机,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmws541;xmws5,force_paid
 com.cycle.vela,经期追踪,quick_app,NengGanHui,cycle-vela,b64a1ec,media/logo.png,media/toutu_compressed.png,经期管理;经期预测;女性健康,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11nfc;xmb11;xmb9;xmb9p,
 com.leshimeiwei.realgo,真实围棋,quick_app,leshimeiwei,astrobox-resource-com-leshimeiwei-realgo,2c12255,media/icon.webp,media/cover.jpg,游戏;棋类;围棋;单机;策略,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws541;xmws5,force_paid
-979809304177,净空,watchface,ygzdyg,clearsky,2107d51,media/icon.webp,media/fm.jpg,存储;内存;存储空间;清理内存;清理空间;垃圾;缓存;清理缓存;内存管理;缓存管理;清理;释放;clear,xiaomi,xmb10nfc;xmb10,
 979869370560,全局双指,watchface,cahkcs,globalmt,f8257fd,media/gmt_icon_512.webp,media/GlobalMT-Cover-3x2.webp,全局双指;多点触控;系统工具;游戏辅助;实用插件,xiaomi,xmb10nfc;xmb11nfc;xmb11;xmb9;xmb10p;xmb9p;xmrw6;xmb10,force_paid
 com.tuohai.wanmeimusic,更好的网易云,quick_app,guoxinyangnb-png,astrobox-resource-com-tuohai-wanmeimusic,fd92f34,media/10739.png,media/13336.png,网易云;免费;听歌,xiaomi,xmrw5xring;xmrw5;xmrw6;xmws5;xmws4;xmws4xring,
 com.dreamqiu.atlas.shelter,辐射避难所,other,Dreamqiucn,astrobox-resource-com-dreamqiu-atlas-shelter,c907266,media/icon.png,media/cover.webp,AtlasHub;游戏;模拟,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
@@ -1195,3 +1194,4 @@ com.hachimi.atlas.cats,喵星大作战,other,XuebaoHachimi,astrobox-resource-com
 com.hachimi.atlas.battleofballs,球球大作战,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-battleofballs,c8eaf42,media/icon.png,media/cover.webp,游戏;休闲;吞噬;竞技;单机,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
 com.hachimi.atlas.reefrush,幻海捕鱼,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-reefrush,fb904f5,media/icon.png,media/cover.webp,游戏;休闲;海洋;街机;单机,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
 979830759601,手工喷漆,watchface,yepan2695-web,hand-spray-watchface,fbbc7b3,media/头像.png,media/封面.png,原创表盘;数字表盘;翻腕动效;息屏显示;喷漆,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,force_paid
+979809304177,净空,watchface,ygzdyg,clearsky,0ee90ce,media/icon.webp,media/fm.jpg,存储;内存;存储空间;清理内存;清理空间;垃圾;缓存;清理缓存;内存管理;缓存管理;清理;释放;clear,xiaomi,xmb10nfc;xmb10;xmrw6;xmb11;xmb11nfc;xmb9p,
