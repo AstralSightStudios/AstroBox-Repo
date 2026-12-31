@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.test.kernvampire",
+  "base_entry_digest": "3843bc9d0a7793182ce3e4f063ee6ee4b0c12dc809eb0e18c5fd96b481a565ea",
+  "base_catalog_commit": "f88d77743f56643fe94082f0395d9dc06ff87f4b",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "e6b30e3",
+    "build_time": "2026-12-23T17:06:40.208263016+08:00",
+    "build_user": "runner"
+  }
+}
