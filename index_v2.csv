@@ -1197,7 +1197,6 @@ com.whitebearovo.shalujianta,杀戮尖塔,quick_app,whitebearovo,astrobox-resour
 io.github.o_o1112.bandcalc,极简计算器,quick_app,O-O1112,astrobox-resource-io-github-o_o1112-bandcalc,0b5e028,media/logo_192x192_circle.png,media/astrobox_cover.jpg,实用工具;计算器;科学计算;极简;小米手环9Pro,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
 com.pkr.handheld,宝可梦肉鸽,quick_app,play3yy,bkmygv1.2,e779cc5,media/61319.png,media/63627.jpg,快应用;宝可梦;宝可梦肉鸽;小米手环9Pro;离线;像素;fixed;小米手环10pro;多人联机;rw6;小米手环10,xiaomi,xmb9p;xmb10p;xmb10;xmb10nfc;xmb11nfc;xmb11,
 com.bandrush.racer,极速狂飙,quick_app,Wildchiken,BandRush_AstroBox_Release,88ee6ec,media/icon.png,media/cover.png,游戏;赛车;竞速;离线;Kern,xiaomi,xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,force_paid
-space_clean,空间清理,canopus,bantiaoyugu,astrobox-resource-space-clean,171ed65,media/icon.png,media/cover.png,空间清理;清理;缓存;Canopus;模块;工具,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,force_paid
 io.github.luckywszl.ysyyard,犹格索托斯的庭院,quick_app,luckymolong,astrobox-resource-io-github-luckywszl-ysyyard,86558f8,media/icon.png,media/GPTImage_2026-12-06_171637_gpt-image-2.5-sunburst_1.webp,游戏;模拟经营;剧情;克苏鲁;炼金,xiaomi,xmb10p;xmb9p;xmrw5;xmrw5xring;xmrw6;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
 com.taskschd.cookiecliker,星夜曲奇,quick_app,taskschd1145,astrobox-resource-com-taskschd-cookiecliker,0914690,media/logo.png,media/astrobox-gameplay.png,休闲游戏;放置挂机;点击游戏;烘焙;解压,xiaomi,xmrw5;xmrw5xring;xmb9p;xmrw6;xmb10p,force_paid
 979821471859,超级橘喵播放器,watchface,wyq94nb-code,super-orange-cat-player-release,9133b7d,media/nikugirl_mint_player_icon_100.png,media/切图 3 (3).png,音乐;视频;播放器;播放;短剧;休闲;MP4;MP3;橘喵;超级橘喵播放器;喵喵,xiaomi,xmb10p;xmb11;xmb11nfc;xmb10;xmb10nfc;xmb9p,force_paid
@@ -1211,3 +1210,4 @@ bc_notify,bc_notify,canopus,CHEN-EXE,astrobox-resource-bc_notify,f7fc026,media/l
 io.github.wildchiken.sunchaser,逐日,quick_app,Wildchiken,SunChaser_AstroBox_Release,ef9b533,media/icon.png,media/cover.webp,飞行射击;弹幕;街机;单机;闯关;每日挑战,xiaomi,xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,
 com.meihualu.xujing,墟境,quick_app,YHY110926,11113,a1d56d4,media/8bb5a958ea1b449a2b4a4b397999f2b9.jpg,media/墟境-封面-3x2.webp,游戏;10p;挂机;修仙,xiaomi,xmb10p;xmb9p,force_paid
 com.naoh.paint,腕上画板,quick_app,CHEN-EXE,velapaint,5c61092,media/paimticon.png,media/3.png,绘画;小米手环9Pro;画图,xiaomi,xmb9p;xmb10p,
+space_clean,空间清理,canopus,bantiaoyugu,astrobox-resource-space-clean,6fb60cf,media/icon.png,media/cover.png,空间清理;清理;缓存;Canopus;模块;工具,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,force_paid
