@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.ygame.dwct",
+  "base_entry_digest": "d8de91f030e512f2953e7c355af12632d5d3e5faeba7bd60fceaba50a3424de5",
+  "base_catalog_commit": "087e282e71d14a2595f05221d54eab00c71b17cc",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:16:45.653015+08:00",
+    "build_user": "runneradmin"
+  }
+}
