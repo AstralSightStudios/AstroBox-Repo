@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.meihualu.lianyu",
+  "base_entry_digest": "b82a62b43d1668e62c91745f9de2ccc8cc8de7fc190c5981d14e3de81905ee78",
+  "base_catalog_commit": "40909bde42dc510cfd0328898973c18c12b1bb4d",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "ec57497",
+    "build_time": "2026-12-27T16:28:55.970122067+08:00",
+    "build_user": "runner"
+  }
+}
