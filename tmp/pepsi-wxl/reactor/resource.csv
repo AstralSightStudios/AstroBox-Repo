@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-com.fortis.reactor,能源大亨,quick_app,Pepsi-wxl,Reactor,486ec7c,media/icon.png,media/cover-B-gameplay.png,经营;建造;研究,xiaomi,xmb9p,force_paid
+com.fortis.reactor,能源大亨,quick_app,Pepsi-wxl,Reactor,bc53764,media/icon.png,media/cover.png,经营;建造;研究,xiaomi,xmb9p,force_paid
