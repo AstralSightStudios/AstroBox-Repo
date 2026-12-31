@@ -929,7 +929,6 @@ com.tzh.motionlab,运动实验室,quick_app,Tan1103,astrobox-resource-com-tzh-mo
 979893927294,时间来电,watchface,mechanic42d-alt,astrobox-resource-979893927294,34c0439,media/icon.png,media/cover.jpg,复古电话;听筒;拨号盘;闪电;黄色;大数字;星期;日期;电量;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979826207745,叠历,watchface,mechanic42d-alt,astrobox-resource-979826207745,f8ca0a6,media/icon.png,media/cover.jpg,周历;日历;星期;年月日;今日高亮;复古印刷;纸张;米白;断笔数字;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 com.shatangju.play.pulleyburst,滑轮泡泡龙,quick_app,andros92,astrobox-resource-com-shatangju-play-pulleyburst,0825d93,media/icon.png,media/cover.png,泡泡;消除;平衡,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
-com.naoh.whatchess,胡闹象棋,quick_app,CHEN-EXE,astrobox-resource-com-naoh-whatchess,6e4908f,media/圆角-file_00000000e11c9209942212c2f4bc2da1.webp,media/腕上画板 (5).webp,象棋;游戏;棋盘,xiaomi,xmb9p;xmb10p,force_paid
 979859868241,墨游,watchface,mechanic42d-alt,astrobox-resource-979859868241,0930963,media/icon.png,media/cover.jpg,水墨;国风;墨绿;青瓷;毛笔字;留白;极简;双行时间;息屏显示;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979803192223,时来运转,watchface,mechanic42d-alt,astrobox-resource-979803192223,63d18e0,media/icon.png,media/cover.jpg,港风;复古招牌;宋体;纸纹;印章;红蓝撞色;大数字;日期;祝福;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 979856207826,抱抱时间,watchface,mechanic42d-alt,astrobox-resource-979856207826,1d7fd5b,media/icon.png,media/cover.jpg,动态表盘;爱心;拥抱;卡通;彩色数字;可爱;治愈;日期;彩色息屏;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
@@ -1189,3 +1188,4 @@ io.github.fovikhao2010.breakout,星芽打砖块,quick_app,FovikHao-2010,astrobox
 io.github.fovikhao2010.todo,星芽待办,quick_app,FovikHao-2010,nailong-todo,b62e759,media/icon.webp,media/cover-v16.png,待办;清单;效率;离线,xiaomi,xmrw6,
 io.github.fovikhao2010.foresttrial,星芽森林试炼,quick_app,FovikHao-2010,nailong-forest-trial,bc71a32,media/icon.png,media/cover-v16.webp,游戏;生存;竞技场;离线,xiaomi,xmrw6,
 io.github.fovikhao2010.dice,星芽骰子,quick_app,FovikHao-2010,nailong-dice,17b7854,media/icon.webp,media/cover-v16.png,骰子;随机;娱乐;离线,xiaomi,xmrw6,
+com.naoh.whatchess,胡闹象棋,quick_app,CHEN-EXE,astrobox-resource-com-naoh-whatchess,9799de9,media/圆角-file_00000000e11c9209942212c2f4bc2da1.webp,media/腕上画板 (5).webp,象棋;游戏;棋盘,xiaomi,xmb9p;xmb10p,force_paid
