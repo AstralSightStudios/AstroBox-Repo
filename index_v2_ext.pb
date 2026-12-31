@@ -1,4 +1,4 @@
- /TJ!���z��1x�����U����C��I�G��
+ (�]���9��N�����9�41?���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1558,7 +1558,7 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb9Zxmb9pZxmb11Zxmb11nfcb
 force_paidp�
 com.ydnac.watch.fish腕谷物语	quick_app"	sharpice6*&astrobox-resource-com-ydnac-watch-fish260fd0e3:media/farmlogo.pngBmedia/wg.pngJ腕谷物语J星露谷物语J模拟经营J挖矿RxiaomiZxmrw5Zxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Zxmws4b
 force_paidp�
-com.ydnac.applesnake	苹果蛇	quick_app"	sharpice6*&astrobox-resource-com-ydnac-applesnake2406b63a:media/logo.pngBmedia/pgs.pngJ	苹果蛇J解谜J关卡RxiaomiZxmrw5Zxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Zxmws4b
+com.ydnac.applesnake	苹果蛇	quick_app"	sharpice6*&astrobox-resource-com-ydnac-applesnake24a05656:media/logo.pngBmedia/pgs.pngJ	苹果蛇J解谜J关卡RxiaomiZxmrw5Zxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Zxmws4b
 force_paidp�
 979814087238惊鸿	watchface"
 Hobjl-lian*astrobox-resource-97981408723823d7b882:media/icon.pngBmedia/cover.pngJHobjlJ表盘J小米手环J模块J组件J	多样式RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmb9pZxmb10pZxmrw5Z
