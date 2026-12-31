@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.bantiaoyu.calculator,计算器,quick_app,bantiaoyugu,com.bantiaoyu.calculator_AstroBox_Release,ff5f99f,icon.png,cover.jpg,计算器;计算;开根号;学生;学习工具;大字体;离线;小米手环;Vela快应用,xiaomi,xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc,
