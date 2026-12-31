@@ -4,10 +4,5 @@
   "original_id": "979820261177",
   "base_entry_digest": "5175eea9bd6a9aaac9c1cebc5f6f75bfae9bf88d6686beb69bbe29dfebb188b9",
   "base_catalog_commit": "8ace5a2ec96281ed50458e34fd125d93d9f92af9",
-  "client": {
-    "version": "0.5.3",
-    "git_commit_hash": "8f7e70d",
-    "build_time": "2026-11-30T00:54:52.998542470+08:00",
-    "build_user": "runner"
-  }
+  "client": null
 }
