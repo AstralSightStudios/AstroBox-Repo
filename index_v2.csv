@@ -1168,7 +1168,6 @@ io.github.fovikhao2010.todo,星芽待办,quick_app,FovikHao-2010,nailong-todo,b6
 io.github.fovikhao2010.foresttrial,星芽森林试炼,quick_app,FovikHao-2010,nailong-forest-trial,bc71a32,media/icon.png,media/cover-v16.webp,游戏;生存;竞技场;离线,xiaomi,xmrw6,
 io.github.fovikhao2010.dice,星芽骰子,quick_app,FovikHao-2010,nailong-dice,17b7854,media/icon.webp,media/cover-v16.png,骰子;随机;娱乐;离线,xiaomi,xmrw6,
 com.naoh.whatchess,胡闹象棋,quick_app,CHEN-EXE,astrobox-resource-com-naoh-whatchess,9799de9,media/圆角-file_00000000e11c9209942212c2f4bc2da1.webp,media/腕上画板 (5).webp,象棋;游戏;棋盘,xiaomi,xmb9p;xmb10p,force_paid
-bc_notify,bc_notify,canopus,CHEN-EXE,astrobox-resource-bc_notify,6bf5597,media/logo (2).png,media/bcnotifybanner.png,通知提醒;课程表;小米手环9Pro;小米手环10Pro,xiaomi,xmb9p;xmb10p,
 com.naoh.bandclass.classschedule,BandClass,quick_app,CHEN-EXE,BandClass_Astrobox,6a62b33,media/容器 14 (2).png,media/幻灯片 4_3 - 2.png,小米手环9Pro;课程表;BandClass;倒计时;小米手环10Pro;红米手表5;红米手表6,xiaomi,xmrw5;xmrw6;xmb10nfc;xmb10;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4;xmws5,
 com.pal.fingerblastkern,指尖射爆,quick_app,play3yy,astrobox-resource-979882565576,87028cd,media/62937.png,media/62941.jpg,射击;9pro;10pro;fixed,xiaomi,xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,
 979883425857,双行数字Pro,watchface,yamu81663-dot,Numeral_Duo_Pro,acb3bb4,media/5333.png,media/5501.png,简约;大数字;多色;aw,xiaomi,xmb9p;xmb10p,
@@ -1211,3 +1210,4 @@ appswitcher,AppSwitcher组件,canopus,play3yy,astrobox-resource-appswitcher,0532
 com.fortis.reactor,能源大亨,quick_app,Pepsi-wxl,Reactor,bc53764,media/icon.png,media/cover.png,经营;建造;研究,xiaomi,xmb9p,force_paid
 com.fortis.pogocat,猫咪大弹跳,quick_app,Pepsi-wxl,Pogo_Cat,7015f6e,media/icon.png,media/cover.png,休闲;跳跃;无限模式,xiaomi,xmb9p,
 979893598744,星轨弹球,watchface,lucaswenbo,bin_orbit_pinball,1a5ba2b,media/file_00000000916c920dbade771102718127.png,media/file_00000000135491f5b473c670844992a4.jpg,表盘;互动表盘;游戏;弹球;街机;休闲游戏;星空;霓虹;数字表盘,xiaomi,xmrw6;xmb10;xmb10p;xmb10nfc;xmb9;xmb9p;xmws4;xmws3;xmb11;xmb11nfc,
+bc_notify,bc_notify,canopus,CHEN-EXE,astrobox-resource-bc_notify,f7fc026,media/logo (2).png,media/bcnotifybanner.png,通知提醒;课程表;小米手环9Pro;小米手环10Pro,xiaomi,xmb9p;xmb10p,
