@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "icu.wangchen.lyrics",
+  "base_entry_digest": "3986c88ba314d2ed498cf9e78c1329f3bf03d49a555de81f6c6b3c4c31561aee",
+  "base_catalog_commit": "1613501274b89de661e9d90bc591ff38a601b6d2",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "4ad7279",
+    "build_time": "2027-01-01T13:29:20.099103400+08:00",
+    "build_user": "runneradmin"
+  }
+}
