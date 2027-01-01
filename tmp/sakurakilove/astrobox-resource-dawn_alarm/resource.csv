@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+dawn_alarm,晨音音乐闹钟模块,canopus,Sakurakilove,astrobox-resource-dawn_alarm,42bc6f0,media/Chenyin.webp,media/Chenyin-rings.jpg,音乐;闹钟;music;模块;canopus;player;play;播放器,xiaomi,xmb11,force_paid
