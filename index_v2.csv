@@ -1176,7 +1176,6 @@ com.meihualu.xujing,墟境,quick_app,YHY110926,11113,a1d56d4,media/8bb5a958ea1b4
 com.naoh.paint,腕上画板,quick_app,CHEN-EXE,velapaint,5c61092,media/paimticon.png,media/3.png,绘画;小米手环9Pro;画图,xiaomi,xmb9p;xmb10p,
 com.meihualu.lianyu,恋狱～月狂病～,quick_app,YHY110926,11116,3ad3182,media/恋狱-快应用图标-chibi-512.webp,media/恋狱-3比2封面-1800x1200-简洁版 (1).webp,移植;gal;美少女,xiaomi,xmb9p;xmb10p;xmrw5;xmrw6,force_paid
 canopus_manager,Canopus 模块管理器,watchface,Searchstars,Canopus-Manager-AstroBox-Release,7f87f72c930cc9f8fcee2185504fdc56f6564a17,icon.png,cover.png,Canopus;管理器;Manager,xiaomi,xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmrw6,
-kern,Kern,canopus,SXM081115,astrobox-resource-kern,7f8d2e5,media/icon.webp,media/cover.webp,Kern;游戏引擎;原生游戏,xiaomi,xmb10;xmb10nfc;xmb10p;xmb9p;xmb11;xmb11nfc;xmrw6,
 com.kern.tide,潮灯,quick_app,SXM081115,astrobox-resource-com-kern-tide,5a7f2d8,media/icon.webp,media/cover.webp,潮灯;3D;原生游戏;Kern,xiaomi,xmb10p;xmb11;xmb11nfc;xmb9p;xmb10;xmb10nfc,
 com.sxm.kern.starkeys,星键,quick_app,SXM081115,astrobox-resource-com-sxm-kern-starkeys,8c1f0a5,media/icon.webp,media/cover.webp,音游;Kern;音键;音乐,xiaomi,xmb10p;xmb11;xmb11nfc;xmb9p;xmb10;xmb10nfc,
 com.sxm.kern.dive,深海突围,quick_app,SXM081115,astrobox-resource-com-sxm-kern-dive,8d1cb3b,media/icon.webp,media/cover.webp,Kern;Dive;深海突围;原生游戏,xiaomi,xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb10,force_paid
@@ -1224,3 +1223,4 @@ io.github.fovikhao2010.todo,星芽待办,quick_app,FovikHao-2010,nailong-todo,24
 io.github.fovikhao2010.foresttrial,星芽森林试炼,quick_app,FovikHao-2010,nailong-forest-trial,9f07e7d,media/icon.png,media/cover-v47-forest.png,游戏;生存;竞技场;离线,xiaomi,xmrw6;xmb10;xmb10p;xmb11;xmb9;xmb9p,
 979869662865,阿瑞斯病毒,watchface,Solan-486,astrobox-resource-979869662865,de6a692,media/阿瑞斯病毒-手环9-112.png,media/Frame 338 (1).jpg,原生游戏;末日生存;剧情游戏;开放世界,xiaomi,xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
 top.zhsdev.ringchat,环聊,quick_app,ZIserver,ringchat,0233a84,media/icon-final.png,media/环聊.webp,交流;AstroLink;蓝牙;Canopus;中继传输;美观;免费;环间交流;环聊,xiaomi,xmb9;xmb11nfc;xmb11;xmb10nfc;xmb10;xmb10p;xmb9p;xmrw6,
+kern,Kern,canopus,SXM081115,astrobox-resource-kern,8a8e3b7,media/icon.webp,media/cover.webp,Kern;游戏引擎;原生游戏,xiaomi,xmb10;xmb10nfc;xmb10p;xmb9p;xmb11;xmb11nfc;xmrw6,
