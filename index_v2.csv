@@ -1126,7 +1126,6 @@ com.hachimi.atlas.shapez,异形工厂,other,XuebaoHachimi,astrobox-resource-com-
 com.chenhai.fogpost,雾港来信,quick_app,ch1297,astrobox-resource-com-chenhai-fogpost,9d5571b,media/42550.png,media/42592.png,像素风;剧情解谜;模拟经营;海岛探索;休闲游戏,xiaomi,xmb9;xmb11nfc;xmb11;xmb10p;xmb10nfc;xmb10;xmb9p,force_paid
 com.leshimeiwei.sanguosha,三国,quick_app,leshimeiwei,astrobox-resource-com-watch-sanguosha,fd2836f,media/icon.webp,media/cover.jpg,游戏;三国;卡牌;策略;单机,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmws541;xmws5,force_paid
 com.xufrancisco.mail,腕上邮箱,quick_app,33520276q-dotcom,astrobox-resource-com-kjsjksjsjaiwjjw-mail,1fcd66e,media/icon_1797256781636.png,media/1000015867.png,电子邮件;电子邮箱;手表;手环;手表发邮件,xiaomi,xmrw5;xmrw5xring;xmrw6;xmws4;xmws441;xmws3;xmws4xring;xmb9p;xmws5;xmws541,force_paid
-io.github.fovikhao2010.chat,星芽聊天,quick_app,FovikHao-2010,astrobox-resource-io-github-fovikhao2010-chat,da8e103,media/icon.webp,media/cover-v16.png,AI聊天;手表应用;星芽,xiaomi,xmrw6,paid
 com.linote.skyrunner,霓虹天际跑者,quick_app,linote99,astrobox-resource-com-linote-skyrunner,2d34023,media/1000039137.webp,media/1000039138.webp,跑酷;游戏;霓虹;kern,xiaomi,xmb10;xmb10p;xmb11;xmb9;xmb9p,
 com.linote.neondrift.kern,霓虹漂移,quick_app,linote99,astrobox-resource-com-linote-neondrift-kern,f440189,media/1000039112.webp,media/1000039111.webp,赛车;游戏;kern;霓虹,xiaomi,xmb10;xmb10p;xmb11;xmb9;xmb9p,
 com.naoh.whatchess,胡闹象棋,quick_app,CHEN-EXE,astrobox-resource-com-naoh-whatchess,9799de9,media/圆角-file_00000000e11c9209942212c2f4bc2da1.webp,media/腕上画板 (5).webp,象棋;游戏;棋盘,xiaomi,xmb9p;xmb10p,force_paid
@@ -1227,3 +1226,4 @@ cc.feb.pasturesheep,萌萌叠叠消,quick_app,febthreth,astrobox-resource-cc-feb
 io.github.fovikhao2010.stack,星芽叠叠消,quick_app,FovikHao-2010,astrobox-resource-io-github-fovikhao2010-stack,c7b772f,media/icon.webp,media/cover-v47-stack.png,游戏;消除;益智;休闲,xiaomi,xmrw6;xmb10;xmb10p;xmb11;xmb9;xmb9p,force_paid
 kern,Kern,canopus,SXM081115,astrobox-resource-kern,a4804f0,media/icon.webp,media/cover.webp,Kern;游戏引擎;原生游戏,xiaomi,xmb10;xmb10nfc;xmb10p;xmb9p;xmb11;xmb11nfc;xmrw6,
 com.sxm.kern.starkeys,星键,quick_app,SXM081115,astrobox-resource-com-sxm-kern-starkeys,1b07efa,media/icon.webp,media/cover.webp,音游;Kern;音键;音乐,xiaomi,xmb10p;xmb11;xmb11nfc;xmb9p;xmb10;xmb10nfc,
+io.github.fovikhao2010.chat,星芽聊天,quick_app,FovikHao-2010,astrobox-resource-io-github-fovikhao2010-chat,3256267,media/icon.webp,media/cover-v47-chat.png,AI聊天;手表应用;星芽,xiaomi,xmrw6;xmb10;xmb10p;xmb11;xmb9;xmb9p,force_paid
