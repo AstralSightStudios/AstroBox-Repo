@@ -1174,7 +1174,6 @@ com.naoh.paint,腕上画板,quick_app,CHEN-EXE,velapaint,5c61092,media/paimticon
 com.meihualu.lianyu,恋狱～月狂病～,quick_app,YHY110926,11116,3ad3182,media/恋狱-快应用图标-chibi-512.webp,media/恋狱-3比2封面-1800x1200-简洁版 (1).webp,移植;gal;美少女,xiaomi,xmb9p;xmb10p;xmrw5;xmrw6,force_paid
 canopus_manager,Canopus 模块管理器,watchface,Searchstars,Canopus-Manager-AstroBox-Release,7f87f72c930cc9f8fcee2185504fdc56f6564a17,icon.png,cover.png,Canopus;管理器;Manager,xiaomi,xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmrw6,
 com.kern.tide,潮灯,quick_app,SXM081115,astrobox-resource-com-kern-tide,5a7f2d8,media/icon.webp,media/cover.webp,潮灯;3D;原生游戏;Kern,xiaomi,xmb10p;xmb11;xmb11nfc;xmb9p;xmb10;xmb10nfc,
-com.sxm.kern.starkeys,星键,quick_app,SXM081115,astrobox-resource-com-sxm-kern-starkeys,8c1f0a5,media/icon.webp,media/cover.webp,音游;Kern;音键;音乐,xiaomi,xmb10p;xmb11;xmb11nfc;xmb9p;xmb10;xmb10nfc,
 com.sxm.kern.dive,深海突围,quick_app,SXM081115,astrobox-resource-com-sxm-kern-dive,8d1cb3b,media/icon.webp,media/cover.webp,Kern;Dive;深海突围;原生游戏,xiaomi,xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb10,force_paid
 979833911378,WLAN模块,watchface,rain123454,astrobox-resource-979833911378,172f8a2,media/11914.webp,media/IMG_20261227_111439.png,WLAN;模块;s5,xiaomi,xmws5,force_paid
 com.whitebearovo.l4d2,L4D2,quick_app,whitebearovo,astrobox-resource-com-whitebearovo-l4d2,4a7ae00,media/icon.png,media/l4d2.webp,fps;射击;游戏,xiaomi,xmb10p;xmb10nfc;xmb11;xmb11nfc;xmb9p;xmb10,force_paid
@@ -1227,3 +1226,4 @@ cc.feb.pasturesheep,萌萌叠叠消,quick_app,febthreth,astrobox-resource-cc-feb
 979809304177,净空,watchface,ygzdyg,clearsky,921c8af,media/icon.webp,media/fm2.png,存储;内存;存储空间;清理内存;清理空间;垃圾;缓存;清理缓存;内存管理;缓存管理;清理;释放;clear,xiaomi,xmb10nfc;xmb10;xmrw6;xmb9p,
 io.github.fovikhao2010.stack,星芽叠叠消,quick_app,FovikHao-2010,astrobox-resource-io-github-fovikhao2010-stack,c7b772f,media/icon.webp,media/cover-v47-stack.png,游戏;消除;益智;休闲,xiaomi,xmrw6;xmb10;xmb10p;xmb11;xmb9;xmb9p,force_paid
 kern,Kern,canopus,SXM081115,astrobox-resource-kern,a4804f0,media/icon.webp,media/cover.webp,Kern;游戏引擎;原生游戏,xiaomi,xmb10;xmb10nfc;xmb10p;xmb9p;xmb11;xmb11nfc;xmrw6,
+com.sxm.kern.starkeys,星键,quick_app,SXM081115,astrobox-resource-com-sxm-kern-starkeys,1b07efa,media/icon.webp,media/cover.webp,音游;Kern;音键;音乐,xiaomi,xmb10p;xmb11;xmb11nfc;xmb9p;xmb10;xmb10nfc,
