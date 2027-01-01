@@ -1,4 +1,4 @@
- їL�ȑQ��8<Lm�,�Q����(U6\�
+ ��Q�#+�������0��H��ȳ�;u�8�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4555,8 +4555,8 @@ force_paidp�
 com.hachimi.atlas.temple神庙逃亡other"XuebaoHachimi**astrobox-resource-com-hachimi-atlas-temple25a4b8ae:media/icon.webpBmedia/cover.webpJ游戏J动作J跑酷J体感J冒险J3DJ单机J收集RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
 force_paidp�
 com.hachimi.atlas.pukey酒鬼女神的酒诡other"XuebaoHachimi*)astrobox-resource-com-hachimi-atlas-pukey22b3283a:media/icon.pngBmedia/cover.webpJ游戏J策略J推理J卡牌J剧情J	回合制J单机J	多结局RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
-force_paidp�
-com.hachimi.atlas.stickwar火柴人战争：遗产other"XuebaoHachimi*,astrobox-resource-com-hachimi-atlas-stickwar2aa34bc3:media/icon.pngBmedia/cover.webpJ游戏J策略J即时战略J战役J塔防J单机J	火柴人J	横竖屏RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp�
+com.hachimi.atlas.stickwar火柴人战争：遗产other"XuebaoHachimi*,astrobox-resource-com-hachimi-atlas-stickwar2c57b406:media/icon.webpBmedia/cover.webpJ游戏J策略J即时战略J战役J塔防J单机J	火柴人J	横竖屏RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
 force_paidp�
 com.hachimi.atlas.skisafari滑雪大冒险other"XuebaoHachimi*-astrobox-resource-com-hachimi-atlas-skisafari2db76572:media/icon.pngBmedia/cover.webpJ游戏J动作J滑雪J跑酷J横屏J单机J竞速J挑战RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
 force_paidp�
@@ -4898,4 +4898,6 @@ xmws4xringZ
 xmrw5xringp�
 979823011288Zate Pro	watchface"Augus-robot*astrobox-resource-979823011288244df7ac:media/icon.pngBmedia/cover.pngJ表盘J10J10proJ苹果JappleJ极简J数字J秒J指针J运动J绿色RxiaomiZxmb10pZxmb9pp�
 com.smdyz.wenyicha	文易查	quick_app"
-864zcv255m*astrobox-resource-vela-wenyicha29b40b9d:media/图标_icon_192x192.pngBmedia/封面_cover_1200x800.pngJ	文言文J	古诗文J语文J学习J教育J离线J词典J初中学习J高中学习J专业文言文查询J文言文字词J部编教材J统编教材RxiaomiZxmb10pZxmb10Zxmb10nfcZxmb9Zxmb9pZxmb11Zxmb11nfcbpaidp
+864zcv255m*astrobox-resource-vela-wenyicha29b40b9d:media/图标_icon_192x192.pngBmedia/封面_cover_1200x800.pngJ	文言文J	古诗文J语文J学习J教育J离线J词典J初中学习J高中学习J专业文言文查询J文言文字词J部编教材J统编教材RxiaomiZxmb10pZxmb10Zxmb10nfcZxmb9Zxmb9pZxmb11Zxmb11nfcbpaidp�
+com.hachimi.atlas.carrot保卫萝卜other"XuebaoHachimi**astrobox-resource-com-hachimi-atlas-carrot2128cb4f:media/icon.pngBmedia/cover.webpJ游戏J塔防J策略J单机J休闲RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp
