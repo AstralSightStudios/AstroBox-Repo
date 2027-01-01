@@ -1,4 +1,4 @@
- �	Ϟw.��L{4�D��g��o�O��ɤ�]�
+ 7�S��ru�<�N$kz3:de�e*be�G���kx�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4145,8 +4145,7 @@ Choose handwritten, simple, pixel or italic digits. Set the date and weekday dis
 <__NSFW__>RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
 com.jpf.wrist.schoolcrossing放学过街	quick_app"jip79078-hash*school-crossing-astrobox2ad83e5d:media/icon.pngBmedia/cover.jpgJ游戏J休闲J街机J无尽RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
-top.zhsdev.ringchat环聊	quick_app"ZIserver*ringchat2cf220e8:media/icon-final.pngBmedia/环聊.webpJ交流J	AstroLinkJ蓝牙JCanopusJ中继传输J美观J免费J环间交流J环聊RxiaomiZxmb9Zxmb11nfcZxmb11Zxmb10nfcZxmb10Zxmb10pZxmb9pp�
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 979854087059潮汐 · TIDE	watchface"onetwotheregogo-dot*astrobox-resource-979854087059240e77d7:media/icon-1024.webpBmedia/cover.pngJ液态玻璃J	多配色J电量联动RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
 979839591204星轨回环	watchface"mechanic42d-alt*astrobox-resource-97983959120427de2e68:media/icon.pngBmedia/cover.jpgJ渐变J数字表盘J运动数据RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
@@ -4836,4 +4835,5 @@ force_paidp�
 com.hachimi.atlas.papasburgeria老爹汉堡店other"XuebaoHachimi*1astrobox-resource-com-hachimi-atlas-papasburgeria23bd4ba5:media/icon.pngBmedia/cover.webpJ游戏J烹饪J经营J休闲J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
 force_paidp�
 979832074525胡闹厨房	watchface"OctopusCat101*astrobox-resource-9798320745252ac3d47a:media/icon.pngBmedia/cover.jpgJ游戏J烹饪J合作JnativeJ原生J3dJ模块J联机J蓝牙RxiaomiZxmb10nfcZxmb10pZxmb11Zxmb9Zxmb9pZxmb10Zxmb11nfcb
-force_paidp
+force_paidp�
+top.zhsdev.ringchat环聊	quick_app"ZIserver*ringchat233709c6:media/icon-final.pngBmedia/环聊.webpJ交流J	AstroLinkJ蓝牙JCanopusJ中继传输J美观J免费J环间交流J环聊RxiaomiZxmb9Zxmb11nfcZxmb11Zxmb10nfcZxmb10Zxmb10pZxmb9pp
