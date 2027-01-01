@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-overdrive,WUXI,canopus,O-O1112,astrobox-resource-wuxi,1f85341,media/icon_192.png,media/cover.jpg,模块;canopus;开源;免费;工具;小米手环9Pro,xiaomi,xmb9p,
+overdrive,WUXI,canopus,O-O1112,astrobox-resource-wuxi,78658d3,media/icon_192.png,media/cover.jpg,模块;canopus;开源;免费;工具;3D;DSP,xiaomi,xmb9p;xmb10;xmb10p;xmb11;xmb11nfc;xmrw6,
