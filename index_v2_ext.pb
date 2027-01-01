@@ -1,4 +1,4 @@
- ��|��(C��t��f��˽}�3%ADd^�
+ lii�4O�~�]qv޿�H	��JY�>��z���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4704,9 +4704,7 @@ force_paidp�
 xmrw5xringZxmrw6Zxmb10pZxmb9pZxmws3Z
 xmws4xringZxmws4Zxmws441Zxmws541Zxmws5b
 force_paidp�
-pastel-glass渐变柔光玻璃res_pack"linkshu-hub*metalglass-xiaomivela-linkshu279abfa6:media/图标_上传用.pngBmedia/封面_图标包.jpgJcoronaJcanopusJpastelglassRxiaomiZxmb10nfcZxmb10Zxmb11Zxmb11nfcZxmb10pZxmb9pp�
-appswitcherAppSwitcher组件canopus"play3yy*astrobox-resource-appswitcher20532f1f:media/65078.pngB!media/Image_1798712948921_582.jpgJ模块J	侧边栏JfixedJ9proRxiaomiZxmb9pZxmb11Zxmb11nfcZxmb10Zxmb10nfcZxmb10pb
-force_paidp�
+pastel-glass渐变柔光玻璃res_pack"linkshu-hub*metalglass-xiaomivela-linkshu279abfa6:media/图标_上传用.pngBmedia/封面_图标包.jpgJcoronaJcanopusJpastelglassRxiaomiZxmb10nfcZxmb10Zxmb11Zxmb11nfcZxmb10pZxmb9pp�
 com.fortis.reactor能源大亨	quick_app"	Pepsi-wxl*Reactor2bc53764:media/icon.pngBmedia/cover.pngJ经营J建造J研究RxiaomiZxmb9pb
 force_paidp�
 com.fortis.pogocat猫咪大弹跳	quick_app"	Pepsi-wxl*Pogo_Cat27015f6e:media/icon.pngBmedia/cover.pngJ休闲J跳跃J无限模式RxiaomiZxmb9pp�
@@ -4799,9 +4797,7 @@ xmrw5xringZxmrw6Zxmb10Zxmb10pZxmb10nfcZxmb11Zxmb9Zxmb11nfcZxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5bpaidp�
 io.github.fovikhao2010.dice星芽骰子	quick_app"FovikHao-2010*nailong-dice2ae5d7a0:media/icon.webpBmedia/cover-v47-dice.pngJ骰子J随机J娱乐J离线RxiaomiZxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pp�
 io.github.fovikhao2010.todo星芽待办	quick_app"FovikHao-2010*nailong-todo2248e7a7:media/icon.webpBmedia/cover-v47-todo.pngJ待办J清单J效率J离线RxiaomiZxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pp�
-"io.github.fovikhao2010.foresttrial星芽森林试炼	quick_app"FovikHao-2010*nailong-forest-trial29f07e7d:media/icon.pngBmedia/cover-v47-forest.pngJ游戏J生存J	竞技场J离线RxiaomiZxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pp�
-979869662865阿瑞斯病毒	watchface"	Solan-486*astrobox-resource-9798696628652de6a692:%media/阿瑞斯病毒-手环9-112.pngBmedia/Frame 338 (1).jpgJ原生游戏J末日生存J剧情游戏J开放世界RxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
-force_paidp�
+"io.github.fovikhao2010.foresttrial星芽森林试炼	quick_app"FovikHao-2010*nailong-forest-trial29f07e7d:media/icon.pngBmedia/cover-v47-forest.pngJ游戏J生存J	竞技场J离线RxiaomiZxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pp�
 io.github.o_o1112.bandnotes腕上便签	quick_app"O-O1112*-astrobox-resource-io-github-o_o1112-bandnotes21f57c98:media/logo_192x192_circle.pngBmedia/astrobox_cover.jpgJ实用工具J便签J待办清单J小米手环9ProJ极简RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
@@ -4886,4 +4882,8 @@ force_paidp�
 xmrw5xringZxmb9pb
 force_paidp�
 com.hsf.lrusso.angrybirds愤怒的小鸟	quick_app"0233-wu*+astrobox-resource-com-hsf-lrusso-angrybirds2f4f30f0:media/logo.pngBmedia/页面 1 (1).pngJ游戏J免费J益智RxiaomiZxmb10pZxmb9pZxmrw5Z
-xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9p
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9p�
+979869662865阿瑞斯病毒	watchface"	Solan-486*astrobox-resource-97986966286529dbff4f:%media/阿瑞斯病毒-手环9-112.pngBmedia/Frame 338 (1).jpgJ原生游戏J末日生存J剧情游戏J开放世界RxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
+force_paidp�
+appswitcherAppSwitcher组件canopus"play3yy*astrobox-resource-appswitcher2eba8300:media/65078.pngB!media/Image_1798712948921_582.jpgJ模块J	侧边栏JfixedJ9proRxiaomiZxmb9pZxmb11Zxmb11nfcZxmb10Zxmb10nfcZxmb10pb
+force_paidp
