@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+979821371495,FIELD DEVICE,watchface,yepan2695-web,field-device-watchface,6a4182c,media/头像.webp,media/封面.png,原创表盘;户外仪表;功能表盘;数字表盘;息屏显示,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
