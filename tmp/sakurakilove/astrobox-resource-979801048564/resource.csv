@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+979801048564,弹性字体动态表盘,watchface,Sakurakilove,astrobox-resource-979801048564,f7ae7f5,media/1798795461361.png,media/1798795453360.jpg,表盘;动态表盘;动效;切换;动画;apple,xiaomi,xmb11;xmb10;xmrw6;xmb10p;xmb9p,force_paid
