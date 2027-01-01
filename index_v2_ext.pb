@@ -1,4 +1,4 @@
- �4d�e�?���w�m�lp¨N�[_X�#GSM�
+ Tn�]�uz}K�I���2�L��ok��{��?rqR�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4883,7 +4883,7 @@ force_paidp�
 force_paidp�
 
 dawn_alarm晨音音乐闹钟模块canopus"Sakurakilove*astrobox-resource-dawn_alarm2ad0da67:media/Chenyin.webpBmedia/Chenyin-rings.jpgJ音乐J闹钟JmusicJ模块JcanopusJplayerJplayJ	播放器RxiaomiZxmb11bpaidp�
-com.mekoband.game机械迷宫	quick_app"Wxjxpp*#astrobox-resource-com-mekoband-game2d0f9855:2media/ResizedImage_2027-01-01_19-13-14_6556[1].pngBmedia/封面.pngJ游戏J益智J3DRxiaomiZxmb9pp�
+com.mekoband.game机械迷宫	quick_app"Wxjxpp*#astrobox-resource-com-mekoband-game22043547:2media/ResizedImage_2027-01-01_19-13-14_6556[1].pngBmedia/封面.pngJ游戏J益智J3DRxiaomiZxmb9pp�
 com.shatangju.wjdtownWJD养成计划	quick_app"andros92*'astrobox-resource-com-shatangju-wjdtown26b41bf7:media/icon.pngBmedia/cover.pngJ模拟经营J角色扮演J游戏开发RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pp�
 icu.wangchen.lyrics腕上歌词本	quick_app"wangchengzs*%astrobox-resource-icu-wangchen-lyrics2a06e1e4:$media/mo-1798394689545-f9f10743.webpB1media/歌词本-AstroBox橙色唱片侧视版.jpgJ	歌词本J	快应用J歌RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmrw6Zxmb9pZxmb10pb
 force_paidp�
@@ -4896,4 +4896,6 @@ force_paidp�
 com.tddgd.velalxmusic洛雪音乐	quick_app"tediandeguandian*vela-lx-music2f803b21:"media/洛雪音乐🌟🌟🌟.pngB'media/洛雪音乐🌟🌟🌟 (8).webpJ音乐JmusicJ免费J离线J下载RxiaomiZxmrw5Zxmws3Zxmws441Zxmws541Zxmrw6Zxmws4Zxmws5Z
 xmws4xringZ
 xmrw5xringp�
-979823011288Zate Pro	watchface"Augus-robot*astrobox-resource-979823011288244df7ac:media/icon.pngBmedia/cover.pngJ表盘J10J10proJ苹果JappleJ极简J数字J秒J指针J运动J绿色RxiaomiZxmb10pZxmb9pp
+979823011288Zate Pro	watchface"Augus-robot*astrobox-resource-979823011288244df7ac:media/icon.pngBmedia/cover.pngJ表盘J10J10proJ苹果JappleJ极简J数字J秒J指针J运动J绿色RxiaomiZxmb10pZxmb9pp�
+com.smdyz.wenyicha	文易查	quick_app"
+864zcv255m*astrobox-resource-vela-wenyicha29b40b9d:media/图标_icon_192x192.pngBmedia/封面_cover_1200x800.pngJ	文言文J	古诗文J语文J学习J教育J离线J词典J初中学习J高中学习J专业文言文查询J文言文字词J部编教材J统编教材RxiaomiZxmb10pZxmb10Zxmb10nfcZxmb9Zxmb9pZxmb11Zxmb11nfcbpaidp
