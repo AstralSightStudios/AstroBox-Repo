@@ -4,10 +4,5 @@
   "original_id": "dual_files",
   "base_entry_digest": "4ffdf124a8488019732a7b7ee01a88adf1a8fb99452a694becc7035446faa827",
   "base_catalog_commit": "285b2ce705d1d1c44659652201cdf905a43fd3a9",
-  "client": {
-    "version": "0.5.3",
-    "git_commit_hash": "8f7e70d",
-    "build_time": "2026-11-30T00:51:07.899885546+08:00",
-    "build_user": "runner"
-  }
+  "client": null
 }
