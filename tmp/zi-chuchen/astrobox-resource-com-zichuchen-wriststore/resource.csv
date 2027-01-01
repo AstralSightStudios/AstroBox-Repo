@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.ZiChuchen.WristStore,腕上应用市场,quick_app,Zi-Chuchen,astrobox-resource-com-zichuchen-wriststore,fe9e94a,media/icon.png,media/cover.png,应用商店;快应用;软件市场;多屏适配;镜像;蓝牙直传;应用管理,xiaomi,xmrw6,
