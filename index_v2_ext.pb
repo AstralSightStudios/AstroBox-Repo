@@ -1,4 +1,4 @@
- �^Z�B��ҦY���<ʖ�?4����Ծ/��
+ ��Kg݅V��!�c�����E��m@�'`���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4757,8 +4757,6 @@ WLAN模块	watchface"
 rain123454*astrobox-resource-9798339113782172f8a2:media/11914.webpBmedia/IMG_20261227_111439.pngJWLANJ模块Js5RxiaomiZxmws5b
 force_paidp�
 com.whitebearovo.l4d2L4D2	quick_app"whitebearovo*'astrobox-resource-com-whitebearovo-l4d224a7ae00:media/icon.pngBmedia/l4d2.webpJfpsJ射击J游戏RxiaomiZxmb10pZxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10b
-force_paidp�
-space_clean空间清理canopus"bantiaoyugu*astrobox-resource-space-clean22d3a366:media/icon.pngBmedia/cover.pngJ空间清理J清理J缓存JCanopusJ模块J工具RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pb
 force_paidp�
 com.hachimi.atlas.zhaoyun赵云与阿斗other"XuebaoHachimi*+astrobox-resource-com-hachimi-atlas-zhaoyun297ed73a:media/icon.pngBmedia/cover.webpJ游戏J三国J塔防J策略J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
 force_paidp�
@@ -4873,4 +4871,6 @@ force_paidp�
 force_paidp�
 com.hachimi.atlas.count_masters进击的小人other"XuebaoHachimi*1astrobox-resource-com-hachimi-atlas-count_masters2b81df10:media/icon.webpBmedia/cover.webpJ游戏J跑酷J闯关J数字J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9p�
 com.hachimi.atlas.doodle_jump涂鸦跳跃other"XuebaoHachimi*/astrobox-resource-com-hachimi-atlas-doodle_jump270561fd:media/icon.webpBmedia/cover.webpJ游戏J跳跃J体感J休闲J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9p�
-com.hachimi.atlas.evolution怪兽进化other"XuebaoHachimi*-astrobox-resource-com-hachimi-atlas-evolution27410782:media/icon.webpBmedia/cover.webpJ游戏J吞噬J进化J生存J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9p
+com.hachimi.atlas.evolution怪兽进化other"XuebaoHachimi*-astrobox-resource-com-hachimi-atlas-evolution27410782:media/icon.webpBmedia/cover.webpJ游戏J吞噬J进化J生存J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9p�
+space_clean空间清理canopus"bantiaoyugu*astrobox-resource-space-clean20b9fdd4:media/icon.pngBmedia/cover.pngJ空间清理J清理J缓存JCanopusJ模块J工具RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pb
+force_paidp
