@@ -1142,7 +1142,6 @@ com.hachimi.atlas.cats,喵星大作战,other,XuebaoHachimi,astrobox-resource-com
 com.hachimi.atlas.battleofballs,球球大作战,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-battleofballs,c8eaf42,media/icon.png,media/cover.webp,游戏;休闲;吞噬;竞技;单机,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
 com.hachimi.atlas.reefrush,幻海捕鱼,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-reefrush,fb904f5,media/icon.png,media/cover.webp,游戏;休闲;海洋;街机;单机,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
 979830759601,手工喷漆,watchface,yepan2695-web,hand-spray-watchface,fbbc7b3,media/头像.png,media/封面.png,原创表盘;数字表盘;翻腕动效;息屏显示;喷漆,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,force_paid
-com.bantiaoyu.flipclock,翻页时钟,quick_app,bantiaoyugu,com.bantiaoyu.flipclock_AstroBox_Release,6559f8c,icon.png,cover.jpg,翻页时钟;时钟;极简;工具;手环快应用;小米手环;Vela快应用,xiaomi,xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc,
 com.baka.wristgomoku,腕上五子棋,quick_app,Nyx-233,astrobox-resource-wristgomoku,149e981,media/logo.png,media/cover.jpg,五子棋;游戏;快应用;联机;canopus;astrolink;多人,xiaomi,xmb11;xmb11nfc;xmb10p,force_paid
 com.hz12863.jpdict,日语词典,quick_app,hz12863,astrobox-resource-com-hz12863-jpdict,7bce762,media/icon.png,media/cover.jpg,日语;词典;学习;离线,xiaomi,xmb9;xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmws4;xmws4xring,
 com.dreamqiu.atlas.rustedwarfare,铁锈战争,other,Dreamqiucn,astrobox-resource-com-dreamqiu-atlas-rustedwarfare,fc03df1,media/icon.png,media/cover.webp,游戏;策略;即时战略;单机;战争;建造,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
@@ -1233,3 +1232,4 @@ com.hachimi.atlas.count_masters,进击的小人,other,XuebaoHachimi,astrobox-res
 com.hachimi.atlas.doodle_jump,涂鸦跳跃,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-doodle_jump,70561fd,media/icon.webp,media/cover.webp,游戏;跳跃;体感;休闲;单机,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,
 com.hachimi.atlas.evolution,怪兽进化,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-evolution,7410782,media/icon.webp,media/cover.webp,游戏;吞噬;进化;生存;单机,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,
 space_clean,空间清理,canopus,bantiaoyugu,astrobox-resource-space-clean,0b9fdd4,media/icon.png,media/cover.png,空间清理;清理;缓存;Canopus;模块;工具,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,force_paid
+com.bantiaoyu.flipclock,翻页时钟,quick_app,bantiaoyugu,com.bantiaoyu.flipclock_AstroBox_Release,053485b,icon.png,cover.jpg,翻页时钟;时钟;极简;工具;手环快应用;小米手环;Vela快应用,xiaomi,xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc,
