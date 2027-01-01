@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+entry_gate,应用锁模块【免费】,canopus,kdgzswsz,laow,3f7b37f,media/应用锁-图标-1080x1080.webp,media/应用锁-封面-1620x1080.png,应用锁;模块;组件;快应用;原生应用;密码;系统;应用;锁;插件,xiaomi,xmb11;xmb11nfc;xmb10nfc;xmb10,force_paid
