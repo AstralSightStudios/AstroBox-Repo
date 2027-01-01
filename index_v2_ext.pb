@@ -1,4 +1,4 @@
- ��_�t�q�~/�'�ȃ�����չ�`*�z���
+ ��L����i��#�7R�C��0�#gm��~�1[��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4859,4 +4859,6 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 com.madan.schedule环间本地日程	quick_app"Sha-ma*$astrobox-resource-com-madan-schedule29a55fcf:media/icon-512.webpBmedia/cover-1200x800.webpJ日程J提醒J效率J工具J离线J本地提醒J时间管理JCanopusJ小米手环10ProJ小米手环 9ProJ小米手环 10J小米手环11RxiaomiZxmb9pZxmb10pZxmb11Zxmb11nfcZxmb10Zxmb10nfcb
 force_paidp�
-io.github.fovikhao2010.breakout星芽打砖块	quick_app"FovikHao-2010*1astrobox-resource-io-github-fovikhao2010-breakout21f70d8d:media/icon.webpBmedia/cover-v47-breakout.pngJ游戏J休闲J单机RxiaomiZxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pp
+io.github.fovikhao2010.breakout星芽打砖块	quick_app"FovikHao-2010*1astrobox-resource-io-github-fovikhao2010-breakout21f70d8d:media/icon.webpBmedia/cover-v47-breakout.pngJ游戏J休闲J单机RxiaomiZxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pp�
+cc.feb.pasturesheep萌萌叠叠消	quick_app"	febthreth*%astrobox-resource-cc-feb-pasturesheep23cf17ab:media/icon.webpBmedia/cover.pngJ休闲J课余J轻松RxiaomiZxmrw5Zxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
+force_paidp
