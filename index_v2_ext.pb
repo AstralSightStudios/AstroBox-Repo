@@ -1,4 +1,4 @@
- �},�#��V��t��~US�5���b(T�SC>�
+ ���U��c��Z�K!��Gp#�lQ���u*�XD��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4874,8 +4874,7 @@ force_paidp�
 shise拾色res_pack"ChiHuan0807*astrobox-resource-shise27b5e94d:"media/拾色-彩笔-方形-256.pngBmedia/01-浅色分栏.pngJ简约JcanopusJcoronaJ	资源包J	图标包J迟缓J拾色J平面J	扁平化J系统美化J	原生风J彩色图标J清新RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pb
 force_paidp�
 
-dawn_alarm晨音音乐闹钟模块canopus"Sakurakilove*astrobox-resource-dawn_alarm2ad0da67:media/Chenyin.webpBmedia/Chenyin-rings.jpgJ音乐J闹钟JmusicJ模块JcanopusJplayerJplayJ	播放器RxiaomiZxmb11bpaidp�
-com.mekoband.game机械迷宫	quick_app"Wxjxpp*#astrobox-resource-com-mekoband-game22043547:2media/ResizedImage_2027-01-01_19-13-14_6556[1].pngBmedia/封面.pngJ游戏J益智J3DRxiaomiZxmb9pp�
+dawn_alarm晨音音乐闹钟模块canopus"Sakurakilove*astrobox-resource-dawn_alarm2ad0da67:media/Chenyin.webpBmedia/Chenyin-rings.jpgJ音乐J闹钟JmusicJ模块JcanopusJplayerJplayJ	播放器RxiaomiZxmb11bpaidp�
 com.shatangju.wjdtownWJD养成计划	quick_app"andros92*'astrobox-resource-com-shatangju-wjdtown26b41bf7:media/icon.pngBmedia/cover.pngJ模拟经营J角色扮演J游戏开发RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pp�
 icu.wangchen.lyrics腕上歌词本	quick_app"wangchengzs*%astrobox-resource-icu-wangchen-lyrics2a06e1e4:$media/mo-1798394689545-f9f10743.webpB1media/歌词本-AstroBox橙色唱片侧视版.jpgJ	歌词本J	快应用J歌RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmrw6Zxmb9pZxmb10pb
 force_paidp�
@@ -4916,4 +4915,6 @@ xmrw5xringZxmrw5Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5Zxmb9b
 force_paidp�
 com.komoridev.skyherd云野飞骑	quick_app"	KomoriDev*kovela-skyherd268ccc97:media/logo.pngBmedia/cover.webpJ跑酷J3DJ游戏J休闲RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pb
-force_paidp
+force_paidp�
+com.shuangli.orbit星弧计划	quick_app"25755886*xinghu29a8c1f8:media/1000016020.pngBmedia/1000016021.jpgJ免费J沙盒J休闲J探索J3DRxiaomiZxmb11Zxmb11nfcp�
+com.mekoband.game机械迷宫	quick_app"Wxjxpp*#astrobox-resource-com-mekoband-game231164cb:2media/ResizedImage_2027-01-01_19-13-14_6556[1].pngBmedia/封面.pngJ游戏J益智J3DRxiaomiZxmb9pp
