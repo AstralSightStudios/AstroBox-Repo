@@ -1070,7 +1070,6 @@ com.test.kernpinball,霓虹弹球,quick_app,play3yy,astrobox-resource-com-test-k
 979803090101,PixelTank,watchface,sukuvisuallab,PixelTank,a3f6435,media/icon.png,media/cover.png,表盘;像素;鱼缸;动态,xiaomi,xmb10nfc;xmb9p,
 com.hachimi.atlas.brotato,土豆兄弟,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-brotato,8cea6fd,media/icon.png,media/土豆兄弟-窄白边版.png,游戏;动作;生存;射击;肉鸽;单机;自动攻击;装备搭配,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
 com.chenhai.pixelpond,像素鱼塘,quick_app,ch1297,astrobox-resource-com-chenhai-pixelpond,fd751c1,media/42518.png,media/42517.png,像素风;钓鱼;图鉴收集;水族箱;休闲养成,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
-icu.wangchen.lyrics,腕上歌词本,quick_app,wangchengzs,astrobox-resource-icu-wangchen-lyrics,13596aa,media/mo-1798394689545-f9f10743.webp,media/歌词本-AstroBox橙色唱片侧视版.jpg,歌词本;快应用;歌,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmrw6,force_paid
 io.github.yoser_s.md_reader,MD阅读,quick_app,yoser-s,vela-md-reader,ed23990,media/icon-512.png,media/cover-3x2.png,阅读;文档;MD,xiaomi,xmrw5;xmrw5xring;xmrw6;xmws5;xmws541;xmb11;xmb11nfc,
 979858130239,鱼跃,watchface,JamClancy,astrobox-resource-979858130239,33ecd8b,media/icon.png,media/cover.jpg,动态表盘;钓鱼;游鱼;心率联动;天气;步数;分时配色,xiaomi,xmb10p;xmb9p,
 com.gushang.wuyiba,吴一把,quick_app,gs0910x,astrobox-resource-com-gushang-wuyiba,b88745c,media/图标.png,media/封面.png,休闲;回合制;游戏;策略,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmb11;xmb10;xmb10nfc;xmb9;xmb11nfc,force_paid
@@ -1220,3 +1219,4 @@ dual_files,MF管理器,canopus,xhxvjdg,astrobox-resource-dual_files,7684c6f,medi
 979809304177,净空,watchface,ygzdyg,clearsky,b4ddd0b,media/icon.webp,media/fm2.png,存储;内存;存储空间;清理内存;清理空间;垃圾;缓存;清理缓存;内存管理;缓存管理;清理;释放;clear,xiaomi,xmb10nfc;xmb10;xmrw6;xmb9p,
 com.madan.danaiwa,合成大奶娃,quick_app,Sha-ma,astrobox-resource-com-madan-danaiwa,8b5b1ad,media/icon-512.webp,media/cover-1200x800.png,游戏;奶娃;合成大西瓜;合成大奶娃;免费;合成大奶蛙;奶蛙;<__NSFW__>;<__NSFW_NO_BLUR__>,xiaomi,xmb9p;xmb10p;xmb11;xmb9;xmb10,
 icu.wangchen.fatfish,大肥鱼,quick_app,wangchengzs,astrobox-resource-icu-wangchen-fatfish,3787782,media/图标-方形满幅-人鱼女仆抱饭碗-1024x1024.webp,media/c412ab48-f0d0-4934-b539-ee322e1df844.webp,宠物;大肥鱼;休闲,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmrw6;xmb9p;xmb10p,force_paid
+icu.wangchen.lyrics,腕上歌词本,quick_app,wangchengzs,astrobox-resource-icu-wangchen-lyrics,de0462e,media/mo-1798394689545-f9f10743.webp,media/歌词本-AstroBox橙色唱片侧视版.jpg,歌词本;快应用;歌,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmrw6;xmb9p;xmb10p,force_paid
