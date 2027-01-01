@@ -1219,7 +1219,6 @@ io.github.fovikhao2010.todo,星芽待办,quick_app,FovikHao-2010,nailong-todo,24
 io.github.fovikhao2010.foresttrial,星芽森林试炼,quick_app,FovikHao-2010,nailong-forest-trial,9f07e7d,media/icon.png,media/cover-v47-forest.png,游戏;生存;竞技场;离线,xiaomi,xmrw6;xmb10;xmb10p;xmb11;xmb9;xmb9p,
 979869662865,阿瑞斯病毒,watchface,Solan-486,astrobox-resource-979869662865,de6a692,media/阿瑞斯病毒-手环9-112.png,media/Frame 338 (1).jpg,原生游戏;末日生存;剧情游戏;开放世界,xiaomi,xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
 top.zhsdev.ringchat,环聊,quick_app,ZIserver,ringchat,0233a84,media/icon-final.png,media/环聊.webp,交流;AstroLink;蓝牙;Canopus;中继传输;美观;免费;环间交流;环聊,xiaomi,xmb9;xmb11nfc;xmb11;xmb10nfc;xmb10;xmb10p;xmb9p;xmrw6,
-kern,Kern,canopus,SXM081115,astrobox-resource-kern,8a8e3b7,media/icon.webp,media/cover.webp,Kern;游戏引擎;原生游戏,xiaomi,xmb10;xmb10nfc;xmb10p;xmb9p;xmb11;xmb11nfc;xmrw6,
 com.qqmusic.rain,更好的QQ音乐,quick_app,rain123454,astrobox-resource-com-qqmusic-rain,512a71f,media/qqmusic-official-icon-144.png,media/IMG_20270101_132655.webp,QQ音乐;快应用;音乐,xiaomi,xmws5,force_paid
 io.github.o_o1112.bandnotes,腕上便签,quick_app,O-O1112,astrobox-resource-io-github-o_o1112-bandnotes,1f57c98,media/logo_192x192_circle.png,media/astrobox_cover.jpg,实用工具;便签;待办清单;小米手环9Pro;极简,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
 com.madan.schedule,环间本地日程,quick_app,Sha-ma,astrobox-resource-com-madan-schedule,9a55fcf,media/icon-512.webp,media/cover-1200x800.webp,日程;提醒;效率;工具;离线;本地提醒;时间管理;Canopus;小米手环10Pro;小米手环 9Pro;小米手环 10;小米手环11,xiaomi,xmb9p;xmb10p;xmb11;xmb11nfc;xmb10;xmb10nfc,force_paid
@@ -1227,3 +1226,4 @@ io.github.fovikhao2010.breakout,星芽打砖块,quick_app,FovikHao-2010,astrobox
 cc.feb.pasturesheep,萌萌叠叠消,quick_app,febthreth,astrobox-resource-cc-feb-pasturesheep,3cf17ab,media/icon.webp,media/cover.png,休闲;课余;轻松,xiaomi,xmrw5;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
 979809304177,净空,watchface,ygzdyg,clearsky,921c8af,media/icon.webp,media/fm2.png,存储;内存;存储空间;清理内存;清理空间;垃圾;缓存;清理缓存;内存管理;缓存管理;清理;释放;clear,xiaomi,xmb10nfc;xmb10;xmrw6;xmb9p,
 io.github.fovikhao2010.stack,星芽叠叠消,quick_app,FovikHao-2010,astrobox-resource-io-github-fovikhao2010-stack,c7b772f,media/icon.webp,media/cover-v47-stack.png,游戏;消除;益智;休闲,xiaomi,xmrw6;xmb10;xmb10p;xmb11;xmb9;xmb9p,force_paid
+kern,Kern,canopus,SXM081115,astrobox-resource-kern,97f9805,media/icon.webp,media/cover.webp,Kern;游戏引擎;原生游戏,xiaomi,xmb10;xmb10nfc;xmb10p;xmb9p;xmb11;xmb11nfc;xmrw6,
