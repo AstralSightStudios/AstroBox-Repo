@@ -1,4 +1,4 @@
- lii�4O�~�]qv޿�H	��JY�>��z���
+ �rQ�����#�G�r!箕3S��7.ȴyf��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4763,9 +4763,6 @@ force_paidj
 en-USMC BOOMp�
  com.dreamqiu.atlas.gettingoverit掘地求升other"
 Dreamqiucn*2astrobox-resource-com-dreamqiu-atlas-gettingoverit2785a1ca:media/icon.webpBmedia/cover.webpJ游戏J动作J物理J攀登J挑战J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
-force_paidp�
-
-dual_filesMF管理器canopus"xhxvjdg*astrobox-resource-dual_files27684c6f:media/logo.pngB.media/871e791c-6f1e-452a-bb13-1c4ad4c38e4e.pngJ文件管理器J文件J模块RxiaomiZxmb10pZxmb9pb
 force_paidp�
 979892146055贪吃蛇大作战	watchface"	sharpice6*astrobox-resource-97989214605524db2cd8:media/logo.pngBmedia/tcs2.jpgJ	贪吃蛇J竞技J原生RxiaomiZxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pZxmb10nfcZxmb11nfcb
 force_paidp�
@@ -4886,4 +4883,7 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9p�
 979869662865阿瑞斯病毒	watchface"	Solan-486*astrobox-resource-97986966286529dbff4f:%media/阿瑞斯病毒-手环9-112.pngBmedia/Frame 338 (1).jpgJ原生游戏J末日生存J剧情游戏J开放世界RxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
 force_paidp�
 appswitcherAppSwitcher组件canopus"play3yy*astrobox-resource-appswitcher2eba8300:media/65078.pngB!media/Image_1798712948921_582.jpgJ模块J	侧边栏JfixedJ9proRxiaomiZxmb9pZxmb11Zxmb11nfcZxmb10Zxmb10nfcZxmb10pb
+force_paidp�
+
+dual_filesMF管理器canopus"xhxvjdg*astrobox-resource-dual_files263ccd8d:media/logo.pngB.media/871e791c-6f1e-452a-bb13-1c4ad4c38e4e.pngJ文件管理器J文件J模块RxiaomiZxmb10pZxmb9pb
 force_paidp
