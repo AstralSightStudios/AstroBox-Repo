@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-com.chenhai.pixelpond,像素鱼塘,quick_app,ch1297,astrobox-resource-com-chenhai-pixelpond,88284c8,media/42518.png,media/42517.png,像素风;钓鱼;图鉴收集;水族箱;休闲养成,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
+com.chenhai.pixelpond,像素鱼塘,quick_app,ch1297,astrobox-resource-com-chenhai-pixelpond,a0c69fc,media/42518.png,media/42517.png,像素风;钓鱼;图鉴收集;水族箱;休闲养成,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
