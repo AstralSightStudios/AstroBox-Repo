@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.word.memo.neo,Word Memo Neo,quick_app,Chichi9588,astrobox-resource-com-word-memo-neo,024bcbd,media/配置小米穿戴设备开发环境及模拟器 (1).png,media/图片_分图层_1_1MB以内.jpg,单词背诵;单词;免费;自由,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws441;xmws4xring;xmws4;xmws541;xmws5,
