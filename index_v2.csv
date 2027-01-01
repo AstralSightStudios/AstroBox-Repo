@@ -1178,7 +1178,6 @@ com.dreamqiu.atlas.gettingoverit,掘地求升,other,Dreamqiucn,astrobox-resource
 979892146055,贪吃蛇大作战,watchface,sharpice6,astrobox-resource-979892146055,4db2cd8,media/logo.png,media/tcs2.jpg,贪吃蛇;竞技;原生,xiaomi,xmrw6;xmb10;xmb10p;xmb11;xmb9;xmb9p;xmb10nfc;xmb11nfc,force_paid
 com.madan.danaiwa,合成大奶娃,quick_app,Sha-ma,astrobox-resource-com-madan-danaiwa,8b5b1ad,media/icon-512.webp,media/cover-1200x800.png,游戏;奶娃;合成大西瓜;合成大奶娃;免费;合成大奶蛙;奶蛙;<__NSFW__>;<__NSFW_NO_BLUR__>,xiaomi,xmb9p;xmb10p;xmb11;xmb9;xmb10,
 icu.wangchen.fatfish,大肥鱼,quick_app,wangchengzs,astrobox-resource-icu-wangchen-fatfish,3787782,media/图标-方形满幅-人鱼女仆抱饭碗-1024x1024.webp,media/c412ab48-f0d0-4934-b539-ee322e1df844.webp,宠物;大肥鱼;休闲,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmrw6;xmb9p;xmb10p,force_paid
-icu.wangchen.lyrics,腕上歌词本,quick_app,wangchengzs,astrobox-resource-icu-wangchen-lyrics,de0462e,media/mo-1798394689545-f9f10743.webp,media/歌词本-AstroBox橙色唱片侧视版.jpg,歌词本;快应用;歌,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmrw6;xmb9p;xmb10p,force_paid
 com.bandbbs.ebook.plus,弦电子书,quick_app,youshen2,astrobox-resource-com-bandbbs-ebook-plus,5661726,media/icon.png,media/Frame 22_small.png,电子书;阅读;阅读器;小说;书籍,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws5;xmb11;xmb11nfc;xmws541,
 979865726308,地铁跑酷:冬季假期,watchface,sharpice6,astrobox-resource-979865726308,f991117,media/logo.png,media/dtpk.jpg,地铁跑酷;跑酷;刺激,xiaomi,xmb10;xmb11;xmb9p;xmb9;xmb10p;xmrw6;xmb10nfc;xmb11nfc,force_paid
 com.cheel.ebookhide,隐藏版电子书,quick_app,Lejiya,astrobox-resource-com-cheel-ebookhide,5615cdd,media/logo.png,media/1000095603.webp,电子书;隐藏;书;娱乐;学生必备;小说,xiaomi,xmb10nfc;xmb10;xmb11;xmb11nfc,
@@ -1245,3 +1244,4 @@ shise,拾色,res_pack,ChiHuan0807,astrobox-resource-shise,7b5e94d,media/拾色-�
 dawn_alarm,晨音音乐闹钟模块,canopus,Sakurakilove,astrobox-resource-dawn_alarm,ad0da67,media/Chenyin.webp,media/Chenyin-rings.jpg,音乐;闹钟;music;模块;canopus;player;play;播放器,xiaomi,xmb11,paid
 com.mekoband.game,机械迷宫,quick_app,Wxjxpp,astrobox-resource-com-mekoband-game,d0f9855,media/ResizedImage_2027-01-01_19-13-14_6556[1].png,media/封面.png,游戏;益智;3D,xiaomi,xmb9p,
 com.shatangju.wjdtown,WJD养成计划,quick_app,andros92,astrobox-resource-com-shatangju-wjdtown,6b41bf7,media/icon.png,media/cover.png,模拟经营;角色扮演;游戏开发,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,
+icu.wangchen.lyrics,腕上歌词本,quick_app,wangchengzs,astrobox-resource-icu-wangchen-lyrics,a06e1e4,media/mo-1798394689545-f9f10743.webp,media/歌词本-AstroBox橙色唱片侧视版.jpg,歌词本;快应用;歌,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmrw6;xmb9p;xmb10p,force_paid
