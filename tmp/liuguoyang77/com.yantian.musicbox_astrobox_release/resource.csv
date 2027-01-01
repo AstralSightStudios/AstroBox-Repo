@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.yantian.musicbox,音乐盒免费版,quick_app,liuguoyang77,com.yantian.musicbox_AstroBox_Release,3a90f0c,icon.png,cover.png,工具;音乐盒;表盘;时钟;离线;手环游戏,xiaomi,xmb9p;xmb10p,
