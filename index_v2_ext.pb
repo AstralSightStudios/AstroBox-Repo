@@ -1,5 +1,4 @@
- P�-t��o��T|'M�@������
-`�_��`�
+ ��)=��K��b��ig�B�v�@�R6Q��>�R!�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4764,8 +4763,7 @@ Wildchiken*SunChaser_AstroBox_Release2ef9b533:media/icon.pngBmedia/cover.web
 force_paidp�
 com.naoh.paint腕上画板	quick_app"CHEN-EXE*	velapaint25c61092:media/paimticon.pngBmedia/3.pngJ绘画J小米手环9ProJ画图RxiaomiZxmb9pZxmb10pp�
 com.meihualu.lianyu恋狱～月狂病～	quick_app"	YHY110926*1111623ad3182:+media/恋狱-快应用图标-chibi-512.webpB5media/恋狱-3比2封面-1800x1200-简洁版 (1).webpJ移植JgalJ	美少女RxiaomiZxmb9pZxmb10pZxmrw5Zxmrw6b
-force_paidp�
-979820260926Chaos	watchface"WenHuaYiYang*astrobox-resource-979820260926292c1ffc:media/chaos_icon_resized.pngB"media/Chaos-2.0-Cover-1200x800.pngJ模块J美化JChaosJ工具RxiaomiZxmb10pZxmrw6p�
+force_paidp�
 canopus_managerCanopus 模块管理器	watchface"Searchstars* Canopus-Manager-AstroBox-Release2(7f87f72c930cc9f8fcee2185504fdc56f6564a17:icon.pngB	cover.pngJCanopusJ	管理器JManagerRxiaomiZxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmrw6j�
 enCanopus Module Manager�The on-device module manager and injector for Canopus.<br/><span style="color: #ff6b6b; font-size: 26px; font-weight: 700">Read the [installation guide](https://abox.run/docs/usage/canopus/install) before installing to check whether your device and firmware version are supported. Updating your firmware can make all Canopus features unavailable until the manager is updated. After each device restart, switch to this watch face and tap Run to activate Canopus again.</span><br/><span style="color: #ff6b6b; font-size: 20px; font-weight: 700">For device safety, the manager installed through AstroBox only loads modules from the official AstroBox Community source.</span>j�
 zh-HantCanopus 模組管理器�為 Canopus 模組打造的手環端管理器與注入器。<br/><span style="color: #ff6b6b; font-size: 26px; font-weight: 700">安裝前請先閱讀[安裝指南](https://abox.run/docs/usage/canopus/install)，確認支援的裝置及韌體版本。更新韌體後，在管理器推出相容版本之前，所有 Canopus 功能都可能無法使用。每次裝置重新啟動後，請切換到這個錶面，點選 Run 重新啟用 Canopus。</span><br/><span style="color: #ff6b6b; font-size: 20px; font-weight: 700">為維護裝置安全，從 AstroBox 安裝的 Canopus 管理器只能載入 AstroBox 官方社群來源的模組。</span>*media/zh-Hant/cover.png2
@@ -4849,4 +4847,5 @@ xmws4xringZxmws441Zxmws4Zxmws5Zxmb11Zxmb11nfcZxmws541p�
 liquid_glass液态玻璃res_pack"lingxi-x*xiaomi-band-liquidglass2df636d3:media/icon-192x192.pngBmedia/cover-1200x800.pngJ玻璃J液态J控制RxiaomiZxmb11nfcZxmb11Zxmb10nfcZxmb10p�
 979865726308地铁跑酷:冬季假期	watchface"	sharpice6*astrobox-resource-9798657263082f991117:media/logo.pngBmedia/dtpk.jpgJ地铁跑酷J跑酷J刺激RxiaomiZxmb10Zxmb11Zxmb9pZxmb9Zxmb10pZxmrw6Zxmb10nfcZxmb11nfcb
 force_paidp�
-com.cheel.ebookhide隐藏版电子书	quick_app"Lejiya*%astrobox-resource-com-cheel-ebookhide25615cdd:media/logo.pngBmedia/1000095603.webpJ	电子书J隐藏J书J娱乐J学生必备J小说RxiaomiZxmb10nfcZxmb10Zxmb11Zxmb11nfcp
+com.cheel.ebookhide隐藏版电子书	quick_app"Lejiya*%astrobox-resource-com-cheel-ebookhide25615cdd:media/logo.pngBmedia/1000095603.webpJ	电子书J隐藏J书J娱乐J学生必备J小说RxiaomiZxmb10nfcZxmb10Zxmb11Zxmb11nfcp�
+979820260926Chaos	watchface"WenHuaYiYang*astrobox-resource-9798202609262089e03f:media/chaos_icon_resized.pngB"media/Chaos-2.0-Cover-1200x800.pngJ模块J美化JChaosJ工具RxiaomiZxmb10pZxmrw6p
