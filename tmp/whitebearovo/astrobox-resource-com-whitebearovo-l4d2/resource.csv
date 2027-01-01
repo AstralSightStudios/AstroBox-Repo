@@ -1,2 +1,0 @@
-id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-com.whitebearovo.l4d2,L4D2,quick_app,whitebearovo,astrobox-resource-com-whitebearovo-l4d2,4a7ae00,media/icon.png,media/l4d2.webp,fps;射击;游戏,xiaomi,xmb10p;xmb10nfc;xmb11;xmb11nfc;xmb9p;xmb10,force_paid
