@@ -1,4 +1,4 @@
- /�Пs�W�UZ�Ƒ2�ʣ1'�d�Ld�������
+ g�К'���,�e�L�y���-Vy�e�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1564,7 +1564,7 @@ force_paidp�
 Hobjl-lian*astrobox-resource-97981408723823d7b882:media/icon.pngBmedia/cover.pngJHobjlJ表盘J小米手环J模块J组件J	多样式RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmb9pZxmb10pZxmrw5Z
 xmrw5xringZxmrw6b
 force_paidp�
-com.ydnac.watch.xcp	小丑牌	quick_app"	sharpice6*%astrobox-resource-com-ydnac-watch-xcp29899cba:media/logo.pngBmedia/xcp.pngJ	小丑牌J卡牌J肉鸽J	扑克牌RxiaomiZxmrw5Zxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
+com.ydnac.watch.xcp	小丑牌	quick_app"	sharpice6*%astrobox-resource-com-ydnac-watch-xcp2a1d5ad6:media/logo.pngBmedia/xcp.pngJ	小丑牌J卡牌J肉鸽J	扑克牌RxiaomiZxmrw5Zxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
 force_paidp�
 979885369669腕上对战	watchface"henrrybyhao*astrobox-resource-979885369669215a4877:+media/腕上对战图标_200x200_透明.pngB*media/腕上对战_头图_1200x800_v10.pngJ	五子棋J对战J联机J双人J蓝牙RxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb9Zxmb10pZxmb11Zxmb11nfcZxmb9pb
 force_paidp�
