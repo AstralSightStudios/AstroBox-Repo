@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.teaegg.band,茶叶蛋大冒险,quick_app,kuioChaik,com.teaegg.band,c35c811,media/茶叶蛋图标.webp,media/image (5).webp,小米手环;游戏;茶叶蛋大冒险;解谜;休闲,xiaomi,xmb11;xmb10;xmb9;xmb10nfc,force_paid
