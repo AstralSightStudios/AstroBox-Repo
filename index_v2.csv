@@ -1175,7 +1175,6 @@ com.kern.tide,潮灯,quick_app,SXM081115,astrobox-resource-com-kern-tide,5a7f2d8
 com.sxm.kern.dive,深海突围,quick_app,SXM081115,astrobox-resource-com-sxm-kern-dive,8d1cb3b,media/icon.webp,media/cover.webp,Kern;Dive;深海突围;原生游戏,xiaomi,xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb10,force_paid
 979833911378,WLAN模块,watchface,rain123454,astrobox-resource-979833911378,172f8a2,media/11914.webp,media/IMG_20261227_111439.png,WLAN;模块;s5,xiaomi,xmws5,force_paid
 com.whitebearovo.l4d2,L4D2,quick_app,whitebearovo,astrobox-resource-com-whitebearovo-l4d2,4a7ae00,media/icon.png,media/l4d2.webp,fps;射击;游戏,xiaomi,xmb10p;xmb10nfc;xmb11;xmb11nfc;xmb9p;xmb10,force_paid
-space_clean,空间清理,canopus,bantiaoyugu,astrobox-resource-space-clean,2d3a366,media/icon.png,media/cover.png,空间清理;清理;缓存;Canopus;模块;工具,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,force_paid
 com.hachimi.atlas.zhaoyun,赵云与阿斗,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-zhaoyun,97ed73a,media/icon.png,media/cover.webp,游戏;三国;塔防;策略;单机,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
 com.hachimi.atlas.papasburgeria,老爹汉堡店,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-papasburgeria,3bd4ba5,media/icon.png,media/cover.webp,游戏;烹饪;经营;休闲;单机,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
 979832074525,胡闹厨房,watchface,OctopusCat101,astrobox-resource-979832074525,5a2a1a7,media/icon.png,media/cover.jpg,游戏;烹饪;合作;native;原生;3d;模块;联机;蓝牙,xiaomi,xmb10nfc;xmb10p;xmb11;xmb9;xmb9p;xmb10;xmb11nfc,force_paid
@@ -1233,3 +1232,4 @@ com.hachimi.atlas.workerlife,打工生活模拟器,other,XuebaoHachimi,astrobox-
 com.hachimi.atlas.count_masters,进击的小人,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-count_masters,b81df10,media/icon.webp,media/cover.webp,游戏;跑酷;闯关;数字;单机,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,
 com.hachimi.atlas.doodle_jump,涂鸦跳跃,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-doodle_jump,70561fd,media/icon.webp,media/cover.webp,游戏;跳跃;体感;休闲;单机,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,
 com.hachimi.atlas.evolution,怪兽进化,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-evolution,7410782,media/icon.webp,media/cover.webp,游戏;吞噬;进化;生存;单机,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,
+space_clean,空间清理,canopus,bantiaoyugu,astrobox-resource-space-clean,0b9fdd4,media/icon.png,media/cover.png,空间清理;清理;缓存;Canopus;模块;工具,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,force_paid
