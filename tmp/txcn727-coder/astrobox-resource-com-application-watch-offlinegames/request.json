@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.application.watch.offlinegames",
+  "base_entry_digest": "9f98a427e2f12af0b7050d6a3de340371bead31bcc4373dba54c22412d44655f",
+  "base_catalog_commit": "989237bb33f1c3bcf4f51209a869483960157e4e",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8270c13",
+    "build_time": "2026-12-20T12:48:19.563319188+08:00",
+    "build_user": "runner"
+  }
+}
