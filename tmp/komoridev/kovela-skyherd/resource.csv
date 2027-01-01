@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.komoridev.skyherd,云野飞骑,quick_app,KomoriDev,kovela-skyherd,f1d7d01,media/logo.png,media/cover.webp,跑酷;3D;游戏;休闲,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,force_paid
