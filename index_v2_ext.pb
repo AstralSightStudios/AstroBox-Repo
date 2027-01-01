@@ -1,4 +1,4 @@
- <�Ǐ�t���F�R�P��L��D�����ʛ�Z��
+ �]��^�[�:��W,���''\R��UCe�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4181,8 +4181,7 @@ force_paidp�
 force_paidp�
 com.leshimeiwei.fishingjoy捕鱼达人	quick_app"leshimeiwei*,astrobox-resource-com-leshimeiwei-fishingjoy24dea46d:media/icon.pngBmedia/cover_3x2.webpJ游戏J休闲J捕鱼J单机RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws541Zxmws5b
-force_paidp�
-979823011288Zate Pro	watchface"Augus-robot*astrobox-resource-97982301128828985c78:media/icon.pngBmedia/cover.pngJ表盘J10J10proJ苹果JappleJ极简J数字J秒J指针J运动J绿色RxiaomiZxmb10pZxmb9pp�
+force_paidp�
 com.zzh.glassnotes流沙记事本	quick_app"Augus-robot*$astrobox-resource-com-zzh-glassclock23257f7a:media/上架图标_1x1_1024.pngB$media/上架封面_3x2_1536x1024.pngJ工具J	计时器J美化J校园RxiaomiZxmb10pZxmb9pp�
 com.zzh.glasscalc峥筝计算器	quick_app"Augus-robot*#astrobox-resource-com-zzh-glasscalc27e61ed8:media/icon.pngBmedia/cover.pngJ工具J	计算器J优化J系统J无源流沙J9J9proJ10J11J10proRxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 com.shatangju.play.goldshaft	淘金者	quick_app"andros92*.astrobox-resource-com-shatangju-play-goldshaft2cd2a23d:media/icon.pngBmedia/cover.pngJ挖掘J平台J冒险RxiaomiZxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmrw5Z
@@ -4896,4 +4895,5 @@ xmrw5xringZxmb9pZxmrw6Zxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmws5b
 force_paidp�
 com.tddgd.velalxmusic洛雪音乐	quick_app"tediandeguandian*vela-lx-music2f803b21:"media/洛雪音乐🌟🌟🌟.pngB'media/洛雪音乐🌟🌟🌟 (8).webpJ音乐JmusicJ免费J离线J下载RxiaomiZxmrw5Zxmws3Zxmws441Zxmws541Zxmrw6Zxmws4Zxmws5Z
 xmws4xringZ
-xmrw5xringp
+xmrw5xringp�
+979823011288Zate Pro	watchface"Augus-robot*astrobox-resource-979823011288244df7ac:media/icon.pngBmedia/cover.pngJ表盘J10J10proJ苹果JappleJ极简J数字J秒J指针J运动J绿色RxiaomiZxmb10pZxmb9pp
