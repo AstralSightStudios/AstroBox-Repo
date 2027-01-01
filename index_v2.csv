@@ -1158,7 +1158,6 @@ com.hachimi.atlas.cats,喵星大作战,other,XuebaoHachimi,astrobox-resource-com
 com.hachimi.atlas.battleofballs,球球大作战,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-battleofballs,c8eaf42,media/icon.png,media/cover.webp,游戏;休闲;吞噬;竞技;单机,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
 com.hachimi.atlas.reefrush,幻海捕鱼,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-reefrush,fb904f5,media/icon.png,media/cover.webp,游戏;休闲;海洋;街机;单机,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
 979830759601,手工喷漆,watchface,yepan2695-web,hand-spray-watchface,fbbc7b3,media/头像.png,media/封面.png,原创表盘;数字表盘;翻腕动效;息屏显示;喷漆,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,force_paid
-979809304177,净空,watchface,ygzdyg,clearsky,0ee90ce,media/icon.webp,media/fm.jpg,存储;内存;存储空间;清理内存;清理空间;垃圾;缓存;清理缓存;内存管理;缓存管理;清理;释放;clear,xiaomi,xmb10nfc;xmb10;xmrw6;xmb11;xmb11nfc;xmb9p,
 com.bantiaoyu.flipclock,翻页时钟,quick_app,bantiaoyugu,com.bantiaoyu.flipclock_AstroBox_Release,6559f8c,icon.png,cover.jpg,翻页时钟;时钟;极简;工具;手环快应用;小米手环;Vela快应用,xiaomi,xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc,
 com.baka.wristgomoku,腕上五子棋,quick_app,Nyx-233,astrobox-resource-wristgomoku,149e981,media/logo.png,media/cover.jpg,五子棋;游戏;快应用;联机;canopus;astrolink;多人,xiaomi,xmb11;xmb11nfc;xmb10p,force_paid
 com.hz12863.jpdict,日语词典,quick_app,hz12863,astrobox-resource-com-hz12863-jpdict,7bce762,media/icon.png,media/cover.jpg,日语;词典;学习;离线,xiaomi,xmb9;xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmws4;xmws4xring,
@@ -1220,3 +1219,4 @@ com.dreamqiu.atlas.gettingoverit,掘地求升,other,Dreamqiucn,astrobox-resource
 dual_files,MF管理器,canopus,xhxvjdg,astrobox-resource-dual_files,7684c6f,media/logo.png,media/871e791c-6f1e-452a-bb13-1c4ad4c38e4e.png,文件管理器;文件;模块,xiaomi,xmb10p;xmb9p,force_paid
 979819054037,调色盘 · Palette,watchface,onetwotheregogo-dot,astrobox-resource-979819054037,7799d84,media/icon.png,media/cover.webp,动态表盘;多彩;指针表盘,xiaomi,xmb9;xmb10;xmb11;xmb9p;xmb11nfc;xmb10p;xmb10nfc;xmrw6;xmrw5xring;xmrw5,force_paid
 979892146055,贪吃蛇大作战,watchface,sharpice6,astrobox-resource-979892146055,4db2cd8,media/logo.png,media/tcs2.jpg,贪吃蛇;竞技;原生,xiaomi,xmrw6;xmb10;xmb10p;xmb11;xmb9;xmb9p;xmb10nfc;xmb11nfc,force_paid
+979809304177,净空,watchface,ygzdyg,clearsky,b4ddd0b,media/icon.webp,media/fm2.png,存储;内存;存储空间;清理内存;清理空间;垃圾;缓存;清理缓存;内存管理;缓存管理;清理;释放;clear,xiaomi,xmb10nfc;xmb10;xmrw6;xmb9p,
