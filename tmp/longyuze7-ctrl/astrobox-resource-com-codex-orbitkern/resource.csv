@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-com.codex.orbitkern,星轨街机（原生）,quick_app,longyuze7-ctrl,astrobox-resource-com-codex-orbitkern,a30a190,media/1000095086.png,media/1000095085.png,街机;运气;棋牌,xiaomi,xmb9p,paid
+com.codex.orbitkern,星轨街机（原生）,quick_app,longyuze7-ctrl,astrobox-resource-com-codex-orbitkern,6e96214,media/1000095086.png,media/1000095085.png,街机;棋牌;麻将,xiaomi,xmb9p,paid
