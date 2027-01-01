@@ -1,4 +1,4 @@
- Kθ�!ܰ�q��/�hw�}n+�O�R�0]�)���
+ �},�#��V��t��~US�5���b(T�SC>�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4734,13 +4734,7 @@ force_paidp�
 <__NSFW__>J<__NSFW_NO_BLUR__>RxiaomiZxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcp�
 app.kageoto.watch影律播放器	quick_app"Sakurakilove*#astrobox-resource-app-kageoto-watch218bbe47:media/16108.pngBmedia/29254.jpgJ音乐J	播放器J	快应用RxiaomiZxmrw6Zxmrw5Zxmws4Zxmws5Zxmws441b
 force_paidp�
-com.bantiaoyu.gobblet套娃井字棋	quick_app"bantiaoyugu*&com.bantiaoyu.gobblet_AstroBox_Release27c63f90:icon.pngB	cover.jpgJ套娃井字棋J	井字棋J益智J棋类J策略J手环游戏J单机J小米手环JVela快应用RxiaomiZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
-cn.qihe.cafestella星光咖啡馆与死神之蝶	quick_app"
-qihe114514*$astrobox-resource-cn-cafestella-qihe2defcd4d:media/icon.pngB*media/0390c973512c97dbae13933c299f5a1b.jpgJ星光咖啡馆与死神之蝶J游戏JgalJGalGameJ旮旯J死馆J星光咖啡馆J	枣子姐J四季夏目J
-<__NSFW__>J<__NSFW_NO_BLUR__>RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmrw6Z
-xmrw5xringZxmrw5Zxmb9pZxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5Zxmb9b
-force_paidp�
+com.bantiaoyu.gobblet套娃井字棋	quick_app"bantiaoyugu*&com.bantiaoyu.gobblet_AstroBox_Release27c63f90:icon.pngB	cover.jpgJ套娃井字棋J	井字棋J益智J棋类J策略J手环游戏J单机J小米手环JVela快应用RxiaomiZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
 979843014621滚动的天空	watchface"OctopusCat101*astrobox-resource-97984301462123316fe8:media/rolling-sky.pngBmedia/RollingSky-AstroBox.jpgJ游戏J3dJ原生JnativeJ模块J滚动的天空RxiaomiZxmb9Zxmb9pZxmb10pZxmb10nfcZxmb10Zxmb11Zxmb11nfcb
 force_paidp�
 com.tuohai.fruitcatchMC接接乐	quick_app"guoxinyangnb-png*'astrobox-resource-com-tuohai-fruitcatch2977e59d:media/11818.pngBmedia/11905.jpgJmcJ我的世界J休闲RxiaomiZxmrw5Z
@@ -4914,4 +4908,12 @@ force_paidp�
 979829500371	星期弧	watchface"	JamClancy*astrobox-resource-979829500371270dd81c:media/icon.pngBmedia/cover.jpgJ数字表盘J	大数字J环绕星期J电量百分比J红黑J24小时制J息屏显示RxiaomiZxmb10pZxmb9pp�
 com.dreamqiu.atlas.pvz植物大战僵尸other"
 Dreamqiucn*(astrobox-resource-com-dreamqiu-atlas-pvz2dbfd35f:media/icon.pngBmedia/cover.webpJ游戏J策略J塔防J单机J休闲J经典RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9bpaidp�
-com.liyh.aichat腕上AI	quick_app"LiYH2008*miband10pro-ai2364ae6b:media/watchaiicon.webpBmedia/腕上AI-头图.webpJAIJ聊天J助手J工具J免费RxiaomiZxmb10pZxmb9pZxmb11Zxmb11nfcp
+com.liyh.aichat腕上AI	quick_app"LiYH2008*miband10pro-ai2364ae6b:media/watchaiicon.webpBmedia/腕上AI-头图.webpJAIJ聊天J助手J工具J免费RxiaomiZxmb10pZxmb9pZxmb11Zxmb11nfcp�
+cn.qihe.cafestella星光咖啡馆与死神之蝶	quick_app"
+qihe114514*$astrobox-resource-cn-cafestella-qihe27246862:media/icon.pngB*media/0390c973512c97dbae13933c299f5a1b.jpgJ星光咖啡馆与死神之蝶J游戏JgalJGalGameJ旮旯J死馆J星光咖啡馆J	枣子姐J四季夏目J
+<__NSFW__>J<__NSFW_NO_BLUR__>RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmrw6Z
+xmrw5xringZxmrw5Zxmb9pZxmws3Z
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5Zxmb9b
+force_paidp�
+com.komoridev.skyherd云野飞骑	quick_app"	KomoriDev*kovela-skyherd268ccc97:media/logo.pngBmedia/cover.webpJ跑酷J3DJ游戏J休闲RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pb
+force_paidp
