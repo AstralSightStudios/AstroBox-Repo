@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.taskschd.cookiecliker",
+  "base_entry_digest": "55357b464af567435ba4a7fad786202f61231cc17716a0c9047b3284c03345e7",
+  "base_catalog_commit": "07cc44dc174233d2369ddba2143a88bd2012b727",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "4ad7279",
+    "build_time": "2027-01-01T13:29:20.099103400+08:00",
+    "build_user": "runneradmin"
+  }
+}
