@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.sxm.kern.starkeys",
+  "base_entry_digest": "d64011225e82a3c99ffb09b58bb9df36bb826f16e3ce972d106ad26fa5354c07",
+  "base_catalog_commit": "a5ca99086f0bd0b4705fa210b8eeca32f162ae5c",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "831fc02",
+    "build_time": "2026-12-23T16:40:01.715714300+08:00",
+    "build_user": "34979"
+  }
+}
