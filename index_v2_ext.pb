@@ -1,4 +1,4 @@
- 7�S��ru�<�N$kz3:de�e*be�G���kx�
+ �#�S띥��p�XXДDzvɮ����E����
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4836,4 +4836,6 @@ force_paidp�
 force_paidp�
 979832074525胡闹厨房	watchface"OctopusCat101*astrobox-resource-9798320745252ac3d47a:media/icon.pngBmedia/cover.jpgJ游戏J烹饪J合作JnativeJ原生J3dJ模块J联机J蓝牙RxiaomiZxmb10nfcZxmb10pZxmb11Zxmb9Zxmb9pZxmb10Zxmb11nfcb
 force_paidp�
-top.zhsdev.ringchat环聊	quick_app"ZIserver*ringchat233709c6:media/icon-final.pngBmedia/环聊.webpJ交流J	AstroLinkJ蓝牙JCanopusJ中继传输J美观J免费J环间交流J环聊RxiaomiZxmb9Zxmb11nfcZxmb11Zxmb10nfcZxmb10Zxmb10pZxmb9pp
+top.zhsdev.ringchat环聊	quick_app"ZIserver*ringchat233709c6:media/icon-final.pngBmedia/环聊.webpJ交流J	AstroLinkJ蓝牙JCanopusJ中继传输J美观J免费J环间交流J环聊RxiaomiZxmb9Zxmb11nfcZxmb11Zxmb10nfcZxmb10Zxmb10pZxmb9pp�
+979891272174魔女之家	watchface"skdkzzx*witchhouse-band2a90b463:!media/WitchHouse-icon-zh-512.webpB&media/魔女之家-AstroBox头图.webpJRPGJ	大地图J恐怖J剧情J像素J解密J追逐RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcb
+force_paidp
