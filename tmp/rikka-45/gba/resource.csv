@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+gba,GBA 模拟器,canopus,Rikka-45,astrobox-resource-gba,fd305d7,media/icon.png,media/cover.png,GBA;模拟器;Canopus;模块,xiaomi,xmb9p,

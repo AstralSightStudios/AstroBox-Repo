@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "create",
+  "original_id": null,
+  "base_entry_digest": null,
+  "base_catalog_commit": "5f0f80162a687312a8b72b94e1c6a3cd351b42c5",
+  "client": {
+    "version": "2.3.0",
+    "git_commit_hash": "cli-repack",
+    "build_time": "2027-01-01T15:30:00+08:00",
+    "build_user": "rikka"
+  }
+}

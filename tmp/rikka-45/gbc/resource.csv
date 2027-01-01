@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+gbc,GBC 模拟器,canopus,Rikka-45,astrobox-resource-gbc,6d20307,media/icon.png,media/cover.png,GBC;GB;模拟器;Canopus;模块,xiaomi,xmb9p,
