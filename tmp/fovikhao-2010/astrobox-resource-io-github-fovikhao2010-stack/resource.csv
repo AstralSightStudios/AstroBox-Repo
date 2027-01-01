@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-io.github.fovikhao2010.stack,星芽叠叠消,quick_app,FovikHao-2010,astrobox-resource-io-github-fovikhao2010-stack,02afa32,media/icon.webp,media/cover-v39-stack.png,游戏;消除;益智;休闲,xiaomi,xmrw6;xmb10;xmb10p;xmb11;xmb9;xmb9p,paid
+io.github.fovikhao2010.stack,星芽叠叠消,quick_app,FovikHao-2010,astrobox-resource-io-github-fovikhao2010-stack,c7b772f,media/icon.webp,media/cover-v47-stack.png,游戏;消除;益智;休闲,xiaomi,xmrw6;xmb10;xmb10p;xmb11;xmb9;xmb9p,force_paid
