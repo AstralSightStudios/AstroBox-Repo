@@ -910,7 +910,6 @@ com.komoridev.minicraft,Minicraft,quick_app,KomoriDev,kovela-minicraft,aea0922,m
 979849519035,腕上生花 pro,watchface,mechanic42d-alt,astrobox-resource-979849519035,ee8450f,media/04-笔迹录制-黑底.png,media/腕上生花Pro-烟花净版-横版.jpg,绘画表盘;笔迹回放;互动表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p;xmb10p;xmb9;xmrw6,force_paid
 979873402976,余像 · 随机恐怖表盘,watchface,corlanri,astrobox-resource-979873402976,9048ec2,media/01-图标.png,media/02-封面.webp,恐怖;惊悚;暗黑;动态;随机;悬疑;极简;<__NSFW__>,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,
 com.jpf.wrist.schoolcrossing,放学过街,quick_app,jip79078-hash,school-crossing-astrobox,ad83e5d,media/icon.png,media/cover.jpg,游戏;休闲;街机;无尽,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
-top.zhsdev.ringchat,环聊,quick_app,ZIserver,ringchat,cf220e8,media/icon-final.png,media/环聊.webp,交流;AstroLink;蓝牙;Canopus;中继传输;美观;免费;环间交流;环聊,xiaomi,xmb9;xmb11nfc;xmb11;xmb10nfc;xmb10;xmb10p;xmb9p,
 979854087059,潮汐 · TIDE,watchface,onetwotheregogo-dot,astrobox-resource-979854087059,40e77d7,media/icon-1024.webp,media/cover.png,液态玻璃;多配色;电量联动,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,
 979839591204,星轨回环,watchface,mechanic42d-alt,astrobox-resource-979839591204,7de2e68,media/icon.png,media/cover.jpg,渐变;数字表盘;运动数据,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 com.tzh.starjournal,星绪,quick_app,Tan1103,astrobox-resource-com-tzh-starjournal,07d7973,media/icon.png,media/cover.webp,心情日记;离线;小米手环,xiaomi,xmb10p,
@@ -1215,3 +1214,4 @@ space_clean,空间清理,canopus,bantiaoyugu,astrobox-resource-space-clean,2d3a3
 com.hachimi.atlas.zhaoyun,赵云与阿斗,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-zhaoyun,97ed73a,media/icon.png,media/cover.webp,游戏;三国;塔防;策略;单机,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
 com.hachimi.atlas.papasburgeria,老爹汉堡店,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-papasburgeria,3bd4ba5,media/icon.png,media/cover.webp,游戏;烹饪;经营;休闲;单机,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
 979832074525,胡闹厨房,watchface,OctopusCat101,astrobox-resource-979832074525,ac3d47a,media/icon.png,media/cover.jpg,游戏;烹饪;合作;native;原生;3d;模块;联机;蓝牙,xiaomi,xmb10nfc;xmb10p;xmb11;xmb9;xmb9p;xmb10;xmb11nfc,force_paid
+top.zhsdev.ringchat,环聊,quick_app,ZIserver,ringchat,33709c6,media/icon-final.png,media/环聊.webp,交流;AstroLink;蓝牙;Canopus;中继传输;美观;免费;环间交流;环聊,xiaomi,xmb9;xmb11nfc;xmb11;xmb10nfc;xmb10;xmb10p;xmb9p,
