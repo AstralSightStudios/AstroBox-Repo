@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.hachimi.atlas.badpiggies",
+  "base_entry_digest": "0e37895b1e9e47baf8bc6fcf4d80dc1be12b784ccc4fc36670d43d069cce490b",
+  "base_catalog_commit": "07cc44dc174233d2369ddba2143a88bd2012b727",
+  "client": {
+    "version": "0.6.0+atlashub.cli",
+    "git_commit_hash": "8f6b125",
+    "build_time": "2027-01-01T09:21:54.519Z",
+    "build_user": "XuebaoHachimi"
+  }
+}
