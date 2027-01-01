@@ -1,4 +1,4 @@
- ��sz~.�n�H`�Jk5;�a4�zw)U(����
+ �Hq�/m��~�1�G�<�*�q/|)K��;�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4723,8 +4723,7 @@ Dreamqiucn*/astrobox-resource-com-dreamqiu-atlas-earntodie229608499:media/icon
 force_paidp�
 com.dreamqiu.atlas.dontstarve饥荒other"
 Dreamqiucn*/astrobox-resource-com-dreamqiu-atlas-dontstarve2a2cbcab:media/icon.pngBmedia/cover.webpJ游戏J生存J冒险J沙盒J采集J建造RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
-force_paidp�
-liquid_glass液态玻璃res_pack"lingxi-x*xiaomi-band-liquidglass2a6281f7:media/icon-192x192.pngBmedia/cover-1200x800.pngJ玻璃J液态J控制RxiaomiZxmb11nfcZxmb11p�
+force_paidp�
 com.jojo.pocketwords腕上单词	quick_app"worldChina1999*pocketwords2cb545da:media/icon.pngB$media/腕上单词-上架封面.webpJ学习J工具J英语RxiaomiZxmrw6p�
 979820261177soahc应用锁	watchface"SYMX514*astrobox-resource-9798202611772eccf92a:media/1000033482.webpBmedia/1000033586.webpJ	应用锁JsoahcJsoahc应用锁J锁J应用RxiaomiZxmb10pp�
 com.whitebearovo.shalujianta杀戮尖塔	quick_app"whitebearovo*.astrobox-resource-com-whitebearovo-shalujianta24cd75ed:media/logo.pngB/media/《杀戮尖塔》史诗宣传海报.webpJ肉鸽J游戏J策略RxiaomiZxmrw5Z
@@ -4847,4 +4846,5 @@ force_paidp�
 force_paidp�
 com.bandbbs.ebook.plus弦电子书	quick_app"youshen2*(astrobox-resource-com-bandbbs-ebook-plus25661726:media/icon.pngBmedia/Frame 22_small.pngJ	电子书J阅读J	阅读器J小说J书籍RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb9Zxmb9pZxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws5Zxmb11Zxmb11nfcZxmws541p
+xmws4xringZxmws441Zxmws4Zxmws5Zxmb11Zxmb11nfcZxmws541p�
+liquid_glass液态玻璃res_pack"lingxi-x*xiaomi-band-liquidglass2df636d3:media/icon-192x192.pngBmedia/cover-1200x800.pngJ玻璃J液态J控制RxiaomiZxmb11nfcZxmb11Zxmb10nfcZxmb10p
