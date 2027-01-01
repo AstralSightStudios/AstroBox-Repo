@@ -735,7 +735,6 @@ com.jpf.wrist.sunnyclimb,越岭飞车,quick_app,jip79078-hash,yueling-racer-astr
 com.cheel.guessgame,猜数字,quick_app,Lejiya,astrobox-resource-com-cheel-guessgame,0099285,media/软件图标.png,media/12f789c6b74037c555e88c5b951a0a3f.webp,游戏;娱乐;数字;休闲,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,
 979882125570,GTA:罪恶都市,watchface,sharpice6,astrobox-resource-979882125570,6f89f55,media/logo.png,media/gta.jpg,罪恶都市;GTA;侠盗猎车手;侠盗飞车,xiaomi,xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
 vibctr,震动控制,canopus,xie100056,vibctr,a851e47,media/黑白震动智能手环图标.webp,media/震动音乐后端模块东方心经.webp,vib;震动;音乐;music;模块;player,xiaomi,xmb10p,force_paid
-app.kageoto.watch,影律播放器,quick_app,Sakurakilove,astrobox-resource-app-kageoto-watch,2d1fbdf,media/16108.png,media/29254.jpg,音乐;播放器;快应用,xiaomi,xmrw6;xmrw5;xmws4;xmws5;xmws441,force_paid
 com.kjsjksjsjaiwjjw.chess,国际象棋,quick_app,33520276q-dotcom,vale2,86bc0c3,media/icon.png,media/chess_poster_v2_1200x800.png,游戏;快应用;免费,xiaomi,xmrw5;xmrw5xring;xmrw6;xmws4;xmws441;xmws4xring;xmws3;xmb9p;xmws5;xmws541,
 com.kidming.minihandheld,迷你掌机,quick_app,mechanic42d-alt,kidming-mini-games,82ac451,media/icon.png,media/cover.jpg,edc;迷你掌机;腕上游戏,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 com.shatangju.play.ringleap,马戏团,quick_app,andros92,astrobox-resource-com-shatangju-play-ringleap,1fc41aa,media/icon.png,media/cover.png,马戏;街机;跳跃,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
@@ -1218,3 +1217,4 @@ com.bantiaoyu.bluehole,深海蓝洞,quick_app,bantiaoyugu,astrobox-resource-com-
 com.migulu.kimikanojo,君与彼女与彼女之恋,quick_app,YHY110926,astrobox-resource-com-migulu-kimikanojo,361cb67,media/圆形封面-新字-书法.webp,media/君与彼女-标题背景-3x2-带标题-书法字体-大字.webp,gal;视觉小说;彼女,xiaomi,xmrw5;xmb10p;xmrw6;xmb9p,force_paid
 cn.koinah.cafestella,星光咖啡馆与死神之蝶,quick_app,345nvb532-arch,astrobox-resource-cn-koinah-cafestella,56a14ce,media/icon_192.png,media/cover_1200x800_v11.jpg,视觉小说;galgame;剧情,xiaomi,xmb9p;xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9,
 com.madan.danaiwa_by_kern,合成大奶娃by Kern,quick_app,Sha-ma,astrobox-resource-com-madan-danaiwa_by_kern,41036e9,media/icon-512.webp,media/cover-1200x800.png,合成大西瓜;合成大奶蛙;合成大奶娃;Kern;小米手环10Pro;小米手环9Pro;小米手环9;小米手环10;小米手环11;<__NSFW__>;<__NSFW_NO_BLUR__>,xiaomi,xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,
+app.kageoto.watch,影律播放器,quick_app,Sakurakilove,astrobox-resource-app-kageoto-watch,18bbe47,media/16108.png,media/29254.jpg,音乐;播放器;快应用,xiaomi,xmrw6;xmrw5;xmws4;xmws5;xmws441,force_paid
