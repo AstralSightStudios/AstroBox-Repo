@@ -3,6 +3,32 @@
   "devices": {
     "watch": [
       {
+        "url": "27.1.7-1.18/0.webp",
+        "startAt": "2027-01-07T00:00:00+08:00",
+        "endAt": "2027-01-18T23:59:59+08:00",
+        "zh_CN": {
+          "title": "致敬 iPhone 诞生 20 周年",
+          "description": "2007年1月9日，Steve Jobs 在 Macworld 大会上发布了第一代 iPhone，多点触控、滑动解锁与一整块屏幕从此改变了手机行业。这只涂鸦致敬 20 年前那个重新发明手机的日子。"
+        },
+        "en_US": {
+          "title": "Celebrating 20 Years of iPhone",
+          "description": "On January 9, 2007, Steve Jobs unveiled the original iPhone at Macworld — introducing multitouch, slide to unlock, and a full-screen experience that reshaped the phone industry. This doodle honors that day, 20 years on."
+        }
+      },
+      {
+        "url": "27.1.1-1.3/0.webp",
+        "startAt": "2027-01-01T00:00:00+08:00",
+        "endAt": "2027-01-03T23:59:59+08:00",
+        "zh_CN": {
+          "title": "2027，元旦快乐！",
+          "description": "新年的第一块表盘，写着 2027。愿你在新的一年里，有时间做喜欢的事，也有时间陪喜欢的人。"
+        },
+        "en_US": {
+          "title": "Happy New Year, 2027!",
+          "description": "The first watch face of the year reads 2027. May the year ahead bring you time for the things you love and the people you love."
+        }
+      },
+      {
         "url": "8.8-8.16/0.webp",
         "startAt": "2026-08-02T00:00:00+08:00",
         "endAt": "2026-08-16T23:59:59+08:00",
@@ -17,6 +43,32 @@
       }
     ],
     "band": [
+      {
+        "url": "27.1.7-1.18/1.webp",
+        "startAt": "2027-01-07T00:00:00+08:00",
+        "endAt": "2027-01-18T23:59:59+08:00",
+        "zh_CN": {
+          "title": "致敬 iPhone 诞生 20 周年",
+          "description": "2007年1月9日，Steve Jobs 在 Macworld 大会上发布了第一代 iPhone，多点触控、滑动解锁与一整块屏幕从此改变了手机行业。这只涂鸦致敬 20 年前那个重新发明手机的日子。"
+        },
+        "en_US": {
+          "title": "Celebrating 20 Years of iPhone",
+          "description": "On January 9, 2007, Steve Jobs unveiled the original iPhone at Macworld — introducing multitouch, slide to unlock, and a full-screen experience that reshaped the phone industry. This doodle honors that day, 20 years on."
+        }
+      },
+      {
+        "url": "27.1.1-1.3/1.webp",
+        "startAt": "2027-01-01T00:00:00+08:00",
+        "endAt": "2027-01-03T23:59:59+08:00",
+        "zh_CN": {
+          "title": "2027，元旦快乐！",
+          "description": "新年的第一块表盘，写着 2027。愿你在新的一年里，有时间做喜欢的事，也有时间陪喜欢的人。"
+        },
+        "en_US": {
+          "title": "Happy New Year, 2027!",
+          "description": "The first watch face of the year reads 2027. May the year ahead bring you time for the things you love and the people you love."
+        }
+      },
       {
         "url": "8.8-8.16/1.webp",
         "startAt": "2026-08-02T00:00:00+08:00",
@@ -33,6 +85,32 @@
     ],
     "bandPro": [
       {
+        "url": "27.1.7-1.18/2.webp",
+        "startAt": "2027-01-07T00:00:00+08:00",
+        "endAt": "2027-01-18T23:59:59+08:00",
+        "zh_CN": {
+          "title": "致敬 iPhone 诞生 20 周年",
+          "description": "2007年1月9日，Steve Jobs 在 Macworld 大会上发布了第一代 iPhone，多点触控、滑动解锁与一整块屏幕从此改变了手机行业。这只涂鸦致敬 20 年前那个重新发明手机的日子。"
+        },
+        "en_US": {
+          "title": "Celebrating 20 Years of iPhone",
+          "description": "On January 9, 2007, Steve Jobs unveiled the original iPhone at Macworld — introducing multitouch, slide to unlock, and a full-screen experience that reshaped the phone industry. This doodle honors that day, 20 years on."
+        }
+      },
+      {
+        "url": "27.1.1-1.3/2.webp",
+        "startAt": "2027-01-01T00:00:00+08:00",
+        "endAt": "2027-01-03T23:59:59+08:00",
+        "zh_CN": {
+          "title": "2027，元旦快乐！",
+          "description": "新年的第一块表盘，写着 2027。愿你在新的一年里，有时间做喜欢的事，也有时间陪喜欢的人。"
+        },
+        "en_US": {
+          "title": "Happy New Year, 2027!",
+          "description": "The first watch face of the year reads 2027. May the year ahead bring you time for the things you love and the people you love."
+        }
+      },
+      {
         "url": "8.8-8.16/2.webp",
         "startAt": "2026-08-02T00:00:00+08:00",
         "endAt": "2026-08-16T23:59:59+08:00",
@@ -48,6 +126,32 @@
     ],
     "RMWatch": [
       {
+        "url": "27.1.7-1.18/3.webp",
+        "startAt": "2027-01-07T00:00:00+08:00",
+        "endAt": "2027-01-18T23:59:59+08:00",
+        "zh_CN": {
+          "title": "致敬 iPhone 诞生 20 周年",
+          "description": "2007年1月9日，Steve Jobs 在 Macworld 大会上发布了第一代 iPhone，多点触控、滑动解锁与一整块屏幕从此改变了手机行业。这只涂鸦致敬 20 年前那个重新发明手机的日子。"
+        },
+        "en_US": {
+          "title": "Celebrating 20 Years of iPhone",
+          "description": "On January 9, 2007, Steve Jobs unveiled the original iPhone at Macworld — introducing multitouch, slide to unlock, and a full-screen experience that reshaped the phone industry. This doodle honors that day, 20 years on."
+        }
+      },
+      {
+        "url": "27.1.1-1.3/3.webp",
+        "startAt": "2027-01-01T00:00:00+08:00",
+        "endAt": "2027-01-03T23:59:59+08:00",
+        "zh_CN": {
+          "title": "2027，元旦快乐！",
+          "description": "新年的第一块表盘，写着 2027。愿你在新的一年里，有时间做喜欢的事，也有时间陪喜欢的人。"
+        },
+        "en_US": {
+          "title": "Happy New Year, 2027!",
+          "description": "The first watch face of the year reads 2027. May the year ahead bring you time for the things you love and the people you love."
+        }
+      },
+      {
         "url": "8.8-8.16/3.webp",
         "startAt": "2026-08-02T00:00:00+08:00",
         "endAt": "2026-08-16T23:59:59+08:00",
@@ -62,6 +166,32 @@
       }
     ],
     "RMWatch6": [
+      {
+        "url": "27.1.7-1.18/4.webp",
+        "startAt": "2027-01-07T00:00:00+08:00",
+        "endAt": "2027-01-18T23:59:59+08:00",
+        "zh_CN": {
+          "title": "致敬 iPhone 诞生 20 周年",
+          "description": "2007年1月9日，Steve Jobs 在 Macworld 大会上发布了第一代 iPhone，多点触控、滑动解锁与一整块屏幕从此改变了手机行业。这只涂鸦致敬 20 年前那个重新发明手机的日子。"
+        },
+        "en_US": {
+          "title": "Celebrating 20 Years of iPhone",
+          "description": "On January 9, 2007, Steve Jobs unveiled the original iPhone at Macworld — introducing multitouch, slide to unlock, and a full-screen experience that reshaped the phone industry. This doodle honors that day, 20 years on."
+        }
+      },
+      {
+        "url": "27.1.1-1.3/4.webp",
+        "startAt": "2027-01-01T00:00:00+08:00",
+        "endAt": "2027-01-03T23:59:59+08:00",
+        "zh_CN": {
+          "title": "2027，元旦快乐！",
+          "description": "新年的第一块表盘，写着 2027。愿你在新的一年里，有时间做喜欢的事，也有时间陪喜欢的人。"
+        },
+        "en_US": {
+          "title": "Happy New Year, 2027!",
+          "description": "The first watch face of the year reads 2027. May the year ahead bring you time for the things you love and the people you love."
+        }
+      },
       {
         "url": "8.8-8.16/4.webp",
         "startAt": "2026-08-02T00:00:00+08:00",

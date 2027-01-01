@@ -3,6 +3,8 @@
     {
       "id": "face",
       "name": "个性表盘",
+      "tag": "表盘",
+      "recommendedTagLimit": 6,
       "description": "一抬腕，就出众。",
       "enabled": true,
       "sortOrder": 1
@@ -10,6 +12,8 @@
     {
       "id": "tools",
       "name": "必备工具",
+      "tag": "工具",
+      "recommendedTagLimit": 6,
       "description": "日常所需，随手即用。",
       "enabled": true,
       "sortOrder": 2
@@ -17,6 +21,8 @@
     {
       "id": "games",
       "name": "玩一会吧",
+      "tag": "游戏",
+      "recommendedTagLimit": 6,
       "description": "碎片时间，轻松一刻。",
       "enabled": true,
       "sortOrder": 3
@@ -35,15 +41,38 @@
         // | `multi_resource_blog`  | 继承单资源全部字段 + `resourceIds`（字符串数组）                                      | 多资源推荐     |
         // | `resource`             | `resourceId`, `resBackgroundColorGradient`（双色数组）                             | 方块状标准资源 |
         // | `author`               | `id`, `name`, `description`, `avatarUrl`                                         | 作者介绍      |
+
+
+        
         
         {
-          "type": "blog",
-          "title": "更新公告",
-          "tag": "Weekly",
-          "introduction": "UI 大幅优化，引导更加明确",
-          "backgroundImg": "weekly/cover1.png",
-          "backgroundColor": "#1a1a2e",
-          "url": "weekly/index.md"
+            "type": "blog",
+            "title": "AstroBox 2.2.5 更新日志",
+            "tag": "版本更新",
+            "introduction": "全新的模块安装方式，iOS 与 Linux 体验升级，创作者功能增强",
+            "backgroundImg": "weekly/cover.png",
+            "backgroundColor": "#DBD7C7",
+            "url": "weekly/index.md"
+        },
+        {
+          "type": "multi_resource_blog",
+          "title": "赋予快应用原生之力",
+          "tag": "资源推荐",
+          "introduction": "让手环在快应用流畅运行原生 2D/3D 游戏",
+          "backgroundImg": "kern/square.webp",
+          "backgroundColor": "#262624",
+          "url": "kern/index.md",
+          "resourceIds": [
+            "kern",
+            "com.sxm.kern.starkeys",
+            "com.kern.tide",
+            "com.sxm.kern.dive",
+            "com.sxm.kern.skybound"
+          ],
+          "resBackgroundColorGradient": [
+            "#535143",
+            "#262624"
+          ]
         },
         {
           "type": "blog",
@@ -53,7 +82,7 @@
           "backgroundImg": "docs/cover.png",
           "backgroundColor": "#1a1a2e",
           "url": "docs/index.md"
-        },
+        }
       ]
     },
     {
@@ -62,6 +91,17 @@
       "description": "一抬腕，就出众。",
       "type": "custom",
       "cards": [
+        {
+          "type": "multi_resource_blog",
+          "title": "时间，本就有很多样子",
+          "tag": "资源推荐",
+          "introduction": "四块表盘，四种理解时间的方式",
+          "backgroundImg": "Kenny2608/cover.png",
+          "backgroundColor": "#FFFFFF",
+          "url": "Kenny2608/index.md",
+          "resourceIds": ["979899954909", "979818864961", "979844731883", "979855569274", "979899954914"],
+          "resBackgroundColorGradient": ["#414141", "#000000"]
+        },
         {
           "type": "single_resource_blog",
           "title": "把锤子桌面搬上手表！",
@@ -75,26 +115,14 @@
           "resBackgroundColorGradient": ["#FFEDDD", "#F9CEA8"]
         },
         {
-          "type": "multi_resource_blog",
-          "title": "从生活中寻找时间",
-          "tag": "资源推荐",
-          "textToBlack": true,
-          "introduction": "给肯尼预留的～临时占位",
-          "backgroundImg": "jg/Cover.png",
-          "backgroundColor": "#FFFFFF",
-          "url": "jg/index.md",
-          "resourceIds": ["979899954909", "979818864961", "979899954912"],
-          "resBackgroundColorGradient": ["#FFEDDD", "#F9CEA8"]
-        },
-        {
           "type": "resource",
-          "resourceId": "979811204059",
+          "resourceId": "979855356624",
           "resBackgroundColorGradient": ["#642109", "#3E2E1A"]
         },
         {
           "type": "resource",
-          "resourceId": "979808741600",
-          "resBackgroundColorGradient": ["#8A8300", "#464223"]
+          "resourceId": "979808744800",
+          "resBackgroundColorGradient": ["#80C2E0", "#0D4E9F"]
         },
         {
           "type": "resource",
@@ -125,28 +153,29 @@
       "type": "custom",
       "cards": [
         {
-          "type": "multi_resource_blog",
-          "title": "手环也可以截图了？！",
+          "type": "blog",
+          "title": "手表上的 AI，终于能自己动手了",
           "tag": "资源推荐",
           "textToBlack": false,
-          "introduction": "“解锁”手环的高级玩法",
-          "backgroundImg": "shellpp/ab-banner.png",
-          "backgroundColor": "#242232",
-          "url": "shellpp/index.md",
-          "resourceIds": ["979889683730", "com.shell.liangyi"],
-          "resBackgroundColorGradient": ["#242232", "#22375D"]
+          "introduction": "Eclipse 星语：把每一次抬腕，都变成一次真实的对话",
+          "backgroundImg": "eclipse/banner_square.png",
+          "backgroundColor": "#181617",
+          "url": "eclipse/index.md",
         },
         {
           "type": "single_resource_blog",
-          "title": "手环脱离手机也能看天气",
-          "tag": "资源推荐",
-          "textToBlack": false,
-          "introduction": "让天气数据真正留在手腕上",
-          "backgroundImg": "Eternal/banner-ex.png",
-          "backgroundColor": "#448FE4",
-          "url": "Eternal/index.md",
-          "resourceId": "moe.mcns.Eternal",
-          "resBackgroundColorGradient": ["#448FE4", "#0B224D"]
+          "title": "Hyper Box 已支持 小米手环11",
+          "tag": "独家速报",
+          "introduction": "一款拥有20+功能和超绝UI的万能宝盒",
+          "backgroundImg": "hyperbox/ab-square.png",
+          "resBackgroundColorGradient": ["#1a1a2e","#1a1a2e"],
+          "url": "hyperbox/index.md",
+          "resourceId": "com.charlie.hyperbox",
+        },
+        {
+          "type": "resource",
+          "resourceId": "com.bandbbs.ebook.plus",
+          "resBackgroundColorGradient": ["#B5EDFD", "#646C92"]
         },
         {
           "type": "resource",
@@ -170,11 +199,6 @@
         },
         {
           "type": "resource",
-          "resourceId": "com.yzf.daymatter",
-          "resBackgroundColorGradient": ["#EAC9FF", "#42373B"]
-        }, 
-        {
-          "type": "resource",
           "resourceId": "moe.orpu.neomusic",
           "resBackgroundColorGradient": ["#BCC2FF", "#31334B"]
         }
@@ -186,6 +210,16 @@
       "description": "碎片时间，轻松一刻。",
       "type": "custom",
       "cards": [
+        {
+          "type": "resource",
+          "resourceId": "com.komoridev.watermelon",
+          "resBackgroundColorGradient": ["#C1FF7C", "#64904B"]
+        },
+        {
+          "type": "resource",
+          "resourceId": "com.arknights.spoor.gacha",
+          "resBackgroundColorGradient": ["#B1B1B1", "#4C4C4C"]
+        },
         {
           "type": "resource",
           "resourceId": "com.matrixfive.online.ylgy",
