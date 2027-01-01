@@ -1,4 +1,4 @@
- OДM�:~6��3ί�T����H������
+ �J��lsG�V�V"��{���Kg����6�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4774,8 +4774,7 @@ force_paidp�
 com.hachimi.atlas.papasburgeria老爹汉堡店other"XuebaoHachimi*1astrobox-resource-com-hachimi-atlas-papasburgeria23bd4ba5:media/icon.pngBmedia/cover.webpJ游戏J烹饪J经营J休闲J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
 force_paidp�
 979832074525胡闹厨房	watchface"OctopusCat101*astrobox-resource-97983207452525a2a1a7:media/icon.pngBmedia/cover.jpgJ游戏J烹饪J合作JnativeJ原生J3dJ模块J联机J蓝牙RxiaomiZxmb10nfcZxmb10pZxmb11Zxmb9Zxmb9pZxmb10Zxmb11nfcb
-force_paidp�
-top.zhsdev.ringchat环聊	quick_app"ZIserver*ringchat233709c6:media/icon-final.pngBmedia/环聊.webpJ交流J	AstroLinkJ蓝牙JCanopusJ中继传输J美观J免费J环间交流J环聊RxiaomiZxmb9Zxmb11nfcZxmb11Zxmb10nfcZxmb10Zxmb10pZxmb9pp�
+force_paidp�
 979891272174魔女之家	watchface"skdkzzx*witchhouse-band2a90b463:!media/WitchHouse-icon-zh-512.webpB&media/魔女之家-AstroBox头图.webpJRPGJ	大地图J恐怖J剧情J像素J解密J追逐RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcb
 force_paidp�
 com.bantiaoyu.darkdeck暗牌迷途	quick_app"bantiaoyugu*(astrobox-resource-com-bantiaoyu-darkdeck2feb4eba:media/icon.pngBmedia/cover.jpgJ卡牌J肉鸽J地牢J单机J手环J	快应用RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
@@ -4853,4 +4852,5 @@ force_paidp�
 io.github.fovikhao2010.todo星芽待办	quick_app"FovikHao-2010*nailong-todo2248e7a7:media/icon.webpBmedia/cover-v47-todo.pngJ待办J清单J效率J离线RxiaomiZxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pp�
 "io.github.fovikhao2010.foresttrial星芽森林试炼	quick_app"FovikHao-2010*nailong-forest-trial29f07e7d:media/icon.pngBmedia/cover-v47-forest.pngJ游戏J生存J	竞技场J离线RxiaomiZxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pp�
 979869662865阿瑞斯病毒	watchface"	Solan-486*astrobox-resource-9798696628652de6a692:%media/阿瑞斯病毒-手环9-112.pngBmedia/Frame 338 (1).jpgJ原生游戏J末日生存J剧情游戏J开放世界RxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
-force_paidp
+force_paidp�
+top.zhsdev.ringchat环聊	quick_app"ZIserver*ringchat20233a84:media/icon-final.pngBmedia/环聊.webpJ交流J	AstroLinkJ蓝牙JCanopusJ中继传输J美观J免费J环间交流J环聊RxiaomiZxmb9Zxmb11nfcZxmb11Zxmb10nfcZxmb10Zxmb10pZxmb9pZxmrw6p
