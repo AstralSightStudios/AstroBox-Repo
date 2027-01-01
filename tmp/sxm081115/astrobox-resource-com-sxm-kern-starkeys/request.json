@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.sxm.kern.starkeys",
+  "base_entry_digest": "44bb4054fb7e905b3e15c6db1a8e46185de98f3c77d2a1de0f9a791ec8e00b1c",
+  "base_catalog_commit": "32bb93976adee1045068348c1c92f4bb55d716fa",
+  "client": {
+    "version": "0.6.1",
+    "git_commit_hash": "1381e3c",
+    "build_time": "2027-01-01T22:56:34.100004400+08:00",
+    "build_user": "runneradmin"
+  }
+}
