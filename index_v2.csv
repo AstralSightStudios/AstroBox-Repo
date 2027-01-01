@@ -1071,7 +1071,6 @@ com.leshi.fumiao.watch6,欢乐斗地主,quick_app,leshimeiwei,astrobox-resource-
 979875660401,KlikBand Purnama,watchface,ashafizullah,astrobox-resource-klikband-purnama,58bdf1d,icon.png,cover.jpg,表盘;穆斯林;礼拜时间;伊斯兰历;月相,xiaomi,xmb9,
 com.lsmw.roulette,恶魔轮盘赌,quick_app,leshimeiwei,astrobox-resource-com-lsmw-roulette,44ffb21,media/icon.png,media/cover.jpg,单机;策略;回合制;惊悚;<__NSFW__>;<__NSFW_NO_BLUR__>,xiaomi,xmrw6;xmrw5;xmrw5xring;xmb10p;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
 com.rix19.betacloud.transporter,BC. Transporter,quick_app,Rixolino,BCTransporterWatch,dc70482,media/105014.webp,media/105291.png,transport;trains;bus;timetable;travel,xiaomi,xmws5,
-com.bantiaoyu.gobblet,套娃井字棋,quick_app,bantiaoyugu,com.bantiaoyu.gobblet_AstroBox_Release,ea70413,icon.png,cover.jpg,套娃井字棋;井字棋;益智;棋类;策略;手环游戏;单机;小米手环;Vela快应用,xiaomi,xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc,
 com.hz12863.poemhigh,高中古诗词,quick_app,hz12863,astrobox-resource-com-hz12863-poemhigh,0d11dd9,media/icon.png,media/cover.jpg,古诗词;高中;语文;学习;离线,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmrw6;xmb9;,
 com.tuohai.fruitcatch,MC接接乐,quick_app,guoxinyangnb-png,astrobox-resource-com-tuohai-fruitcatch,ccb5f1b,media/11818.png,media/11905.jpg,mc;我的世界;休闲,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmws4;xmws5,force_paid
 com.test.kernpinball,霓虹弹球,quick_app,play3yy,astrobox-resource-com-test-kernpinball,0927cd3,media/1798551789308.webp,media/1798550972593.png,kern;弹球;快应用;fixnd,xiaomi,xmb10nfc;xmb10;xmb10p;xmb9p;xmb11;xmb11nfc,
@@ -1218,3 +1217,4 @@ com.migulu.kimikanojo,君与彼女与彼女之恋,quick_app,YHY110926,astrobox-r
 cn.koinah.cafestella,星光咖啡馆与死神之蝶,quick_app,345nvb532-arch,astrobox-resource-cn-koinah-cafestella,56a14ce,media/icon_192.png,media/cover_1200x800_v11.jpg,视觉小说;galgame;剧情,xiaomi,xmb9p;xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9,
 com.madan.danaiwa_by_kern,合成大奶娃by Kern,quick_app,Sha-ma,astrobox-resource-com-madan-danaiwa_by_kern,41036e9,media/icon-512.webp,media/cover-1200x800.png,合成大西瓜;合成大奶蛙;合成大奶娃;Kern;小米手环10Pro;小米手环9Pro;小米手环9;小米手环10;小米手环11;<__NSFW__>;<__NSFW_NO_BLUR__>,xiaomi,xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,
 app.kageoto.watch,影律播放器,quick_app,Sakurakilove,astrobox-resource-app-kageoto-watch,18bbe47,media/16108.png,media/29254.jpg,音乐;播放器;快应用,xiaomi,xmrw6;xmrw5;xmws4;xmws5;xmws441,force_paid
+com.bantiaoyu.gobblet,套娃井字棋,quick_app,bantiaoyugu,com.bantiaoyu.gobblet_AstroBox_Release,7c63f90,icon.png,cover.jpg,套娃井字棋;井字棋;益智;棋类;策略;手环游戏;单机;小米手环;Vela快应用,xiaomi,xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc,
