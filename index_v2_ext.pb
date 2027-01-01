@@ -1,4 +1,4 @@
- ^�/��$�n�|.@�S<F-rt��A_�xuC	�6�
+ �D�BҊ���2J�l�Z��OduH:���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4844,4 +4844,7 @@ Dreamqiucn*2astrobox-resource-com-dreamqiu-atlas-gettingoverit2785a1ca:media/i
 force_paidp�
 
 dual_filesMF管理器canopus"xhxvjdg*astrobox-resource-dual_files27684c6f:media/logo.pngB.media/871e791c-6f1e-452a-bb13-1c4ad4c38e4e.pngJ文件管理器J文件J模块RxiaomiZxmb10pZxmb9pb
+force_paidp�
+979819054037调色盘 · Palette	watchface"onetwotheregogo-dot*astrobox-resource-97981905403727799d84:media/icon.pngBmedia/cover.webpJ动态表盘J多彩J指针表盘RxiaomiZxmb9Zxmb10Zxmb11Zxmb9pZxmb11nfcZxmb10pZxmb10nfcZxmrw6Z
+xmrw5xringZxmrw5b
 force_paidp
