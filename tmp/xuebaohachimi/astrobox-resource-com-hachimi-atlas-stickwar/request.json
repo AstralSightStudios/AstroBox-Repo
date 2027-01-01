@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.hachimi.atlas.stickwar",
+  "base_entry_digest": "61a6283b8fb003467376fbf74c5c44d52c66902007276c3914905afd604afdfd",
+  "base_catalog_commit": "32bb93976adee1045068348c1c92f4bb55d716fa",
+  "client": {
+    "version": "0.6.0+atlashub.cli",
+    "git_commit_hash": "1dac1f1",
+    "build_time": "2027-01-01T16:24:34.032Z",
+    "build_user": "XuebaoHachimi"
+  }
+}
