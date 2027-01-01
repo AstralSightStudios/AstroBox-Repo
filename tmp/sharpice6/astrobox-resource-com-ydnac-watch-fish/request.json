@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.ydnac.watch.fish",
+  "base_entry_digest": "f5e54035261dcf1ee09b5f6d3c0de9947277397df830b553e3aca0773ab7a92e",
+  "base_catalog_commit": "40909bde42dc510cfd0328898973c18c12b1bb4d",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:16:45.653015+08:00",
+    "build_user": "runneradmin"
+  }
+}
