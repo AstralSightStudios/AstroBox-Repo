@@ -1,4 +1,4 @@
- �R+ZA��rߌ$�A%fu֋�A>�X��oCf+�
+ ����ٕ�D�D�ث1�vz�\y�g��+��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3947,10 +3947,7 @@ force_paidp�
 Alexhuihui*'astrobox-resource-com-skyline-fruitlite255ed856:media/icon.pngBmedia/cover.jpgJ实用工具J水果J健康J打卡J离线J免费RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmws3Zxmws4p�
 com.skyline.waterlite极简喝水	quick_app"
 Alexhuihui*'astrobox-resource-com-skyline-waterlite2ca5e8fb:media/icon.pngBmedia/cover.jpgJ实用工具J喝水J健康J打卡J离线J免费RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmws3Zxmws4p�
-	starglide快应用动画补全canopus"taskschd1145*astrobox-resource-starglide2fb8b715:media/1000108254.webpBmedia/download.pngJ系统美化J动画补全J交互优化RxiaomiZxmb10pZxmb9pZxmb11Zxmb11nfcZxmb10Zxmb10nfcp�
-com.taskschd.dfwatch三角洲行动	quick_app"taskschd1145*&astrobox-resource-com-taskschd-dfwatch2ccbab7c:media/logo.pngBmedia/图片2-压缩.jpgJ	搜打撤J战术设计J据点争夺J	三角洲J枪战RxiaomiZxmrw5Zxmrw6Z
-xmrw5xringZxmb10pZxmb9pb
-force_paidp�
+	starglide快应用动画补全canopus"taskschd1145*astrobox-resource-starglide2fb8b715:media/1000108254.webpBmedia/download.pngJ系统美化J动画补全J交互优化RxiaomiZxmb10pZxmb9pZxmb11Zxmb11nfcZxmb10Zxmb10nfcp�
 circlestrat圆启res_pack"Alittlejelly*astrobox-resource-circlestrat2e6abbb5:media/icon.pngBmedia/画板 53.pngJ圆形图标J多彩图标J渐变色彩RxiaomiZxmb10pZxmb11Zxmb11nfcb
 force_paidp�
 com.shatangju.play.skygull太空海鸥	quick_app"andros92*,astrobox-resource-com-shatangju-play-skygull22a18e2b:media/icon.pngBmedia/cover.pngJ飞行J平台J冒险RxiaomiZxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmrw5Z
@@ -4244,8 +4241,7 @@ force_paidp�
 979814178084午夜追踪·特工	watchface"mechanic42d-alt*astrobox-resource-9798141780842f75d4dc:media/icon.pngBmedia/cover.jpgJ动态表盘J特工J追逐J	探照灯J奔跑J夜景J	红领带J日期J息屏显示J数字表盘RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
 com.shatangju.play.skyforge方块射手	quick_app"andros92*-astrobox-resource-com-shatangju-play-skyforge2fe032ba:media/icon.pngBmedia/cover.pngJ射击J方块J消除RxiaomiZxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmrw5Z
-xmrw5xringZxmrw6p�
-com.dixian.tetris俄罗斯方块	quick_app"dixiannb*#astrobox-resource-com-dixian-tetris27421f71:media/1000026827.pngBmedia/1000026989.webpJ俄罗斯方块J游戏J经典RxiaomiZxmb10pZxmb9pZxmrw6Zxmrw5p�
+xmrw5xringZxmrw6p�
 endfield帝江号终端res_pack"ChiHuan0807*astrobox-resource-endfield2eed9164:media/Logo 1.webpBmedia/cover.webpJ明日方舟J	终末地J池焕J工业J图标RxiaomiZxmb11Zxmb11nfcZxmb10Zxmb10nfcZxmb10pZxmb9pb
 force_paidp�
 979887660254	表情球	watchface"	KomoriDev*kovela-emotion-balls2e0719f9:media/icon.pngBmedia/cover.pngJ动态J萌宠J互动J	大数字JAODJ	多样式RxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
@@ -4880,4 +4876,8 @@ force_paidp�
 rain123454*"astrobox-resource-com-qqmusic-rain23651295:#media/qqmusic-official-icon-144.pngBmedia/IMG_20270101_132655.webpJQQ音乐J	快应用J音乐RxiaomiZxmws5Zxmrw5Z
 xmrw5xringZxmrw6Zxmws3Z
 xmws4xringZxmws4b
+force_paidp�
+com.dixian.tetris俄罗斯方块	quick_app"dixiannb*#astrobox-resource-com-dixian-tetris205d586b:media/1000026827.pngBmedia/1000026989.webpJ俄罗斯方块J游戏J经典RxiaomiZxmb10pZxmb9pZxmrw6Zxmrw5Zxmb11Zxmb10nfcp�
+com.taskschd.dfwatch三角洲行动	quick_app"taskschd1145*&astrobox-resource-com-taskschd-dfwatch20520b40:media/logo.pngBmedia/图片2-压缩.jpgJ	搜打撤J战术设计J据点争夺J	三角洲J枪战RxiaomiZxmrw5Zxmrw6Z
+xmrw5xringZxmb10pZxmb9pb
 force_paidp
