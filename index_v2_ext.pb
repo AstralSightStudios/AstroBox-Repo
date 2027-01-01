@@ -1,4 +1,4 @@
- ��l�`��';Bfƫ|���OCn�XN�v�
+ !tq@]M˹g������.YQHF%�6Z����
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4705,8 +4705,7 @@ xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
 force_paidp�
 io.github.o_o1112.bandcalc极简计算器	quick_app"O-O1112*,astrobox-resource-io-github-o_o1112-bandcalc20b5e028:media/logo_192x192_circle.pngBmedia/astrobox_cover.jpgJ实用工具J	计算器J科学计算J极简J小米手环9ProRxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
-com.pkr.handheld宝可梦肉鸽	quick_app"play3yy*	bkmygv1.22e779cc5:media/61319.pngBmedia/63627.jpgJ	快应用J	宝可梦J宝可梦肉鸽J小米手环9ProJ离线J像素JfixedJ小米手环10proJ多人联机Jrw6J小米手环10RxiaomiZxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11nfcZxmb11p�
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 com.bandrush.racer极速狂飙	quick_app"
 Wildchiken*BandRush_AstroBox_Release288ee6ec:media/icon.pngBmedia/cover.pngJ游戏J赛车J竞速J离线JKernRxiaomiZxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcb
 force_paidp�
@@ -4878,4 +4877,5 @@ xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 979801048564弹性字体动态表盘	watchface"Sakurakilove*astrobox-resource-9798010485642f7ae7f5:media/1798795461361.pngBmedia/1798795453360.jpgJ表盘J动态表盘J动效J切换J动画JappleRxiaomiZxmb11Zxmb10Zxmrw6Zxmb10pZxmb9pb
 force_paidp�
 979821371495FIELD DEVICE	watchface"yepan2695-web*field-device-watchface26a4182c:media/头像.webpBmedia/封面.pngJ原创表盘J户外仪表J功能表盘J数字表盘J息屏显示RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
-force_paidp
+force_paidp�
+com.pkr.handheld宝可梦肉鸽	quick_app"play3yy*	bkmygv1.22cc170e3:media/61319.pngBmedia/63627.jpgJ	快应用J	宝可梦J宝可梦肉鸽J小米手环9ProJ离线J像素JfixedJ小米手环10proJ多人联机Jrw6J小米手环10RxiaomiZxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11nfcZxmb11Zxmrw6p
