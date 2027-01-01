@@ -1,4 +1,4 @@
- �-R���hZ0�ź�V4�f=Y/�㤯%���
+ :���a�H&UitF�d=(����\��������
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4718,11 +4718,6 @@ force_paidp�
 io.github.luckywszl.ysyyard犹格索托斯的庭院	quick_app"luckymolong*-astrobox-resource-io-github-luckywszl-ysyyard286558f8:media/icon.pngB>media/GPTImage_2026-12-06_171637_gpt-image-2.5-sunburst_1.webpJ游戏J模拟经营J剧情J	克苏鲁J炼金RxiaomiZxmb10pZxmb9pZxmrw5Z
 xmrw5xringZxmrw6Zxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
-force_paidp�
-com.taskschd.cookiecliker星夜曲奇	quick_app"taskschd1145*+astrobox-resource-com-taskschd-cookiecliker20914690:media/logo.pngBmedia/astrobox-gameplay.pngJ休闲游戏J放置挂机J点击游戏J烘焙J解压RxiaomiZxmrw5Z
-xmrw5xringZxmb9pZxmrw6Zxmb10pb
-force_paidp�
-979821471859超级橘喵播放器	watchface"wyq94nb-code*super-orange-cat-player-release29133b7d:'media/nikugirl_mint_player_icon_100.pngBmedia/切图 3 (3).pngJ音乐J视频J	播放器J播放J短剧J休闲JMP4JMP3J橘喵J超级橘喵播放器J喵喵RxiaomiZxmb10pZxmb11Zxmb11nfcZxmb10Zxmb10nfcZxmb9pb
 force_paidp�
 moe.mcns.EclipseEclipse星语	quick_app"FelixFan-CN*"astrobox-resource-moe-mcns-eclipse26af1ca6:media/icon_round.pngB.media/504068dfb1bd9227b930db5bda5cb60f_720.pngJAIJ聊天J独立J助手J工具JJSJ脚本RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10pZxmb9pZxmws3Z
@@ -4873,4 +4868,9 @@ force_paidp�
 com.hachimi.atlas.evolution怪兽进化other"XuebaoHachimi*-astrobox-resource-com-hachimi-atlas-evolution27410782:media/icon.webpBmedia/cover.webpJ游戏J吞噬J进化J生存J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9p�
 space_clean空间清理canopus"bantiaoyugu*astrobox-resource-space-clean20b9fdd4:media/icon.pngBmedia/cover.pngJ空间清理J清理J缓存JCanopusJ模块J工具RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pb
 force_paidp�
-com.bantiaoyu.flipclock翻页时钟	quick_app"bantiaoyugu*(com.bantiaoyu.flipclock_AstroBox_Release2053485b:icon.pngB	cover.jpgJ翻页时钟J时钟J极简J工具J手环快应用J小米手环JVela快应用RxiaomiZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcp
+com.bantiaoyu.flipclock翻页时钟	quick_app"bantiaoyugu*(com.bantiaoyu.flipclock_AstroBox_Release2053485b:icon.pngB	cover.jpgJ翻页时钟J时钟J极简J工具J手环快应用J小米手环JVela快应用RxiaomiZxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
+com.taskschd.cookiecliker星夜曲奇	quick_app"taskschd1145*+astrobox-resource-com-taskschd-cookiecliker25964959:media/logo.pngBmedia/astrobox-gameplay.pngJ休闲游戏J放置挂机J点击游戏J烘焙J解压RxiaomiZxmrw5Z
+xmrw5xringZxmb9pZxmrw6Zxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmws5b
+force_paidp�
+979821471859超级橘喵播放器	watchface"wyq94nb-code*super-orange-cat-player-release2f785d18:'media/nikugirl_mint_player_icon_100.pngBmedia/切图 3 (3).pngJ音乐J视频J	播放器J播放J短剧J休闲JMP4JMP3J橘喵J超级橘喵播放器J喵喵RxiaomiZxmb10pZxmb11Zxmb11nfcZxmb10Zxmb10nfcZxmb9pb
+force_paidp
