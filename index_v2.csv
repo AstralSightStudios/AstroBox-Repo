@@ -1054,7 +1054,6 @@ com.lsmw.roulette,恶魔轮盘赌,quick_app,leshimeiwei,astrobox-resource-com-ls
 com.rix19.betacloud.transporter,BC. Transporter,quick_app,Rixolino,BCTransporterWatch,dc70482,media/105014.webp,media/105291.png,transport;trains;bus;timetable;travel,xiaomi,xmws5,
 com.hz12863.poemhigh,高中古诗词,quick_app,hz12863,astrobox-resource-com-hz12863-poemhigh,0d11dd9,media/icon.png,media/cover.jpg,古诗词;高中;语文;学习;离线,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmrw6;xmb9;,
 com.test.kernpinball,霓虹弹球,quick_app,play3yy,astrobox-resource-com-test-kernpinball,0927cd3,media/1798551789308.webp,media/1798550972593.png,kern;弹球;快应用;fixnd,xiaomi,xmb10nfc;xmb10;xmb10p;xmb9p;xmb11;xmb11nfc,
-979829500371,星期弧,watchface,JamClancy,astrobox-resource-979829500371,88765e9,media/icon.png,media/cover.jpg,数字表盘;大数字;环绕星期;电量百分比;红黑;24小时制;息屏显示,xiaomi,xmb10p;xmb9p,
 979803090101,PixelTank,watchface,sukuvisuallab,PixelTank,a3f6435,media/icon.png,media/cover.png,表盘;像素;鱼缸;动态,xiaomi,xmb10nfc;xmb9p,
 com.hachimi.atlas.brotato,土豆兄弟,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-brotato,f239208,media/icon.png,media/土豆兄弟-窄白边版.png,游戏;动作;生存;射击;肉鸽;单机;自动攻击;装备搭配,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
 io.github.yoser_s.md_reader,MD阅读,quick_app,yoser-s,vela-md-reader,ed23990,media/icon-512.png,media/cover-3x2.png,阅读;文档;MD,xiaomi,xmrw5;xmrw5xring;xmrw6;xmws5;xmws541;xmb11;xmb11nfc,
@@ -1253,3 +1252,4 @@ com.clancy.deephunter,腕上捕鱼,quick_app,JamClancy,astrobox-resource-com-cla
 com.hachimi.atlas.shawarma,沙威玛传奇,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-shawarma,6e0ad6c,media/icon.png,media/cover.webp,游戏;模拟经营;美食;烹饪;休闲;单机,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
 com.hachimi.atlas.escapecompany,逃离公司,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-escapecompany,3ee0513,media/icon.png,media/cover.webp,游戏;解谜;密室逃脱;休闲;单机,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
 979846823441,稳住别滚,watchface,wyq94nb-code,astrobox-resource-979846823441,7a300b1,media/图标.webp,media/切图4.png,像素;体感;3D;闯关;游戏;可爱;物理;滚动;平衡,xiaomi,xmb10p;xmb11;xmb11nfc;xmb10nfc;xmb10,force_paid
+979829500371,星期弧,watchface,JamClancy,astrobox-resource-979829500371,70dd81c,media/icon.png,media/cover.jpg,数字表盘;大数字;环绕星期;电量百分比;红黑;24小时制;息屏显示,xiaomi,xmb10p;xmb9p,
