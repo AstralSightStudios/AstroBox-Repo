@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-clean_pro,净空 Pro,canopus,ygzdyg,clearpro,3f71750,media/icon_2048.webp,media/xsmf.jpg,空间清理;内存管理;空间;清理;内存;净空;内存清理;存储清理;垃圾;缓存;pro,xiaomi,xmb10nfc;xmb10;xmb11;xmb11nfc,force_paid
+clean_pro,净空 Pro,canopus,ygzdyg,clearpro,73bfd6b,media/icon_2048.webp,media/xsmf.jpg,空间清理;内存管理;空间;清理;内存;净空;内存清理;存储清理;垃圾;缓存;pro,xiaomi,xmb10nfc;xmb10;xmb11;xmb11nfc,force_paid
