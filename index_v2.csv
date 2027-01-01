@@ -1197,7 +1197,6 @@ top.zhsdev.ringchat,环聊,quick_app,ZIserver,ringchat,33709c6,media/icon-final.
 979891272174,魔女之家,watchface,skdkzzx,witchhouse-band,a90b463,media/WitchHouse-icon-zh-512.webp,media/魔女之家-AstroBox头图.webp,RPG;大地图;恐怖;剧情;像素;解密;追逐,xiaomi,xmb9;xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,force_paid
 com.bantiaoyu.darkdeck,暗牌迷途,quick_app,bantiaoyugu,astrobox-resource-com-bantiaoyu-darkdeck,feb4eba,media/icon.png,media/cover.jpg,卡牌;肉鸽;地牢;单机;手环;快应用,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
 com.bantiaoyu.bluehole,深海蓝洞,quick_app,bantiaoyugu,astrobox-resource-com-bantiaoyu-bluehole,93c7e6b,media/icon.png,media/cover.jpg,游戏;潜水;经营;寿司;单机;手环;快应用,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
-com.migulu.kimikanojo,君与彼女与彼女之恋,quick_app,YHY110926,astrobox-resource-com-migulu-kimikanojo,361cb67,media/圆形封面-新字-书法.webp,media/君与彼女-标题背景-3x2-带标题-书法字体-大字.webp,gal;视觉小说;彼女,xiaomi,xmrw5;xmb10p;xmrw6;xmb9p,force_paid
 cn.koinah.cafestella,星光咖啡馆与死神之蝶,quick_app,345nvb532-arch,astrobox-resource-cn-koinah-cafestella,56a14ce,media/icon_192.png,media/cover_1200x800_v11.jpg,视觉小说;galgame;剧情,xiaomi,xmb9p;xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9,
 com.madan.danaiwa_by_kern,合成大奶娃by Kern,quick_app,Sha-ma,astrobox-resource-com-madan-danaiwa_by_kern,41036e9,media/icon-512.webp,media/cover-1200x800.png,合成大西瓜;合成大奶蛙;合成大奶娃;Kern;小米手环10Pro;小米手环9Pro;小米手环9;小米手环10;小米手环11;<__NSFW__>;<__NSFW_NO_BLUR__>,xiaomi,xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,
 app.kageoto.watch,影律播放器,quick_app,Sakurakilove,astrobox-resource-app-kageoto-watch,18bbe47,media/16108.png,media/29254.jpg,音乐;播放器;快应用,xiaomi,xmrw6;xmrw5;xmws4;xmws5;xmws441,force_paid
@@ -1222,3 +1221,4 @@ com.cheel.ebookhide,隐藏版电子书,quick_app,Lejiya,astrobox-resource-com-ch
 979820260926,Chaos,watchface,WenHuaYiYang,astrobox-resource-979820260926,089e03f,media/chaos_icon_resized.png,media/Chaos-2.0-Cover-1200x800.png,模块;美化;Chaos;工具,xiaomi,xmb10p;xmrw6,
 io.github.fovikhao2010.jump,星芽跳一跳,quick_app,FovikHao-2010,astrobox-resource-io-github-fovikhao2010-jump,9e93d78,media/icon.webp,media/cover-v47-jump.png,游戏;休闲;单机,xiaomi,xmrw6;xmb10;xmb10p;xmb11;xmb9;xmb9p,
 979819054037,调色盘 · Palette,watchface,onetwotheregogo-dot,astrobox-resource-979819054037,0acd7a4,media/icon.png,media/cover.webp,动态表盘;多彩;指针表盘,xiaomi,xmb9;xmb10;xmb11;xmb9p;xmb11nfc;xmb10p;xmb10nfc;xmrw6;xmrw5xring;xmrw5,force_paid
+com.migulu.kimikanojo,君与彼女与彼女之恋,quick_app,YHY110926,astrobox-resource-com-migulu-kimikanojo,8139d99,media/圆形封面-新字-书法.webp,media/君与彼女-标题背景-3x2-带标题-书法字体-大字.webp,gal;视觉小说;彼女,xiaomi,xmrw5;xmb10p;xmrw6;xmb9p,force_paid
