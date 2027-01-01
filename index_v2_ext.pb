@@ -1,4 +1,4 @@
- �ec�2x&H'��c�S�F֡�c���Q�����
+ U�򻼉	�tCQ�"��p�ƕ�e������
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3727,8 +3727,6 @@ force_paidp�
 979882125570GTA:罪恶都市	watchface"	sharpice6*astrobox-resource-97988212557026f89f55:media/logo.pngBmedia/gta.jpgJ罪恶都市JGTAJ侠盗猎车手J侠盗飞车RxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
 force_paidp�
 vibctr震动控制canopus"	xie100056*vibctr2a851e47:)media/黑白震动智能手环图标.webpB/media/震动音乐后端模块东方心经.webpJvibJ震动J音乐JmusicJ模块JplayerRxiaomiZxmb10pb
-force_paidp�
-app.kageoto.watch影律播放器	quick_app"Sakurakilove*#astrobox-resource-app-kageoto-watch22d1fbdf:media/16108.pngBmedia/29254.jpgJ音乐J	播放器J	快应用RxiaomiZxmrw6Zxmrw5Zxmws4Zxmws5Zxmws441b
 force_paidp�
 com.kjsjksjsjaiwjjw.chess国际象棋	quick_app"33520276q-dotcom*vale2286bc0c3:media/icon.pngB"media/chess_poster_v2_1200x800.pngJ游戏J	快应用J免费RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmws4Zxmws441Z
@@ -4842,4 +4840,6 @@ force_paidp�
 cn.koinah.cafestella星光咖啡馆与死神之蝶	quick_app"345nvb532-arch*&astrobox-resource-cn-koinah-cafestella256a14ce:media/icon_192.pngBmedia/cover_1200x800_v11.jpgJ视觉小说JgalgameJ剧情RxiaomiZxmb9pZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9p�
 com.madan.danaiwa_by_kern合成大奶娃by Kern	quick_app"Sha-ma*+astrobox-resource-com-madan-danaiwa_by_kern241036e9:media/icon-512.webpBmedia/cover-1200x800.pngJ合成大西瓜J合成大奶蛙J合成大奶娃JKernJ小米手环10ProJ小米手环9ProJ小米手环9J小米手环10J小米手环11J
-<__NSFW__>J<__NSFW_NO_BLUR__>RxiaomiZxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcp
+<__NSFW__>J<__NSFW_NO_BLUR__>RxiaomiZxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcp�
+app.kageoto.watch影律播放器	quick_app"Sakurakilove*#astrobox-resource-app-kageoto-watch218bbe47:media/16108.pngBmedia/29254.jpgJ音乐J	播放器J	快应用RxiaomiZxmrw6Zxmrw5Zxmws4Zxmws5Zxmws441b
+force_paidp
