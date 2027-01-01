@@ -1,4 +1,4 @@
- 5Qw�Y��Y�_=*>O�C�#ȇ�'P�-6��
+ ~J���Ym�!z��8GJ^o����@gB�����
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4810,9 +4810,7 @@ lucaswenbo*bin_orbit_pinball21a5ba2b:/media/file_00000000916c920dbade771102718
 Wildchiken*SunChaser_AstroBox_Release2ef9b533:media/icon.pngBmedia/cover.webpJ飞行射击J弹幕J街机J单机J闯关J每日挑战RxiaomiZxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcp�
 com.meihualu.xujing墟境	quick_app"	YHY110926*111132a1d56d4:*media/8bb5a958ea1b449a2b4a4b397999f2b9.jpgBmedia/墟境-封面-3x2.webpJ游戏J10pJ挂机J修仙RxiaomiZxmb10pZxmb9pb
 force_paidp�
-com.naoh.paint腕上画板	quick_app"CHEN-EXE*	velapaint25c61092:media/paimticon.pngBmedia/3.pngJ绘画J小米手环9ProJ画图RxiaomiZxmb9pZxmb10pp�
-space_clean空间清理canopus"bantiaoyugu*astrobox-resource-space-clean26fb60cf:media/icon.pngBmedia/cover.pngJ空间清理J清理J缓存JCanopusJ模块J工具RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pb
-force_paidp�
+com.naoh.paint腕上画板	quick_app"CHEN-EXE*	velapaint25c61092:media/paimticon.pngBmedia/3.pngJ绘画J小米手环9ProJ画图RxiaomiZxmb9pZxmb10pp�
 com.meihualu.lianyu恋狱～月狂病～	quick_app"	YHY110926*1111623ad3182:+media/恋狱-快应用图标-chibi-512.webpB5media/恋狱-3比2封面-1800x1200-简洁版 (1).webpJ移植JgalJ	美少女RxiaomiZxmb9pZxmb10pZxmrw5Zxmrw6b
 force_paidp�
 979820260926Chaos	watchface"WenHuaYiYang*astrobox-resource-979820260926292c1ffc:media/chaos_icon_resized.pngB"media/Chaos-2.0-Cover-1200x800.pngJ模块J美化JChaosJ工具RxiaomiZxmb10pZxmrw6p�
@@ -4830,4 +4828,6 @@ WLAN模块	watchface"
 rain123454*astrobox-resource-9798339113782172f8a2:media/11914.webpBmedia/IMG_20261227_111439.pngJWLANJ模块Js5RxiaomiZxmws5b
 force_paidp�
 com.whitebearovo.l4d2L4D2	quick_app"whitebearovo*'astrobox-resource-com-whitebearovo-l4d224a7ae00:media/icon.pngBmedia/l4d2.webpJfpsJ射击J游戏RxiaomiZxmb10pZxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10b
+force_paidp�
+space_clean空间清理canopus"bantiaoyugu*astrobox-resource-space-clean22d3a366:media/icon.pngBmedia/cover.pngJ空间清理J清理J缓存JCanopusJ模块J工具RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pb
 force_paidp
