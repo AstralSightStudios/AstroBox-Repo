@@ -985,7 +985,6 @@ com.lkjhg.bandbox,BandBox,quick_app,lkjhg10576,MiBandBox,54c1c18,media/icon_astr
 979808743200,「相变临界」,watchface,hrsthrt74,CPT-AK-for-astrobox,01a0dbf,media/icon.png,media/cover.png,明日方舟;凯尔希;二次元;动态;简约;简洁,xiaomi,xmb9p;xmb10p,
 979884968368,逐风卡丁车,watchface,OctopusCat101,astrobox-resource-979884968368,4bed5e1,media/icon.png,media/AstroBox.webp,游戏;竞速;卡丁车;逐风卡丁车;native;原生;模块;原生游戏;3d,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
 com.yg.dsusage,DS用量,quick_app,sinmyz,astrobox-resource-com-yg-dsusage,8362a4d,media/7311.webp,media/7412.jpg,工具;快应用;实用,xiaomi,xmrw5;xmrw6;xmws3;xmws4,
-com.linote.mu300band.lite,网络面板,quick_app,linote99,astrobox-resource-com-linote-mu300band-lite,a438a1a,media/1000037337.png,media/1000037674.png,网络;流量;信号;openwrt;看板;f50;短信;UFI,xiaomi,xmb9;xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,paid
 com.acd.darkharbor,暗港撤离,quick_app,xhxvjdg,astrobox-resource-com-acd-darkharbor,c4df101,media/Dark Harbor app icon.webp,media/darkharbor_promo_cover_3x2_v2.webp,搜打撤;游戏;预售,xiaomi,xmb10p,force_paid
 979829955896,精准,watchface,Sakurakilove,astrobox-resource-979829955896,3d67320,media/30151.png,media/30154.jpg,表盘;动态;apple;苹果;watchOS,xiaomi,xmrw6;xmb10;xmb11;xmb9;xmb9p,
 com.shatangju.play.fireteam,火场救援,quick_app,andros92,astrobox-resource-com-shatangju-play-fireteam,cc4ebec,media/icon.png,media/cover.png,救援;反应;街机,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
@@ -1223,3 +1222,4 @@ io.github.fovikhao2010.jump,星芽跳一跳,quick_app,FovikHao-2010,astrobox-res
 com.migulu.kimikanojo,君与彼女与彼女之恋,quick_app,YHY110926,astrobox-resource-com-migulu-kimikanojo,8139d99,media/圆形封面-新字-书法.webp,media/君与彼女-标题背景-3x2-带标题-书法字体-大字.webp,gal;视觉小说;彼女,xiaomi,xmrw5;xmb10p;xmrw6;xmb9p,force_paid
 979827851292,伪装一切,watchface,Lejiya,astrobox-resource-979827851292,7c8e846,media/hide-everything-icon-circle-1024.webp,media/cover-1792x1192.webp,表盘;伪装;隐藏;娱乐,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 io.github.fovikhao2010.nearlink,星芽近连,quick_app,FovikHao-2010,astrobox-resource-io-github-fovikhao2010-nearlink,9a073e9,media/icon.png,media/cover-v47-nearlink.png,蓝牙;对战;星芽;聊天,xiaomi,xmrw6;xmb10;xmb10p;xmb11;xmb9;xmb9p,
+com.linote.mu300band.lite,网络面板,quick_app,linote99,astrobox-resource-com-linote-mu300band-lite,716925f,media/1000037337.png,media/1000037674.png,网络;流量;信号;openwrt;看板;f50;短信;UFI,xiaomi,xmb9;xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,paid
