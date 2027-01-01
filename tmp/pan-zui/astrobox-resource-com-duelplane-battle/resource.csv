@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-com.duelplane.battle,一起打飞机,quick_app,Pan-zui,astrobox-resource-com-duelplane-battle,3d0e955,media/Doubao_360f24bf-c5d8-4195-9373-6d2de11e8d55.webp,media/Doubao_faa33ec5-7497-45c5-ab82-75c9030714ce.webp,整蛊;飞机大战;玩法,xiaomi,xmb10p;xmb11nfc;xmb11;xmb10;xmb10nfc,
+com.panzui.planebattle,一起打飞机,quick_app,Pan-zui,astrobox-resource-com-duelplane-battle,41d4033,media/Doubao_360f24bf-c5d8-4195-9373-6d2de11e8d55.webp,media/Doubao_558e23a0-3b81-4c0b-85b2-9da5f26e19e7.png,整蛊;飞机大战;玩法,xiaomi,xmb10p;xmb11nfc;xmb11;xmb10;xmb10nfc,
