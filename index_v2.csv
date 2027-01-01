@@ -1082,7 +1082,6 @@ com.leshimeiwei.realfleet,真实海战棋,quick_app,leshimeiwei,astrobox-resourc
 com.cycle.vela,经期追踪,quick_app,NengGanHui,cycle-vela,b64a1ec,media/logo.png,media/toutu_compressed.png,经期管理;经期预测;女性健康,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11nfc;xmb11;xmb9;xmb9p,
 com.leshimeiwei.realgo,真实围棋,quick_app,leshimeiwei,astrobox-resource-com-leshimeiwei-realgo,2c12255,media/icon.webp,media/cover.jpg,游戏;棋类;围棋;单机;策略,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws541;xmws5,force_paid
 979869370560,全局双指,watchface,cahkcs,globalmt,f8257fd,media/gmt_icon_512.webp,media/GlobalMT-Cover-3x2.webp,全局双指;多点触控;系统工具;游戏辅助;实用插件,xiaomi,xmb10nfc;xmb11nfc;xmb11;xmb9;xmb10p;xmb9p;xmrw6;xmb10,force_paid
-com.tuohai.wanmeimusic,更好的网易云,quick_app,guoxinyangnb-png,astrobox-resource-com-tuohai-wanmeimusic,fd92f34,media/10739.png,media/13336.png,网易云;免费;听歌,xiaomi,xmrw5xring;xmrw5;xmrw6;xmws5;xmws4;xmws4xring,
 com.dreamqiu.atlas.shelter,辐射避难所,other,Dreamqiucn,astrobox-resource-com-dreamqiu-atlas-shelter,c907266,media/icon.png,media/cover.webp,AtlasHub;游戏;模拟,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
 979814672031,机械键帽,watchface,jianding24,astrobox-resource-979814672031,dee1d29,media/icon.png,media/astrobox-cover.jpg,阿呜;表盘;机械键帽;交互,xiaomi,xmb9;xmb9p;xmb10p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmrw6;xmws4;xmws4xring;xmws441;xmws541;xmws5,
 com.dreamqiu.atlas.polybridge2,桥梁建造师2,other,Dreamqiucn,astrobox-resource-com-dreamqiu-atlas-polybridge2,1472612,media/icon.png,media/cover.webp,AtlasHub;游戏;益智,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
@@ -1218,3 +1217,4 @@ cn.qihe.cafestella,星光咖啡馆与死神之蝶,quick_app,qihe114514,astrobox-
 979843014621,滚动的天空,watchface,OctopusCat101,astrobox-resource-979843014621,3316fe8,media/rolling-sky.png,media/RollingSky-AstroBox.jpg,游戏;3d;原生;native;模块;滚动的天空,xiaomi,xmb9;xmb9p;xmb10p;xmb10nfc;xmb10;xmb11;xmb11nfc,force_paid
 com.application.watch.offlinegames,离线小游戏,quick_app,txcn727-coder,astrobox-resource-com-application-watch-offlinegames,3213d22,media/1000005930.png,media/1000007772.png,游戏;快应用;离线,xiaomi,xmb10p;xmrw5;xmrw6;xmrw5xring;xmb9p,force_paid
 com.tuohai.fruitcatch,MC接接乐,quick_app,guoxinyangnb-png,astrobox-resource-com-tuohai-fruitcatch,977e59d,media/11818.png,media/11905.jpg,mc;我的世界;休闲,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmws4;xmws5,force_paid
+com.tuohai.wanmeimusic,更好的网易云,quick_app,guoxinyangnb-png,astrobox-resource-com-tuohai-wanmeimusic,62b9e11,media/10739.png,media/13336.png,网易云;免费;听歌,xiaomi,xmrw5xring;xmrw5;xmrw6;xmws5;xmws4,
