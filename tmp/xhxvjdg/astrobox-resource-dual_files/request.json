@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "dual_files",
+  "base_entry_digest": "8437e1d009856fb4901880b538cfacf0cd067a7a8d0667035abca765063425be",
+  "base_catalog_commit": "8d332a559cc3bd695b1ed8119fc690bbb883b4e9",
+  "client": {
+    "version": "0.5.3",
+    "git_commit_hash": "8f7e70d",
+    "build_time": "2026-11-30T00:51:07.899885546+08:00",
+    "build_user": "runner"
+  }
+}
