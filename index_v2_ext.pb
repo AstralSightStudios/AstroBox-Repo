@@ -1,4 +1,4 @@
- �5ϕr�a�d���;Q�7��5Ę�n@����
+ ��l�`��';Bfƫ|���OCn�XN�v�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4876,4 +4876,6 @@ xmws4xringp�
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 979801048564弹性字体动态表盘	watchface"Sakurakilove*astrobox-resource-9798010485642f7ae7f5:media/1798795461361.pngBmedia/1798795453360.jpgJ表盘J动态表盘J动效J切换J动画JappleRxiaomiZxmb11Zxmb10Zxmrw6Zxmb10pZxmb9pb
+force_paidp�
+979821371495FIELD DEVICE	watchface"yepan2695-web*field-device-watchface26a4182c:media/头像.webpBmedia/封面.pngJ原创表盘J户外仪表J功能表盘J数字表盘J息屏显示RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp
