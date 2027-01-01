@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+icu.wangchen.lyrics,腕上歌词本,quick_app,wangchengzs,astrobox-resource-icu-wangchen-lyrics,de0462e,media/mo-1798394689545-f9f10743.webp,media/歌词本-AstroBox橙色唱片侧视版.jpg,歌词本;快应用;歌,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmrw6;xmb9p;xmb10p,force_paid
