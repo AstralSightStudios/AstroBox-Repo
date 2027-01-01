@@ -1227,3 +1227,8 @@ io.github.fovikhao2010.chat,星芽聊天,quick_app,FovikHao-2010,astrobox-resour
 cn.koinah.cafestella,星光咖啡馆与死神之蝶,quick_app,345nvb532-arch,astrobox-resource-cn-koinah-cafestella,4282d26,media/icon_192.png,media/cover_1200x800_v11.jpg,视觉小说;galgame;剧情,xiaomi,xmb9p;xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9,
 madan_alert,环间本地日程-通知模块,canopus,Sha-ma,astrobox-resource-madan_alert,6f06889,media/icon-512.webp,media/cover-1200x800.webp,日程;提醒;效率;工具;离线;本地提醒;时间管理;Canopus;9 Pro;9;10;11;10 Pro,xiaomi,xmb9p;xmb10p;xmb11;xmb10;xmb10nfc;xmb11nfc,force_paid
 kern,Kern,canopus,SXM081115,astrobox-resource-kern,123d669,media/icon.webp,media/cover.webp,Kern;游戏引擎;原生游戏,xiaomi,xmb10;xmb10nfc;xmb10p;xmb9p;xmb11;xmb11nfc;xmrw6,
+gbc,GBC 模拟器,canopus,Rikka-45,astrobox-resource-gbc,6d20307,media/icon.png,media/cover.png,GBC;GB;模拟器;Canopus;模块,xiaomi,xmb9p,
+gba,GBA 模拟器,canopus,Rikka-45,astrobox-resource-gba,fd305d7,media/icon.png,media/cover.png,GBA;模拟器;Canopus;模块,xiaomi,xmb9p,
+sfc,SFC 模拟器,canopus,Rikka-45,astrobox-resource-sfc,368fbae,media/icon.png,media/cover.png,SFC;SNES;模拟器;Canopus;模块,xiaomi,xmb9p,
+java,Java 模拟器,canopus,Rikka-45,astrobox-resource-java,138ee88,media/icon.png,media/cover.png,Java;J2ME;模拟器;Canopus;模块,xiaomi,xmb9p,
+arc,ARCADE 街机,canopus,Rikka-45,astrobox-resource-arc,855871e,media/icon.png,media/cover.png,ARCADE;NeoGeo;街机;模拟器;Canopus;模块,xiaomi,xmb9p,
