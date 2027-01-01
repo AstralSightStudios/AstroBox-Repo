@@ -1186,7 +1186,6 @@ space_clean,空间清理,canopus,bantiaoyugu,astrobox-resource-space-clean,2d3a3
 com.hachimi.atlas.zhaoyun,赵云与阿斗,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-zhaoyun,97ed73a,media/icon.png,media/cover.webp,游戏;三国;塔防;策略;单机,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
 com.hachimi.atlas.papasburgeria,老爹汉堡店,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-papasburgeria,3bd4ba5,media/icon.png,media/cover.webp,游戏;烹饪;经营;休闲;单机,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
 979832074525,胡闹厨房,watchface,OctopusCat101,astrobox-resource-979832074525,5a2a1a7,media/icon.png,media/cover.jpg,游戏;烹饪;合作;native;原生;3d;模块;联机;蓝牙,xiaomi,xmb10nfc;xmb10p;xmb11;xmb9;xmb9p;xmb10;xmb11nfc,force_paid
-top.zhsdev.ringchat,环聊,quick_app,ZIserver,ringchat,33709c6,media/icon-final.png,media/环聊.webp,交流;AstroLink;蓝牙;Canopus;中继传输;美观;免费;环间交流;环聊,xiaomi,xmb9;xmb11nfc;xmb11;xmb10nfc;xmb10;xmb10p;xmb9p,
 979891272174,魔女之家,watchface,skdkzzx,witchhouse-band,a90b463,media/WitchHouse-icon-zh-512.webp,media/魔女之家-AstroBox头图.webp,RPG;大地图;恐怖;剧情;像素;解密;追逐,xiaomi,xmb9;xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,force_paid
 com.bantiaoyu.darkdeck,暗牌迷途,quick_app,bantiaoyugu,astrobox-resource-com-bantiaoyu-darkdeck,feb4eba,media/icon.png,media/cover.jpg,卡牌;肉鸽;地牢;单机;手环;快应用,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
 com.bantiaoyu.bluehole,深海蓝洞,quick_app,bantiaoyugu,astrobox-resource-com-bantiaoyu-bluehole,93c7e6b,media/icon.png,media/cover.jpg,游戏;潜水;经营;寿司;单机;手环;快应用,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
@@ -1224,3 +1223,4 @@ io.github.fovikhao2010.dice,星芽骰子,quick_app,FovikHao-2010,nailong-dice,ae
 io.github.fovikhao2010.todo,星芽待办,quick_app,FovikHao-2010,nailong-todo,248e7a7,media/icon.webp,media/cover-v47-todo.png,待办;清单;效率;离线,xiaomi,xmrw6;xmb10;xmb10p;xmb11;xmb9;xmb9p,
 io.github.fovikhao2010.foresttrial,星芽森林试炼,quick_app,FovikHao-2010,nailong-forest-trial,9f07e7d,media/icon.png,media/cover-v47-forest.png,游戏;生存;竞技场;离线,xiaomi,xmrw6;xmb10;xmb10p;xmb11;xmb9;xmb9p,
 979869662865,阿瑞斯病毒,watchface,Solan-486,astrobox-resource-979869662865,de6a692,media/阿瑞斯病毒-手环9-112.png,media/Frame 338 (1).jpg,原生游戏;末日生存;剧情游戏;开放世界,xiaomi,xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
+top.zhsdev.ringchat,环聊,quick_app,ZIserver,ringchat,0233a84,media/icon-final.png,media/环聊.webp,交流;AstroLink;蓝牙;Canopus;中继传输;美观;免费;环间交流;环聊,xiaomi,xmb9;xmb11nfc;xmb11;xmb10nfc;xmb10;xmb10p;xmb9p;xmrw6,
