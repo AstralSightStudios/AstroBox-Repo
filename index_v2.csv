@@ -891,7 +891,6 @@ vib_player,震动播放器,canopus,xie100056,vib_player,35fbc50,media/appicon-fi
 979837676214,伪装手表管理器,watchface,henrrybyhao,astrobox-resource-979837676214,b7c5978,media/A_极简纯平四格_空框隐藏_192x192.png,media/03_澎湃深蓝_得意黑_错层双屏_1200x800.png,米表;管理;应用;隐藏;清理;伪装,xiaomi,xmb11;xmb11nfc;xmb9;xmb10p;xmb10nfc;xmb10;xmrw6;xmb9p,force_paid
 com.tmcat.timer,Ttimer,quick_app,TMcatt,Ttimer,9f74204,media/icon.png,media/Ttimer封面new3.png,魔方;工具;计时器,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p,
 com.shatangju.play.arcfield,切地探险,quick_app,andros92,astrobox-resource-com-shatangju-play-arcfield,8390f6b,media/icon.png,media/cover.png,街机;圈地;躲避,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
-com.liyh.aichat,腕上AI,quick_app,LiYH2008,miband10pro-ai,98d69be,media/watchaiicon.webp,media/腕上AI-头图.webp,AI;聊天;助手;工具;免费,xiaomi,xmb10p;xmb9p,
 com.komoridev.minicraft,Minicraft,quick_app,KomoriDev,kovela-minicraft,aea0922,media/logo.png,media/cover.png,像素;生存;沙盒;冒险;建造,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
 979802740254,LUMEN 天色,watchface,HavenMark,astrobox-resource-979802740254,2f69239,media/00_图标_1x1.webp,media/01_主图_天色_AstroBox_深蓝黑框_实装表盘_3x2.webp,极简;动态;天气,xiaomi,xmrw6;xmb10;xmb10p;xmb11;xmb9;xmb9p;xmb10nfc;xmb11nfc,force_paid
 979849519035,腕上生花 pro,watchface,mechanic42d-alt,astrobox-resource-979849519035,87cb205,media/04-笔迹录制-黑底.png,media/腕上生花Pro-画板-横版.jpg,绘画表盘;笔迹回放;互动表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p;xmb10p;xmb9;xmrw6,force_paid
@@ -1254,3 +1253,4 @@ com.hachimi.atlas.escapecompany,逃离公司,other,XuebaoHachimi,astrobox-resour
 979846823441,稳住别滚,watchface,wyq94nb-code,astrobox-resource-979846823441,7a300b1,media/图标.webp,media/切图4.png,像素;体感;3D;闯关;游戏;可爱;物理;滚动;平衡,xiaomi,xmb10p;xmb11;xmb11nfc;xmb10nfc;xmb10,force_paid
 979829500371,星期弧,watchface,JamClancy,astrobox-resource-979829500371,70dd81c,media/icon.png,media/cover.jpg,数字表盘;大数字;环绕星期;电量百分比;红黑;24小时制;息屏显示,xiaomi,xmb10p;xmb9p,
 com.dreamqiu.atlas.pvz,植物大战僵尸,other,Dreamqiucn,astrobox-resource-com-dreamqiu-atlas-pvz,dbfd35f,media/icon.png,media/cover.webp,游戏;策略;塔防;单机;休闲;经典,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,paid
+com.liyh.aichat,腕上AI,quick_app,LiYH2008,miband10pro-ai,364ae6b,media/watchaiicon.webp,media/腕上AI-头图.webp,AI;聊天;助手;工具;免费,xiaomi,xmb10p;xmb9p;xmb11;xmb11nfc,
