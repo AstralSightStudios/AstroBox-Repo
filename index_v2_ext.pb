@@ -1,5 +1,4 @@
- �c��+��vn��Ks	�/���s
-�E����ED/�
+ ����9�<*~E�1d�Ui>���ر&��Ň7h�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4717,9 +4716,7 @@ force_paidp�
 lucaswenbo*bin_orbit_pinball21a5ba2b:/media/file_00000000916c920dbade771102718127.pngB/media/file_00000000135491f5b473c670844992a4.jpgJ表盘J互动表盘J游戏J弹球J街机J休闲游戏J星空J霓虹J数字表盘RxiaomiZxmrw6Zxmb10Zxmb10pZxmb10nfcZxmb9Zxmb9pZxmws4Zxmws3Zxmb11Zxmb11nfcp�
 	bc_notify	bc_notifycanopus"CHEN-EXE*astrobox-resource-bc_notify2f7fc026:media/logo (2).pngBmedia/bcnotifybanner.pngJ通知提醒J	课程表J小米手环9ProJ小米手环10ProRxiaomiZxmb9pZxmb10pp�
 io.github.wildchiken.sunchaser逐日	quick_app"
-Wildchiken*SunChaser_AstroBox_Release2ef9b533:media/icon.pngBmedia/cover.webpJ飞行射击J弹幕J街机J单机J闯关J每日挑战RxiaomiZxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcp�
-com.meihualu.xujing墟境	quick_app"	YHY110926*111132a1d56d4:*media/8bb5a958ea1b449a2b4a4b397999f2b9.jpgBmedia/墟境-封面-3x2.webpJ游戏J10pJ挂机J修仙RxiaomiZxmb10pZxmb9pb
-force_paidp�
+Wildchiken*SunChaser_AstroBox_Release2ef9b533:media/icon.pngBmedia/cover.webpJ飞行射击J弹幕J街机J单机J闯关J每日挑战RxiaomiZxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcp�
 com.naoh.paint腕上画板	quick_app"CHEN-EXE*	velapaint25c61092:media/paimticon.pngBmedia/3.pngJ绘画J小米手环9ProJ画图RxiaomiZxmb9pZxmb10pp�
 com.meihualu.lianyu恋狱～月狂病～	quick_app"	YHY110926*1111623ad3182:+media/恋狱-快应用图标-chibi-512.webpB5media/恋狱-3比2封面-1800x1200-简洁版 (1).webpJ移植JgalJ	美少女RxiaomiZxmb9pZxmb10pZxmrw5Zxmrw6b
 force_paidp�
@@ -4883,4 +4880,6 @@ force_paidp�
 cn.koinah.cafestella星光咖啡馆与死神之蝶	quick_app"345nvb532-arch*&astrobox-resource-cn-koinah-cafestella2e9075fc:media/icon_192.pngBmedia/cover_1200x800_v11.jpgJ视觉小说JgalgameJ剧情RxiaomiZxmb9pZxmrw5Z
 xmrw5xringZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9p�
 979861126532潮庭	watchface"yezhennb*yz-band-game24ecf1b9:media/56377.webpBmedia/56373.webpJ纪念碑谷J	lua表盘J游戏J潮庭RxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb9Zxmb9pb
+force_paidp�
+com.meihualu.xujing墟境	quick_app"	YHY110926*111132f145f98:*media/8bb5a958ea1b449a2b4a4b397999f2b9.jpgBmedia/墟境-封面-3x2.webpJ游戏J10pJ挂机J修仙RxiaomiZxmb10pZxmb9pb
 force_paidp
