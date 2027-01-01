@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.pkr.handheld",
+  "base_entry_digest": "297f395bbd3930d524fe108fb1fa05f9f1e731bbb65a3189cc4075e3d689942c",
+  "base_catalog_commit": "07cc44dc174233d2369ddba2143a88bd2012b727",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "e6b30e3",
+    "build_time": "2026-12-23T17:06:40.208263016+08:00",
+    "build_user": "runner"
+  }
+}
