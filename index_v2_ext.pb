@@ -1,4 +1,4 @@
- %�W<��N�K��ʫȹTZZr� �O$_�7��
+ T��XZ�0t� H�~H�ݗ[4�Z�8H��	v�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4902,4 +4902,6 @@ xmrw5xringp�
 com.hachimi.atlas.carrot保卫萝卜other"XuebaoHachimi**astrobox-resource-com-hachimi-atlas-carrot2128cb4f:media/icon.pngBmedia/cover.webpJ游戏J塔防J策略J单机J休闲RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
 force_paidp�
 #com.hachimi.atlas.escapingtheprison火柴人越狱other"XuebaoHachimi*5astrobox-resource-com-hachimi-atlas-escapingtheprison20a89869:media/icon.pngBmedia/cover.webpJ游戏J解谜J剧情J选择J冒险J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+force_paidp�
+com.hachimi.atlas.teaegg茶叶蛋大冒险other"XuebaoHachimi**astrobox-resource-com-hachimi-atlas-teaegg26623ef3:media/icon.pngBmedia/cover.webpJ游戏J解谜J闯关J益智J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
 force_paidp
