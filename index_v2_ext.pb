@@ -1,4 +1,4 @@
- 6��Jz�:����m��@]h��Jx�#]-�Ց����
+ �å�((��C=c�>f��;8��m8���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4828,9 +4828,6 @@ Dreamqiucn*2astrobox-resource-com-dreamqiu-atlas-gettingoverit2785a1ca:media/i
 force_paidp�
 
 dual_filesMF管理器canopus"xhxvjdg*astrobox-resource-dual_files27684c6f:media/logo.pngB.media/871e791c-6f1e-452a-bb13-1c4ad4c38e4e.pngJ文件管理器J文件J模块RxiaomiZxmb10pZxmb9pb
-force_paidp�
-979819054037调色盘 · Palette	watchface"onetwotheregogo-dot*astrobox-resource-97981905403727799d84:media/icon.pngBmedia/cover.webpJ动态表盘J多彩J指针表盘RxiaomiZxmb9Zxmb10Zxmb11Zxmb9pZxmb11nfcZxmb10pZxmb10nfcZxmrw6Z
-xmrw5xringZxmrw5b
 force_paidp�
 979892146055贪吃蛇大作战	watchface"	sharpice6*astrobox-resource-97989214605524db2cd8:media/logo.pngBmedia/tcs2.jpgJ	贪吃蛇J竞技J原生RxiaomiZxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pZxmb10nfcZxmb11nfcb
 force_paidp�
@@ -4849,4 +4846,7 @@ xmws4xringZxmws441Zxmws4Zxmws5Zxmb11Zxmb11nfcZxmws541p�
 force_paidp�
 com.cheel.ebookhide隐藏版电子书	quick_app"Lejiya*%astrobox-resource-com-cheel-ebookhide25615cdd:media/logo.pngBmedia/1000095603.webpJ	电子书J隐藏J书J娱乐J学生必备J小说RxiaomiZxmb10nfcZxmb10Zxmb11Zxmb11nfcp�
 979820260926Chaos	watchface"WenHuaYiYang*astrobox-resource-9798202609262089e03f:media/chaos_icon_resized.pngB"media/Chaos-2.0-Cover-1200x800.pngJ模块J美化JChaosJ工具RxiaomiZxmb10pZxmrw6p�
-io.github.fovikhao2010.jump星芽跳一跳	quick_app"FovikHao-2010*-astrobox-resource-io-github-fovikhao2010-jump29e93d78:media/icon.webpBmedia/cover-v47-jump.pngJ游戏J休闲J单机RxiaomiZxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pp
+io.github.fovikhao2010.jump星芽跳一跳	quick_app"FovikHao-2010*-astrobox-resource-io-github-fovikhao2010-jump29e93d78:media/icon.webpBmedia/cover-v47-jump.pngJ游戏J休闲J单机RxiaomiZxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pp�
+979819054037调色盘 · Palette	watchface"onetwotheregogo-dot*astrobox-resource-97981905403720acd7a4:media/icon.pngBmedia/cover.webpJ动态表盘J多彩J指针表盘RxiaomiZxmb9Zxmb10Zxmb11Zxmb9pZxmb11nfcZxmb10pZxmb10nfcZxmrw6Z
+xmrw5xringZxmrw5b
+force_paidp
