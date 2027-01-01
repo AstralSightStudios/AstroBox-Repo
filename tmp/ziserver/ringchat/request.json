@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "top.zhsdev.ringchat",
+  "base_entry_digest": "a752812ee56bd460b3d5983c2b06bcbc5fa0968cb88ad9e60d13fb5802c78141",
+  "base_catalog_commit": "7fd755d9ede358bc4d3eef28a6c32f3e5618e955",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "c303318",
+    "build_time": "2027-01-01T12:37:56.082043600+08:00",
+    "build_user": "runneradmin"
+  }
+}
