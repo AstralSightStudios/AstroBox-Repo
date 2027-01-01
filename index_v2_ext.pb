@@ -1,4 +1,4 @@
- Jvߣo⯽�JγJ��iOF��8eeނ�
+ ���	���:�3�.�f�c4���[�a���Ղ��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4553,10 +4553,7 @@ cycle-vela2b64a1ec:media/logo.pngBmedia/toutu_compressed.pngJ经期管理J�
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws541Zxmws5b
 force_paidp�
 979869370560全局双指	watchface"cahkcs*globalmt2f8257fd:media/gmt_icon_512.webpBmedia/GlobalMT-Cover-3x2.webpJ全局双指J多点触控J系统工具J游戏辅助J实用插件RxiaomiZxmb10nfcZxmb11nfcZxmb11Zxmb9Zxmb10pZxmb9pZxmrw6Zxmb10b
-force_paidp�
-com.tuohai.wanmeimusic更好的网易云	quick_app"guoxinyangnb-png*(astrobox-resource-com-tuohai-wanmeimusic2fd92f34:media/10739.pngBmedia/13336.pngJ	网易云J免费J听歌RxiaomiZ
-xmrw5xringZxmrw5Zxmrw6Zxmws5Zxmws4Z
-xmws4xringp�
+force_paidp�
 com.dreamqiu.atlas.shelter辐射避难所other"
 Dreamqiucn*,astrobox-resource-com-dreamqiu-atlas-shelter2c907266:media/icon.pngBmedia/cover.webpJAtlasHubJ游戏J模拟RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
 force_paidp�
@@ -4700,11 +4697,7 @@ force_paidp�
 979883425857双行数字Pro	watchface"yamu81663-dot*Numeral_Duo_Pro2acb3bb4:media/5333.pngBmedia/5501.pngJ简约J	大数字J多色JawRxiaomiZxmb9pZxmb10pp�
 979874172183原生MC	watchface"cahkcs*
 yuashengmc2167d578:media/mc_icon_circle_128.pngBmedia/promo_3x2_pixel_v203.pngJ沙盒J像素J联机J创造J生存J开放世界RxiaomiZxmb10Zxmb11Zxmb10nfcZxmb10pZxmb11nfcZxmb9Zxmb9pZxmrw6Zxmws4Zxmws5b
-force_paidp�
-com.duskwood.warden方块尸潮	quick_app"guoxinyangnb-png*%astrobox-resource-com-duskwood-warden2fde5530:media/13478.webpBmedia/13477.pngJ僵尸JmcJ射击RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10pZxmb9pZxmws4Zxmws5b
-force_paidj
-en-USMC BOOMp�
+force_paidp�
 979874177723跳脱	watchface"yepan2695-web*pop-out-watchface28997271:media/头像.webpB+media/跳脱-3比2横版封面-10与11.webpJ指针表盘J日期J息屏显示J液滴动效J复古RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmrw6Zxmb10pZxmb9pb
 force_paidp�
 979826215704Re:Zero Q版便当	watchface"jimieguang-watchfaces*rezero-chibi-bento-wf26d28ace:media/icon.pngBmedia/cover.webpJ动漫J	二次元JReZeroJQ版J动态RxiaomiZxmb10pj�
@@ -4842,4 +4835,13 @@ xmrw5xringZxmb9pb
 force_paidp�
 com.tuohai.fruitcatchMC接接乐	quick_app"guoxinyangnb-png*'astrobox-resource-com-tuohai-fruitcatch2977e59d:media/11818.pngBmedia/11905.jpgJmcJ我的世界J休闲RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10pZxmb9pZxmws4Zxmws5b
+force_paidp�
+com.tuohai.wanmeimusic更好的网易云	quick_app"guoxinyangnb-png*(astrobox-resource-com-tuohai-wanmeimusic262b9e11:media/10739.pngBmedia/13336.pngJ	网易云J免费J听歌RxiaomiZ
+xmrw5xringZxmrw5Zxmrw6Zxmws5Zxmws4p�
+com.duskwood.warden方块尸潮	quick_app"guoxinyangnb-png*%astrobox-resource-com-duskwood-warden2292ce24:media/13478.webpBmedia/13477.pngJ僵尸JmcJ射击RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10pZxmb9pZxmws4Zxmws5b
+force_paidj
+en-USMC BOOMp�
+ com.dreamqiu.atlas.gettingoverit掘地求升other"
+Dreamqiucn*2astrobox-resource-com-dreamqiu-atlas-gettingoverit2785a1ca:media/icon.webpBmedia/cover.webpJ游戏J动作J物理J攀登J挑战J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
 force_paidp
