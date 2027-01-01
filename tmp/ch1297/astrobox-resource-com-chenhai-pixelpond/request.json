@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.chenhai.pixelpond",
+  "base_entry_digest": "fa39297a5e53351545c9e273a46927d6faf70a52995aa134f72f1055ec39e375",
+  "base_catalog_commit": "9bd03993de9c8ead9cfe57385b8c5aca9bae488b",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:17:07.568030628+08:00",
+    "build_user": "runner"
+  }
+}
