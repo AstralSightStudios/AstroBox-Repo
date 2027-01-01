@@ -1,4 +1,4 @@
- $��xT����$^�,�]|bR�g�l�yO}��
+ �Vv��h�#1���2����ͯ� ��j���!�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4642,8 +4642,7 @@ force_paidp�
 com.naoh.whatchess胡闹象棋	quick_app"CHEN-EXE*$astrobox-resource-com-naoh-whatchess29799de9:7media/圆角-file_00000000e11c9209942212c2f4bc2da1.webpBmedia/腕上画板 (5).webpJ象棋J游戏J棋盘RxiaomiZxmb9pZxmb10pb
 force_paidp�
  com.naoh.bandclass.classschedule	BandClass	quick_app"CHEN-EXE*BandClass_Astrobox26a62b33:media/容器 14 (2).pngBmedia/幻灯片 4_3 - 2.pngJ小米手环9ProJ	课程表J	BandClassJ	倒计时J小米手环10ProJ红米手表5J红米手表6RxiaomiZxmrw5Zxmrw6Zxmb10nfcZxmb10Zxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Zxmws4Zxmws5p�
-com.pal.fingerblastkern指尖射爆	quick_app"play3yy*astrobox-resource-979882565576287028cd:media/62937.pngBmedia/62941.jpgJ射击J9proJ10proJfixedRxiaomiZxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcp�
-979883425857双行数字Pro	watchface"yamu81663-dot*Numeral_Duo_Pro2acb3bb4:media/5333.pngBmedia/5501.pngJ简约J	大数字J多色JawRxiaomiZxmb9pZxmb10pp�
+com.pal.fingerblastkern指尖射爆	quick_app"play3yy*astrobox-resource-979882565576287028cd:media/62937.pngBmedia/62941.jpgJ射击J9proJ10proJfixedRxiaomiZxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcp�
 979874172183原生MC	watchface"cahkcs*
 yuashengmc2167d578:media/mc_icon_circle_128.pngBmedia/promo_3x2_pixel_v203.pngJ沙盒J像素J联机J创造J生存J开放世界RxiaomiZxmb10Zxmb11Zxmb10nfcZxmb10pZxmb11nfcZxmb9Zxmb9pZxmrw6Zxmws4Zxmws5b
 force_paidp�
@@ -4896,4 +4895,5 @@ dawn_alarm晨音音乐闹钟模块canopus"Sakurakilove*astrobox-resource-d
 icu.wangchen.lyrics腕上歌词本	quick_app"wangchengzs*%astrobox-resource-icu-wangchen-lyrics2a06e1e4:$media/mo-1798394689545-f9f10743.webpB1media/歌词本-AstroBox橙色唱片侧视版.jpgJ	歌词本J	快应用J歌RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmrw6Zxmb9pZxmb10pb
 force_paidp�
 com.qqrt.bandQQRT	quick_app"nanzhi8*astrobox-resource-com-qqrt-band2e64770f:media/icon-6-neon.pngBmedia/563718.jpgJQQJ社交J免费RxiaomiZxmb9pZxmb10pZxmws5Zxmws4Zxmrw5Z
-xmrw5xringZxmrw6Zxmws3p
+xmrw5xringZxmrw6Zxmws3p�
+979883425857双行数字Pro	watchface"yamu81663-dot*Numeral_Duo_Pro2d1dbfea:media/5333.pngBmedia/5501.pngJ简约J	大数字J多色JawRxiaomiZxmb9pZxmb10pp
