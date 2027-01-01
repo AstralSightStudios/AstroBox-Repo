@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.meihualu.xujing",
+  "base_entry_digest": "1f44ce058d6cc360a8719a608ce7cf61f1257a14610d189c101f395ee743fc76",
+  "base_catalog_commit": "2b75ccfe9c9fc5b5136361f5e1cac3698f6b034c",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "ec57497",
+    "build_time": "2026-12-27T16:28:55.970122067+08:00",
+    "build_user": "runner"
+  }
+}
