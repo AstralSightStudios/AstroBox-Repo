@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.hachimi.atlas.workerlife,打工生活模拟器,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-workerlife,3f56fdd,media/icon.png,media/cover.webp,游戏;模拟;经营;生活;单机,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
