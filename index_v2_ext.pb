@@ -1,5 +1,4 @@
- �ʏ���h��
-X�L���'����)8I���
+ ��*�U�0��T����:d��EɌ��Å�5¼��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4688,9 +4687,7 @@ force_paidp�
 com.baka.wristgomoku腕上五子棋	quick_app"Nyx-233*astrobox-resource-wristgomoku2149e981:media/logo.pngBmedia/cover.jpgJ	五子棋J游戏J	快应用J联机JcanopusJ	astrolinkJ多人RxiaomiZxmb11Zxmb11nfcZxmb10pb
 force_paidp�
 com.hz12863.jpdict日语词典	quick_app"hz12863*$astrobox-resource-com-hz12863-jpdict27bce762:media/icon.pngBmedia/cover.jpgJ日语J词典J学习J离线RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmws4Z
-xmws4xringp�
-com.test.kernvampire吸血鬼幸存者	quick_app"play3yy*&astrobox-resource-com-test-kernvampire201c326f:media/1798559151146.pngBmedia/1798558208028.webpJ吸血鬼幸存者JkernJ肉鸽JfixndRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb10pZxmb11nfcZxmb9pb
-force_paidp�
+xmws4xringp�
  com.dreamqiu.atlas.rustedwarfare铁锈战争other"
 Dreamqiucn*2astrobox-resource-com-dreamqiu-atlas-rustedwarfare2fc03df1:media/icon.pngBmedia/cover.webpJ游戏J策略J即时战略J单机J战争J建造RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
 force_paidp�
@@ -4866,4 +4863,6 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9p�
 force_paidp�
 kernKerncanopus"	SXM081115*astrobox-resource-kern2123d669:media/icon.webpBmedia/cover.webpJKernJ游戏引擎J原生游戏RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb9pZxmb11Zxmb11nfcZxmrw6p�
 shise拾色res_pack"ChiHuan0807*astrobox-resource-shise2902fbbf:"media/拾色-彩笔-方形-256.pngBmedia/01-浅色分栏.pngJ简约JcanopusJcoronaJ	资源包J	图标包J迟缓J拾色J平面J	扁平化J系统美化J	原生风J彩色图标J清新RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pb
+force_paidp�
+com.test.kernvampire吸血鬼幸存者	quick_app"play3yy*&astrobox-resource-com-test-kernvampire2a7d305f:media/1798559151146.pngBmedia/1798558208028.webpJ吸血鬼幸存者JkernJ肉鸽JfixndRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb10pZxmb11nfcZxmb9pb
 force_paidp
