@@ -979,7 +979,6 @@ com.shatangju.play.wreckit,拆屋工,quick_app,andros92,astrobox-resource-com-sh
 979814178084,午夜追踪·特工,watchface,mechanic42d-alt,astrobox-resource-979814178084,f75d4dc,media/icon.png,media/cover.jpg,动态表盘;特工;追逐;探照灯;奔跑;夜景;红领带;日期;息屏显示;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 com.shatangju.play.skyforge,方块射手,quick_app,andros92,astrobox-resource-com-shatangju-play-skyforge,fe032ba,media/icon.png,media/cover.png,射击;方块;消除,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
 com.migulu.kimikanojo,君与彼女与彼女之恋,quick_app,YHY110926,astrobox-resource-com-migulu-kimikanojo,e2d1a73,media/圆形封面-新字-书法.webp,media/君与彼女-标题背景-3x2-带标题-书法字体-大字.webp,gal;视觉小说;彼女,xiaomi,xmrw5;xmb10p;xmrw6;xmb9p,force_paid
-979833911378,WLAN模块,watchface,rain123454,astrobox-resource-979833911378,1c30f30,media/11914.webp,media/11922.png,WLAN;模块;s5,xiaomi,xmws5,
 com.dixian.tetris,俄罗斯方块,quick_app,dixiannb,astrobox-resource-com-dixian-tetris,7421f71,media/1000026827.png,media/1000026989.webp,俄罗斯方块;游戏;经典,xiaomi,xmb10p;xmb9p;xmrw6;xmrw5,
 endfield,帝江号终端,res_pack,ChiHuan0807,astrobox-resource-endfield,eed9164,media/Logo 1.webp,media/cover.webp,明日方舟;终末地;池焕;工业;图标,xiaomi,xmb11;xmb11nfc;xmb10;xmb10nfc;xmb10p;xmb9p,force_paid
 979887660254,表情球,watchface,KomoriDev,kovela-emotion-balls,e0719f9,media/icon.png,media/cover.png,动态;萌宠;互动;大数字;AOD;多样式,xiaomi,xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,paid
@@ -1211,3 +1210,4 @@ kern,Kern,canopus,SXM081115,astrobox-resource-kern,7f8d2e5,media/icon.webp,media
 com.kern.tide,潮灯,quick_app,SXM081115,astrobox-resource-com-kern-tide,5a7f2d8,media/icon.webp,media/cover.webp,潮灯;3D;原生游戏;Kern,xiaomi,xmb10p;xmb11;xmb11nfc;xmb9p;xmb10;xmb10nfc,
 com.sxm.kern.starkeys,星键,quick_app,SXM081115,astrobox-resource-com-sxm-kern-starkeys,8c1f0a5,media/icon.webp,media/cover.webp,音游;Kern;音键;音乐,xiaomi,xmb10p;xmb11;xmb11nfc;xmb9p;xmb10;xmb10nfc,
 com.sxm.kern.dive,深海突围,quick_app,SXM081115,astrobox-resource-com-sxm-kern-dive,8d1cb3b,media/icon.webp,media/cover.webp,Kern;Dive;深海突围;原生游戏,xiaomi,xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb10,force_paid
+979833911378,WLAN模块,watchface,rain123454,astrobox-resource-979833911378,172f8a2,media/11914.webp,media/IMG_20261227_111439.png,WLAN;模块;s5,xiaomi,xmws5,force_paid
