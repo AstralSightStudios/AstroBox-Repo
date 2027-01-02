@@ -1,4 +1,4 @@
- �����$m1����� �N�_p��W�\���d���
+ �6��Mj���ٕ��W��l�����_!�X$�v��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4866,11 +4866,6 @@ xmws4xringZxmws441Zxmws4Zxmws541Zxmws5Zxmws3p�
 979861126532潮庭	watchface"yezhennb*yz-band-game26bffb9d:media/56377.webpBmedia/56373.webpJ纪念碑谷J	lua表盘J游戏J潮庭RxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb9Zxmb9pb
 force_paidp�
 com.pal.forgetaxkernForgeTax铸剑纳贡	quick_app"play3yy*&astrobox-resource-com-pal-forgetaxkern22738443:'media/铸剑纳贡_应用图标_117.pngB,media/铸剑纳贡_0.12.0_宣传图_3x2.webpJkernJ	快应用J铸剑纳贡RxiaomiZxmb9pZxmb10pZxmrw6b
-force_paidp�
-com.qqmusic.rain更好的QQ音乐	quick_app"
-rain123454*"astrobox-resource-com-qqmusic-rain27f99c0a:#media/qqmusic-official-icon-144.pngBmedia/IMG_20270101_132655.webpJQQ音乐J	快应用J音乐RxiaomiZxmws5Zxmrw5Z
-xmrw5xringZxmrw6Zxmws3Z
-xmws4xringZxmws4b
 force_paidp�
 979849429716我的世界	watchface"	sharpice6*astrobox-resource-979849429716250d8fa5:media/MCOK.pngBmedia/mc.jpgJ我的世界J原生J	MinecraftJMCRxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmrw6Zxmb9Zxmb9pb
 force_paidp�
@@ -4945,4 +4940,9 @@ xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 979823469216性能测试_原生应用	watchface"Szechwan0302*astrobox-resource-979823469216200b848f:media/icon_512x512.pngBmedia/cover_1200x800.pngJ性能测试J跑分J压力测试J系统工具RxiaomiZxmb10pp�
 com.meihualu.ever17Ever17 -时空轮回	quick_app"	YHY110926*%astrobox-resource-com-meihualu-ever172e7e538e:#media/Ever17-图标-圆形-240.webpB'media/Ever17-封面图-3x2-1200x800.jpgJgalJ	美少女J悬疑RxiaomiZxmrw5Zxmb9pZxmrw6Zxmb10pb
 force_paidp�
-com.dragon111.courtroom逆转裁判1	quick_app"longyuze7-ctrl*%astrobox-resource-com-local-courtroom2e9edc6f:media/1000095042.webpBmedia/02-封面-1500x1000.pngJ推理J法庭J悬疑J剧情RxiaomiZxmb9Zxmb9pp
+com.dragon111.courtroom逆转裁判1	quick_app"longyuze7-ctrl*%astrobox-resource-com-local-courtroom2e9edc6f:media/1000095042.webpBmedia/02-封面-1500x1000.pngJ推理J法庭J悬疑J剧情RxiaomiZxmb9Zxmb9pp�
+com.qqmusic.rain更好的QQ音乐	quick_app"
+rain123454*"astrobox-resource-com-qqmusic-rain2abc9fce:#media/qqmusic-official-icon-144.pngBmedia/IMG_20270101_132655.webpJQQ音乐J	快应用J音乐RxiaomiZxmws5Zxmrw5Z
+xmrw5xringZxmrw6Z
+xmws4xringZxmws4b
+force_paidp
