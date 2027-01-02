@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+pocket_qa,口袋问答,quick_app,xhxvjdg,astrobox-resource-pocket_qa,ed25327,media/icon.webp,media/cover.webp,AI;本地部署;搞机,xiaomi,xmb10p,force_paid
