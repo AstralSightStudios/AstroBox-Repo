@@ -1,5 +1,4 @@
- TU]4�`�
-f.�x7�%M���?���߿���
+ �hٴ>�N�GӀ�V3JPی���P����6�$��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -1981,10 +1980,7 @@ xmws4xringZxmws441Zxmws4Zxmrw6p�
 979892863932『暗』系列表盘	watchface"	Hanane571*astrobox-resource-9798928639322850ccea:media/1000136887.webpBmedia/1000136886.webpJ	二次元J潮流J创新J	多样式RxiaomiZxmb9pZxmb10pb
 force_paidp�
 979898148896『繁』 系列表盘	watchface"	Hanane571*astrobox-resource-979898148896225063af:media/1000136873.webpBmedia/1000136874.webpJ	二次元J潮流J	多样式J创新RxiaomiZxmb10pZxmb9pb
-force_paidp�
-com.huashu.heihade	嘿哈嘚	quick_app"MinimumBubble11*Heihade_ABD26a5ce74:media/logo.pngBmedia/heihade-poster-mini.pngJ	音效盒J游戏J音效J幻响RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
+force_paidp�
 com.xunrix.chronogrovex光阴有树	quick_app"YcFeller*)astrobox-resource-com-xunrix-chronogrovex2e25fa77:media/logo.pngBCmedia/光阴有树专注花园插画_upscayl_1x_digital-art-4x.webpJ时间工具J	番茄钟J	倒计时J计时J光阴有树RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb9pZxmb10pp�
 979844959152棱光	watchface"
@@ -4931,4 +4927,7 @@ force_paidp�
 979832587903登山赛车	watchface"	sharpice6*astrobox-resource-979832587903261bfdeb:media/logo.pngBmedia/ds.jpgJ登山赛车J越野J闯关J原生J横屏RxiaomiZxmb9Zxmb10Zxmb10pZxmb11Zxmb9pZxmrw6Zxmb10nfcZxmb11nfcb
 force_paidp�
 com.chenhai.lostradio失联电台	quick_app"ch1297*'astrobox-resource-com-chenhai-lostradio214faafb:media/图标.pngB#media/失联电台-新版头图.pngJ互动小说J悬疑解谜J	像素风J	多结局J文字冒险J离线游戏RxiaomiZxmb10nfcZxmb10Zxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
-force_paidp
+force_paidp�
+com.huashu.heihade	嘿哈嘚	quick_app"MinimumBubble11*Heihade_ABD21772ae9:media/logo.pngBmedia/heihade-poster-mini.pngJ	音效盒J游戏J音效J幻响RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmws3Z
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p
