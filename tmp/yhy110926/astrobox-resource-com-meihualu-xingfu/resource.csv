@@ -1,2 +1,2 @@
 id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-com.meihualu.xingfu,幸福宅女养成,series,YHY110926,astrobox-resource-com-meihualu-xingfu,dc7a2ea,media/幸福宅女养成-快应用图标.png,media/幸福宅女养成-9P10P-封面-3x2-1200x800.jpg,美少女;H游;养成,xiaomi,xmb9p;xmb10p;xmrw5;xmrw6,force_paid
+com.meihualu.xingfu,幸福宅女养成,quick_app,YHY110926,astrobox-resource-com-meihualu-xingfu,2a202c9,media/幸福宅女养成-快应用图标.png,media/幸福宅女养成-9P10P-封面-3x2-1200x800.jpg,美少女;H游;养成,xiaomi,xmb10p;xmb9p,force_paid
