@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+me.fireflower.gravitylab,重力迷宫,quick_app,huohuaFireFlower,astrobox-resource-me-fireflower-gravitylab,8e3d221,media/重力迷宫-图标.png,media/509759dc-5ece-48ac-976d-bfb51e55c3af.webp,游戏;重力;小球,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws541;xmws5,paid
