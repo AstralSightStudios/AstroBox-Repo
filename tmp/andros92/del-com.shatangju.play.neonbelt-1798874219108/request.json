@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "delete",
+  "original_id": "com.shatangju.play.neonbelt",
+  "base_entry_digest": "c3977fc7492c3d47f82e9a0d3bd29ce30a2357d063496212a6f0546132c068aa",
+  "base_catalog_commit": "61caa85425afb7b9ce43eacb9ebfcd580a5b981c",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:14:55.355502322+08:00",
+    "build_user": "runner"
+  }
+}
