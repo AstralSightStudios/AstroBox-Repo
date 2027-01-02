@@ -6,8 +6,8 @@
   "base_catalog_commit": "75e84eb0f765e95977e8dec9fbe2c010d5ec7822",
   "client": {
     "version": "0.6.0+atlashub.cli",
-    "git_commit_hash": "47b803a",
-    "build_time": "2027-01-01T14:40:07.863Z",
+    "git_commit_hash": "91dc177",
+    "build_time": "2027-01-02T14:52:04.191Z",
     "build_user": "toddottod"
   }
 }
