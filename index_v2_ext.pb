@@ -1,4 +1,4 @@
- �n��0�`,�����s��D�0��6�G��,���
+ f��벎�����������E�=u�HQ}�+���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3444,9 +3444,7 @@ One More Thing：これは2026年12月の無料プレゼント枠になる予定
 979808744900原创表盘 眩晕	watchface"	hrsthrt74*dz-wf-for-astrobox2040bfb6:media/icon.pngBmedia/cover (1).pngJ原创J创意J简约J	进度条J多彩J74J睡眠JAODJ息屏J熄屏J息屏显示J熄屏显示J相册J相册表盘J壁纸RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmws5Z
 xmws4xringZxmws441Zxmws4Zxmws541b
-force_paidp�
-com.shatangju.play.mintdrop换币高手	quick_app"andros92*-astrobox-resource-com-shatangju-play-mintdrop2ef879a9:media/icon.pngBmedia/cover.pngJ连锁J硬币J消除RxiaomiZxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmrw5Z
-xmrw5xringZxmrw6p�
+force_paidp�
 com.wristfeed.band腕读	quick_app"
 Wildchiken*WristFeed_AstroBox_Release2bab8fb8:media/icon.pngBmedia/cover.pngJ阅读JRSSJ订阅J新闻J离线J免费RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmrw5Zxmrw6p�
 com.hazenotea.cardbox.watch天空牌盒	quick_app"	HazeNoTea*HNT_CardBox_vela2b502ba8:media/logo256.pngBmedia/大图.pngJ卡牌J策略J对战J	斗地主J蜘蛛纸牌JUNOJ骗子酒馆J	三国杀J联机RxiaomiZxmrw5Z
