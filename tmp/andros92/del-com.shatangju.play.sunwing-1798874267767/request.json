@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "delete",
+  "original_id": "com.shatangju.play.sunwing",
+  "base_entry_digest": "b1513da1ef96341feb988e8d7aa2468479f2c5190dd7751d339a3c983be913bd",
+  "base_catalog_commit": "bee47b1fc32aef7771846aae814d672c3b2cfc1e",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:14:55.355502322+08:00",
+    "build_user": "runner"
+  }
+}
