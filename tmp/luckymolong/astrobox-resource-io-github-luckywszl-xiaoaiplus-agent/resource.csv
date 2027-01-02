@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+io.github.luckywszl.xiaoaiplus.agent,超级小爱 Plus Agent,quick_app,luckymolong,astrobox-resource-io-github-luckywszl-xiaoaiplus-agent,70201c1,media/超级小爱Plus_应用图标_512x512.png,media/agent_bae04a48d2.png,Agent;超级小爱;语音输入;AI助手;大模型,xiaomi,xmb10p,force_paid
