@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "io.github.fovikhao2010.stack",
+  "base_entry_digest": "97e3bd90482e9b8824971f88c1531280fa4619b43ba80412602b6decfecc7767",
+  "base_catalog_commit": "2780b75c7d63b74d389b8fc1c8e711b49c6bee98",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:14:55.355502322+08:00",
+    "build_user": "runner"
+  }
+}
