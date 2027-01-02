@@ -958,7 +958,6 @@ com.shatangju.play.wreckit,拆屋工,quick_app,andros92,astrobox-resource-com-sh
 979814178084,午夜追踪·特工,watchface,mechanic42d-alt,astrobox-resource-979814178084,f75d4dc,media/icon.png,media/cover.jpg,动态表盘;特工;追逐;探照灯;奔跑;夜景;红领带;日期;息屏显示;数字表盘,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 com.shatangju.play.skyforge,方块射手,quick_app,andros92,astrobox-resource-com-shatangju-play-skyforge,fe032ba,media/icon.png,media/cover.png,射击;方块;消除,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
 endfield,帝江号终端,res_pack,ChiHuan0807,astrobox-resource-endfield,eed9164,media/Logo 1.webp,media/cover.webp,明日方舟;终末地;池焕;工业;图标,xiaomi,xmb11;xmb11nfc;xmb10;xmb10nfc;xmb10p;xmb9p,force_paid
-979887660254,表情球,watchface,KomoriDev,kovela-emotion-balls,e0719f9,media/icon.png,media/cover.png,动态;萌宠;互动;大数字;AOD;多样式,xiaomi,xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,paid
 com.shatangju.play.rail,电车驾驶,quick_app,andros92,astrobox-resource-com-shatangju-play-rail,157c9ce,media/icon.png,media/cover.png,列车;驾驶;模拟,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
 979808745300,World Beyond,watchface,hrsthrt74,world-beyond-for-astrobox,a0436c3,media/icon.png,media/cover.png,卡比;星之卡比;任天堂;玻璃;可爱;简约;大数字,xiaomi,xmb11;xmb11nfc,
 io.github.wildchiken.inkblocks,墨团消消块,quick_app,Wildchiken,InkBlocks_AstroBox_Release,223d9b2,media/icon.png,media/cover.webp,游戏;离线;消除,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
@@ -1264,3 +1263,4 @@ io.github.fovikhao2010.stack,星芽叠叠消,quick_app,FovikHao-2010,astrobox-re
 healthsummary,Oeath健康模块,canopus,auberdominique23-hash,oeath,b69564a,media/1000020886.png,media/1000020888.png,健康;创新;黑科技;功能拓展;专业数据,xiaomi,xmb10p,force_paid
 979833911378,WLAN模块,watchface,rain123454,astrobox-resource-979833911378,6696b24,media/11914.webp,media/IMG_20261227_111439.png,WLAN;模块;s5,xiaomi,xmws5;xmws541,force_paid
 neomusic,NeoMusic 手环版,canopus,OrPudding,NeoMusic-Band-AstroBox-Resource,e6644df,media/icon.webp,media/cover.webp,音乐;播放器;Canopus;蓝牙;马达,xiaomi,xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,force_paid
+979887660254,表情球,watchface,KomoriDev,kovela-emotion-balls,9ca52bc,media/icon.png,media/cover.png,动态;萌宠;互动;大数字;AOD;多样式,xiaomi,xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,paid
