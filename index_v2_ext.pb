@@ -1,4 +1,4 @@
- ��gy$y�'<�P�>C{]z�4�g�"�W�����
+ [g�^Ɉ��gu����=K��޶pJVs�,��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3561,8 +3561,6 @@ xmrw5xringZxmrw6Zxmb9p�
 com.jump.tfdc	跳一跳	quick_app"0233-wu*astrobox-resource-com-jump-tfdc27bf17f9:media/logo.pngBmedia/页面 1.pngJ游戏J	跳一跳J免费RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10nfcZxmb10Zxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
 com.skdkzzx.lzqt笼中囚徒	quick_app"skdkzzx*	lzqt-band2debcdc0:media/icon_512x512.webpBmedia/lzqt-cover.jpgJ原创J密室逃脱J策略J	小游戏J	单双人J	回合制RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
-force_paidp�
-979825121152Stone	watchface"HelloAttachment*Xiaomi2e83b3cc:media/Stone_icon_1x1.webpB!media/Stone_hero_3x2_text_v3.webpJ表盘J石纹J简约J黑白J大字J自然RxiaomiZxmb11Zxmb10b
 force_paidp�
 979847661515LUMEN 霜光	watchface"	HavenMark*astrobox-resource-97984766151523316dc0: media/lumen_watch6_icon_1x1.webpBmedia/01_主图_封面.webpJ极简J高斯模糊J动态RxiaomiZxmrw6Zxmrw5Zxmb9pZxmb10pp�
 filemanFileMan文件管理器canopus"play3yy*astrobox-resource-fileman237efb66:media/63391.jpgBmedia/63424.jpgJ文件J管理J模块JfixedRxiaomiZxmb10Zxmb11Zxmb10pZxmb9pZxmb9Zxmb11nfcZxmb10nfcp�
@@ -4946,4 +4944,5 @@ rain123454*"astrobox-resource-com-qqmusic-rain2abc9fce:#media/qqmusic-official-
 xmrw5xringZxmrw6Z
 xmws4xringZxmws4b
 force_paidp�
-com.honghu.shuiguo合成大西瓜	quick_app"pcai7296*$astrobox-resource-com-honghu-shuiguo236d162d:media/1000768113.pngBmedia/1000768111.jpgJ合成J水果J	大西瓜RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcp
+com.honghu.shuiguo合成大西瓜	quick_app"pcai7296*$astrobox-resource-com-honghu-shuiguo236d162d:media/1000768113.pngBmedia/1000768111.jpgJ合成J水果J	大西瓜RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcp�
+979825121152Stone	watchface"HelloAttachment*Xiaomi2260a5eb:media/Stone_icon_1x1.webpB!media/Stone_hero_3x2_text_v3.webpJ表盘J石纹J简约J黑白J大字J自然RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcp
