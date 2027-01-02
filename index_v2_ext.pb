@@ -1,4 +1,5 @@
- �n?���7I��ꤡ�Z�(x&��f�[�>�����
+ TU]4�`�
+f.�x7�%M���?���߿���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4928,4 +4929,6 @@ force_paidp�
 979849429716我的世界	watchface"	sharpice6*astrobox-resource-979849429716250d8fa5:media/MCOK.pngBmedia/mc.jpgJ我的世界J原生J	MinecraftJMCRxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmrw6Zxmb9Zxmb9pb
 force_paidp�
 979832587903登山赛车	watchface"	sharpice6*astrobox-resource-979832587903261bfdeb:media/logo.pngBmedia/ds.jpgJ登山赛车J越野J闯关J原生J横屏RxiaomiZxmb9Zxmb10Zxmb10pZxmb11Zxmb9pZxmrw6Zxmb10nfcZxmb11nfcb
+force_paidp�
+com.chenhai.lostradio失联电台	quick_app"ch1297*'astrobox-resource-com-chenhai-lostradio214faafb:media/图标.pngB#media/失联电台-新版头图.pngJ互动小说J悬疑解谜J	像素风J	多结局J文字冒险J离线游戏RxiaomiZxmb10nfcZxmb10Zxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
 force_paidp
