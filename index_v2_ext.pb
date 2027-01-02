@@ -1,4 +1,4 @@
- �۹�Ub%�#)lk��ss�r��%"�i��3D�|4\�
+ �f�hm߾Ӣ�%�}Q�a�����`:�m��6�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4946,4 +4946,7 @@ xmws4xringp�
 com.meihualu.xingfu幸福宅女养成	quick_app"	YHY110926*%astrobox-resource-com-meihualu-xingfu2eba3cc2:,media/幸福宅女养成-快应用图标.pngB;media/幸福宅女养成-9P10P-封面-3x2-1800x1200 (1).jpgJ	美少女JH游J养成RxiaomiZxmb10pZxmb9pb
 force_paidp�
 nexio_alertNexio_Alertcanopus"Alittlejelly*Nexio_Alert2d87e3c2:media/画板 2.webpBmedia/画板 1.pngJNexioJ课表J通知JCanopusRxiaomiZxmb10pZxmb11Zxmb11nfcZxmb10nfcZxmb10Zxmb9pb
+force_paidp�
+com.solan.poem高中古诗词	quick_app"	Solan-486*!astrobox-resource-com-poem-yujian23da8c73:0media/662524a67a6bfb1215d0819d2e3caed7_720 1.pngBmedia/Frame 340 (1).jpgJ学习工具J	古诗词J高中RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10pZxmb9pb
 force_paidp
