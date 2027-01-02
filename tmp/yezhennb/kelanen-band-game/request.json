@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.emberwild.trail",
+  "base_entry_digest": "11a7a17f2faf0bc748be025aef010fc215d0895019ae047b4dd722979bbc38e6",
+  "base_catalog_commit": "9dc397a0e2bc6f12b060ec7379ed88319792ccbe",
+  "client": {
+    "version": "0.6.1",
+    "git_commit_hash": "1381e3c",
+    "build_time": "2027-01-01T22:56:36.396256467+08:00",
+    "build_user": "runner"
+  }
+}
