@@ -1,0 +1,34 @@
+{
+  "id": "cn.koinah.cafestella",
+  "restype": "quick_app",
+  "name": "星光咖啡馆与死神之蝶",
+  "icon": "https://raw.githubusercontent.com/345nvb532-arch/astrobox-resource-cn-koinah-cafestella/main/icon.png",
+  "cover": "https://raw.githubusercontent.com/345nvb532-arch/astrobox-resource-cn-koinah-cafestella/main/cover.png",
+  "repo_url": "https://github.com/345nvb532-arch/astrobox-resource-cn-koinah-cafestella",
+  "repo_commit_hash": "41c8ce777fd21287166b69f12eb8d01b706fe03e",
+  "repo_owner": "345nvb532-arch",
+  "author": [
+    "lajbs"
+  ],
+  "paid_type": "force_paid",
+  "device_v2": [
+    "xmb10",
+    "xmb10nfc",
+    "xmb10p",
+    "xmb11",
+    "xmb11nfc",
+    "xmb9",
+    "xmb9p",
+    "xmrw5",
+    "xmrw5xring",
+    "xmrw6"
+  ],
+  "tags": [
+    "游戏",
+    "视觉小说",
+    "星光咖啡馆",
+    "死神之蝶",
+    "柚子社",
+    "ADV"
+  ]
+}
