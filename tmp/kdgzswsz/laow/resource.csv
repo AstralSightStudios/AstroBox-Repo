@@ -1,2 +1,0 @@
-id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
-entry_gate,应用锁模块,canopus,kdgzswsz,laow,5a5873c,media/图标.webp,media/封面.png,应用锁;模块;组件;快应用;原生应用;密码;系统;应用;锁;插件;counpus,xiaomi,xmb11;xmb11nfc;xmb10nfc;xmb10,force_paid
