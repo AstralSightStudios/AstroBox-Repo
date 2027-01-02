@@ -1256,7 +1256,6 @@ com.qqmusic.rain,更好的QQ音乐,quick_app,rain123454,astrobox-resource-com-qq
 com.honghu.shuiguo,合成大西瓜,quick_app,pcai7296,astrobox-resource-com-honghu-shuiguo,c5dbbb6,media/1000768113.png,media/1000768111.jpg,合成;水果;大西瓜,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,
 979825121152,Stone,watchface,HelloAttachment,Xiaomi,260a5eb,media/Stone_icon_1x1.webp,media/Stone_hero_3x2_text_v3.webp,表盘;石纹;简约;黑白;大字;自然,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,
 979833911378,WLAN模块,watchface,rain123454,astrobox-resource-979833911378,86ac973,media/11914.webp,media/IMG_20261227_111439.png,WLAN;模块;s5,xiaomi,xmws5;xmws541,force_paid
-com.hz12863.poemhigh,高中古诗词,quick_app,hz12863,astrobox-resource-com-hz12863-poemhigh,bed5c2b,media/icon.png,media/cover.jpg,古诗词;高中;语文;学习;离线,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmrw6;xmb9;xmws4;xmws4xring,
 com.rubbish.perf_bench,性能测试,quick_app,Szechwan0302,astrobox-resource-com-velabench-perf,beacdf6,media/logo.png,media/cover_1200x800_3x2.png,性能测试;测试;软件,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,
 com.meihualu.xingfu,幸福宅女养成,quick_app,YHY110926,astrobox-resource-com-meihualu-xingfu,eba3cc2,media/幸福宅女养成-快应用图标.png,media/幸福宅女养成-9P10P-封面-3x2-1800x1200 (1).jpg,美少女;H游;养成,xiaomi,xmb10p;xmb9p,force_paid
 nexio_alert,Nexio_Alert,canopus,Alittlejelly,Nexio_Alert,d87e3c2,media/画板 2.webp,media/画板 1.png,Nexio;课表;通知;Canopus,xiaomi,xmb10p;xmb11;xmb11nfc;xmb10nfc;xmb10;xmb9p,force_paid
@@ -1276,3 +1275,4 @@ com.naoh.paint,腕上画板,quick_app,CHEN-EXE,velapaint,9f22991,media/paimticon
 com.test.kernvampire,吸血鬼幸存者,quick_app,play3yy,astrobox-resource-com-test-kernvampire,59abdbf,media/1798559151146.png,media/1798558208028.webp,吸血鬼幸存者;kern;肉鸽;fixnd,xiaomi,xmb10;xmb10nfc;xmb11;xmb10p;xmb11nfc;xmb9p;xmrw6,force_paid
 com.pal.forgetaxkern,ForgeTax铸剑纳贡,quick_app,play3yy,astrobox-resource-com-pal-forgetaxkern,7a804cc,media/铸剑纳贡_应用图标_117.png,media/铸剑纳贡_0.12.0_宣传图_3x2.webp,kern;快应用;铸剑纳贡,xiaomi,xmb9p;xmb10p;xmrw6,force_paid
 979869370560,全局双指,watchface,cahkcs,globalmt,131b7cd,media/gmt_icon_512.webp,media/GlobalMT-Cover-3x2.webp,全局双指;多点触控;系统工具;游戏辅助;实用插件,xiaomi,xmb10nfc;xmb11nfc;xmb11;xmb9;xmb10p;xmb9p;xmrw6;xmb10,force_paid
+com.hz12863.poemhigh,高中古诗词,quick_app,hz12863,astrobox-resource-com-hz12863-poemhigh,cf09e57,media/icon.png,media/cover.jpg,古诗词;高中;语文;学习;离线,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmrw6;xmb9;xmws4;xmws4xring,
