@@ -1,4 +1,4 @@
- 5M.��u]����čA����wGb�ң�\B�
+ �M::��X!���}s�u���ɉ/悷��t����
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4772,9 +4772,7 @@ force_paidp�
 io.github.fovikhao2010.breakout星芽打砖块	quick_app"FovikHao-2010*1astrobox-resource-io-github-fovikhao2010-breakout21f70d8d:media/icon.webpBmedia/cover-v47-breakout.pngJ游戏J休闲J单机RxiaomiZxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pp�
 cc.feb.pasturesheep萌萌叠叠消	quick_app"	febthreth*%astrobox-resource-cc-feb-pasturesheep23cf17ab:media/icon.webpBmedia/cover.pngJ休闲J课余J轻松RxiaomiZxmrw5Zxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
 force_paidp�
-979809304177净空	watchface"ygzdyg*clearsky21628b53:media/icon.webpBmedia/fm2.pngJ存储J内存J存储空间J清理内存J清理空间J垃圾J缓存J清理缓存J内存管理J缓存管理J清理J释放JclearRxiaomiZxmb10nfcZxmb10Zxmrw6Zxmb9pp�
-io.github.fovikhao2010.stack星芽叠叠消	quick_app"FovikHao-2010*.astrobox-resource-io-github-fovikhao2010-stack2c7b772f:media/icon.webpBmedia/cover-v47-stack.pngJ游戏J消除J益智J休闲RxiaomiZxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pb
-force_paidp�
+979809304177净空	watchface"ygzdyg*clearsky21628b53:media/icon.webpBmedia/fm2.pngJ存储J内存J存储空间J清理内存J清理空间J垃圾J缓存J清理缓存J内存管理J缓存管理J清理J释放JclearRxiaomiZxmb10nfcZxmb10Zxmrw6Zxmb9pp�
 com.sxm.kern.starkeys星键	quick_app"	SXM081115*'astrobox-resource-com-sxm-kern-starkeys2801e953:media/icon.webpBmedia/cover.webpJ音游JKernJ音键J音乐RxiaomiZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb10Zxmb10nfcp�
 io.github.fovikhao2010.chat星芽聊天	quick_app"FovikHao-2010*-astrobox-resource-io-github-fovikhao2010-chat23256267:media/icon.webpBmedia/cover-v47-chat.pngJAI聊天J手表应用J星芽RxiaomiZxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pb
 force_paidp�
@@ -4931,4 +4929,6 @@ force_paidp�
 com.huashu.heihade	嘿哈嘚	quick_app"MinimumBubble11*Heihade_ABD21772ae9:media/logo.pngBmedia/heihade-poster-mini.pngJ	音效盒J游戏J音效J幻响RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
-com.ollie.prism光棱	quick_app"xmshapt*!astrobox-resource-com-ollie-prism24967046:media/prism-icon-192.pngBmedia/prism-cover-3x2 (3).pngJ3dJ隧道跑酷J离线可玩RxiaomiZxmb9pZxmb10pp
+com.ollie.prism光棱	quick_app"xmshapt*!astrobox-resource-com-ollie-prism24967046:media/prism-icon-192.pngBmedia/prism-cover-3x2 (3).pngJ3dJ隧道跑酷J离线可玩RxiaomiZxmb9pZxmb10pp�
+io.github.fovikhao2010.stack星芽叠叠消	quick_app"FovikHao-2010*.astrobox-resource-io-github-fovikhao2010-stack29aac0e8:media/icon.webpBmedia/cover-v47-stack.pngJ游戏J消除J益智J休闲RxiaomiZxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pb
+force_paidp
