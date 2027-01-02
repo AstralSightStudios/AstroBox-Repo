@@ -1158,7 +1158,6 @@ cc.feb.pasturesheep,萌萌叠叠消,quick_app,febthreth,astrobox-resource-cc-feb
 com.sxm.kern.starkeys,星键,quick_app,SXM081115,astrobox-resource-com-sxm-kern-starkeys,801e953,media/icon.webp,media/cover.webp,音游;Kern;音键;音乐,xiaomi,xmb10p;xmb11;xmb11nfc;xmb9p;xmb10;xmb10nfc,
 madan_alert,环间本地日程-通知模块,canopus,Sha-ma,astrobox-resource-madan_alert,6f06889,media/icon-512.webp,media/cover-1200x800.webp,日程;提醒;效率;工具;离线;本地提醒;时间管理;Canopus;9 Pro;9;10;11;10 Pro,xiaomi,xmb9p;xmb10p;xmb11;xmb10;xmb10nfc;xmb11nfc,force_paid
 kern,Kern,canopus,SXM081115,astrobox-resource-kern,123d669,media/icon.webp,media/cover.webp,Kern;游戏引擎;原生游戏,xiaomi,xmb10;xmb10nfc;xmb10p;xmb9p;xmb11;xmb11nfc;xmrw6,
-com.test.kernvampire,吸血鬼幸存者,quick_app,play3yy,astrobox-resource-com-test-kernvampire,a7d305f,media/1798559151146.png,media/1798558208028.webp,吸血鬼幸存者;kern;肉鸽;fixnd,xiaomi,xmb10;xmb10nfc;xmb11;xmb10p;xmb11nfc;xmb9p,force_paid
 com.hachimi.atlas.fnaf,玩具熊的五夜后宫,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-fnaf,14b11e4,media/icon.png,media/cover.webp,游戏;生存;恐怖;策略;单机;<__NSFW__>;<__NSFW_NO_BLUR__>,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
 com.hachimi.atlas.workerlife,打工生活模拟器,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-workerlife,3f56fdd,media/icon.png,media/cover.webp,游戏;模拟;经营;生活;单机,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
 com.hachimi.atlas.count_masters,进击的小人,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-count_masters,b81df10,media/icon.webp,media/cover.webp,游戏;跑酷;闯关;数字;单机,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,
@@ -1276,3 +1275,4 @@ com.hachimi.atlas.beardash,熊大快跑,other,XuebaoHachimi,astrobox-resource-co
 com.hachimi.atlas.anipop,开心消消乐,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-anipop,34e5223,media/icon.png,media/cover.webp,游戏;消除;益智;单机;休闲,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
 com.hsf.kern.kcraft,K Craft,quick_app,0233-wu,astrobox-resource-com-hsf-kern-kcraft,5fb6d1a,media/logo.png,media/页面 1 (3).png,游戏;免费;我的世界,xiaomi,xmb10p;xmrw6;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p,
 com.naoh.paint,腕上画板,quick_app,CHEN-EXE,velapaint,9f22991,media/paimticon.png,media/3.png,绘画;小米手环9Pro;画图,xiaomi,xmb9p;xmb10p,
+com.test.kernvampire,吸血鬼幸存者,quick_app,play3yy,astrobox-resource-com-test-kernvampire,59abdbf,media/1798559151146.png,media/1798558208028.webp,吸血鬼幸存者;kern;肉鸽;fixnd,xiaomi,xmb10;xmb10nfc;xmb11;xmb10p;xmb11nfc;xmb9p;xmrw6,force_paid
