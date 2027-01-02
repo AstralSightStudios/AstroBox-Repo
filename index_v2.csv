@@ -1236,7 +1236,6 @@ com.ollie.prism,光棱,quick_app,xmshapt,astrobox-resource-com-ollie-prism,49670
 io.github.fovikhao2010.stack,星芽叠叠消,quick_app,FovikHao-2010,astrobox-resource-io-github-fovikhao2010-stack,9aac0e8,media/icon.webp,media/cover-v47-stack.png,游戏;消除;益智;休闲,xiaomi,xmrw6;xmb10;xmb10p;xmb11;xmb9;xmb9p,force_paid
 979830759601,手工喷漆,watchface,yepan2695-web,hand-spray-watchface,580f33e,media/头像.png,media/封面-磨砂亚克力无边满版.png,原创表盘;数字表盘;翻腕动效;息屏显示;喷漆,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,force_paid
 healthsummary,Oeath健康模块,canopus,auberdominique23-hash,oeath,b69564a,media/1000020886.png,media/1000020888.png,健康;创新;黑科技;功能拓展;专业数据,xiaomi,xmb10p,force_paid
-979833911378,WLAN模块,watchface,rain123454,astrobox-resource-979833911378,6696b24,media/11914.webp,media/IMG_20261227_111439.png,WLAN;模块;s5,xiaomi,xmws5;xmws541,force_paid
 neomusic,NeoMusic 手环版,canopus,OrPudding,NeoMusic-Band-AstroBox-Resource,e6644df,media/icon.webp,media/cover.webp,音乐;播放器;Canopus;蓝牙;马达,xiaomi,xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,force_paid
 979887660254,表情球,watchface,KomoriDev,kovela-emotion-balls,9ca52bc,media/icon.png,media/cover.png,动态;萌宠;互动;大数字;AOD;多样式,xiaomi,xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,paid
 io.github.fovikhao2010.todo,星芽待办,quick_app,FovikHao-2010,nailong-todo,30f8cb9,media/icon.webp,media/cover-v47-todo.png,待办;清单;效率;离线,xiaomi,xmrw6;xmb10;xmb10p;xmb11;xmb9;xmb9p,
@@ -1270,3 +1269,4 @@ com.dragon111.courtroom,逆转裁判1,quick_app,longyuze7-ctrl,astrobox-resource
 com.qqmusic.rain,更好的QQ音乐,quick_app,rain123454,astrobox-resource-com-qqmusic-rain,abc9fce,media/qqmusic-official-icon-144.png,media/IMG_20270101_132655.webp,QQ音乐;快应用;音乐,xiaomi,xmws5;xmrw5;xmrw5xring;xmrw6;xmws4xring;xmws4,force_paid
 com.honghu.shuiguo,合成大西瓜,quick_app,pcai7296,astrobox-resource-com-honghu-shuiguo,36d162d,media/1000768113.png,media/1000768111.jpg,合成;水果;大西瓜,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,
 979825121152,Stone,watchface,HelloAttachment,Xiaomi,260a5eb,media/Stone_icon_1x1.webp,media/Stone_hero_3x2_text_v3.webp,表盘;石纹;简约;黑白;大字;自然,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,
+979833911378,WLAN模块,watchface,rain123454,astrobox-resource-979833911378,86ac973,media/11914.webp,media/IMG_20261227_111439.png,WLAN;模块;s5,xiaomi,xmws5;xmws541,force_paid
