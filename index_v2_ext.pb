@@ -1,4 +1,4 @@
- �̙�zE&�W����7[�]u�2�Uy���
+ W��f(���!ǻ`4��=&g5LD�/@�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4695,10 +4695,6 @@ Wildchiken*SunChaser_AstroBox_Release2ef9b533:media/icon.pngBmedia/cover.web
 media/zh-Hant/cover.pngp�
 com.kern.tide潮灯	quick_app"	SXM081115*astrobox-resource-com-kern-tide25a7f2d8:media/icon.webpBmedia/cover.webpJ潮灯J3DJ原生游戏JKernRxiaomiZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb10Zxmb10nfcp�
 com.sxm.kern.dive深海突围	quick_app"	SXM081115*#astrobox-resource-com-sxm-kern-dive28d1cb3b:media/icon.webpBmedia/cover.webpJKernJDiveJ深海突围J原生游戏RxiaomiZxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb10b
-force_paidp�
-979833911378
-WLAN模块	watchface"
-rain123454*astrobox-resource-9798339113782172f8a2:media/11914.webpBmedia/IMG_20261227_111439.pngJWLANJ模块Js5RxiaomiZxmws5b
 force_paidp�
 com.whitebearovo.l4d2L4D2	quick_app"whitebearovo*'astrobox-resource-com-whitebearovo-l4d224a7ae00:media/icon.pngBmedia/l4d2.webpJfpsJ射击J游戏RxiaomiZxmb10pZxmb10nfcZxmb11Zxmb11nfcZxmb9pZxmb10b
 force_paidp�
@@ -4931,4 +4927,10 @@ xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 io.github.fovikhao2010.stack星芽叠叠消	quick_app"FovikHao-2010*.astrobox-resource-io-github-fovikhao2010-stack29aac0e8:media/icon.webpBmedia/cover-v47-stack.pngJ游戏J消除J益智J休闲RxiaomiZxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pb
 force_paidp�
 979830759601手工喷漆	watchface"yepan2695-web*hand-spray-watchface279173bb:media/头像.pngB/media/封面-亚克力喷漆标题与色卡.pngJ原创表盘J数字表盘J翻腕动效J息屏显示J喷漆RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pb
+force_paidp�
+healthsummaryOeath健康模块canopus"auberdominique23-hash*oeath2b69564a:media/1000020886.pngBmedia/1000020888.pngJ健康J创新J	黑科技J功能拓展J专业数据RxiaomiZxmb10pb
+force_paidp�
+979833911378
+WLAN模块	watchface"
+rain123454*astrobox-resource-97983391137826696b24:media/11914.webpBmedia/IMG_20261227_111439.pngJWLANJ模块Js5RxiaomiZxmws5Zxmws541b
 force_paidp
