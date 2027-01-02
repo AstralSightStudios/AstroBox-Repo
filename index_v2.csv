@@ -953,7 +953,6 @@ endfield,帝江号终端,res_pack,ChiHuan0807,astrobox-resource-endfield,eed9164
 com.shatangju.play.rail,电车驾驶,quick_app,andros92,astrobox-resource-com-shatangju-play-rail,157c9ce,media/icon.png,media/cover.png,列车;驾驶;模拟,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
 979808745300,World Beyond,watchface,hrsthrt74,world-beyond-for-astrobox,a0436c3,media/icon.png,media/cover.png,卡比;星之卡比;任天堂;玻璃;可爱;简约;大数字,xiaomi,xmb11;xmb11nfc,
 io.github.wildchiken.inkblocks,墨团消消块,quick_app,Wildchiken,InkBlocks_AstroBox_Release,223d9b2,media/icon.png,media/cover.webp,游戏;离线;消除,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
-com.haooz.chedule,Nexio课程表,quick_app,Alittlejelly,NexioSchedule-for-MiBand,fa53803,media/show_icon.png,media/cover-1.png,课程表;悬浮tab;简约课表,xiaomi,xmb10p;xmb10;xmb11;xmb10nfc;xmb11nfc;xmrw5;xmrw6;xmrw5xring;xmb9;xmb9p;xmws4xring;xmws441;xmws4;xmws541;xmws5,
 com.Dreamqiu.seconds,60秒避难所,quick_app,Dreamqiucn,astrobox-resource-com-dreamqiu-seconds,10eab74,media/logo.png,media/60秒避难所.png,游戏;避难所;60秒避难所,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb9p;xmb9;xmb11;xmb11nfc,force_paid
 com.Dreamqiu.parsecs,60秒太空避难所,quick_app,Dreamqiucn,astrobox-resource-com-dreamqiu-parsecs,68a9145,media/logo.png,media/60秒太空避难所.png,60秒避难所;游戏;60,xiaomi;vivo,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9;vivowgt2,force_paid
 com.wrist.tarotdraw.pro,塔罗牌抽卡Pro,quick_app,corlanri,astrobox-resource-com-wrist-tarotdraw-pro,3164469,media/香槟金像素星与塔罗牌-2.webp,media/奢华金色星芒塔罗牌-1.webp,塔罗牌;抽卡;趣味;娱乐;随机;游戏,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,force_paid
@@ -1266,3 +1265,4 @@ entry_gate,应用锁模块,canopus,kdgzswsz,laow,5a5873c,media/图标.webp,media
 com.palesignal.nextlevel,寻找下一关,quick_app,FmianFENGMIAN,astrobox-resource-com-palesignal-nextlevel,0037b52,media/icon-192.png,media/蓝色简约游戏手柄产品介绍发布演示文稿_(1)_1620x1080.png,休闲;娱乐;解密;烧脑;搞笑,xiaomi,xmb9,force_paid
 com.naoh.wymusic,wymusic,quick_app,CHEN-EXE,astrobox-resource-com-naoh-wymusic,d2a1f1b,media/wymusic.png,media/mastergo_vela (2).png,网易云;音乐播放;小米手环音乐播放;小米手环9Pro;小米手环10Pro,xiaomi,xmb10p;xmb9p,
 com.chaik.teaegg,茶叶蛋大冒险,quick_app,kuioChaik,com.teaegg.band,ce0903f,media/茶叶蛋图标.webp,media/image (5).webp,小米手环;游戏;茶叶蛋大冒险;解谜;休闲,xiaomi,xmb11;xmb10;xmb9;xmb10nfc,force_paid
+com.haooz.chedule,Nexio课程表,quick_app,Alittlejelly,NexioSchedule-for-MiBand,d13b621,media/画板 144.webp,media/cover-1.webp,课程表;悬浮tab;简约课表,xiaomi,xmb10p;xmb10;xmb11;xmb10nfc;xmb11nfc;xmrw5;xmrw6;xmrw5xring;xmb9;xmb9p;xmws4xring;xmws441;xmws4;xmws541;xmws5,
