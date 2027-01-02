@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.acd.mistwild",
+  "base_entry_digest": "4d730b8a155b2036dceaf4406a2a16c8e92276652b3d6f3179d2a5b6e9b64269",
+  "base_catalog_commit": "55b592656accf6769ef641585440125ff3e5956d",
+  "client": {
+    "version": "0.5.3",
+    "git_commit_hash": "8f7e70d",
+    "build_time": "2026-11-30T00:51:07.899885546+08:00",
+    "build_user": "runner"
+  }
+}
