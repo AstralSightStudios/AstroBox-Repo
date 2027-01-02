@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+applock,应用锁,canopus,vhjhhkk,astrobox-resource-applock,d3582ff,media/圆形图标 (1).webp,media/封面横版改.webp,应用锁;密码锁;小米手环11;Canopus;模块,xiaomi,xmb11;xmb11nfc,force_paid
