@@ -1,4 +1,5 @@
- �p[���i�?Q�Y��\w\��e�z������!O�
+ �YY,�����M
+��\@_�uo5�!����%��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4753,8 +4754,7 @@ xmws4xringZxmws441Zxmws4Zxmws541Zxmws5bpaidp�
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 com.madan.schedule环间本地日程	quick_app"Sha-ma*$astrobox-resource-com-madan-schedule29a55fcf:media/icon-512.webpBmedia/cover-1200x800.webpJ日程J提醒J效率J工具J离线J本地提醒J时间管理JCanopusJ小米手环10ProJ小米手环 9ProJ小米手环 10J小米手环11RxiaomiZxmb9pZxmb10pZxmb11Zxmb11nfcZxmb10Zxmb10nfcb
-force_paidp�
-io.github.fovikhao2010.breakout星芽打砖块	quick_app"FovikHao-2010*1astrobox-resource-io-github-fovikhao2010-breakout21f70d8d:media/icon.webpBmedia/cover-v47-breakout.pngJ游戏J休闲J单机RxiaomiZxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pp�
+force_paidp�
 cc.feb.pasturesheep萌萌叠叠消	quick_app"	febthreth*%astrobox-resource-cc-feb-pasturesheep23cf17ab:media/icon.webpBmedia/cover.pngJ休闲J课余J轻松RxiaomiZxmrw5Zxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
 force_paidp�
 979809304177净空	watchface"ygzdyg*clearsky21628b53:media/icon.webpBmedia/fm2.pngJ存储J内存J存储空间J清理内存J清理空间J垃圾J缓存J清理缓存J内存管理J缓存管理J清理J释放JclearRxiaomiZxmb10nfcZxmb10Zxmrw6Zxmb9pp�
@@ -4933,4 +4933,5 @@ force_paidp�
 io.github.fovikhao2010.jump星芽跳一跳	quick_app"FovikHao-2010*-astrobox-resource-io-github-fovikhao2010-jump2cf78f7f:media/icon.webpBmedia/cover-v47-jump.pngJ游戏J休闲J单机RxiaomiZxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pp�
 io.github.fovikhao2010.dice星芽骰子	quick_app"FovikHao-2010*nailong-dice217f7c7c:media/icon.webpBmedia/cover-v47-dice.pngJ骰子J随机J娱乐J离线RxiaomiZxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pp�
 "io.github.fovikhao2010.foresttrial星芽森林试炼	quick_app"FovikHao-2010*nailong-forest-trial2fc17d3c:media/icon.pngBmedia/cover-v47-forest.pngJ游戏J生存J	竞技场J离线RxiaomiZxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pp�
-io.github.fovikhao2010.ledger星芽记账	quick_app"FovikHao-2010*/astrobox-resource-io-github-fovikhao2010-ledger266a442a:media/logo.pngBmedia/cover-v47-ledger.pngJ记账J实用工具J星芽系列RxiaomiZxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pp
+io.github.fovikhao2010.ledger星芽记账	quick_app"FovikHao-2010*/astrobox-resource-io-github-fovikhao2010-ledger266a442a:media/logo.pngBmedia/cover-v47-ledger.pngJ记账J实用工具J星芽系列RxiaomiZxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pp�
+io.github.fovikhao2010.breakout星芽打砖块	quick_app"FovikHao-2010*1astrobox-resource-io-github-fovikhao2010-breakout28a0bdd5:media/icon.webpBmedia/cover-v47-breakout.pngJ游戏J休闲J单机RxiaomiZxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pp
