@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "delete",
+  "original_id": "com.chaik.teaegg",
+  "base_entry_digest": "71d39d2885a17756c73e499fc3446aec8c037f6a9907274f96a4bd5defd97fcd",
+  "base_catalog_commit": "a7e936b46a6c9189b6eeaeff2ab1a2d06404fd16",
+  "client": {
+    "version": "0.6.1",
+    "git_commit_hash": "1381e3c",
+    "build_time": "2027-01-01T22:56:34.100004400+08:00",
+    "build_user": "runneradmin"
+  }
+}
