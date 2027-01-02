@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.bandbbs.gallery,环间图册,quick_app,zdh-d,BandGallery,ceebe72,media/BandGalleryCrop-icon.png,media/BandGalleryCrop-cover-3x2.webp,小米手环10;图册;照片同步;环间图册,xiaomi,xmb10;xmb10nfc,
