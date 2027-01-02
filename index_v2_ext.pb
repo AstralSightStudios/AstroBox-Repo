@@ -1,4 +1,4 @@
- ��{owr��!uWM�/�]����T@������be[�
+ �O�Wgq�6`���3V=�پ+���*E��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4945,7 +4945,7 @@ force_paidp�
 force_paidp�
 com.jelly.AirplaneBattle飞机大战	quick_app"Alittlejelly*AirplaneBattle2a4cfac5:media/画板 8.pngBmedia/画板 1.pngJ飞机J	打飞机J战斗J游戏RxiaomiZxmb10pZxmb10nfcZxmb10Zxmb11nfcZxmb11Zxmb9Zxmb9pb
 force_paidp�
-com.emberwild.trail荒野余烬	quick_app"yezhennb*kelanen-band-game29b39238:"media/Image_1798865680229_296.webpB!media/Image_1798882658689_573.jpgJ荒野J余烬JkernJ	快应用J游戏RxiaomiZxmb10pZxmb10nfcZxmb10Zxmb11Zxmb9pb
+com.emberwild.trail荒野余烬	quick_app"yezhennb*kelanen-band-game2fef084b:"media/Image_1798865680229_296.webpB!media/Image_1798882658689_573.jpgJ荒野J余烬JkernJ	快应用J游戏RxiaomiZxmb10pZxmb10nfcZxmb10Zxmb11Zxmb9pb
 force_paidp�
 	pocket_qa口袋问答	quick_app"xhxvjdg*astrobox-resource-pocket_qa2ed25327:media/icon.webpBmedia/cover.webpJAIJ本地部署J搞机RxiaomiZxmb10pb
 force_paidp�
