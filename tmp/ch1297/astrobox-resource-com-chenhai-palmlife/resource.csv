@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.chenhai.palmlife,掌上人生,quick_app,ch1297,astrobox-resource-com-chenhai-palmlife,f1444b6,media/icon.png,media/cover (3).png,人生模拟;互动剧情;像素风;经营;小城生活,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
