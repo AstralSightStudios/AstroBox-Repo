@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "operation": "update",
+  "resource_id": "cn.koinah.cafestella",
+  "base_entry_digest": "7388338f2e84d1a0b5beacf75ff144684fd0f014ba4b623f8684e163c01fa182",
+  "base_catalog_commit": "a3a2e9399b54e114cff93b64375a21c3af0b4f6f"
+}
