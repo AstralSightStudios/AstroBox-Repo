@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+cc.feb.candydream,甜梦消消乐,quick_app,febthreth,astrobox-resource-cc-feb-candydream,42a209a,media/app-icon.webp,media/cover.webp,消消乐;休闲;娱乐;解压,xiaomi,xmrw5;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
