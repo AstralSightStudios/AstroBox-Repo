@@ -1,4 +1,4 @@
- ��O�>S1nY�.҅���p�r���ه�AI�
+ +ZG�@��C��u?����t�.2ޤ�;�U�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3978,10 +3978,7 @@ xiaowu8848*liferestart-ab23833248:media/icon.pngBmedia/Image_1797174256110.p
 com.dixian.bandlink锦书	quick_app"dixiannb*jinshu289ba3ef:media/1000026645.pngBmedia/1000026903.webpJ手环互联J手环互聊J社交J	点对点J蓝牙直连RxiaomiZxmb10pZxmb9pZxmb11Zxmb10Zxmb10nfcZxmb11nfcp�
 com.keal.countdowndays腕上倒数日	quick_app"Weal445*daoshu29c400d2:media/14578.pngB)media/腕上倒数日-原版长卡片.pngJ	倒数日J时间J	小工具RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
-force_paidp�
-com.komoridev.angrybirds愤怒的小鸟	quick_app"	KomoriDev*kovela-angrybirds253b552c:media/logo.pngBmedia/cover-v1.5.0.webpJ游戏J休闲J趣味J童年RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5bpaidp�
+force_paidp�
 com.komoridev.breakout	打砖块	quick_app"	KomoriDev*kovela-breakout28266bb4:media/breakout-logo.pngBmedia/breakout-cover.pngJ趣味J游戏J休闲RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
@@ -4917,4 +4914,8 @@ xmrw5xringZxmrw6Zxmws5Zxmws4Z
 xmws4xringZxmws441Zxmws3Zxmb9Zxmb9pZxmb10pZxmb10nfcZxmb10Zxmb11nfcZxmb11Zxmws541b
 force_paidp�
 com.chenhai.pixelpond像素鱼塘	quick_app"ch1297*'astrobox-resource-com-chenhai-pixelpond2e73993a:media/42518.pngBmedia/42517.pngJ	像素风J钓鱼J图鉴收集J	水族箱J休闲养成RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
-force_paidp
+force_paidp�
+com.ysnb.ldhbd老爹汉堡店	quick_app"sbsb1008* astrobox-resource-com-ysnb-ldhbd226d6c9d:media/icon.pngBmedia/cover.pngJ免费J老爹汉堡店J烹饪J模拟经营J开店J汉堡J老爹RxiaomiZxmb9pZxmb10pZxmb11Zxmb11nfcZxmb10Zxmb10nfcp�
+com.komoridev.angrybirds愤怒的小鸟	quick_app"	KomoriDev*kovela-angrybirds2bba9608:media/logo.pngBmedia/cover-v1.5.0.webpJ游戏J休闲J趣味J童年RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5bpaidp
