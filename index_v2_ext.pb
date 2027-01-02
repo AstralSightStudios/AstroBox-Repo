@@ -1,4 +1,4 @@
- �(��t�E�Ԧ����U��q��a~��>��
+ �)'����4�/��G�Hr���Xs9����
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4935,5 +4935,11 @@ force_paidp�
 io.github.fovikhao2010.chat星芽聊天	quick_app"FovikHao-2010*-astrobox-resource-io-github-fovikhao2010-chat2b207f14:media/icon.webpBmedia/cover-v47-chat.pngJAI聊天J手表应用J星芽RxiaomiZxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pb
 force_paidp�
 com.yantian.sanxiangfree萌趣三消	quick_app"liuguoyang77*)com.yantian.sanxiangfree_AstroBox_Release248ca1a4:icon.pngB	cover.pngJ游戏J消除J休闲J益智J单机J离线J手环游戏RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmws3Zxmws4Z
+xmws4xringZxmws441Zxmws5Zxmrw5Z
+xmrw5xringZxmrw6p�
+com.yantian.quivershot箭矢求生	quick_app"liuguoyang77*'com.yantian.quivershot_AstroBox_Release2c9c210c:icon.pngB	cover.pngJ游戏J射击J生存J像素J动作J单机J离线J手环游戏RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmws3Zxmws4Z
+xmws4xringZxmws441Zxmws5Zxmrw5Z
+xmrw5xringZxmrw6p�
+com.wristband.farm腕上农场	quick_app"liuguoyang77*#com.wristband.farm_AstroBox_Release2268b085:icon.pngB	cover.pngJ游戏J模拟经营J农场J种田J单机J离线J手环游戏RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmws3Zxmws4Z
 xmws4xringZxmws441Zxmws5Zxmrw5Z
 xmrw5xringZxmrw6p
