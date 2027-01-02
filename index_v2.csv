@@ -1185,7 +1185,6 @@ com.application.watch.offlinegames,离线小游戏,quick_app,txcn727-coder,astro
 com.hsf.lrusso.angrybirds,愤怒的小鸟,quick_app,0233-wu,astrobox-resource-com-hsf-lrusso-angrybirds,f4f30f0,media/logo.png,media/页面 1 (1).png,游戏;免费;益智,xiaomi,xmb10p;xmb9p;xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,
 979869662865,阿瑞斯病毒,watchface,Solan-486,astrobox-resource-979869662865,9dbff4f,media/阿瑞斯病毒-手环9-112.png,media/Frame 338 (1).jpg,原生游戏;末日生存;剧情游戏;开放世界,xiaomi,xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
 appswitcher,AppSwitcher组件,canopus,play3yy,astrobox-resource-appswitcher,eba8300,media/65078.png,media/Image_1798712948921_582.jpg,模块;侧边栏;fixed;9pro,xiaomi,xmb9p;xmb11;xmb11nfc;xmb10;xmb10nfc;xmb10p,force_paid
-dual_files,MF管理器,canopus,xhxvjdg,astrobox-resource-dual_files,63ccd8d,media/logo.png,media/871e791c-6f1e-452a-bb13-1c4ad4c38e4e.png,文件管理器;文件;模块,xiaomi,xmb10p;xmb9p,force_paid
 shise,拾色,res_pack,ChiHuan0807,astrobox-resource-shise,7b5e94d,media/拾色-彩笔-方形-256.png,media/01-浅色分栏.png,简约;canopus;corona;资源包;图标包;迟缓;拾色;平面;扁平化;系统美化;原生风;彩色图标;清新,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,force_paid
 dawn_alarm,晨音音乐闹钟模块,canopus,Sakurakilove,astrobox-resource-dawn_alarm,ad0da67,media/Chenyin.webp,media/Chenyin-rings.jpg,音乐;闹钟;music;模块;canopus;player;play;播放器,xiaomi,xmb11,paid
 com.shatangju.wjdtown,WJD养成计划,quick_app,andros92,astrobox-resource-com-shatangju-wjdtown,6b41bf7,media/icon.png,media/cover.png,模拟经营;角色扮演;游戏开发,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,
@@ -1276,3 +1275,4 @@ com.pal.forgetaxkern,ForgeTax铸剑纳贡,quick_app,play3yy,astrobox-resource-co
 io.micasi.shibei,拾背,quick_app,MicaSiliconNeko,astrobox-resource-io-micasi-shibei,c4054db,media/shibei-icon-1024.webp,media/shibei-cover-2400x1600.webp,学习;快应用;文本,xiaomi,xmb10p;xmb9p,
 com.hz12863.poemhigh,高中古诗词,quick_app,hz12863,astrobox-resource-com-hz12863-poemhigh,f346963,media/icon.png,media/cover.jpg,古诗词;高中;语文;学习;离线,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmrw6;xmb9;xmws4;xmws4xring;xmws5;xmws541,
 com.qqmusic.rain,更好的QQ音乐,quick_app,rain123454,astrobox-resource-com-qqmusic-rain,c3681b1,media/qqmusic-official-icon-144.png,media/IMG_20270101_132655.webp,QQ音乐;快应用;音乐,xiaomi,xmws5;xmrw5;xmrw5xring;xmrw6;xmws4,force_paid
+dual_files,MF管理器,canopus,xhxvjdg,astrobox-resource-dual_files,c4eb587,media/logo.png,media/mf_manager_promo.png,文件管理器;文件;模块,xiaomi,xmb10p;xmb9p,force_paid
