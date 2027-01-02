@@ -1213,7 +1213,6 @@ top.zhsdev.ringchat,环聊,quick_app,ZIserver,ringchat,6de07f8,media/icon-final.
 nespro,nespro,canopus,oraserz,astrobox-resource-nespro,e669d9f,media/icon-512.png,media/nespro · Cover 1200×800.png,nes;模拟器;模块;游戏;canopus;开源,xiaomi,xmb10p,
 com.kjsjksjsjaiwjjw.video,米环相册,quick_app,33520276q-dotcom,astrobox-resource-com-kjsjksjsjaiwjjw-video,c45861b,media/icon_1794060854995.png,media/mi-album-cover_v7_1200x800 (1).png,视频;相册;手表;手环;图片,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb9p;xmb10p;xmws3;xmws441;xmws4xring;xmws4;xmws541;xmws5,force_paid
 cn.koinah.cafestella,星光咖啡馆与死神之蝶,quick_app,345nvb532-arch,astrobox-resource-cn-koinah-cafestella,b79add9,media/icon_192.png,media/cover_1200x800_v11.jpg,视觉小说;galgame;剧情,xiaomi,xmb9p;xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9,
-979861126532,潮庭,watchface,yezhennb,yz-band-game,cda7024,media/56377.webp,media/56373.webp,纪念碑谷;lua表盘;游戏;潮庭,xiaomi,xmrw6;xmb10;xmb10nfc;xmb10p;xmb9;xmb9p,force_paid
 com.meihualu.xujing,墟境,quick_app,YHY110926,11113,f145f98,media/8bb5a958ea1b449a2b4a4b397999f2b9.jpg,media/墟境-封面-3x2.webp,游戏;10p;挂机;修仙,xiaomi,xmb10p;xmb9p,force_paid
 com.meihualu.lianyu,恋狱～月狂病～,quick_app,YHY110926,11116,9c60614,media/恋狱-快应用图标-chibi-512.webp,media/恋狱-3比2封面-1800x1200-简洁版 (1).webp,移植;gal;美少女,xiaomi,xmb9p;xmb10p;xmrw5;xmrw6,force_paid
 com.lucaswenbo.mechanics,腕上机械馆,quick_app,lucaswenbo,rpk_mechanics,dde04f2,media/Mechanics-icon.png,media/Mechanics-band.jpg,齿轮;机械原理;互动模型;科普;机械;学习;离线;陀飞轮;发动机,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11nfc;xmb11;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
@@ -1238,7 +1237,7 @@ com.qqrt.band,QQRT,quick_app,nanzhi8,astrobox-resource-com-qqrt-band,e64770f,med
 com.taskschd.cookiecliker,星夜曲奇,quick_app,taskschd1145,astrobox-resource-com-taskschd-cookiecliker,c26344b,media/logo.png,media/astrobox-gameplay.png,休闲游戏;放置挂机;点击游戏;烘焙;解压,xiaomi,xmrw5;xmrw5xring;xmb9p;xmrw6;xmb10p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmws5,force_paid
 com.tddgd.velalxmusic,洛雪音乐,quick_app,tediandeguandian,vela-lx-music,f803b21,media/洛雪音乐🌟🌟🌟.png,media/洛雪音乐🌟🌟🌟 (8).webp,音乐;music;免费;离线;下载,xiaomi,xmrw5;xmws3;xmws441;xmws541;xmrw6;xmws4;xmws5;xmws4xring;xmrw5xring,
 979823011288,Zate Pro,watchface,Augus-robot,astrobox-resource-979823011288,44df7ac,media/icon.png,media/cover.png,表盘;10;10pro;苹果;apple;极简;数字;秒;指针;运动;绿色,xiaomi,xmb10p;xmb9p,
-com.smdyz.wenyicha,文易查,quick_app,864zcv255m,astrobox-resource-vela-wenyicha,9b40b9d,media/图标_icon_192x192.png,media/封面_cover_1200x800.png,文言文;古诗文;语文;学习;教育;离线;词典;初中学习;高中学习;专业文言文查询;文言文字词;部编教材;统编教材,xiaomi,xmb10p;xmb10;xmb10nfc;xmb9;xmb9p;xmb11;xmb11nfc,paid
+com.smdyz.wenyicha,文易查,quick_app,864zcv255m,astrobox-resource-vela-wenyicha,007dde2,media/图标_icon_192x192.png,media/封面_cover_1200x800.png,文言文;古诗文;语文;学习;教育;离线;词典;初中学习;高中学习;专业文言文查询;文言文字词;部编教材;统编教材,xiaomi,xmb10p;xmb10;xmb10nfc;xmb9;xmb9p;xmb11;xmb11nfc,paid
 com.hachimi.atlas.carrot,保卫萝卜,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-carrot,128cb4f,media/icon.png,media/cover.webp,游戏;塔防;策略;单机;休闲,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
 com.hachimi.atlas.escapingtheprison,火柴人越狱,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-escapingtheprison,0a89869,media/icon.png,media/cover.webp,游戏;解谜;剧情;选择;冒险;单机,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
 com.hachimi.atlas.teaegg,茶叶蛋大冒险,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-teaegg,6623ef3,media/icon.png,media/cover.webp,游戏;解谜;闯关;益智;单机,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
@@ -1249,7 +1248,6 @@ com.hachimi.atlas.escapecompany,逃离公司,other,XuebaoHachimi,astrobox-resour
 979829500371,星期弧,watchface,JamClancy,astrobox-resource-979829500371,70dd81c,media/icon.png,media/cover.jpg,数字表盘;大数字;环绕星期;电量百分比;红黑;24小时制;息屏显示,xiaomi,xmb10p;xmb9p,
 com.dreamqiu.atlas.pvz,植物大战僵尸,other,Dreamqiucn,astrobox-resource-com-dreamqiu-atlas-pvz,dbfd35f,media/icon.png,media/cover.webp,游戏;策略;塔防;单机;休闲;经典,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,paid
 com.liyh.aichat,腕上AI,quick_app,LiYH2008,miband10pro-ai,364ae6b,media/watchaiicon.webp,media/腕上AI-头图.webp,AI;聊天;助手;工具;免费,xiaomi,xmb10p;xmb9p;xmb11;xmb11nfc,
-com.shuangli.orbit,星弧计划,quick_app,25755886,xinghu,9a8c1f8,media/1000016020.png,media/1000016021.jpg,免费;沙盒;休闲;探索;3D,xiaomi,xmb11;xmb11nfc,
 com.mekoband.game,机械迷宫,quick_app,Wxjxpp,astrobox-resource-com-mekoband-game,31164cb,media/ResizedImage_2027-01-01_19-13-14_6556[1].png,media/封面.png,游戏;益智;3D,xiaomi,xmb9p,
 cn.qihe.cafestella,星光咖啡馆与死神之蝶,quick_app,qihe114514,astrobox-resource-cn-cafestella-qihe,c52dc35,media/icon.png,media/0390c973512c97dbae13933c299f5a1b.jpg,星光咖啡馆与死神之蝶;游戏;gal;GalGame;旮旯;死馆;星光咖啡馆;枣子姐;四季夏目;<__NSFW__>;<__NSFW_NO_BLUR__>,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmrw6;xmrw5xring;xmrw5;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5;xmb9,force_paid
 com.komoridev.skyherd,云野飞骑,quick_app,KomoriDev,kovela-skyherd,352d3f5,media/logo.png,media/cover.png,跑酷;3D;游戏;休闲;Kern;福瑞,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,force_paid
@@ -1259,3 +1257,6 @@ com.ysnb.ldhbd,老爹汉堡店,quick_app,sbsb1008,astrobox-resource-com-ysnb-ldh
 com.komoridev.angrybirds,愤怒的小鸟,quick_app,KomoriDev,kovela-angrybirds,bba9608,media/logo.png,media/cover-v1.5.0.webp,游戏;休闲;趣味;童年,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,paid
 979858559393,代理人档案相册表盘,watchface,Stoentag000,EriduArchieves_watchface,f020954,media/图标.png,media/头图.webp,绝区零;相册表盘;付费;自定义;米哈游,xiaomi,xmb9p;xmb10p,force_paid
 979894656719,小宠Flip,watchface,myyouhh,astrobox-resource-979894656719,094f38e,media/033.webp,media/98845.webp,小宠校园;小宠樱桃;可爱;萌宠;交互;抽卡;卡片机;数字卡;炫彩卡;运势,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws4xring;xmws441;xmws4;xmws541;xmws5;xmws3,
+com.shuangli.orbit,星弧计划,quick_app,25755886,xinghu,5c39992,media/1000016020.png,media/1000016021.jpg,免费;沙盒;休闲;探索;3D,xiaomi,xmb11;xmb11nfc;xmb9p,
+979861126532,潮庭,watchface,yezhennb,yz-band-game,6bffb9d,media/56377.webp,media/56373.webp,纪念碑谷;lua表盘;游戏;潮庭,xiaomi,xmrw6;xmb10;xmb10nfc;xmb10p;xmb9;xmb9p,force_paid
+com.pal.forgetaxkern,ForgeTax铸剑纳贡,quick_app,play3yy,astrobox-resource-com-pal-forgetaxkern,2738443,media/铸剑纳贡_应用图标_117.png,media/铸剑纳贡_0.12.0_宣传图_3x2.webp,kern;快应用;铸剑纳贡,xiaomi,xmb9p;xmb10p;xmrw6,force_paid
