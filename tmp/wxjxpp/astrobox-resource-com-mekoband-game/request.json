@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.mekoband.game",
+  "base_entry_digest": "7f1a77cc401531c717d59e4305d3d98d5aa4b6f8da801251047ec8fb4563d2b3",
+  "base_catalog_commit": "038942e4c61945e4608c8eddfb0015214440597e",
+  "client": {
+    "version": "0.6.1",
+    "git_commit_hash": "1381e3c",
+    "build_time": "2027-01-01T22:56:36.396256467+08:00",
+    "build_user": "runner"
+  }
+}
