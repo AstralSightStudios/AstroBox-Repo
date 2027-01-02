@@ -1,4 +1,4 @@
- �ȟTg$Q"[��W�r�"����Ϟ|9=R�4�
+ u1A�)iS�2�c�4�h��K�Y����GX�ޛ��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4873,10 +4873,7 @@ force_paidp�
 io.github.fovikhao2010.ledger星芽记账	quick_app"FovikHao-2010*/astrobox-resource-io-github-fovikhao2010-ledger266a442a:media/logo.pngBmedia/cover-v47-ledger.pngJ记账J实用工具J星芽系列RxiaomiZxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pp�
 io.github.fovikhao2010.breakout星芽打砖块	quick_app"FovikHao-2010*1astrobox-resource-io-github-fovikhao2010-breakout28a0bdd5:media/icon.webpBmedia/cover-v47-breakout.pngJ游戏J休闲J单机RxiaomiZxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pp�
 io.github.fovikhao2010.chat星芽聊天	quick_app"FovikHao-2010*-astrobox-resource-io-github-fovikhao2010-chat2b207f14:media/icon.webpBmedia/cover-v47-chat.pngJAI聊天J手表应用J星芽RxiaomiZxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pb
-force_paidp�
-com.yantian.sanxiangfree萌趣三消	quick_app"liuguoyang77*)com.yantian.sanxiangfree_AstroBox_Release248ca1a4:icon.pngB	cover.pngJ游戏J消除J休闲J益智J单机J离线J手环游戏RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmws3Zxmws4Z
-xmws4xringZxmws441Zxmws5Zxmrw5Z
-xmrw5xringZxmrw6p�
+force_paidp�
 com.wristband.farm腕上农场	quick_app"liuguoyang77*#com.wristband.farm_AstroBox_Release2268b085:icon.pngB	cover.pngJ游戏J模拟经营J农场J种田J单机J离线J手环游戏RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmws3Zxmws4Z
 xmws4xringZxmws441Zxmws5Zxmrw5Z
 xmrw5xringZxmrw6p�
@@ -4958,4 +4955,5 @@ force_paidp�
 xmws4xringp�
 979827010207Re:Zero 菜月昴王与兵	watchface"
 jimieguang*abwf-rezero-subaru2ec7c23f:media/icon.pngBmedia/cover.webpJ动漫JReZeroJ	菜月昴J版画J	扑克牌RxiaomiZxmb10pj�
-enRe:Zero Subaru: King and Pawn�Fan-made watchface for Xiaomi Smart Band 10 Pro. Two sides of Subaru on a vintage playing card. Read hours by the spade and minutes by the heart. The central coin shows the battery percentage. The battery fill turns red at 20% or below.p
+enRe:Zero Subaru: King and Pawn�Fan-made watchface for Xiaomi Smart Band 10 Pro. Two sides of Subaru on a vintage playing card. Read hours by the spade and minutes by the heart. The central coin shows the battery percentage. The battery fill turns red at 20% or below.p�
+io.micasi.shibei拾背	quick_app"MicaSiliconNeko*"astrobox-resource-io-micasi-shibei2c4054db:media/shibei-icon-1024.webpB!media/shibei-cover-2400x1600.webpJ学习J	快应用J文本RxiaomiZxmb10pZxmb9pp
