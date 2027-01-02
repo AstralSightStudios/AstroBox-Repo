@@ -1172,7 +1172,6 @@ com.hachimi.atlas.doodle_jump,涂鸦跳跃,other,XuebaoHachimi,astrobox-resource
 com.hachimi.atlas.evolution,怪兽进化,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-evolution,7410782,media/icon.webp,media/cover.webp,游戏;吞噬;进化;生存;单机,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,
 com.bantiaoyu.flipclock,翻页时钟,quick_app,bantiaoyugu,com.bantiaoyu.flipclock_AstroBox_Release,053485b,icon.png,cover.jpg,翻页时钟;时钟;极简;工具;手环快应用;小米手环;Vela快应用,xiaomi,xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc,
 979821471859,超级橘喵播放器,watchface,wyq94nb-code,super-orange-cat-player-release,f785d18,media/nikugirl_mint_player_icon_100.png,media/切图 3 (3).png,音乐;视频;播放器;播放;短剧;休闲;MP4;MP3;橘喵;超级橘喵播放器;喵喵,xiaomi,xmb10p;xmb11;xmb11nfc;xmb10;xmb10nfc;xmb9p,force_paid
-com.rubbish.perf_bench,性能测试,quick_app,Szechwan0302,astrobox-resource-com-velabench-perf,aa2cbe7,media/logo.png,media/cover_1200x800_3x2.png,性能测试;测试;软件,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,
 com.hz12863.jpdict,日语词典,quick_app,hz12863,astrobox-resource-com-hz12863-jpdict,337f773,media/icon.png,media/cover.jpg,日语;词典;学习;离线,xiaomi,xmb9;xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmws4;xmws4xring,
 io.github.o_o1112.tantanbubble,弹弹泡泡,quick_app,O-O1112,astrobox-resource-io-github-o_o1112-tantanbubble,65fb310,media/logo_192x192_circle.png,media/astrobox_cover.jpg,休闲益智;泡泡龙;消消乐;小米手环9Pro;小游戏,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,
 979801048564,弹性字体动态表盘,watchface,Sakurakilove,astrobox-resource-979801048564,f7ae7f5,media/1798795461361.png,media/1798795453360.jpg,表盘;动态表盘;动效;切换;动画;apple,xiaomi,xmb11;xmb10;xmrw6;xmb10p;xmb9p,force_paid
@@ -1269,3 +1268,4 @@ com.honghu.shuiguo,合成大西瓜,quick_app,pcai7296,astrobox-resource-com-hong
 979825121152,Stone,watchface,HelloAttachment,Xiaomi,260a5eb,media/Stone_icon_1x1.webp,media/Stone_hero_3x2_text_v3.webp,表盘;石纹;简约;黑白;大字;自然,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,
 979833911378,WLAN模块,watchface,rain123454,astrobox-resource-979833911378,86ac973,media/11914.webp,media/IMG_20261227_111439.png,WLAN;模块;s5,xiaomi,xmws5;xmws541,force_paid
 com.hz12863.poemhigh,高中古诗词,quick_app,hz12863,astrobox-resource-com-hz12863-poemhigh,bed5c2b,media/icon.png,media/cover.jpg,古诗词;高中;语文;学习;离线,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmrw6;xmb9;xmws4;xmws4xring,
+com.rubbish.perf_bench,性能测试,quick_app,Szechwan0302,astrobox-resource-com-velabench-perf,beacdf6,media/logo.png,media/cover_1200x800_3x2.png,性能测试;测试;软件,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,
