@@ -1,4 +1,4 @@
- Ɲ^�y�����,��ߥg��mQ)�ש���Y��
+ Ľ.��3�Y���׽tR����N�hm�'���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4719,9 +4719,7 @@ force_paidp�
 com.sxm.kern.starkeys星键	quick_app"	SXM081115*'astrobox-resource-com-sxm-kern-starkeys2801e953:media/icon.webpBmedia/cover.webpJ音游JKernJ音键J音乐RxiaomiZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb10Zxmb10nfcp�
 madan_alert环间本地日程-通知模块canopus"Sha-ma*astrobox-resource-madan_alert26f06889:media/icon-512.webpBmedia/cover-1200x800.webpJ日程J提醒J效率J工具J离线J本地提醒J时间管理JCanopusJ9 ProJ9J10J11J10 ProRxiaomiZxmb9pZxmb10pZxmb11Zxmb10Zxmb10nfcZxmb11nfcb
 force_paidp�
-kernKerncanopus"	SXM081115*astrobox-resource-kern2123d669:media/icon.webpBmedia/cover.webpJKernJ游戏引擎J原生游戏RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb9pZxmb11Zxmb11nfcZxmrw6p�
-com.test.kernvampire吸血鬼幸存者	quick_app"play3yy*&astrobox-resource-com-test-kernvampire2a7d305f:media/1798559151146.pngBmedia/1798558208028.webpJ吸血鬼幸存者JkernJ肉鸽JfixndRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb10pZxmb11nfcZxmb9pb
-force_paidp�
+kernKerncanopus"	SXM081115*astrobox-resource-kern2123d669:media/icon.webpBmedia/cover.webpJKernJ游戏引擎J原生游戏RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb9pZxmb11Zxmb11nfcZxmrw6p�
 com.hachimi.atlas.fnaf玩具熊的五夜后宫other"XuebaoHachimi*(astrobox-resource-com-hachimi-atlas-fnaf214b11e4:media/icon.pngBmedia/cover.webpJ游戏J生存J恐怖J策略J单机J
 <__NSFW__>J<__NSFW_NO_BLUR__>RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
 force_paidp�
@@ -4958,4 +4956,6 @@ force_paidp�
 com.hachimi.atlas.anipop开心消消乐other"XuebaoHachimi**astrobox-resource-com-hachimi-atlas-anipop234e5223:media/icon.pngBmedia/cover.webpJ游戏J消除J益智J单机J休闲RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
 force_paidp�
 com.hsf.kern.kcraftK Craft	quick_app"0233-wu*%astrobox-resource-com-hsf-kern-kcraft25fb6d1a:media/logo.pngBmedia/页面 1 (3).pngJ游戏J免费J我的世界RxiaomiZxmb10pZxmrw6Zxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9pp�
-com.naoh.paint腕上画板	quick_app"CHEN-EXE*	velapaint29f22991:media/paimticon.pngBmedia/3.pngJ绘画J小米手环9ProJ画图RxiaomiZxmb9pZxmb10pp
+com.naoh.paint腕上画板	quick_app"CHEN-EXE*	velapaint29f22991:media/paimticon.pngBmedia/3.pngJ绘画J小米手环9ProJ画图RxiaomiZxmb9pZxmb10pp�
+com.test.kernvampire吸血鬼幸存者	quick_app"play3yy*&astrobox-resource-com-test-kernvampire259abdbf:media/1798559151146.pngBmedia/1798558208028.webpJ吸血鬼幸存者JkernJ肉鸽JfixndRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb10pZxmb11nfcZxmb9pZxmrw6b
+force_paidp
