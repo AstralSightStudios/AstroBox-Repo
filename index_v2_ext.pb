@@ -1,4 +1,4 @@
- ���4����/`�Mв���xC�dXvC��
+ ��a!���	no��L4�	{F����^Y��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4943,4 +4943,5 @@ xmrw5xringZxmrw6p�
 com.wristband.farm腕上农场	quick_app"liuguoyang77*#com.wristband.farm_AstroBox_Release2268b085:icon.pngB	cover.pngJ游戏J模拟经营J农场J种田J单机J离线J手环游戏RxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmws3Zxmws4Z
 xmws4xringZxmws441Zxmws5Zxmrw5Z
 xmrw5xringZxmrw6p�
-bandtune随环听 BandTunecanopus"jiazegao*astrobox-resource-bandtune2b93a570:media/BandTune_Icon.pngBmedia/BandTune_Cover.pngJ音乐J	播放器J蓝牙耳机J离线J开源RxiaomiZxmb10nfcp
+bandtune随环听 BandTunecanopus"jiazegao*astrobox-resource-bandtune2b93a570:media/BandTune_Icon.pngBmedia/BandTune_Cover.pngJ音乐J	播放器J蓝牙耳机J离线J开源RxiaomiZxmb10nfcp�
+com.chenhai.wristcards腕上闪卡	quick_app"ch1297*(astrobox-resource-com-chenhai-wristcards2098f65a:media/42706.pngBmedia/cover.jpgJ闪卡J英语J古诗J间隔复习J离线学习RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp
