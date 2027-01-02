@@ -1,4 +1,4 @@
- �M::��X!���}s�u���ɉ/悷��t����
+ �P��G���7"�,�00���yZ[��S�*�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4864,7 +4864,7 @@ xmws4xringZ
 xmrw5xringp�
 979823011288Zate Pro	watchface"Augus-robot*astrobox-resource-979823011288244df7ac:media/icon.pngBmedia/cover.pngJ表盘J10J10proJ苹果JappleJ极简J数字J秒J指针J运动J绿色RxiaomiZxmb10pZxmb9pp�
 com.smdyz.wenyicha	文易查	quick_app"
-864zcv255m*astrobox-resource-vela-wenyicha2007dde2:media/图标_icon_192x192.pngBmedia/封面_cover_1200x800.pngJ	文言文J	古诗文J语文J学习J教育J离线J词典J初中学习J高中学习J专业文言文查询J文言文字词J部编教材J统编教材RxiaomiZxmb10pZxmb10Zxmb10nfcZxmb9Zxmb9pZxmb11Zxmb11nfcbpaidp�
+864zcv255m*astrobox-resource-vela-wenyicha2dafa427:media/图标_icon_192x192.pngBmedia/封面_cover_1200x800.pngJ	文言文J	古诗文J语文J学习J教育J离线J词典J初中学习J高中学习J专业文言文查询J文言文字词J部编教材J统编教材RxiaomiZxmb10pZxmb10Zxmb10nfcZxmb9Zxmb9pZxmb11Zxmb11nfcbpaidp�
 com.hachimi.atlas.carrot保卫萝卜other"XuebaoHachimi**astrobox-resource-com-hachimi-atlas-carrot2128cb4f:media/icon.pngBmedia/cover.webpJ游戏J塔防J策略J单机J休闲RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
 force_paidp�
 #com.hachimi.atlas.escapingtheprison火柴人越狱other"XuebaoHachimi*5astrobox-resource-com-hachimi-atlas-escapingtheprison20a89869:media/icon.pngBmedia/cover.webpJ游戏J解谜J剧情J选择J冒险J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
