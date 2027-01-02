@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+cn.qihe.miside,米塔 MiSide,quick_app,qihe114514,astrobox-resource-cn-qihe-miside,56c42b8,media/米塔-商店图标-192.png,media/封面-1200x800.jpg,米塔;MiSide;3D;游戏;原生;动漫;剧情;kern;解密;模块;冒险;移植;<__NSFW__>;<__NSFW_NO_BLUR__>,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,force_paid
