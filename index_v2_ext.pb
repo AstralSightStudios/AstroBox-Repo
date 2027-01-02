@@ -1,4 +1,4 @@
- �P��G���7"�,�00���yZ[��S�*�
+ �̙�zE&�W����7[�]u�2�Uy���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4641,8 +4641,6 @@ force_paidp�
 com.hachimi.atlas.battleofballs球球大作战other"XuebaoHachimi*1astrobox-resource-com-hachimi-atlas-battleofballs2c8eaf42:media/icon.pngBmedia/cover.webpJ游戏J休闲J吞噬J竞技J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
 force_paidp�
 com.hachimi.atlas.reefrush幻海捕鱼other"XuebaoHachimi*,astrobox-resource-com-hachimi-atlas-reefrush2fb904f5:media/icon.pngBmedia/cover.webpJ游戏J休闲J海洋J街机J单机RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
-force_paidp�
-979830759601手工喷漆	watchface"yepan2695-web*hand-spray-watchface2fbbc7b3:media/头像.pngBmedia/封面.pngJ原创表盘J数字表盘J翻腕动效J息屏显示J喷漆RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pb
 force_paidp�
 com.baka.wristgomoku腕上五子棋	quick_app"Nyx-233*astrobox-resource-wristgomoku2149e981:media/logo.pngBmedia/cover.jpgJ	五子棋J游戏J	快应用J联机JcanopusJ	astrolinkJ多人RxiaomiZxmb11Zxmb11nfcZxmb10pb
 force_paidp�
@@ -4931,4 +4929,6 @@ xmrw5xringZxmrw6Zxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 com.ollie.prism光棱	quick_app"xmshapt*!astrobox-resource-com-ollie-prism24967046:media/prism-icon-192.pngBmedia/prism-cover-3x2 (3).pngJ3dJ隧道跑酷J离线可玩RxiaomiZxmb9pZxmb10pp�
 io.github.fovikhao2010.stack星芽叠叠消	quick_app"FovikHao-2010*.astrobox-resource-io-github-fovikhao2010-stack29aac0e8:media/icon.webpBmedia/cover-v47-stack.pngJ游戏J消除J益智J休闲RxiaomiZxmrw6Zxmb10Zxmb10pZxmb11Zxmb9Zxmb9pb
+force_paidp�
+979830759601手工喷漆	watchface"yepan2695-web*hand-spray-watchface279173bb:media/头像.pngB/media/封面-亚克力喷漆标题与色卡.pngJ原创表盘J数字表盘J翻腕动效J息屏显示J喷漆RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pb
 force_paidp
