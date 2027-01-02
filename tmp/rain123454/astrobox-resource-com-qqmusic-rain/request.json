@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.qqmusic.rain",
+  "base_entry_digest": "424d7f3a7e57d224695b2f0bc512d4faa5f87fa44d60d25c4f0456550ed3a55b",
+  "base_catalog_commit": "a3a2e9399b54e114cff93b64375a21c3af0b4f6f",
+  "client": {
+    "version": "0.6.1",
+    "git_commit_hash": "1381e3c",
+    "build_time": "2027-01-01T22:56:34.100004400+08:00",
+    "build_user": "runneradmin"
+  }
+}
