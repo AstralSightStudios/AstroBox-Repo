@@ -1,4 +1,4 @@
- ��t���N��.������Tްz|)(y��
+ `�/`̙�I[�ws8�}.I���t�R�A����
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4856,7 +4856,7 @@ force_paidp�
 com.komoridev.angrybirds愤怒的小鸟	quick_app"	KomoriDev*kovela-angrybirds2bba9608:media/logo.pngBmedia/cover-v1.5.0.webpJ游戏J休闲J趣味J童年RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5bpaidp�
-979858559393代理人档案相册表盘	watchface"Stoentag000*EriduArchieves_watchface2f020954:media/图标.pngBmedia/头图.webpJ	绝区零J相册表盘J付费J	自定义J	米哈游RxiaomiZxmb9pZxmb10pb
+979858559393代理人档案相册表盘	watchface"Stoentag000*EriduArchieves_watchface2142b48a:media/图标.pngBmedia/头图.webpJ	绝区零J相册表盘J付费J	自定义J	米哈游RxiaomiZxmb9pZxmb10pb
 force_paidp�
 979894656719
 小宠Flip	watchface"myyouhh*astrobox-resource-9798946567192094f38e:media/033.webpBmedia/98845.webpJ小宠校园J小宠樱桃J可爱J萌宠J交互J抽卡J	卡片机J	数字卡J	炫彩卡J运势RxiaomiZxmrw5Z
