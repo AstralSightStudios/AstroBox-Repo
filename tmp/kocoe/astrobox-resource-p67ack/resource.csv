@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+p67ack,Band WIFI,canopus,Kocoe,astrobox-resource-p67ack,299af72,media/1000051276.webp,media/1000051274.jpg,wifi;联网;系统,xiaomi,xmb10p;xmb9p;xmb11;xmb11nfc,force_paid
