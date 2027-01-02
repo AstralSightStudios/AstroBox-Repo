@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.hachimi.atlas.brotato,土豆兄弟,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-brotato,fcf1cd8,media/icon.png,media/土豆兄弟-窄白边版.png,游戏;动作;生存;射击;肉鸽;单机;自动攻击;装备搭配,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
