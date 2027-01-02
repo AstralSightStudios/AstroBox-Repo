@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.dreamqiu.atlas.wmw",
+  "base_entry_digest": "c19c18fdb1943c77d4c1c27fc84456a89eeba7da5a88a9161f4bde984e31c09f",
+  "base_catalog_commit": "8e91e6e9c75ef7b56d257e3ac4e59cd0ae81b78a",
+  "client": {
+    "version": "0.6.0+atlashub.cli",
+    "git_commit_hash": "47b803a",
+    "build_time": "2027-01-02T01:38:37.764Z",
+    "build_user": "Dreamqiucn"
+  }
+}
