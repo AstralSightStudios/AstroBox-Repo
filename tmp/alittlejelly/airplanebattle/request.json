@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.jelly.AirplaneBattle",
+  "base_entry_digest": "44ee1cbe39122968b77789efadc50f656343c04d5939133152914adfc74046ce",
+  "base_catalog_commit": "e642bd738cc3331b068f4f2ba4632a6bfe130d68",
+  "client": {
+    "version": "0.6.1",
+    "git_commit_hash": "1381e3c",
+    "build_time": "2027-01-01T22:56:34.100004400+08:00",
+    "build_user": "runneradmin"
+  }
+}
