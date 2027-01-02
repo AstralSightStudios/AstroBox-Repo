@@ -1140,7 +1140,6 @@ app.kageoto.watch,影律播放器,quick_app,Sakurakilove,astrobox-resource-app-k
 com.bantiaoyu.gobblet,套娃井字棋,quick_app,bantiaoyugu,com.bantiaoyu.gobblet_AstroBox_Release,7c63f90,icon.png,cover.jpg,套娃井字棋;井字棋;益智;棋类;策略;手环游戏;单机;小米手环;Vela快应用,xiaomi,xmb9;xmb10;xmb10nfc;xmb11;xmb11nfc,
 979843014621,滚动的天空,watchface,OctopusCat101,astrobox-resource-979843014621,3316fe8,media/rolling-sky.png,media/RollingSky-AstroBox.jpg,游戏;3d;原生;native;模块;滚动的天空,xiaomi,xmb9;xmb9p;xmb10p;xmb10nfc;xmb10;xmb11;xmb11nfc,force_paid
 com.tuohai.fruitcatch,MC接接乐,quick_app,guoxinyangnb-png,astrobox-resource-com-tuohai-fruitcatch,977e59d,media/11818.png,media/11905.jpg,mc;我的世界;休闲,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmws4;xmws5,force_paid
-com.tuohai.wanmeimusic,更好的网易云,quick_app,guoxinyangnb-png,astrobox-resource-com-tuohai-wanmeimusic,62b9e11,media/10739.png,media/13336.png,网易云;免费;听歌,xiaomi,xmrw5xring;xmrw5;xmrw6;xmws5;xmws4,
 com.duskwood.warden,方块尸潮,quick_app,guoxinyangnb-png,astrobox-resource-com-duskwood-warden,292ce24,media/13478.webp,media/13477.png,僵尸;mc;射击,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmws4;xmws5,force_paid
 com.dreamqiu.atlas.gettingoverit,掘地求升,other,Dreamqiucn,astrobox-resource-com-dreamqiu-atlas-gettingoverit,785a1ca,media/icon.webp,media/cover.webp,游戏;动作;物理;攀登;挑战;单机,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
 979892146055,贪吃蛇大作战,watchface,sharpice6,astrobox-resource-979892146055,4db2cd8,media/logo.png,media/tcs2.jpg,贪吃蛇;竞技;原生,xiaomi,xmrw6;xmb10;xmb10p;xmb11;xmb9;xmb9p;xmb10nfc;xmb11nfc,force_paid
@@ -1273,3 +1272,4 @@ pocket_qa,口袋问答,quick_app,xhxvjdg,astrobox-resource-pocket_qa,ed25327,med
 979820260926,Chaos,watchface,WenHuaYiYang,astrobox-resource-979820260926,d365bc5,media/chaos_icon_resized.png,media/Chaos-2.0-Cover-1200x800.png,模块;美化;Chaos;工具,xiaomi,xmb10p;xmrw6;xmb9p,
 io.github.luckywszl.ysyyard,犹格索托斯的庭院,quick_app,luckymolong,astrobox-resource-io-github-luckywszl-ysyyard,6d3d299,media/icon.png,media/GPTImage_2026-12-06_171637_gpt-image-2.5-sunburst_1.webp,游戏;模拟经营;剧情;克苏鲁;炼金,xiaomi,xmb10p;xmb9p;xmrw5;xmrw5xring;xmrw6;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
 cc.kealnb.yanggrass,羊了个羊,quick_app,Weal445,astrobox-resource-cc-kealnb-yanggrass,ae2f892,media/羊了个羊-主图标.png,media/羊了个羊-宣传图.png,羊了个羊;三消;卡通;卡牌;策略解谜,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10p;xmb9p;xmb10;xmb10nfc;xmb11nfc;xmb9;xmb11,force_paid
+com.tuohai.wanmeimusic,更好的网易云,quick_app,guoxinyangnb-png,astrobox-resource-com-tuohai-wanmeimusic,39d9cd4,media/10739.png,media/13336.png,网易云;免费;听歌,xiaomi,xmrw5xring;xmrw5;xmrw6;xmws5;xmws4,
