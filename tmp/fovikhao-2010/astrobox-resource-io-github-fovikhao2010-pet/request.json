@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "io.github.fovikhao2010.pet",
+  "base_entry_digest": "6aaf7e6d54ef7b85ee34a636c8a8a9b02fe987fdd06ed69ff2f12729f584eb08",
+  "base_catalog_commit": "271cc54a89335a01e92dd74b5a6172827d42bf78",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:14:55.355502322+08:00",
+    "build_user": "runner"
+  }
+}
