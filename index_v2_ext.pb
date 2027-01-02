@@ -1,4 +1,4 @@
- ���?��s���XJ��b��9I��U+�D���
+ ������*3D���z�iG��&ɡ���nE�9�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -3747,8 +3747,7 @@ xmrw5xringZxmrw6Zxmb10pZxmb9pp�
 com.skillman.chinesepoetry中文诗歌	quick_app"QiYongWu*,astrobox-resource-com-skillman-chinesepoetry262fc05e:media/logo.pngBmedia/中文诗歌海报.pngJ中文诗歌J	古诗词J	文言文J学习J古诗J诗歌J唐诗J宋词RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
-force_paidp�
-979891694972红黄蓝的构成	watchface"YetYeti**xiaomi-band-composition-in-red-yellow-blue2f1174ec:media/icon.pngBmedia/cover.jpgJ极简J几何J	三原色J指针J	多样式JAODRxiaomiZxmb9pZxmb10pp�
+force_paidp�
 com.shatangju.play.jackatlas炸弹杰克	quick_app"andros92*.astrobox-resource-com-shatangju-play-jackatlas24335bff:media/icon.pngBmedia/cover.pngJ跳跃J街机J收集RxiaomiZxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmrw5Z
 xmrw5xringZxmrw6p�
 cc.febthreth.nightescape3D夜逃	quick_app"	febthreth**astrobox-resource-cc-febthreth-nightescape229e7c22:#media/腕上密室-应用图标.pngB0media/腕上密室-宣传图-3比2-大字版.pngJ恐怖J解密J烧脑RxiaomiZxmb9pZxmb10pb
@@ -4690,10 +4689,7 @@ force_paidp�
 xmrw5xringZxmrw5b
 force_paidp�
 979827851292伪装一切	watchface"Lejiya*astrobox-resource-97982785129223f68183:+media/hide-everything-icon-circle-1024.webpBmedia/cover-1792x1192.webpJ表盘J伪装J隐藏J娱乐RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
-force_paidp�
-com.linote.authenticator腕上保险箱	quick_app"linote99**astrobox-resource-com-linote-authenticator27148909:media/1000037894.pngBmedia/1000039057.pngJ验证J工具J密码J	备忘录J小说J相册J漫画J图片J视频J	电子书RxiaomiZxmrw5Z
-xmrw5xringZxmrw6Zxmb10Zxmb10pZxmb10nfcZxmb11Zxmb9Zxmb11nfcZxmb9pZxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5bpaidp�
+force_paidp�
 io.github.o_o1112.bandnotes腕上便签	quick_app"O-O1112*-astrobox-resource-io-github-o_o1112-bandnotes21f57c98:media/logo_192x192_circle.pngBmedia/astrobox_cover.jpgJ实用工具J便签J待办清单J小米手环9ProJ极简RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
@@ -4958,4 +4954,8 @@ Dreamqiucn*)astrobox-resource-com-dreamqiu-atlas-life22fb8172:media/icon.pngB
 force_paidp�
 979874172183原生MC	watchface"cahkcs*
 yuashengmc21dce6c4:media/mc_icon_circle_128.pngBmedia/promo_3x2_pixel_v203.pngJ沙盒J像素J联机J创造J生存J开放世界RxiaomiZxmb10Zxmb11Zxmb10nfcZxmb10pZxmb11nfcZxmb9Zxmb9pZxmrw6Zxmws4Zxmws5b
-force_paidp
+force_paidp�
+com.linote.authenticator腕上保险箱	quick_app"linote99**astrobox-resource-com-linote-authenticator2c32a24b:media/1000037894.pngBmedia/1000039057.pngJ验证J工具J密码J	备忘录J小说J相册J漫画J图片J视频J	电子书RxiaomiZxmrw5Z
+xmrw5xringZxmrw6Zxmb10Zxmb10pZxmb10nfcZxmb11Zxmb9Zxmb11nfcZxmb9pZxmws3Z
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5bpaidp�
+979891694972红黄蓝的构成	watchface"YetYeti**xiaomi-band-composition-in-red-yellow-blue2e15fc53:media/icon.pngBmedia/cover.jpgJ极简J几何J	三原色J指针J	多样式JAODRxiaomiZxmb9pZxmb10pp
