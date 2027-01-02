@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+com.longming.toolbox.band10.unlock,腕解,quick_app,allow1lu-dot,band-jiesuo,64646b3,media/icon-192x192.png,media/cover-1200x800.png,工具;快应用;计算,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
