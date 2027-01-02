@@ -738,7 +738,6 @@ com.linote.periscope,潜望深渊,quick_app,linote99,astrobox-resource-com-linot
 com.linote.qian,摇签筒,quick_app,linote99,astrobox-resource-com-linote-qian,dafaeca,media/1000037654.webp,media/1000037635.png,运势;摇签;运气;游戏;中国风;喜庆,xiaomi,xmb10p;xmb9p,
 979844312934,时阵,watchface,YetYeti,astrobox-resource-979844312934,3dccd30,media/icon.png,media/封面.jpg,数字表盘;复古;多配色;自定义组件;息屏显示,xiaomi,xmb9p;xmb10p,
 com.h.rsck,人生重开模拟器,quick_app,henrrybyhao,astrobox-resource-com-h-rsck,933c650,media/about_icon.png,media/人生重开模拟器头图.png,人生;人生重开;重开;人生重开模拟器;游戏;模拟器,xiaomi,xmrw5;xmrw6;xmrw5xring;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,force_paid
-neomusic,NeoMusic 手环版,canopus,OrPudding,NeoMusic-Band-AstroBox-Resource,c11ea16,media/icon.webp,media/cover.webp,音乐;播放器;Canopus;蓝牙;马达,xiaomi,xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,force_paid
 com.shatangju.play.griddle,汉堡大厨,quick_app,andros92,astrobox-resource-com-shatangju-play-griddle,4e4dbb5,media/icon.png,media/cover.png,街机;汉堡;动作,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
 com.jpf.wrist.speedracer,极速飞车,quick_app,jip79078-hash,speed-racer-astrobox,91a8e74,media/icon.png,media/cover-cartoon-long.jpg,游戏;赛车;漂移;重力感应;离线,xiaomi,xmb9p;xmb10p;xmrw6;xmb10;xmb11;xmb9;xmrw5;xmb10nfc;xmb11nfc,
 com.shatangju.play.draw,西部枪决,quick_app,andros92,astrobox-resource-com-shatangju-play-draw,bd883d4,media/icon.png,media/cover.png,射击;街机;像素,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
@@ -1264,3 +1263,4 @@ io.github.fovikhao2010.stack,星芽叠叠消,quick_app,FovikHao-2010,astrobox-re
 979830759601,手工喷漆,watchface,yepan2695-web,hand-spray-watchface,79173bb,media/头像.png,media/封面-亚克力喷漆标题与色卡.png,原创表盘;数字表盘;翻腕动效;息屏显示;喷漆,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p,force_paid
 healthsummary,Oeath健康模块,canopus,auberdominique23-hash,oeath,b69564a,media/1000020886.png,media/1000020888.png,健康;创新;黑科技;功能拓展;专业数据,xiaomi,xmb10p,force_paid
 979833911378,WLAN模块,watchface,rain123454,astrobox-resource-979833911378,6696b24,media/11914.webp,media/IMG_20261227_111439.png,WLAN;模块;s5,xiaomi,xmws5;xmws541,force_paid
+neomusic,NeoMusic 手环版,canopus,OrPudding,NeoMusic-Band-AstroBox-Resource,e6644df,media/icon.webp,media/cover.webp,音乐;播放器;Canopus;蓝牙;马达,xiaomi,xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,force_paid
