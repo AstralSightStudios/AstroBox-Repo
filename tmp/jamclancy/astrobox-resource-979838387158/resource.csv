@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+979838387158,叠时,watchface,JamClancy,astrobox-resource-979838387158,a9bb147,media/icon.png,media/cover.jpg,数字表盘;自动换色;多彩;双页;大数字;息屏显示,xiaomi,xmb10p;xmb9p,force_paid
