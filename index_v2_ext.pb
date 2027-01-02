@@ -1,4 +1,4 @@
- ������*3D���z�iG��&ɡ���nE�9�
+ jId�@��?賊��*r��?m0��xM��Z7�e��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4298,8 +4298,8 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
 force_paidp�
 com.kern.demo
 Kern测试	quick_app"	SXM081115*astrobox-resource-com-kern-demo2463fa78:media/icon.webpBmedia/cover.webpJKernJ
-Kern测试J手环跑分J性能测试RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pp�
-979868623375加州	watchface"yepan2695-web*california-watchface2d3406d1:media/头像.webpB:media/加州 · 两种数字。一种经典。-封面.webpJ指针表盘J月相J日期J息屏显示J加州RxiaomiZxmrw6b
+Kern测试J手环跑分J性能测试RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pp�
+979868623375加州	watchface"yepan2695-web*california-watchface2cd219ec:media/头像.webpB$media/加州 AstroBox 封面 V2.webpJ指针表盘J月相J日期J息屏显示J加州RxiaomiZxmrw6b
 force_paidp�
 com.shatangju.play.birdshow史努比魔术秀	quick_app"andros92*-astrobox-resource-com-shatangju-play-birdshow2619030f:media/icon.pngBmedia/cover.pngJ解谜J迷宫J动作RxiaomiZxmb10pZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmrw5Z
 xmrw5xringZxmrw6p�
@@ -4895,10 +4895,10 @@ force_paidp�
 xmrw5xringZxmrw6Zxmb10pZxmb9pb
 force_paidp�
 com.acd.mistwild雾野余烬	quick_app"xhxvjdg*"astrobox-resource-com-acd-mistwild2305015e:media/IMG_1270.pngBmedia/IMG_1284.jpegJkernJ致敬饥荒J生存J冒险J持续更新RxiaomiZxmb10pZxmb11b
-force_paidp�
-com.jelly.AirplaneBattle飞机大战	quick_app"Alittlejelly*AirplaneBattle2a4cfac5:media/画板 8.pngBmedia/画板 1.pngJ飞机J	打飞机J战斗J游戏RxiaomiZxmb10pZxmb10nfcZxmb10Zxmb11nfcZxmb11Zxmb9Zxmb9pb
+force_paidp�
+com.jelly.AirplaneBattle飞机大战	quick_app"Alittlejelly*AirplaneBattle2b66df37:media/画板 8.pngBmedia/画板 1.pngJ飞机J	打飞机J战斗J游戏J	AstroLinkJKernRxiaomiZxmb10pZxmb10nfcZxmb10Zxmb11nfcZxmb11Zxmb9Zxmb9pb
 force_paidp�
-com.emberwild.trail荒野余烬	quick_app"yezhennb*kelanen-band-game2fef084b:"media/Image_1798865680229_296.webpB!media/Image_1798882658689_573.jpgJ荒野J余烬JkernJ	快应用J游戏RxiaomiZxmb10pZxmb10nfcZxmb10Zxmb11Zxmb9pb
+com.emberwild.trail荒野余烬	quick_app"yezhennb*kelanen-band-game225fafce:"media/Image_1798865680229_296.webpB!media/Image_1798882658689_573.jpgJ荒野J余烬JkernJ	快应用J游戏RxiaomiZxmb10pZxmb10nfcZxmb10Zxmb11Zxmb9pb
 force_paidp�
 	pocket_qa口袋问答	quick_app"xhxvjdg*astrobox-resource-pocket_qa2ed25327:media/icon.webpBmedia/cover.webpJAIJ本地部署J搞机RxiaomiZxmb10pb
 force_paidp�
@@ -4958,4 +4958,8 @@ force_paidp�
 com.linote.authenticator腕上保险箱	quick_app"linote99**astrobox-resource-com-linote-authenticator2c32a24b:media/1000037894.pngBmedia/1000039057.pngJ验证J工具J密码J	备忘录J小说J相册J漫画J图片J视频J	电子书RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10pZxmb10nfcZxmb11Zxmb9Zxmb11nfcZxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5bpaidp�
-979891694972红黄蓝的构成	watchface"YetYeti**xiaomi-band-composition-in-red-yellow-blue2e15fc53:media/icon.pngBmedia/cover.jpgJ极简J几何J	三原色J指针J	多样式JAODRxiaomiZxmb9pZxmb10pp
+979891694972红黄蓝的构成	watchface"YetYeti**xiaomi-band-composition-in-red-yellow-blue2e15fc53:media/icon.pngBmedia/cover.jpgJ极简J几何J	三原色J指针J	多样式JAODRxiaomiZxmb9pZxmb10pp�
+cn.qihe.miside米塔 MiSide	quick_app"
+qihe114514* astrobox-resource-cn-qihe-miside256c42b8:!media/米塔-商店图标-192.pngBmedia/封面-1200x800.jpgJ米塔JMiSideJ3DJ游戏J原生J动漫J剧情JkernJ解密J模块J冒险J移植J
+<__NSFW__>J<__NSFW_NO_BLUR__>RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pb
+force_paidp
