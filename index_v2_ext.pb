@@ -1,4 +1,4 @@
- ��0O�?��ɦL	;S�<����eF��`kFg�
+ 7��+7>i��e��՘j;C<�9f�hb�P�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4457,8 +4457,6 @@ NengGanHui*
 cycle-vela2b64a1ec:media/logo.pngBmedia/toutu_compressed.pngJ经期管理J经期预测J女性健康RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11nfcZxmb11Zxmb9Zxmb9pp�
 com.leshimeiwei.realgo真实围棋	quick_app"leshimeiwei*(astrobox-resource-com-leshimeiwei-realgo22c12255:media/icon.webpBmedia/cover.jpgJ游戏J棋类J围棋J单机J策略RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws541Zxmws5b
-force_paidp�
-979869370560全局双指	watchface"cahkcs*globalmt2f8257fd:media/gmt_icon_512.webpBmedia/GlobalMT-Cover-3x2.webpJ全局双指J多点触控J系统工具J游戏辅助J实用插件RxiaomiZxmb10nfcZxmb11nfcZxmb11Zxmb9Zxmb10pZxmb9pZxmrw6Zxmb10b
 force_paidp�
 com.dreamqiu.atlas.shelter辐射避难所other"
 Dreamqiucn*,astrobox-resource-com-dreamqiu-atlas-shelter2c907266:media/icon.pngBmedia/cover.webpJAtlasHubJ游戏J模拟RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
@@ -4958,4 +4956,6 @@ force_paidp�
 com.test.kernvampire吸血鬼幸存者	quick_app"play3yy*&astrobox-resource-com-test-kernvampire259abdbf:media/1798559151146.pngBmedia/1798558208028.webpJ吸血鬼幸存者JkernJ肉鸽JfixndRxiaomiZxmb10Zxmb10nfcZxmb11Zxmb10pZxmb11nfcZxmb9pZxmrw6b
 force_paidp�
 com.pal.forgetaxkernForgeTax铸剑纳贡	quick_app"play3yy*&astrobox-resource-com-pal-forgetaxkern27a804cc:'media/铸剑纳贡_应用图标_117.pngB,media/铸剑纳贡_0.12.0_宣传图_3x2.webpJkernJ	快应用J铸剑纳贡RxiaomiZxmb9pZxmb10pZxmrw6b
+force_paidp�
+979869370560全局双指	watchface"cahkcs*globalmt2131b7cd:media/gmt_icon_512.webpBmedia/GlobalMT-Cover-3x2.webpJ全局双指J多点触控J系统工具J游戏辅助J实用插件RxiaomiZxmb10nfcZxmb11nfcZxmb11Zxmb9Zxmb10pZxmb9pZxmrw6Zxmb10b
 force_paidp
