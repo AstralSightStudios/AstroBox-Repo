@@ -1,4 +1,4 @@
- ��܄�" ,����|�S"׸q����9��Y��
+ X9{��^��5`=�.6�YSi]Uɢd�!B9!�i��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4441,7 +4441,7 @@ force_paidp�
 com.rix19.betacloud.transporterBC. Transporter	quick_app"Rixolino*BCTransporterWatch2dc70482:media/105014.webpBmedia/105291.pngJ	transportJtrainsJbusJ	timetableJtravelRxiaomiZxmws5p�
 com.test.kernpinball霓虹弹球	quick_app"play3yy*&astrobox-resource-com-test-kernpinball20927cd3:media/1798551789308.webpBmedia/1798550972593.pngJkernJ弹球J	快应用JfixndRxiaomiZxmb10nfcZxmb10Zxmb10pZxmb9pZxmb11Zxmb11nfcp�
 979803090101	PixelTank	watchface"sukuvisuallab*	PixelTank2a3f6435:media/icon.pngBmedia/cover.pngJ表盘J像素J鱼缸J动态RxiaomiZxmb10nfcZxmb9pp�
-com.hachimi.atlas.brotato土豆兄弟other"XuebaoHachimi*+astrobox-resource-com-hachimi-atlas-brotato2f239208:media/icon.pngB#media/土豆兄弟-窄白边版.pngJ游戏J动作J生存J射击J肉鸽J单机J自动攻击J装备搭配RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
+com.hachimi.atlas.brotato土豆兄弟other"XuebaoHachimi*+astrobox-resource-com-hachimi-atlas-brotato2fcf1cd8:media/icon.pngB#media/土豆兄弟-窄白边版.pngJ游戏J动作J生存J射击J肉鸽J单机J自动攻击J装备搭配RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pZxmb9b
 force_paidp�
 io.github.yoser_s.md_readerMD阅读	quick_app"yoser-s*vela-md-reader2ed23990:media/icon-512.pngBmedia/cover-3x2.pngJ阅读J文档JMDRxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmws5Zxmws541Zxmb11Zxmb11nfcp�
