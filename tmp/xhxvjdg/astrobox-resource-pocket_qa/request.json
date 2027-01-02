@@ -4,10 +4,5 @@
   "original_id": null,
   "base_entry_digest": null,
   "base_catalog_commit": "61caa85425afb7b9ce43eacb9ebfcd580a5b981c",
-  "client": {
-    "version": "0.5.3",
-    "git_commit_hash": "8f7e70d",
-    "build_time": "2026-11-30T00:51:07.899885546+08:00",
-    "build_user": "runner"
-  }
+  "client": null
 }
