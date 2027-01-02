@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.hz12863.poemhigh",
+  "base_entry_digest": "369664e943632226ab278dfea6d8e33412f1b5bd12fc853250a7ec1b53402d42",
+  "base_catalog_commit": "c2846705083b1afc173d065c50fa46523adbc2a2",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2027-01-02T17:50:00+08:00",
+    "build_user": "hz12863"
+  }
+}
