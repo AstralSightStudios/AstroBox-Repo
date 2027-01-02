@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "bandtune",
+  "base_entry_digest": "8934857e359040442b3b4af3883bf529df0ffb29448d8b2479dd8a174ad76e8d",
+  "base_catalog_commit": "61caa85425afb7b9ce43eacb9ebfcd580a5b981c",
+  "client": {
+    "version": "0.6.1",
+    "git_commit_hash": "1381e3c",
+    "build_time": "2027-01-01T22:56:34.100004400+08:00",
+    "build_user": "runneradmin"
+  }
+}
