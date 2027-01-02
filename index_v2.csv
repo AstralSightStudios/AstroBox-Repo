@@ -1167,7 +1167,6 @@ com.bandbbs.ebook.plus,弦电子书,quick_app,youshen2,astrobox-resource-com-ban
 979865726308,地铁跑酷:冬季假期,watchface,sharpice6,astrobox-resource-979865726308,f991117,media/logo.png,media/dtpk.jpg,地铁跑酷;跑酷;刺激,xiaomi,xmb10;xmb11;xmb9p;xmb9;xmb10p;xmrw6;xmb10nfc;xmb11nfc,force_paid
 com.cheel.ebookhide,隐藏版电子书,quick_app,Lejiya,astrobox-resource-com-cheel-ebookhide,5615cdd,media/logo.png,media/1000095603.webp,电子书;隐藏;书;娱乐;学生必备;小说,xiaomi,xmb10nfc;xmb10;xmb11;xmb11nfc,
 979820260926,Chaos,watchface,WenHuaYiYang,astrobox-resource-979820260926,089e03f,media/chaos_icon_resized.png,media/Chaos-2.0-Cover-1200x800.png,模块;美化;Chaos;工具,xiaomi,xmb10p;xmrw6,
-io.github.fovikhao2010.jump,星芽跳一跳,quick_app,FovikHao-2010,astrobox-resource-io-github-fovikhao2010-jump,9e93d78,media/icon.webp,media/cover-v47-jump.png,游戏;休闲;单机,xiaomi,xmrw6;xmb10;xmb10p;xmb11;xmb9;xmb9p,
 979819054037,调色盘 · Palette,watchface,onetwotheregogo-dot,astrobox-resource-979819054037,0acd7a4,media/icon.png,media/cover.webp,动态表盘;多彩;指针表盘,xiaomi,xmb9;xmb10;xmb11;xmb9p;xmb11nfc;xmb10p;xmb10nfc;xmrw6;xmrw5xring;xmrw5,force_paid
 979827851292,伪装一切,watchface,Lejiya,astrobox-resource-979827851292,3f68183,media/hide-everything-icon-circle-1024.webp,media/cover-1792x1192.webp,表盘;伪装;隐藏;娱乐,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,force_paid
 com.linote.mu300band.lite,网络面板,quick_app,linote99,astrobox-resource-com-linote-mu300band-lite,716925f,media/1000037337.png,media/1000037674.png,网络;流量;信号;openwrt;看板;f50;短信;UFI,xiaomi,xmb9;xmrw5;xmrw5xring;xmrw6;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmws3;xmws4xring;xmws441;xmws4;xmws541;xmws5,paid
@@ -1264,3 +1263,4 @@ io.github.fovikhao2010.todo,星芽待办,quick_app,FovikHao-2010,nailong-todo,30
 io.github.fovikhao2010.pet,星芽宠物,quick_app,FovikHao-2010,astrobox-resource-io-github-fovikhao2010-pet,a5eb596,media/logo.png,media/cover-v47-pet-v3.png,宠物养成;休闲游戏;星芽系列,xiaomi,xmrw6;xmb10;xmb10p;xmb11;xmb9;xmb9p,force_paid
 io.github.fovikhao2010.anniversary,星芽纪念日,quick_app,FovikHao-2010,astrobox-resource-io-github-fovikhao2010-anniversary,fd7ff41,media/logo.png,media/cover-v47-anniversary.png,纪念日;实用工具;星芽系列,xiaomi,xmrw6;xmb10;xmb10p;xmb11;xmb9;xmb9p,
 io.github.fovikhao2010.nearlink,星芽近连,quick_app,FovikHao-2010,astrobox-resource-io-github-fovikhao2010-nearlink,8aa423b,media/icon.png,media/cover-v47-nearlink.png,蓝牙;对战;星芽;聊天,xiaomi,xmrw6;xmb10;xmb10p;xmb11;xmb9;xmb9p,
+io.github.fovikhao2010.jump,星芽跳一跳,quick_app,FovikHao-2010,astrobox-resource-io-github-fovikhao2010-jump,cf78f7f,media/icon.webp,media/cover-v47-jump.png,游戏;休闲;单机,xiaomi,xmrw6;xmb10;xmb10p;xmb11;xmb9;xmb9p,
