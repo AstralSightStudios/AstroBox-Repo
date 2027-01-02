@@ -1268,3 +1268,4 @@ com.yantian.sanxiangfree,萌趣三消,quick_app,liuguoyang77,com.yantian.sanxian
 com.yantian.quivershot,箭矢求生,quick_app,liuguoyang77,com.yantian.quivershot_AstroBox_Release,c9c210c,icon.png,cover.png,游戏;射击;生存;像素;动作;单机;离线;手环游戏,xiaomi,xmb9;xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmws3;xmws4;xmws4xring;xmws441;xmws5;xmrw5;xmrw5xring;xmrw6,
 com.wristband.farm,腕上农场,quick_app,liuguoyang77,com.wristband.farm_AstroBox_Release,268b085,icon.png,cover.png,游戏;模拟经营;农场;种田;单机;离线;手环游戏,xiaomi,xmb9;xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmws3;xmws4;xmws4xring;xmws441;xmws5;xmrw5;xmrw5xring;xmrw6,
 bandtune,随环听 BandTune,canopus,jiazegao,astrobox-resource-bandtune,b93a570,media/BandTune_Icon.png,media/BandTune_Cover.png,音乐;播放器;蓝牙耳机;离线;开源,xiaomi,xmb10nfc,
+com.chenhai.wristcards,腕上闪卡,quick_app,ch1297,astrobox-resource-com-chenhai-wristcards,098f65a,media/42706.png,media/cover.jpg,闪卡;英语;古诗;间隔复习;离线学习,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
