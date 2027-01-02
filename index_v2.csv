@@ -1124,7 +1124,6 @@ com.fortis.pogocat,猫咪大弹跳,quick_app,Pepsi-wxl,Pogo_Cat,7015f6e,media/ic
 979893598744,星轨弹球,watchface,lucaswenbo,bin_orbit_pinball,1a5ba2b,media/file_00000000916c920dbade771102718127.png,media/file_00000000135491f5b473c670844992a4.jpg,表盘;互动表盘;游戏;弹球;街机;休闲游戏;星空;霓虹;数字表盘,xiaomi,xmrw6;xmb10;xmb10p;xmb10nfc;xmb9;xmb9p;xmws4;xmws3;xmb11;xmb11nfc,
 bc_notify,bc_notify,canopus,CHEN-EXE,astrobox-resource-bc_notify,f7fc026,media/logo (2).png,media/bcnotifybanner.png,通知提醒;课程表;小米手环9Pro;小米手环10Pro,xiaomi,xmb9p;xmb10p,
 io.github.wildchiken.sunchaser,逐日,quick_app,Wildchiken,SunChaser_AstroBox_Release,ef9b533,media/icon.png,media/cover.webp,飞行射击;弹幕;街机;单机;闯关;每日挑战,xiaomi,xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,
-com.naoh.paint,腕上画板,quick_app,CHEN-EXE,velapaint,5c61092,media/paimticon.png,media/3.png,绘画;小米手环9Pro;画图,xiaomi,xmb9p;xmb10p,
 canopus_manager,Canopus 模块管理器,watchface,Searchstars,Canopus-Manager-AstroBox-Release,7f87f72c930cc9f8fcee2185504fdc56f6564a17,icon.png,cover.png,Canopus;管理器;Manager,xiaomi,xmb9p;xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmrw6,
 com.kern.tide,潮灯,quick_app,SXM081115,astrobox-resource-com-kern-tide,5a7f2d8,media/icon.webp,media/cover.webp,潮灯;3D;原生游戏;Kern,xiaomi,xmb10p;xmb11;xmb11nfc;xmb9p;xmb10;xmb10nfc,
 com.sxm.kern.dive,深海突围,quick_app,SXM081115,astrobox-resource-com-sxm-kern-dive,8d1cb3b,media/icon.webp,media/cover.webp,Kern;Dive;深海突围;原生游戏,xiaomi,xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb10,force_paid
@@ -1276,3 +1275,4 @@ com.tuohai.wanmeimusic,更好的网易云,quick_app,guoxinyangnb-png,astrobox-re
 com.hachimi.atlas.beardash,熊大快跑,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-beardash,6d541bf,media/icon.webp,media/cover.webp,游戏;跑酷;动作;单机;休闲,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
 com.hachimi.atlas.anipop,开心消消乐,other,XuebaoHachimi,astrobox-resource-com-hachimi-atlas-anipop,34e5223,media/icon.png,media/cover.webp,游戏;消除;益智;单机;休闲,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9p;xmb9,force_paid
 com.hsf.kern.kcraft,K Craft,quick_app,0233-wu,astrobox-resource-com-hsf-kern-kcraft,5fb6d1a,media/logo.png,media/页面 1 (3).png,游戏;免费;我的世界,xiaomi,xmb10p;xmrw6;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9p,
+com.naoh.paint,腕上画板,quick_app,CHEN-EXE,velapaint,9f22991,media/paimticon.png,media/3.png,绘画;小米手环9Pro;画图,xiaomi,xmb9p;xmb10p,
