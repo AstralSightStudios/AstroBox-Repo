@@ -1,4 +1,4 @@
- F��,���]5ԉC�qt^R����{���z�sP�
+ M�;ؤ-�k�#N�;���FWJ'ۭ��/�/m����
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4942,4 +4942,7 @@ force_paidp�
 com.haooz.cheduleNexio课程表	quick_app"Alittlejelly*NexioSchedule-for-MiBand2d13b621:media/画板 144.webpBmedia/cover-1.webpJ	课程表J	悬浮tabJ简约课表RxiaomiZxmb10pZxmb10Zxmb11Zxmb10nfcZxmb11nfcZxmrw5Zxmrw6Z
 xmrw5xringZxmb9Zxmb9pZ
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
-979823469216性能测试_原生应用	watchface"Szechwan0302*astrobox-resource-979823469216200b848f:media/icon_512x512.pngBmedia/cover_1200x800.pngJ性能测试J跑分J压力测试J系统工具RxiaomiZxmb10pp
+979823469216性能测试_原生应用	watchface"Szechwan0302*astrobox-resource-979823469216200b848f:media/icon_512x512.pngBmedia/cover_1200x800.pngJ性能测试J跑分J压力测试J系统工具RxiaomiZxmb10pp�
+com.meihualu.ever17Ever17 -时空轮回	quick_app"	YHY110926*%astrobox-resource-com-meihualu-ever172e7e538e:#media/Ever17-图标-圆形-240.webpB'media/Ever17-封面图-3x2-1200x800.jpgJgalJ	美少女J悬疑RxiaomiZxmrw5Zxmb9pZxmrw6Zxmb10pb
+force_paidp�
+com.dragon111.courtroom逆转裁判1	quick_app"longyuze7-ctrl*%astrobox-resource-com-local-courtroom2e9edc6f:media/1000095042.webpBmedia/02-封面-1500x1000.pngJ推理J法庭J悬疑J剧情RxiaomiZxmb9Zxmb9pp
