@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "com.huashu.heihade",
+  "base_entry_digest": "8a89f534a06a308438d4c2862e5ca2d6f0943bd0c3e9db3d074c83e1cb243dc6",
+  "base_catalog_commit": "8e91e6e9c75ef7b56d257e3ac4e59cd0ae81b78a",
+  "client": {
+    "version": "0.5.4",
+    "git_commit_hash": "5375c3e",
+    "build_time": "2026-12-02T00:22:17.830407900+08:00",
+    "build_user": "runneradmin"
+  }
+}
