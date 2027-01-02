@@ -1,4 +1,4 @@
- r��}c��w,*�S������Rc��B����~�
+ ��{owr��!uWM�/�]����T@������be[�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4636,10 +4636,6 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
 com.bandrush.racer极速狂飙	quick_app"
 Wildchiken*BandRush_AstroBox_Release288ee6ec:media/icon.pngBmedia/cover.pngJ游戏J赛车J竞速J离线JKernRxiaomiZxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcb
-force_paidp�
-io.github.luckywszl.ysyyard犹格索托斯的庭院	quick_app"luckymolong*-astrobox-resource-io-github-luckywszl-ysyyard286558f8:media/icon.pngB>media/GPTImage_2026-12-06_171637_gpt-image-2.5-sunburst_1.webpJ游戏J模拟经营J剧情J	克苏鲁J炼金RxiaomiZxmb10pZxmb9pZxmrw5Z
-xmrw5xringZxmrw6Zxmws3Z
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
 force_paidp�
 moe.mcns.EclipseEclipse星语	quick_app"FelixFan-CN*"astrobox-resource-moe-mcns-eclipse26af1ca6:media/icon_round.pngB.media/504068dfb1bd9227b930db5bda5cb60f_720.pngJAIJ聊天J独立J助手J工具JJSJ脚本RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10pZxmb9pZxmws3Z
@@ -4953,4 +4949,8 @@ force_paidp�
 force_paidp�
 	pocket_qa口袋问答	quick_app"xhxvjdg*astrobox-resource-pocket_qa2ed25327:media/icon.webpBmedia/cover.webpJAIJ本地部署J搞机RxiaomiZxmb10pb
 force_paidp�
-979820260926Chaos	watchface"WenHuaYiYang*astrobox-resource-9798202609262d365bc5:media/chaos_icon_resized.pngB"media/Chaos-2.0-Cover-1200x800.pngJ模块J美化JChaosJ工具RxiaomiZxmb10pZxmrw6Zxmb9pp
+979820260926Chaos	watchface"WenHuaYiYang*astrobox-resource-9798202609262d365bc5:media/chaos_icon_resized.pngB"media/Chaos-2.0-Cover-1200x800.pngJ模块J美化JChaosJ工具RxiaomiZxmb10pZxmrw6Zxmb9pp�
+io.github.luckywszl.ysyyard犹格索托斯的庭院	quick_app"luckymolong*-astrobox-resource-io-github-luckywszl-ysyyard26d3d299:media/icon.pngB>media/GPTImage_2026-12-06_171637_gpt-image-2.5-sunburst_1.webpJ游戏J模拟经营J剧情J	克苏鲁J炼金RxiaomiZxmb10pZxmb9pZxmrw5Z
+xmrw5xringZxmrw6Zxmws3Z
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
+force_paidp
