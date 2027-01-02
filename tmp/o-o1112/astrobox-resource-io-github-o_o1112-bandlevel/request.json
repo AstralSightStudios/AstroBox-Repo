@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "edit",
+  "original_id": "io.github.o_o1112.bandlevel",
+  "base_entry_digest": "11e8c2f53a042b560ffedb017c03d25f625d5655863930e885d6f4d8ec28ecd7",
+  "base_catalog_commit": "cb7352e55d570d6b04e5bc57b0519c5dc0f7614e",
+  "client": {
+    "version": "0.6.1",
+    "git_commit_hash": "1381e3c",
+    "build_time": "2027-01-01T22:55:28.211562+08:00",
+    "build_user": "runner"
+  }
+}
