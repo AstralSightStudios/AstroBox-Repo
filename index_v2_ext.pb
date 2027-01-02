@@ -1,4 +1,4 @@
- `,Py�?:Ć�.j�(x�6_ε��.ӊ@�p�
+ �۹�Ub%�#)lk��ss�r��%"�i��3D�|4\�
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4910,8 +4910,6 @@ force_paidp�
 cc.feb.candydream甜梦消消乐	quick_app"	febthreth*#astrobox-resource-cc-feb-candydream242a209a:media/app-icon.webpBmedia/cover.webpJ	消消乐J休闲J娱乐J解压RxiaomiZxmrw5Zxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
 force_paidp�
 979802376088植物大战僵尸-原生	watchface"	HazeNoTea*HNT_PVZNative_vela2928fa9a:media/原生方logo.pngBmedia/封面.pngJ塔防J闯关J收集RxiaomiZxmb9pZxmb10Zxmb10pb
-force_paidp�
-nexio_alertNexio_Alertcanopus"Alittlejelly*Nexio_Alert22d08ac3:media/画板 2.webpBmedia/画板 1.pngJNexioJ课表J通知JCanopusRxiaomiZxmb10pZxmb11Zxmb11nfcZxmb10nfcZxmb10Zxmb9pb
 force_paidp�
 com.mekoband.game机械迷宫	quick_app"Wxjxpp*#astrobox-resource-com-mekoband-game2c40f536:2media/ResizedImage_2027-01-01_19-13-14_6556[1].pngBmedia/封面.pngJ游戏J益智J3DRxiaomiZxmb9pZxmrw5Z
 xmrw5xringZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmrw6Zxmws5Zxmws4Zxmws441Zxmws541Z
@@ -4946,4 +4944,6 @@ force_paidp�
 xmws4xringp�
 com.rubbish.perf_bench性能测试	quick_app"Szechwan0302*$astrobox-resource-com-velabench-perf2beacdf6:media/logo.pngBmedia/cover_1200x800_3x2.pngJ性能测试J测试J软件RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pp�
 com.meihualu.xingfu幸福宅女养成	quick_app"	YHY110926*%astrobox-resource-com-meihualu-xingfu2eba3cc2:,media/幸福宅女养成-快应用图标.pngB;media/幸福宅女养成-9P10P-封面-3x2-1800x1200 (1).jpgJ	美少女JH游J养成RxiaomiZxmb10pZxmb9pb
+force_paidp�
+nexio_alertNexio_Alertcanopus"Alittlejelly*Nexio_Alert2d87e3c2:media/画板 2.webpBmedia/画板 1.pngJNexioJ课表J通知JCanopusRxiaomiZxmb10pZxmb11Zxmb11nfcZxmb10nfcZxmb10Zxmb9pb
 force_paidp
