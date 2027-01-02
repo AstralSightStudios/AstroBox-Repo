@@ -1,4 +1,4 @@
- �K��lQe\��i�e*t��b`Miw��
+ 7�Ӿ���z�0�Ny�����[@Y��0����
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4826,9 +4826,7 @@ xmrw5xringZxmrw6Zxmb9pZxmb10pZxmws3Zxmws441Z
 xmws4xringZxmws4Zxmws541Zxmws5b
 force_paidp�
 cn.koinah.cafestella星光咖啡馆与死神之蝶	quick_app"345nvb532-arch*&astrobox-resource-cn-koinah-cafestella2b79add9:media/icon_192.pngBmedia/cover_1200x800_v11.jpgJ视觉小说JgalgameJ剧情RxiaomiZxmb9pZxmrw5Z
-xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9p�
-979861126532潮庭	watchface"yezhennb*yz-band-game2cda7024:media/56377.webpBmedia/56373.webpJ纪念碑谷J	lua表盘J游戏J潮庭RxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb9Zxmb9pb
-force_paidp�
+xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9p�
 com.meihualu.xujing墟境	quick_app"	YHY110926*111132f145f98:*media/8bb5a958ea1b449a2b4a4b397999f2b9.jpgBmedia/墟境-封面-3x2.webpJ游戏J10pJ挂机J修仙RxiaomiZxmb10pZxmb9pb
 force_paidp�
 com.meihualu.lianyu恋狱～月狂病～	quick_app"	YHY110926*1111629c60614:+media/恋狱-快应用图标-chibi-512.webpB5media/恋狱-3比2封面-1800x1200-简洁版 (1).webpJ移植JgalJ	美少女RxiaomiZxmb9pZxmb10pZxmrw5Zxmrw6b
@@ -4924,4 +4922,6 @@ force_paidp�
 小宠Flip	watchface"myyouhh*astrobox-resource-9798946567192094f38e:media/033.webpBmedia/98845.webpJ小宠校园J小宠樱桃J可爱J萌宠J交互J抽卡J	卡片机J	数字卡J	炫彩卡J运势RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZ
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5Zxmws3p�
-com.shuangli.orbit星弧计划	quick_app"25755886*xinghu25c39992:media/1000016020.pngBmedia/1000016021.jpgJ免费J沙盒J休闲J探索J3DRxiaomiZxmb11Zxmb11nfcZxmb9pp
+com.shuangli.orbit星弧计划	quick_app"25755886*xinghu25c39992:media/1000016020.pngBmedia/1000016021.jpgJ免费J沙盒J休闲J探索J3DRxiaomiZxmb11Zxmb11nfcZxmb9pp�
+979861126532潮庭	watchface"yezhennb*yz-band-game26bffb9d:media/56377.webpBmedia/56373.webpJ纪念碑谷J	lua表盘J游戏J潮庭RxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb9Zxmb9pb
+force_paidp
