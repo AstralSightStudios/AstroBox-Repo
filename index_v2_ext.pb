@@ -1,4 +1,4 @@
- [g�^Ɉ��gu����=K��޶pJVs�,��
+ Sh2!����:O�h�����Y�hW�j����ā��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -4880,10 +4880,6 @@ force_paidp�
 979830759601手工喷漆	watchface"yepan2695-web*hand-spray-watchface2580f33e:media/头像.pngB,media/封面-磨砂亚克力无边满版.pngJ原创表盘J数字表盘J翻腕动效J息屏显示J喷漆RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pb
 force_paidp�
 healthsummaryOeath健康模块canopus"auberdominique23-hash*oeath2b69564a:media/1000020886.pngBmedia/1000020888.pngJ健康J创新J	黑科技J功能拓展J专业数据RxiaomiZxmb10pb
-force_paidp�
-979833911378
-WLAN模块	watchface"
-rain123454*astrobox-resource-97983391137826696b24:media/11914.webpBmedia/IMG_20261227_111439.pngJWLANJ模块Js5RxiaomiZxmws5Zxmws541b
 force_paidp�
 neomusicNeoMusic 手环版canopus"	OrPudding*NeoMusic-Band-AstroBox-Resource2e6644df:media/icon.webpBmedia/cover.webpJ音乐J	播放器JCanopusJ蓝牙J马达RxiaomiZxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcb
 force_paidp�
@@ -4945,4 +4941,8 @@ xmrw5xringZxmrw6Z
 xmws4xringZxmws4b
 force_paidp�
 com.honghu.shuiguo合成大西瓜	quick_app"pcai7296*$astrobox-resource-com-honghu-shuiguo236d162d:media/1000768113.pngBmedia/1000768111.jpgJ合成J水果J	大西瓜RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcp�
-979825121152Stone	watchface"HelloAttachment*Xiaomi2260a5eb:media/Stone_icon_1x1.webpB!media/Stone_hero_3x2_text_v3.webpJ表盘J石纹J简约J黑白J大字J自然RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcp
+979825121152Stone	watchface"HelloAttachment*Xiaomi2260a5eb:media/Stone_icon_1x1.webpB!media/Stone_hero_3x2_text_v3.webpJ表盘J石纹J简约J黑白J大字J自然RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcp�
+979833911378
+WLAN模块	watchface"
+rain123454*astrobox-resource-979833911378286ac973:media/11914.webpBmedia/IMG_20261227_111439.pngJWLANJ模块Js5RxiaomiZxmws5Zxmws541b
+force_paidp
