@@ -1,0 +1,2 @@
+id,name,restype,repo_owner,repo_name,repo_commit_hash,icon,cover,tags,device_vendors,devices,paid_type
+io.github.frank2815708701.yunxu_weather,云序天气,quick_app,Frank-2815708701,yunxu-weather,9bb7802,media/1000055164.png,media/1000055673.jpg,天气;红米手表;RIDMI Watch;红米手表5;红米手表6;rw5;rw6;无需同步器,xiaomi,xmrw5;xmrw6;xmrw5xring,
