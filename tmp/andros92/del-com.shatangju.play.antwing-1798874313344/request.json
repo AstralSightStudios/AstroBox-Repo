@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "delete",
+  "original_id": "com.shatangju.play.antwing",
+  "base_entry_digest": "e1d6d871d023c0d77093c0ad5aa114fb1f9a08daaacef3601cc5d147506e178f",
+  "base_catalog_commit": "cb7352e55d570d6b04e5bc57b0519c5dc0f7614e",
+  "client": {
+    "version": "0.6.0",
+    "git_commit_hash": "8e62470",
+    "build_time": "2026-12-20T12:14:55.355502322+08:00",
+    "build_user": "runner"
+  }
+}
