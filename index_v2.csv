@@ -670,7 +670,6 @@ com.tntawa666.huanjian_calc,环间计算器,quick_app,tntawa666,astrobox-resourc
 com.mocchiyn.randomizer,随机数生成器,quick_app,corlanri,astrobox-resource-com-mocchiyn-randomizer,75a393b,media/icon.png,media/cover.webp,抽卡;实用工具;生成器;随机,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9,
 com.jump.tfdc,跳一跳,quick_app,0233-wu,astrobox-resource-com-jump-tfdc,7bf17f9,media/logo.png,media/页面 1.png,游戏;跳一跳;免费,xiaomi,xmrw5;xmrw5xring;xmrw6;xmb10nfc;xmb10;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,
 com.skdkzzx.lzqt,笼中囚徒,quick_app,skdkzzx,lzqt-band,debcdc0,media/icon_512x512.webp,media/lzqt-cover.jpg,原创;密室逃脱;策略;小游戏;单双人;回合制,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc;xmb9;xmb9p,force_paid
-979825121152,Stone,watchface,HelloAttachment,Xiaomi,e83b3cc,media/Stone_icon_1x1.webp,media/Stone_hero_3x2_text_v3.webp,表盘;石纹;简约;黑白;大字;自然,xiaomi,xmb11;xmb10,force_paid
 979847661515,LUMEN 霜光,watchface,HavenMark,astrobox-resource-979847661515,3316dc0,media/lumen_watch6_icon_1x1.webp,media/01_主图_封面.webp,极简;高斯模糊;动态,xiaomi,xmrw6;xmrw5;xmb9p;xmb10p,
 fileman,FileMan文件管理器,canopus,play3yy,astrobox-resource-fileman,37efb66,media/63391.jpg,media/63424.jpg,文件;管理;模块;fixed,xiaomi,xmb10;xmb11;xmb10p;xmb9p;xmb9;xmb11nfc;xmb10nfc,
 com.shatangju.play.boblbay,泡泡探险,quick_app,andros92,astrobox-resource-com-shatangju-play-boblbay,a3f6030,media/icon.png,media/cover.png,潜水;物理;探险,xiaomi,xmb10p;xmb9p;xmb10;xmb10nfc;xmb11;xmb11nfc;xmb9;xmrw5;xmrw5xring;xmrw6,
@@ -1270,3 +1269,4 @@ com.meihualu.ever17,Ever17 -时空轮回,quick_app,YHY110926,astrobox-resource-c
 com.dragon111.courtroom,逆转裁判1,quick_app,longyuze7-ctrl,astrobox-resource-com-local-courtroom,e9edc6f,media/1000095042.webp,media/02-封面-1500x1000.png,推理;法庭;悬疑;剧情,xiaomi,xmb9;xmb9p,
 com.qqmusic.rain,更好的QQ音乐,quick_app,rain123454,astrobox-resource-com-qqmusic-rain,abc9fce,media/qqmusic-official-icon-144.png,media/IMG_20270101_132655.webp,QQ音乐;快应用;音乐,xiaomi,xmws5;xmrw5;xmrw5xring;xmrw6;xmws4xring;xmws4,force_paid
 com.honghu.shuiguo,合成大西瓜,quick_app,pcai7296,astrobox-resource-com-honghu-shuiguo,36d162d,media/1000768113.png,media/1000768111.jpg,合成;水果;大西瓜,xiaomi,xmb10;xmb10nfc;xmb10p;xmb11;xmb11nfc,
+979825121152,Stone,watchface,HelloAttachment,Xiaomi,260a5eb,media/Stone_icon_1x1.webp,media/Stone_hero_3x2_text_v3.webp,表盘;石纹;简约;黑白;大字;自然,xiaomi,xmb10;xmb10nfc;xmb11;xmb11nfc,
